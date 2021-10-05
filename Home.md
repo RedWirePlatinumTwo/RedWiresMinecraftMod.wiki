@@ -26,8 +26,6 @@ no lol, I just thought of mod ideas in my head and then made it real
 
 # Shitpost stuff
 1. Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regen II and Saturation for 3 seconds every time you get hit just to attempt fully healing yourself when attacked. Not recommended to use against creepers.)
-2. gamerule doFunnyVineBoom (plays the vine boom sound effect when damaged.)
-3. gamerule doKillCreepers (I hate creepers, so I made this so a creeper instantly dies once they target you. If you find this OP, simply don't enable it lol)
 
 # Items + Blocks
 1. Wither Spawn Egg
@@ -47,8 +45,8 @@ no lol, I just thought of mod ideas in my head and then made it real
 2. Feathers (White Wool blocks and sticks in the shape of a feather)
 
 # Game rules
-1. doFunnyVineBoom 
-2. doKillCreepers (Already explained these 2)
+1. doFunnyVineBoom (plays the vine boom sound effect when damaged)
+2. doKillCreepers (I hate creepers, so I made this so a creeper instantly dies once they target you. If you find this OP, simply don't enable it lol)
 3. keepCoins (Resets your coin count to 0 when you die. What are coins? You'll see shortly).
 
 ![](https://imgur.com/zM2ENNV.png)

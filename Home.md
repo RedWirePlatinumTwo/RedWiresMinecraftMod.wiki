@@ -54,7 +54,7 @@ no lol, I just thought of mod ideas in my head and then made it real
 3. keepCoins (Resets your coin count to 0 when you die. What are coins? You'll see shortly).
 
 # Commands
-An entire coin economy system cause why not lol
+A coin economy system cause why not lol
 
 Command prefix: /coin
 

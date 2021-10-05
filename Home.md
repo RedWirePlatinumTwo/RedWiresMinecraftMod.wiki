@@ -42,11 +42,11 @@ no lol, I just thought of mod ideas in my head and then made it real
 3. Withering (Uses the wither rose to brew)
 4. Invincibility (unbrewable in survival for blatantly obvious reasons)
 
-#Crafting Recipes
+# Crafting Recipes
 1. Green Dye (a cactus block makes 1, combining blue and yellow dye makes 2 (they seriously should've added this by now like come on))
 2. Feathers (White Wool blocks and sticks in the shape of a feather)
 
-#Game rules
+# Game rules
 1. doFunnyVineBoom 
 2. doKillCreepers (Already explained these 2)
 3. keepCoins (Resets your coin count to 0 when you die. What are coins? You'll see shortly).
@@ -55,7 +55,7 @@ no lol, I just thought of mod ideas in my head and then made it real
 
 3. Flint (just straight up convert gravel into flint instead of repeatedly breaking the block)
 
-#Commands
+# Commands
 An entire coin economy system cause why not lol
 Command prefix: /coin
 Command Arguments:

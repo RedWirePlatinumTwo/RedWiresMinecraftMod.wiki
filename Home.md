@@ -42,16 +42,14 @@ no lol, I just thought of mod ideas in my head and then made it real
 
 # Crafting Recipes
 1. Green Dye (a cactus block makes 1, combining blue and yellow dye makes 2 (they seriously should've added this by now like come on))
-2. Feathers (White Wool blocks and sticks in the shape of a feather)
+2. Feathers (White Wool blocks and sticks in the shape of a feather, recipe shown below:)
+![](https://imgur.com/zM2ENNV.png)
+3. Flint (directly turn gravel into flint cause why not)
 
 # Game rules
 1. doFunnyVineBoom (plays the vine boom sound effect when damaged)
 2. doKillCreepers (I hate creepers, so I made this so a creeper instantly dies once they target you. If you find this OP, simply don't enable it lol)
 3. keepCoins (Resets your coin count to 0 when you die. What are coins? You'll see shortly).
-
-![](https://imgur.com/zM2ENNV.png)
-
-3. Flint (just straight up convert gravel into flint instead of repeatedly breaking the block)
 
 # Commands
 An entire coin economy system cause why not lol

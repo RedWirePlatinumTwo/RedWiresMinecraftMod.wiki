@@ -11,7 +11,7 @@ no lol, I just thought of mod ideas in my head and then made it real
 
 # What does this mod have?
 
-#Weapons
+# Weapons
 1. Lava Bow (Combine a Bow and a lava bucket with a smithing table, the crafting recipe for the arrows is shown below:)
  ![](https://imgur.com/p8c0GPV.png)
 2. Water Bow (Same as Lava Bow, but with Water Buckets)

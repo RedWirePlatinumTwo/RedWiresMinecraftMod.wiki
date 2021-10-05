@@ -57,7 +57,9 @@ no lol, I just thought of mod ideas in my head and then made it real
 
 # Commands
 An entire coin economy system cause why not lol
+
 Command prefix: /coin
+
 Command Arguments:
 1. get (sends a chat with your coin value)
 2. set (You need to have Cheats Enabled to use this

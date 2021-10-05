@@ -22,12 +22,12 @@ no lol, I just thought of mod ideas in my head and then made it real
 # Foods
 1. Cooked Egg
 2. Cooked Cactus (Green Dye is instead crafted like every other dye)
+3. Baguette (bread but l o n g, combinable with 2 pieces of bread and heals twice as much, as you'd probably expect)
 
 # Shitpost stuff
-1. Baguette (haha funny long bread, combinable with 2 pieces of bread and heals twice as much, as you'd probably expect)
-2. Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regen II and Saturation for 3 seconds every time you get hit just to attempt fully healing yourself when attacked. Not recommended to use against creepers.)
-3. gamerule doFunnyVineBoom (plays the vine boom sound effect when damaged.)
-4. gamerule doKillCreepers (I hate creepers, so I made this so a creeper instantly dies once they target you. If you find this OP, simply don't enable it lol)
+1. Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regen II and Saturation for 3 seconds every time you get hit just to attempt fully healing yourself when attacked. Not recommended to use against creepers.)
+2. gamerule doFunnyVineBoom (plays the vine boom sound effect when damaged.)
+3. gamerule doKillCreepers (I hate creepers, so I made this so a creeper instantly dies once they target you. If you find this OP, simply don't enable it lol)
 
 # Items + Blocks
 1. Wither Spawn Egg

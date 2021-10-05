@@ -46,6 +46,35 @@ no lol, I just thought of mod ideas in my head and then made it real
 1. Green Dye (a cactus block makes 1, combining blue and yellow dye makes 2 (they seriously should've added this by now like come on))
 2. Feathers (White Wool blocks and sticks in the shape of a feather)
 
+#Game rules
+1. doFunnyVineBoom 
+2. doKillCreepers (Already explained these 2)
+3. keepCoins (Resets your coin count to 0 when you die. What are coins? You'll see shortly).
+
 ![](https://imgur.com/zM2ENNV.png)
 
 3. Flint (just straight up convert gravel into flint instead of repeatedly breaking the block)
+
+#Commands
+An entire coin economy system cause why not lol
+Command prefix: /coin
+Command Arguments:
+1. get (sends a chat with your coin value)
+2. set (You need to have Cheats Enabled to use this
+3. sell [itemname] [number] (Sell a certain number of items)
+4. buy [itemname] [number] (Buy a certain number of items, the max amount of items you can buy at once is 2304 (which is 64x36), note that the max number argument doesn't count what items you currently do have in your inventory, so make sure that you have enough space for whatever items you do buy)
+5. buyenchantment [enchantmentname] [level] (VERY delicate, since this requires that you type the enchantment name correctly (all lowercase). ALSO, DO NOT TRY BUYING A LEVEL FOR AN ENCHANTMENT THAT EXCEEDS THE MAX ENCHANTMENT LEVEL (ex. trying to get Fortune 4 when the max is 3). Last but not least, make sure the item you're holding doesn't already have the enchantment you plan to buy. As a final note, this - at the very least - does check if you have an item in your main hand BEFORE attempting to enchant your item).
+
+Items (by their itemnames), and their corresponding buy values:
+1. netherite_ingot - 3,000,000
+2. netherite_block - 27,000,000
+3. diamond - 10,000
+4. diamond_block - 90,000
+5. gold_ingot - 200
+6. gold_block - 1,800
+7. iron_ingot - 100
+8. iron_block - 900
+9. coal - 10
+10. coal_block - 100
+11. wood - 5
+12. dirt - 1

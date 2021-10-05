@@ -65,7 +65,7 @@ Command Arguments:
 2. set (You need to have Cheats Enabled to use this
 3. sell [itemname] [number] (Sell a certain number of items)
 4. buy [itemname] [number] (Buy a certain number of items, the max amount of items you can buy at once is 2304 (which is 64x36), note that the max number argument doesn't count what items you currently do have in your inventory, so make sure that you have enough space for whatever items you do buy)
-5. buyenchantment [enchantmentname] [level] (VERY delicate, since this requires that you type the enchantment name correctly (all lowercase). ALSO, DO NOT TRY BUYING A LEVEL FOR AN ENCHANTMENT THAT EXCEEDS THE MAX ENCHANTMENT LEVEL (ex. trying to get Fortune 4 when the max is 3). Last but not least, make sure the item you're holding doesn't already have the enchantment you plan to buy. As a final note, this - at the very least - does check if you have an item in your main hand BEFORE attempting to enchant your item).
+5. buyenchantment [enchantmentname] [level] (VERY delicate, since this requires that you type the enchantment name correctly (all lowercase). DO NOT TRY BUYING A LEVEL FOR AN ENCHANTMENT THAT EXCEEDS THE MAX ENCHANTMENT LEVEL (ex. trying to get Fortune 4 when the max is 3). Last but not least, make sure the item you're holding doesn't already have the enchantment you plan to buy. As a final note, this - at the very least - does check if you have an item in your main hand BEFORE attempting to enchant your item).
 
 Items (by their itemnames), and their corresponding buy values:
 1. netherite_ingot - 3,000,000

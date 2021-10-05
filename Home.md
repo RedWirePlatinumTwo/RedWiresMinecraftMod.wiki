@@ -6,7 +6,7 @@
 5. Copy (or cut) and Paste RedWiresMod.jar into that folder
 6. you're done :)))
 
-#Does this mod have a specific theme?
+# Does this mod have a specific theme?
 no lol, I just thought of mod ideas in my head and then made it real
 
 # What does this mod have?

@@ -47,3 +47,4 @@ no lol, I just thought of mod ideas in my head and then made it real
 2. Feathers (White Wool blocks and sticks in the shape of a feather)
 
 ![](https://imgur.com/zM2ENNV.png)
+3. Flint (just straight up convert gravel into flint instead of repeatedly breaking the block)

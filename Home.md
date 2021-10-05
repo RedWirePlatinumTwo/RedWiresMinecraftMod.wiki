@@ -1,4 +1,4 @@
-# How install my mod?
+# How to install my mod?
 1. Go to this site (I have selected 1.16.5, which is the mod version): https://files.minecraftforge.net/net/minecraftforge/forge/index_1.16.5.html
 2. Download 1.16.5 - 36.2.0 (Or click "Show All Versions", go to 36.2.0, and click the Info symbol (looks like this -> (i)) to directly download it, just to avoid ads)
 3. Run the jar file
@@ -64,6 +64,8 @@ Command Arguments:
 3. sell [itemname] [number] (Sell a certain number of items)
 4. buy [itemname] [number] (Buy a certain number of items, the max amount of items you can buy at once is 2304 (which is 64x36), note that the max number argument doesn't count what items you currently do have in your inventory, so make sure that you have enough space for whatever items you do buy)
 5. buyenchantment [enchantmentname] [level] (VERY delicate, since this requires that you type the enchantment name correctly (all lowercase). DO NOT TRY BUYING A LEVEL FOR AN ENCHANTMENT THAT EXCEEDS THE MAX ENCHANTMENT LEVEL (ex. trying to get Fortune 4 when the max is 3). Last but not least, make sure the item you're holding doesn't already have the enchantment you plan to buy. As a final note, this - at the very least - does check if you have an item in your main hand BEFORE attempting to enchant your item).
+
+The cost of enchanting is 10,000 + (2,000 * the given enchantment level you want)
 
 Items (by their itemnames), and their corresponding buy values:
 1. netherite_ingot - 3,000,000

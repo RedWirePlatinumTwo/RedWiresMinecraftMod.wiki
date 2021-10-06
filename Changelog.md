@@ -1,3 +1,5 @@
+# 1.0.3
+Slightly modified the cooked egg texture to make it symmetrical.
 # 1.0.2
 Re-adjusted the custom game rule display names.
 # 1.0.1

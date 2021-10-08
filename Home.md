@@ -17,6 +17,9 @@ no lol, I just thought of mod ideas in my head and then made it real
 2. Water Bow (Same as Lava Bow, but with Water Buckets. And no, you can not use this to sneak water into the nether.)
 3. Exploding Bow (Combine a Bow and a TNT block with a Smithing table, Combine an arrow and a TNT block to get the arrows)
 4. Block-Placing bow (The block placed is based on the last slot of your Hotbar, to craft it, you smith a bow and a Dispenser)
+
+All bows mentioned above fire automatically with a 1-second cooldown, so you can just hold down the right key.
+
 5. Real Knife (Unobtainable in Survival, deals 99 damage)
 
 # Foods

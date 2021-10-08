@@ -63,6 +63,7 @@ Command Arguments:
 2. set (You need to have Cheats Enabled to use this
 3. sell [itemname] [number/max] (Sell a certain number of items)
 4. buy [itemname] [number/max] (Buy a certain number of items)
+5. cpm [number] (Adds a specific number of coins to your balance every minute).
 
 If you put "max" instead of a number for buying and/or selling something, the max will be 2340.
 

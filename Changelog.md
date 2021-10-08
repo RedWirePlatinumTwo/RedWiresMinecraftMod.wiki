@@ -1,3 +1,6 @@
+# 1.1.0
+- Added Coins-Per-Minute (CPM) which, well... does as it says. The command to increase your CPM is '/coin cpm [number]'. If you don't put a number, the default will be 1 just like everything else. The cost to increase CPM each time is 5,000 coins, and each time increases the number by 1,000.
+- Dying with keepCoins disabled turns your CPM to 0
 # 1.0.5
 - When buying/selling items with the /coin command, the amount result should now be accurate to what was actually sold/bought
 - Fixed buyenchantment checking if you have enough money to add an enchantment to your item, but not subtracting that price from your coin count (basically accidental "free" purchase).

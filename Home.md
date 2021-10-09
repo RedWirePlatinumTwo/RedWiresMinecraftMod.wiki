@@ -64,8 +64,8 @@ Command prefix: /coin
 Command Arguments:
 1. get (sends a chat with your coin value)
 2. set (You need to have Cheats Enabled to use this
-3. sell [itemname] [number/max] (Sell a certain number of items)
-4. buy [itemname] [number/max] (Buy a certain number of items)
+3. sell [itemid] [number/max] (Sell a certain number of items)
+4. buy [itemid] [number/max] (Buy a certain number of items)
 5. cpm [number] (Adds a specific number of coins to your balance every minute).
 
 If you put "max" instead of a number for buying and/or selling something, the max will be 2340.
@@ -74,7 +74,7 @@ If you put "max" instead of a number for buying and/or selling something, the ma
 
 The cost of enchanting is 10,000 + (2,000 * the given enchantment level you want)
 
-Items (by their itemnames), and their corresponding buy values:
+Items (by their item IDs), and their corresponding buy values:
 1. netherite_ingot - 3,000,000
 2. netherite_block - 27,000,000
 3. diamond - 10,000

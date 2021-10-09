@@ -79,8 +79,8 @@ Items (by their itemnames), and their corresponding buy values:
 2. netherite_block - 27,000,000
 3. diamond - 10,000
 4. diamond_block - 90,000
-5. gold_ingot - 200
-6. gold_block - 1,800
+5. gold_ingot - 500
+6. gold_block - 4,500
 7. iron_ingot - 100
 8. iron_block - 900
 9. coal - 10

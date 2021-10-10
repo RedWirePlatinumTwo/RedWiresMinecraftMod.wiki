@@ -75,6 +75,8 @@ If you put "max" instead of a number for buying and/or selling something, the ma
 The cost of enchanting is 10,000 + (2,000 * the given enchantment level you want)
 
 Items (by their item IDs), and their corresponding buy values:
+- ungodly_block - 1,350,000,000
+- ungodly_ingot - 150,000,000
 - netherite_ingot - 3,000,000
 - netherite_block - 27,000,000
 - diamond - 10,000

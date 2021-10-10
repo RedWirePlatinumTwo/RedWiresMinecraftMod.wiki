@@ -1,8 +1,13 @@
+# 1.2.0
+- Increased buyenchantment pricing from 10,000 + (2,000 * the level you want) > 100,000 (10,000 * the level you want)
+- Added ungodly armor + tools, which.. is an ungodly thing to even have. Making these armors + tools require smithing just like netherite.
+- Added ungodly_ingot to the coin purchasing list for 150,000,000
+- Added ungodly_block to the coin purchasing list for 1,350,000,000
 # 1.1.0
 - Added Coins-Per-Minute (CPM) which, well... does as it says. The command to increase your CPM is '/coin cpm [number]'. If you don't put a number, the default will be 1 just like everything else. The cost to increase CPM each time is 5,000 coins, and each time increases the number by 1,000.
 - Dying with keepCoins disabled turns your CPM to 0
 - Changed the price of gold ingots from 200 to 500
-- Changed the price of gold blocks form 1800 to 4500
+- Changed the price of gold blocks from 1800 to 4500
 # 1.0.5
 - When buying/selling items with the /coin command, the amount result should now be accurate to what was actually sold/bought
 - Fixed buyenchantment checking if you have enough money to add an enchantment to your item, but not subtracting that price from your coin count (basically accidental "free" purchase).

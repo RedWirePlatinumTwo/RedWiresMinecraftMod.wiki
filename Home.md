@@ -75,15 +75,15 @@ If you put "max" instead of a number for buying and/or selling something, the ma
 The cost of enchanting is 10,000 + (2,000 * the given enchantment level you want)
 
 Items (by their item IDs), and their corresponding buy values:
-1. netherite_ingot - 3,000,000
-2. netherite_block - 27,000,000
-3. diamond - 10,000
-4. diamond_block - 90,000
-5. gold_ingot - 500
-6. gold_block - 4,500
-7. iron_ingot - 100
-8. iron_block - 900
-9. coal - 10
-10. coal_block - 100
-11. wood - 5
-12. dirt - 1
+- netherite_ingot - 3,000,000
+- netherite_block - 27,000,000
+- diamond - 10,000
+- diamond_block - 90,000
+- gold_ingot - 500
+- gold_block - 4,500
+- iron_ingot - 100
+- iron_block - 900
+- coal - 10
+- coal_block - 100
+- oak_log - 5
+- dirt - 1

@@ -14,7 +14,7 @@
 # 1.2.0
 - Changed "wood" as an itemid to "oak_log" when purchasing stuff via the coin command
 - Increased buyenchantment pricing from 10,000 + (2,000 * the level you want) > 100,000 (10,000 * the level you want)
-- Added ungodly armor + tools, which.. is an ungodly thing to even have. Making these armors + tools require smithing just like netherite.
+- Added ungodly armor + tools, which.. is an ungodly thing to even have. Making these armors + tools require smithing netherite tools with an ungodly ingot, this can only be obtained in survival via the coin command)
 - Added ungodly_ingot to the coin purchasing list for 150,000,000
 - Added ungodly_block to the coin purchasing list for 1,350,000,000
 # 1.1.0

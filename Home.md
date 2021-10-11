@@ -90,6 +90,10 @@ Items (by their item IDs), and their corresponding buy values:
 - diamond_block - 90,000
 - gold_ingot - 500
 - gold_block - 4,500
+- redstone - 200
+- redstone_block - 1,800
+- water_bucket - 300
+- lava_bucket - 300
 - iron_ingot - 100
 - iron_block - 900
 - coal - 10

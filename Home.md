@@ -36,6 +36,7 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 3. Ender Dragon Spawn Egg
 4. Raw Iron and Raw Iron Block
 5. Raw Gold and Raw Gold Block (These were added purely because you can get more gold and iron with a Fortune Pickaxe)
+6. Clarinet (this is for making the Wolf Item Manager, currently has no other use)
 
 # Potions (and effects)
 1. Flying (brewable with a shulker shell)
@@ -50,6 +51,9 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 ![](https://imgur.com/zM2ENNV.png)
 
 3. Flint (directly turn gravel into flint cause why not)
+4. Clarinet
+
+![](https://imgur.com/Do43QWs.png)
 
 # Game rules
 1. doFunnyVineBoom (plays the vine boom sound effect when damaged)

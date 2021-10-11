@@ -12,69 +12,70 @@ no lol, I just thought of mod ideas in my head and then made it real
 # What does this mod have?
 
 # Weapons
-1. Lava Bow (Combine a Bow and a lava bucket with a smithing table, the crafting recipe for the arrows is shown below:)
+- Lava Bow (Combine a Bow and a lava bucket with a smithing table, the crafting recipe for the arrows is shown below:)
  ![](https://imgur.com/p8c0GPV.png)
-2. Water Bow (Same as Lava Bow, but with Water Buckets. And no, you can not use this to sneak water into the nether.)
-3. Exploding Bow (Combine a Bow and a TNT block with a Smithing table, Combine an arrow and a TNT block to get the arrows)
-4. Block-Placing bow (The block placed is based on the last slot of your Hotbar, to craft it, you smith a bow and a Dispenser)
+- Water Bow (Same as Lava Bow, but with Water Buckets. And no, you can not use this to sneak water into the nether.)
+- Exploding Bow (Combine a Bow and a TNT block with a Smithing table, Combine an arrow and a TNT block to get the arrows)
+- Block-Placing bow (The block placed is based on the last slot of your Hotbar, to craft it, you smith a bow and a Dispenser)
 
 All bows mentioned above fire automatically with a 1-second cooldown, so you can just hold down the right key.
 
 5. Real Knife (Unobtainable in Survival, deals 99 damage)
 
 # Foods
-1. Cooked Egg
-2. Cooked Cactus (Green Dye is instead crafted like every other dye)
-3. Baguette (bread but l o n g, combinable with 2 pieces of bread and heals twice as much, as you'd probably expect)
+- Cooked Egg
+- Cooked Cactus (Green Dye is instead crafted like every other dye)
+- Baguette (bread but l o n g, combinable with 2 pieces of bread and heals twice as much, as you'd probably expect)
 
 # Shitpost stuff
-1. Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regen II and Saturation for 3 seconds every time you get hit just to attempt fully healing yourself when attacked. Not recommended to use against creepers.)
+- Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regen II and Saturation for 3 seconds every time you get hit just to attempt fully healing yourself when attacked. Not recommended to use against creepers.)
 
 # Items + Blocks
-1. Wither Spawn Egg
-2. Iron Golem Spawn Egg
-3. Ender Dragon Spawn Egg
-4. Raw Iron and Raw Iron Block
-5. Raw Gold and Raw Gold Block (These were added purely because you can get more gold and iron with a Fortune Pickaxe)
-6. Clarinet (this is for making the Wolf Item Manager, currently has no other use)
+- Wither Spawn Egg
+- Iron Golem Spawn Egg
+- Ender Dragon Spawn Egg
+- Raw Iron and Raw Iron Block
+- Raw Gold and Raw Gold Block (These were added purely because you can get more gold and iron with a Fortune Pickaxe)
+- Clarinet (this is for making the Wolf Item Manager, currently has no other use)
+- Wolf Item Manager (right-clicking on a wolf - tamed or not - lets them pick up loot. if they currently have something equipped, they'll drop it to you).
 
 # Potions (and effects)
-1. Flying (brewable with a shulker shell)
-2. Levitation (Use a Fermented Spider Eye and a potion of flying to get this)
-3. Withering (Uses the wither rose to brew)
-4. Invincibility (unbrewable in survival for blatantly obvious reasons)
+- Flying (brewable with a shulker shell)
+- Levitation (Use a Fermented Spider Eye and a potion of flying to get this)
+- Withering (Uses the wither rose to brew)
+- Invincibility (unbrewable in survival for blatantly obvious reasons)
 
 # Crafting Recipes
-1. Green Dye (a cactus block makes 1, combining blue and yellow dye makes 2 (they seriously should've added this by now like come on))
-2. Feathers (White Wool blocks and sticks in the shape of a feather, recipe shown below:)
+- Green Dye (a cactus block makes 1, combining blue and yellow dye makes 2 (they seriously should've added this by now like come on))
+- Feathers (White Wool blocks and sticks in the shape of a feather, recipe shown below:)
 
 ![](https://imgur.com/zM2ENNV.png)
 
-3. Flint (directly turn gravel into flint cause why not)
-4. Clarinet
+- Flint (directly turn gravel into flint cause why not)
+- Clarinet
 
 ![](https://imgur.com/Do43QWs.png)
 
 # Game rules
-1. doFunnyVineBoom (plays the vine boom sound effect when damaged)
-2. doKillCreepers (I hate creepers, so I made this so a creeper instantly dies once they target you. If you find this OP, simply don't enable it lol)
-3. keepCoins (Resets your coin count to 0 when you die. What are coins? You'll see shortly).
+- doFunnyVineBoom (plays the vine boom sound effect when damaged)
+- doKillCreepers (I hate creepers, so I made this so a creeper instantly dies once they target you. If you find this OP, simply don't enable it lol)
+- keepCoins (Resets your coin count to 0 when you die. What are coins? You'll see shortly).
 
 # Commands
-A coin economy system cause why not lol
+- A coin economy system cause why not lol
 
 Command prefix: /coin
 
 Command Arguments:
-1. get (sends a chat with your coin value)
-2. set (You need to have Cheats Enabled to use this
-3. sell [itemid] [number/max] (Sell a certain number of items)
-4. buy [itemid] [number/max] (Buy a certain number of items)
-5. cpm [number] (Adds a specific number of coins to your balance every minute).
+- get (sends a chat with your coin value)
+- set (You need to have Cheats Enabled to use this
+- sell [itemid] [number/max] (Sell a certain number of items)
+- buy [itemid] [number/max] (Buy a certain number of items)
+- cpm [number] (Adds a specific number of coins to your balance every minute).
 
 If you put "max" instead of a number for buying and/or selling something, the max will be 2340.
 
-5. buyenchantment [enchantmentname] [level] (VERY delicate, since this requires that you type the enchantment name correctly (all lowercase). DO NOT TRY BUYING A LEVEL FOR AN ENCHANTMENT THAT EXCEEDS THE MAX ENCHANTMENT LEVEL (ex. trying to get Fortune 4 when the max is 3). Last but not least, make sure the item you're holding doesn't already have the enchantment you plan to buy. As a final note, this - at the very least - does check if you have an item in your main hand BEFORE attempting to enchant your item).
+- buyenchantment [enchantmentname] [level] (VERY delicate, since this requires that you type the enchantment name correctly (all lowercase). DO NOT TRY BUYING A LEVEL FOR AN ENCHANTMENT THAT EXCEEDS THE MAX ENCHANTMENT LEVEL (ex. trying to get Fortune 4 when the max is 3). Last but not least, make sure the item you're holding doesn't already have the enchantment you plan to buy. As a final note, this - at the very least - does check if you have an item in your main hand BEFORE attempting to enchant your item).
 
 The cost of enchanting is 10,000 + (2,000 * the given enchantment level you want)
 

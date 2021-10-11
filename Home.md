@@ -87,5 +87,5 @@ Items (by their item IDs), and their corresponding buy values:
 - iron_block - 900
 - coal - 10
 - coal_block - 100
-- oak_log - 5
+- [oak/spruce/jungle/birch/acacia/dark_oak]_log - 5
 - dirt - 1

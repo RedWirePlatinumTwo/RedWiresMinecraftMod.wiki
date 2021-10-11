@@ -1,7 +1,15 @@
+# 1.4.0
+- Added a Wolf Item Manager. To craft it, smith a bone and a Clarinet together. ..yeah it doesn't make a lot of sense but hey my friend said I should do it so.. eh.
+- Added function redwiresmod:clearweaponandarmor. This is mainly for the Wolf Item Manager to clear the inventory of a wolf.
+- Added Clarinet, the crafting recipe will be shown on the wiki.
+- The Block Replacing Stick gives you the block you replaced.
+- Added a crafting recipe for the Block Replacing Stick, which is smithing a stick and a Target (the block) together.
+- Added lava_bucket and water_bucket for purchasing via the coin command for 300 coins.
+- Added redstone for purchasing via the coin command for 200 coins, redstone_block block for 1,800 coins.
 # 1.3.0
 - Fixed buying a diamond_block giving you a boat... for some reason
 - Added all other log types (except for the ones in the nether) for buying.
-- Added a Block Replacing Stick, currently uncraftable in survival, and probably never will be.
+- Added a Block Replacing Stick, currently uncraftable in survival.
 
 # 1.2.0
 - Changed "wood" as an itemid to "oak_log" when purchasing stuff via the coin command

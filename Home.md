@@ -38,6 +38,7 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 - Raw Gold and Raw Gold Block (These were added purely because you can get more gold and iron with a Fortune Pickaxe)
 - Clarinet (this is for making the Wolf Item Manager, currently has no other use)
 - Wolf Item Manager (right-clicking on a wolf - tamed or not - lets them pick up loot. if they currently have something equipped, they'll drop it to you).
+- Block Replacing Stick (replaces any block with the last slot in your Hotbar. you also get the block you replaced back)
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)

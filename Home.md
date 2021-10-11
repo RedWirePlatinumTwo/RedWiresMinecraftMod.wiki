@@ -11,7 +11,7 @@ no lol, I just thought of mod ideas in my head and then made it real
 
 # What does this mod have?
 
-# Weapons
+# Weapons + Armors
 - Lava Bow (Combine a Bow and a lava bucket with a smithing table, the crafting recipe for the arrows is shown below:)
  ![](https://imgur.com/p8c0GPV.png)
 - Water Bow (Same as Lava Bow, but with Water Buckets. And no, you can not use this to sneak water into the nether.)
@@ -20,7 +20,8 @@ no lol, I just thought of mod ideas in my head and then made it real
 
 All bows mentioned above fire automatically with a 1-second cooldown, so you can just hold down the right key.
 
-5. Real Knife (Unobtainable in Survival, deals 99 damage)
+- Real Knife (Unobtainable in Survival, deals 99 damage)
+- Ungodly Armor + Tools (This is obtained via smithing a netherite item with an ungodly ingot)
 
 # Foods
 - Cooked Egg

@@ -1,3 +1,6 @@
+# 1.4.1
+- Both the Block Replacing Stick and Block Placing Bow can only be used if the item in the last slot of your Hotbar is a valid (re)placement block.
+- The Block Replacing Stick has a durability of 384, just like bows.
 # 1.4.0
 - Added a Wolf Item Manager. To craft it, smith a bone and a Clarinet together. ..yeah it doesn't make a lot of sense but hey my friend said I should do it so.. eh.
 - Added function redwiresmod:clearweaponandarmor. This is mainly for the Wolf Item Manager to clear the inventory of a wolf.

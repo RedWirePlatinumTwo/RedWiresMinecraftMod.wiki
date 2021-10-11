@@ -1,3 +1,8 @@
+# 1.3.0
+- Fixed buying a diamond_block giving you a boat... for some reason
+- Added all other log types (except for the ones in the nether) for buying.
+- Added a Block Replacing Stick, currently uncraftable in survival, and probably never will be.
+
 # 1.2.0
 - Changed "wood" as an itemid to "oak_log" when purchasing stuff via the coin command
 - Increased buyenchantment pricing from 10,000 + (2,000 * the level you want) > 100,000 (10,000 * the level you want)

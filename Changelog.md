@@ -1,3 +1,6 @@
+# 1.4.2
+- Because of duping + block placing issues, the Block Replacing Stick can no longer be used on doors and beds.
+- The Block Replacing Stick has a grass-like texture, like the Block Placing Bow.
 # 1.4.1
 - Both the Block Replacing Stick and Block Placing Bow can only be used if the item in the last slot of your Hotbar is a valid (re)placement block.
 - The Block Replacing Stick has a durability of 384, just like bows.

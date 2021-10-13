@@ -1,3 +1,6 @@
+# 1.4.4
+- Added diamond_horse_armor for purchase for 80,000 coins
+- Added tnt for purchase for 2,500 coins
 # 1.4.3
 - Adjusted a slight bug where if you didn't put a number for changing your Coins-Per-Minute, the amount wouldn't default to 1.
 - Adjusted the chat result for buying and selling items. Instead of the result being "You have bought 1 1 iron_ingot for 100 coins", it will be "You have bought 1 Iron Ingot for 100 coins". As another small edition, the item name will be plural as long as the amount of what you bought/sold isn't equal to 1.

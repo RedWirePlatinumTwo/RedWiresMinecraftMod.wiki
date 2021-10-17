@@ -1,3 +1,7 @@
+# 1.5.1
+- Changed Durability of Ungodly tools from 9999 > 6666
+- Renamed Ungodly Body to Ungodly Chestplate
+- Increased Armor stat of Ungodly Helmet + Boots to 166, and Chestplate + Leggings to 167
 # 1.5.0
 - The Block Placing Bow no longer requires arrows to shoot, just a valid placement block.
 - Added /coin cpm get and /coin cpm set. Like /coin set, you need to have cheats enabled to use /coin cpm set.

@@ -1,3 +1,7 @@
+# 1.5.2
+- Removed eye_of_ender from the coin store (if it was there) as I didn't intend to have that up.
+- Removed Air walking potions after realizing it's basically flying, but worse.
+- Fixed /coin cpm set
 # 1.5.1
 - Changed Durability of Ungodly tools from 9999 > 6666
 - Renamed Ungodly Body to Ungodly Chestplate

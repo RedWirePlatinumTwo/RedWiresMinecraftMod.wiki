@@ -1,3 +1,8 @@
+# 1.5.0
+- The Block Placing Bow no longer requires arrows to shoot, just a valid placement block.
+- Added /coin cpm get and /coin cpm set. Like /coin set, you need to have cheats enabled to use /coin cpm set.
+- Added Sandgrave Bow. Totally not a reference to anything. Unobtainable in Survival.
+- Added AirWalking effect + potion. Unobtainable in Survival.
 # 1.4.4
 - Added diamond_horse_armor for purchase for 80,000 coins
 - Added tnt for purchase for 2,500 coins

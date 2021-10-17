@@ -47,7 +47,6 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 - Levitation (Use a Fermented Spider Eye and a potion of flying to get this)
 - Withering (Uses the wither rose to brew)
 - Invincibility (unbrewable in survival for blatantly obvious reasons)
-- Air Walking (self explanatory, unfortunately you cannot walk up stairs or stuff like that, Unobtainable in Survival)
 
 # Crafting Recipes
 - Green Dye (a cactus block makes 1, combining blue and yellow dye makes 2 (they seriously should've added this by now like come on))

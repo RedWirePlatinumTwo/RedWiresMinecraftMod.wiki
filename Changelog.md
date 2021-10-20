@@ -1,3 +1,7 @@
+# 1.6.0
+- The Snowgrave bow now spawns sand slightly higher to avoid replacing the floor with sand
+- Added '/coin autosmelt'. This command automatically goes through all your items in your inventory and smelts them for a price. The price to smelt an item is (10 x the current number of smeltable items you have). An individual chat will be sent for each item slot smelted.
+- Added an Auto-Bridger item. automatically places a block below you (the block being based on slot 8 of your inventory, which is the last slot of your hotbar)
 # 1.5.2
 - Removed eye_of_ender from the coin store (if it was there) as I didn't intend to have that up.
 - Removed Air walking potions after realizing it's basically flying, but worse.

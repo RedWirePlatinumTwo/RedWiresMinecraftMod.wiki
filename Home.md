@@ -16,7 +16,7 @@ no lol, I just thought of mod ideas in my head and then made it real
  ![](https://imgur.com/p8c0GPV.png)
 - Water Bow (Same as Lava Bow, but with Water Buckets. And no, you can not use this to sneak water into the nether.)
 - Exploding Bow (Combine a Bow and a TNT block with a Smithing table, Combine an arrow and a TNT block to get the arrows)
-- Block-Placing bow (The block placed is based on the last slot of your Hotbar, to craft it, you smith a bow and a Dispenser)
+- Block-Placing bow (The block placed is based on the last slot of your Hotbar (slot 8), to craft it, you smith a bow and a Dispenser)
 - Sandgrave Bow (instantly spawns a 9x9x5 (Length, Width, Height) sand pit, used mainly to suffocate an enemy. Totally not a reference to anything in particular)
 
 All bows mentioned above fire automatically with a 1-second cooldown, so you can just hold down the right key.
@@ -40,7 +40,8 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 - Raw Gold and Raw Gold Block (These were added purely because you can get more gold and iron with a Fortune Pickaxe)
 - Clarinet (this is for making the Wolf Item Manager, currently has no other use)
 - Wolf Item Manager (right-clicking on a wolf - tamed or not - lets them pick up loot. if they currently have something equipped, they'll drop it to you).
-- Block Replacing Stick (replaces any block with the last slot in your Hotbar. you also get the block you replaced back)
+- Block Replacing Stick (replaces any block with the last slot in your Hotbar aka slot 8. you also get the block you replaced back)
+- Auto-Bridger (automatically places block below you, block being based on slot 8 of your inventory, aka the last slot of your hotbar)
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)
@@ -58,6 +59,10 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 - Clarinet
 
 ![](https://imgur.com/Do43QWs.png)
+
+- Auto-Bridger (the dyes can be placed on either side)
+
+![](https://imgur.com/i4OXvZc.png)
 
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)
@@ -77,6 +82,7 @@ Command Arguments:
 - cpm [number] (Adds a specific number of coins to your balance every minute).
 - cpm get (sends a chat with your CPM value)
 - cpm set (Lets you change your CPM to whatever number you type. Like /coin get, you need to have cheats enabled)
+- automsmelt (automatically goes through all your items in your inventory and smelts them for a price. The price to smelt an item is (10 x the current number of smeltable items you have). An individual chat will be sent for each item slot smelted.)
 
 If you put "max" instead of a number for buying and/or selling something, the max will be 2340.
 

@@ -1,3 +1,8 @@
+# 1.7.0
+- The Block Replacing Stick cannot be used if the replacement block and the block on slot 8 of your inventory are the same thing.
+- The Wolf Item Manager now only works with tamed wolves.
+- Added a mod message when you join worlds.
+- Added a Recall Potion. Only works in the surface, drinking it in any other dimension makes it do nothing. Unobtainable in survival. Using this on mobs probably just sends them to position 0,0,0.
 # 1.6.0
 - The Snowgrave bow now spawns sand slightly higher to avoid replacing the floor with sand
 - Added '/coin autosmelt'. This command automatically goes through all your items in your inventory and smelts them for a price. The price to smelt an item is (10 x the current number of smeltable items you have). An individual chat will be sent for each item slot smelted.

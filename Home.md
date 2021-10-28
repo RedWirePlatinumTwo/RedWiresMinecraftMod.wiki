@@ -48,6 +48,7 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 - Levitation (Use a Fermented Spider Eye and a potion of flying to get this)
 - Withering (Uses the wither rose to brew)
 - Invincibility (unbrewable in survival for blatantly obvious reasons)
+- Recall Potion (only works in the surface, you will have to re-right click on a bed if you already have an existing world)
 
 # Crafting Recipes
 - Green Dye (a cactus block makes 1, combining blue and yellow dye makes 2 (they seriously should've added this by now like come on))

@@ -1,3 +1,5 @@
+# 1.7.1
+- The Recall Potion now works in any dimension. If you are in a different dimension, using the recall potion brings you to the surface and teleports you to your spawn point, or the world spawn point if you did not set one.
 # 1.7.0
 - The Block Replacing Stick cannot be used if the replacement block and the block on slot 8 of your inventory are the same thing.
 - The Wolf Item Manager now only works with tamed wolves.

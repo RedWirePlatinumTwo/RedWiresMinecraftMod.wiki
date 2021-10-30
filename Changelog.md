@@ -1,3 +1,5 @@
+# 1.7.8
+- Moved the Ungodly Sword to the combat category in Creative mode
 # 1.7.7
 - Personally, I feel like I underestimated the pricing for the '/coin autosmelt' command, so I increased the price from 10 per item to 100 per item.
 # 1.7.6

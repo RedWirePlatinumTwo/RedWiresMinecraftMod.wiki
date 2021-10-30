@@ -1,5 +1,8 @@
+# 1.7.9
+- The Auto Bridger now bridges as long as whatever block underneath you is not a solid block (ex: grass, water, lava) instead of just checking if air is below you.
+- The Auto Bridger will also now work in your off-hand
 # 1.7.8
-- Moved the Ungodly Sword to the combat category in Creative mode
+- Moved the Ungodly Sword to the combat category in Creative mode.
 # 1.7.7
 - Personally, I feel like I underestimated the pricing for the '/coin autosmelt' command, so I increased the price from 10 per item to 100 per item.
 # 1.7.6
@@ -8,13 +11,13 @@
 - /coin autosmelt now avoids smelting armors and tools, after accidentally doing so myself.
 - Added tag redwiresmod:ignoresmelt, which is specifically for the above patch note.
 # 1.7.4
-- Recall Potions no longer leave a Glass Bottle when used (for the sake of potion shape differences)
-- Recall Potions can be used even if you have a full hunger bar (forgot to do that before, woops)
+- Recall Potions no longer leave a Glass Bottle when used. (for the sake of potion shape differences)
+- Recall Potions can be used even if you have a full hunger bar. (forgot to do that before, woops)
 # 1.7.3
 - If you have an item with the looting enchantment, the percentage chance of a Recall Potion dropping increases by another 7%, maximum being Looting III with a 28% chance.
 # 1.7.2
 - Gave the Recall Potion a custom texture and made it a "food" item instead of a potion item.
-- Slimes and Magma Cubes have a 7% chance of dropping a Recall Potion
+- Slimes and Magma Cubes have a 7% chance of dropping a Recall Potion.
 # 1.7.1
 - The Recall Potion now works in any dimension. If you are in a different dimension, using the recall potion brings you to the surface and teleports you to your spawn point, or the world spawn point if you did not set one.
 # 1.7.0
@@ -23,25 +26,25 @@
 - Added a mod message when you join worlds.
 - Added a Recall Potion. Only works in the surface, drinking it in any other dimension makes it do nothing. Unobtainable in survival. Using this on mobs probably just sends them to position 0,0,0.
 # 1.6.0
-- The Snowgrave bow now spawns sand slightly higher to avoid replacing the floor with sand
+- The Snowgrave bow now spawns sand slightly higher to avoid replacing the floor with sand.
 - Added '/coin autosmelt'. This command automatically goes through all your items in your inventory and smelts them for a price. The price to smelt an item is (10 x the current number of smeltable items you have). An individual chat will be sent for each item slot smelted.
-- Added an Auto-Bridger item. automatically places a block below you (the block being based on slot 8 of your inventory, which is the last slot of your hotbar)
+- Added an Auto-Bridger item. automatically places a block below you (the block being based on slot 8 of your inventory, which is the last slot of your hotbar).
 # 1.5.2
 - Removed eye_of_ender from the coin store (if it was there) as I didn't intend to have that up.
 - Removed Air walking potions after realizing it's basically flying, but worse.
-- Fixed /coin cpm set
+- Fixed /coin cpm set.
 # 1.5.1
-- Changed Durability of Ungodly tools from 9999 > 6666
-- Renamed Ungodly Body to Ungodly Chestplate
-- Increased Armor stat of Ungodly Helmet + Boots to 166, and Chestplate + Leggings to 167
+- Changed Durability of Ungodly tools from 9999 > 6666.
+- Renamed Ungodly Body to Ungodly Chestplate.
+- Increased Armor stat of Ungodly Helmet + Boots to 166, and Chestplate + Leggings to 167.
 # 1.5.0
 - The Block Placing Bow no longer requires arrows to shoot, just a valid placement block.
 - Added /coin cpm get and /coin cpm set. Like /coin set, you need to have cheats enabled to use /coin cpm set.
 - Added Sandgrave Bow. Totally not a reference to anything. Unobtainable in Survival.
 - Added AirWalking effect + potion. Unobtainable in Survival.
 # 1.4.4
-- Added diamond_horse_armor for purchase for 80,000 coins
-- Added tnt for purchase for 2,500 coins
+- Added diamond_horse_armor for purchase for 80,000 coins.
+- Added tnt for purchase for 2,500 coins.
 # 1.4.3
 - Adjusted a slight bug where if you didn't put a number for changing your Coins-Per-Minute, the amount wouldn't default to 1.
 - Adjusted the chat result for buying and selling items. Instead of the result being "You have bought 1 1 iron_ingot for 100 coins", it will be "You have bought 1 Iron Ingot for 100 coins". As another small edition, the item name will be plural as long as the amount of what you bought/sold isn't equal to 1.
@@ -61,30 +64,30 @@
 - Added lava_bucket and water_bucket for purchasing via the coin command for 300 coins.
 - Added redstone for purchasing via the coin command for 200 coins, redstone_block block for 1,800 coins.
 # 1.3.0
-- Fixed buying a diamond_block giving you a boat... for some reason
+- Fixed buying a diamond_block giving you a boat... for some reason.
 - Added all other log types (except for the ones in the nether) for buying.
 - Added a Block Replacing Stick, currently uncraftable in survival.
 
 # 1.2.0
-- Changed "wood" as an itemid to "oak_log" when purchasing stuff via the coin command
-- Increased buyenchantment pricing from 10,000 + (2,000 * the level you want) > 100,000 (10,000 * the level you want)
-- Added ungodly armor + tools, which.. is an ungodly thing to even have. Making these armors + tools require smithing netherite tools with an ungodly ingot, this can only be obtained in survival via the coin command)
-- Added ungodly_ingot to the coin purchasing list for 150,000,000
-- Added ungodly_block to the coin purchasing list for 1,350,000,000
+- Changed "wood" as an itemid to "oak_log" when purchasing stuff via the coin command.
+- Increased buyenchantment pricing from 10,000 + (2,000 * the level you want) > 100,000 (10,000 * the level you want).
+- Added ungodly armor + tools, which.. is an ungodly thing to even have. Making these armors + tools require smithing netherite tools with an ungodly ingot, this can only be obtained in survival via the coin command).
+- Added ungodly_ingot to the coin purchasing list for 150,000,000.
+- Added ungodly_block to the coin purchasing list for 1,350,000,000.
 # 1.1.0
 - Added Coins-Per-Minute (CPM) which, well... does as it says. The command to increase your CPM is '/coin cpm [number]'. If you don't put a number, the default will be 1 just like everything else. The cost to increase CPM each time is 5,000 coins, and each time increases the number by 1,000.
-- Dying with keepCoins disabled turns your CPM to 0
-- Changed the price of gold ingots from 200 to 500
-- Changed the price of gold blocks from 1800 to 4500
+- Dying with keepCoins disabled turns your CPM to 0.
+- Changed the price of gold ingots from 200 to 500.
+- Changed the price of gold blocks from 1800 to 4500.
 # 1.0.5
-- When buying/selling items with the /coin command, the amount result should now be accurate to what was actually sold/bought
+- When buying/selling items with the /coin command, the amount result should now be accurate to what was actually sold/bought.
 - Fixed buyenchantment checking if you have enough money to add an enchantment to your item, but not subtracting that price from your coin count (basically accidental "free" purchase).
 # 1.0.4
-- Fixed selling items not working as intended, though the purchase/sell amount you put may not be accurate to what is actually sold/bought (ex: you can say you want to sell 100 iron ingots, but if you only have 80 iron ingots total in your inventory, it will sell 80 but the result will say you sold 100 anyway)
-- the "max" value if you use '/coin sell [item] max' is now 2340
+- Fixed selling items not working as intended, though the purchase/sell amount you put may not be accurate to what is actually sold/bought (ex: you can say you want to sell 100 iron ingots, but if you only have 80 iron ingots total in your inventory, it will sell 80 but the result will say you sold 100 anyway).
+- the "max" value if you use '/coin sell [item] max' is now 2340,
 # 1.0.3
 - Slightly modified the cooked egg texture to make it symmetrical.
 # 1.0.2
 - Re-adjusted the custom game rule display names.
 # 1.0.1
-- Fixed buyenchantment not enchanting your item, and made command feedback cleaner (ex: when using /gold get, instead of the result being "you have 100.0 coins", instead the result is "you have 100 coins")
+- Fixed buyenchantment not enchanting your item, and made command feedback cleaner (ex: when using /gold get, instead of the result being "you have 100.0 coins", instead the result is "you have 100 coins").

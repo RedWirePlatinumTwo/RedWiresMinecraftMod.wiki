@@ -1,3 +1,6 @@
+# 1.7.5
+- /coin autosmelt now avoids smelting armors and tools, after accidentally doing so myself.
+- Added tag redwiresmod:ignoresmelt, which is specifically for the above patch note.
 # 1.7.4
 - Recall Potions no longer leave a Glass Bottle when used (for the sake of potion shape differences)
 - Recall Potions can be used even if you have a full hunger bar (forgot to do that before, woops)

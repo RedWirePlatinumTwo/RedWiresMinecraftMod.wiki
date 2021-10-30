@@ -1,3 +1,6 @@
+# 1.7.2
+- Gave the Recall Potion a custom texture and made it a "food" item instead of a potion item.
+- Slimes and Magma Cubes have a 7% chance of dropping a Recall Potion
 # 1.7.1
 - The Recall Potion now works in any dimension. If you are in a different dimension, using the recall potion brings you to the surface and teleports you to your spawn point, or the world spawn point if you did not set one.
 # 1.7.0

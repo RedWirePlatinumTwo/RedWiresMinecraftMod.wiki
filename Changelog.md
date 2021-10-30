@@ -1,6 +1,6 @@
 # 1.7.9
 - The Auto Bridger now bridges as long as whatever block underneath you is not a solid block (ex: grass, water, lava) instead of just checking if air is below you.
-- The Auto Bridger will also now work in your off-hand
+- The Auto Bridger will also now work in your off-hand.
 # 1.7.8
 - Moved the Ungodly Sword to the combat category in Creative mode.
 # 1.7.7

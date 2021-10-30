@@ -1,3 +1,5 @@
+# 1.7.7
+- Personally, I feel like I underestimated the pricing for the '/coin autosmelt' command, so I increased the price from 10 per item to 100 per item.
 # 1.7.6
 - Fixed Coins-Per-Minute after changing the variable type for tickCount in 1.7.5, assuming it would still work the same. That change has been reverted.
 # 1.7.5

@@ -1,3 +1,5 @@
+# 1.7.3
+- If you have an item with the looting enchantment, the percentage chance of a Recall Potion dropping increases by another 7%, maximum being Looting III with a 28% chance.
 # 1.7.2
 - Gave the Recall Potion a custom texture and made it a "food" item instead of a potion item.
 - Slimes and Magma Cubes have a 7% chance of dropping a Recall Potion

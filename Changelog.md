@@ -1,3 +1,5 @@
+# 1.8.1
+- Adjusted the Recipe Unlocker to unlock a recipe as soon as you get an item, instead of picking up another item while already having said item.
 # 1.8.0
 - Added a Recipe Unlocker for all of my recipes, so crafting certain items won't be as difficult.
 - Removed the ungodly_get achievement.

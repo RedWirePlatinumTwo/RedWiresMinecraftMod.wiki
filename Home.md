@@ -48,7 +48,7 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 - Levitation (Use a Fermented Spider Eye and a potion of flying to get this)
 - Withering (Uses the wither rose to brew)
 - Invincibility (unbrewable in survival for blatantly obvious reasons)
-- Recall Potion (Only obtainable in Survival via killing Slimes or Magma Cubes with a 7% chance of success, you will have to re-right click on a bed if you already have an existing world. Teleports you to the Surface dimension (if you are not already there) and teleports you to your spawn point, similar to how it works in Terraria. If you did not set a spawn point, the default will simply be the world spawn point.)
+- Recall Potion (Only obtainable in Survival via killing Slimes or Magma Cubes with a 7% chance of success. You will have to re-right click on a bed if you already have an existing world. Teleports you to the Surface dimension (if you are not already there) and teleports you to your spawn point, similar to how it works in Terraria. If you did not set a spawn point, the default will simply be the world spawn point.)
 
 # Crafting Recipes
 - Green Dye (a cactus block makes 1, combining blue and yellow dye makes 2 (they seriously should've added this by now like come on))

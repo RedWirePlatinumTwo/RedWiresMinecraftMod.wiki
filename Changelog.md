@@ -1,5 +1,5 @@
 # 1.7.6
-- Fixed Coins-Per-Minute after changing the variable type for tickCount, assuming it would still work the same. That change has been reverted.
+- Fixed Coins-Per-Minute after changing the variable type for tickCount in 1.7.5, assuming it would still work the same. That change has been reverted.
 # 1.7.5
 - /coin autosmelt now avoids smelting armors and tools, after accidentally doing so myself.
 - Added tag redwiresmod:ignoresmelt, which is specifically for the above patch note.

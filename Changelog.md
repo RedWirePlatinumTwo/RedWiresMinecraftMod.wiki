@@ -1,3 +1,6 @@
+# 1.7.4
+- Recall Potions no longer leave a Glass Bottle when used (for the sake of potion shape differences)
+- Recall Potions can be used even if you have a full hunger bar (forgot to do that before, woops)
 # 1.7.3
 - If you have an item with the looting enchantment, the percentage chance of a Recall Potion dropping increases by another 7%, maximum being Looting III with a 28% chance.
 # 1.7.2

@@ -1,3 +1,6 @@
+# 1.8.0
+- Added a Recipe Unlocker for all of my recipes, so crafting certain items won't be as difficult.
+- Removed the ungodly_get achievement.
 # 1.7.10
 - The Uno Reverse Card now works in your off-hand.
 # 1.7.9

@@ -1,3 +1,6 @@
+# 1.8.2
+- Moved the Recall Potion to the Brewing category in Creative Mode.
+- The Auto Bridger will no longer place blocks over leaf blocks or drain your block count if you are attempting to bridge with leaf blocks.
 # 1.8.1
 - Adjusted the Recipe Unlocker to unlock a recipe as soon as you get an item, instead of picking up another item while already having said item.
 # 1.8.0
@@ -9,7 +12,7 @@
 - The Auto Bridger now bridges as long as whatever block underneath you is a non-solid block (ex: grass, water, lava) instead of just checking if air is below you.
 - The Auto Bridger will also now work in your off-hand.
 # 1.7.8
-- Moved the Ungodly Sword to the combat category in Creative mode.
+- Moved the Ungodly Sword to the Combat category in Creative mode.
 # 1.7.7
 - Personally, I feel like I underestimated the pricing for the '/coin autosmelt' command, so I increased the price from 10 per item to 100 per item.
 # 1.7.6

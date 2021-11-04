@@ -1,3 +1,7 @@
+# 1.8.3
+- Because I simply don't feel like making only small slimes drop Recall Potions, I decreased the looting level percentage buff from 7% to 3.5%, making the max chance of a slime dropping a Recall Potion with Looting III now 17.5%.
+- Added a /durability command, even though this was purely for testing reasons, kept it in anyways.
+- Changed the message that pops up in chat when you use certain commands that require you to have cheats enabled.
 # 1.8.2
 - Moved the Recall Potion to the Brewing category in Creative Mode.
 - The Auto Bridger will no longer place blocks over leaf blocks or drain your block count if you are attempting to bridge with leaf blocks.

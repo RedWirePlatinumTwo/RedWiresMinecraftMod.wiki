@@ -71,11 +71,11 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 - keepCoins (Resets your coin count to 0 when you die. What are coins? You'll see shortly).
 
 # Commands
-- A coin economy system cause why not lol
 
-`Command prefix: /coin`
+#Coin command
+cmd prefix: /coin
 
-`Command Arguments:`
+Command Arguments:
 - get (sends a chat with your coin value)
 - set (Lets you manually change your coin value to whatever number you type. You need to have cheats enabled to use this)
 - sell [itemid] [number/max] (Sell a certain number of items)
@@ -112,3 +112,11 @@ Items (by their item IDs), and their corresponding buy values:
 - coal_block - 100
 - [oak/spruce/jungle/birch/acacia/dark_oak]_log - 5
 - dirt - 1
+
+# Durability command
+cmd prefix: /durability
+
+Command arguments:
+- get (sends a chat with the durability of the item you're holding in your main hand)
+- set [number] (changes the durability for the item your holding to whatever number you put, putting nothing will basically kill the weapon)
+- damage [number] (damages an item by a given amount, very likely to react differently if your item has a Looting enchantment)

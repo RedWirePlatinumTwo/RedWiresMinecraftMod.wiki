@@ -72,7 +72,7 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 
 # Commands
 
-#Coin command
+# Coin command
 cmd prefix: /coin
 
 Command Arguments:

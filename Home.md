@@ -76,39 +76,39 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 `Command prefix: /coin`
 
 `Command Arguments:`
-`- get (sends a chat with your coin value)`
-`- set (Lets you manually change your coin value to whatever number you type. You need to have cheats enabled to use this)`
-`- sell [itemid] [number/max] (Sell a certain number of items)`
-`- buy [itemid] [number/max] (Buy a certain number of items)`
-`- cpm [number] (Adds a specific number of coins to your balance every minute).`
-`- cpm get (sends a chat with your CPM value)`
-`- cpm set (Lets you change your CPM to whatever number you type. Like /coin get, you need to have cheats enabled)`
-`- autosmelt (automatically goes through all your items in your inventory and smelts them for a price. The price to smelt an item is (100 x the current number of smeltable items you have). An individual chat will be sent for each item slot smelted.)`
+- get (sends a chat with your coin value)
+- set (Lets you manually change your coin value to whatever number you type. You need to have cheats enabled to use this)
+- sell [itemid] [number/max] (Sell a certain number of items)
+- buy [itemid] [number/max] (Buy a certain number of items)
+- cpm [number] (Adds a specific number of coins to your balance every minute).
+- cpm get (sends a chat with your CPM value)
+- cpm set (Lets you change your CPM to whatever number you type. Like /coin get, you need to have cheats enabled)
+- autosmelt (automatically goes through all your items in your inventory and smelts them for a price. The price to smelt an item is (100 x the current number of smeltable items you have). An individual chat will be sent for each item slot smelted.)
 
-`If you put "max" instead of a number for buying and/or selling something, the max will be 2340.`
+If you put "max" instead of a number for buying and/or selling something, the max will be 2340.
 
-`- buyenchantment [enchantmentname] [level] (VERY delicate, since this requires that you type the enchantment name correctly (all lowercase). DO NOT TRY BUYING A LEVEL FOR AN ENCHANTMENT THAT EXCEEDS THE MAX ENCHANTMENT LEVEL (ex. trying to get Fortune 4 when the max is 3). Last but not least, make sure the item you're holding doesn't already have the enchantment you plan to buy. As a final note, this - at the very least - does check if you have an item in your main hand BEFORE attempting to enchant your item).`
+- buyenchantment [enchantmentname] [level] (VERY delicate, since this requires that you type the enchantment name correctly (all lowercase). DO NOT TRY BUYING A LEVEL FOR AN ENCHANTMENT THAT EXCEEDS THE MAX ENCHANTMENT LEVEL (ex. trying to get Fortune 4 when the max is 3). Last but not least, make sure the item you're holding doesn't already have the enchantment you plan to buy. As a final note, this - at the very least - does check if you have an item in your main hand BEFORE attempting to enchant your item).
 
-`The cost of enchanting is 10,000 + (2,000 * the given enchantment level you want)`
+The cost of enchanting is 10,000 + (2,000 * the given enchantment level you want)
 
-`Items (by their item IDs), and their corresponding buy values:`
-`- ungodly_block - 1,350,000,000`
-`- ungodly_ingot - 150,000,000`
-`- netherite_ingot - 3,000,000`
-`- netherite_block - 27,000,000`
-`- diamond_horse_armor - 80,000`
-`- diamond - 10,000`
-`- diamond_block - 90,000`
-`- gold_ingot - 500`
-`- gold_block - 4,500`
-`- tnt - 2,500`
-`- redstone - 200`
-`- redstone_block - 1,800`
-`- water_bucket - 300`
-`- lava_bucket - 300`
-`- iron_ingot - 100`
-`- iron_block - 900`
-`- coal - 10`
-`- coal_block - 100`
-`- [oak/spruce/jungle/birch/acacia/dark_oak]_log - 5`
-`- dirt - 1`
+Items (by their item IDs), and their corresponding buy values:
+- ungodly_block - 1,350,000,000
+- ungodly_ingot - 150,000,000
+- netherite_ingot - 3,000,000
+- netherite_block - 27,000,000
+- diamond_horse_armor - 80,000
+- diamond - 10,000
+- diamond_block - 90,000
+- gold_ingot - 500
+- gold_block - 4,500
+- tnt - 2,500
+- redstone - 200
+- redstone_block - 1,800
+- water_bucket - 300
+- lava_bucket - 300
+- iron_ingot - 100
+- iron_block - 900
+- coal - 10
+- coal_block - 100
+- [oak/spruce/jungle/birch/acacia/dark_oak]_log - 5
+- dirt - 1

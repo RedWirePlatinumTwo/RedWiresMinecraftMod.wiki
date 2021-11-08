@@ -22,7 +22,6 @@ no lol, I just thought of mod ideas in my head and then made it real
 All bows mentioned above fire automatically with a 1-second cooldown, so you can just hold down the right key.
 
 - Real Knife (Unobtainable in Survival, deals 99 damage)
-- Ungodly Armor + Tools (This is obtained via smithing a netherite item with an ungodly ingot)
 
 # Foods
 - Cooked Egg
@@ -92,8 +91,6 @@ If you put "max" instead of a number for buying and/or selling something, the ma
 The cost of enchanting is 10,000 + (2,000 * the given enchantment level you want)
 
 Items (by their item IDs), and their corresponding buy values:
-- ungodly_block - 1,350,000,000
-- ungodly_ingot - 150,000,000
 - netherite_ingot - 3,000,000
 - netherite_block - 27,000,000
 - diamond_horse_armor - 80,000

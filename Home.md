@@ -69,8 +69,6 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 - doKillCreepers (I hate creepers, so I made this so a creeper instantly dies once they target you. If you find this OP, simply don't enable it lol)
 - keepCoins (Resets your coin count to 0 when you die. What are coins? You'll see shortly).
 
-# Commands
-
 # Coin command
 cmd prefix: /coin
 

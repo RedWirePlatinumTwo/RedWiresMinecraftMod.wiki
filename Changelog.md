@@ -11,7 +11,7 @@
 - Moved the Recall Potion to the Brewing category in Creative Mode.
 - The Auto Bridger will no longer place blocks over leaf blocks or drain your block count if you are attempting to bridge with leaf blocks.
 # 1.8.1
-- Adjusted the Recipe Unlocker to unlock a recipe as soon as you get an item, instead of picking up another item while already having said item.
+- Adjusted the Recipe Unlocker to unlock a recipe as soon as you pick up an item, instead of picking up another item while already having said item.
 # 1.8.0
 - Added a Recipe Unlocker for all of my recipes, so crafting certain items won't be as difficult.
 - Removed the ungodly_get achievement.

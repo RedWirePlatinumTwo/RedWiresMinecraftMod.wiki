@@ -2,7 +2,7 @@
 - Increased the Coins-Per-Minute modification price from 5,000 to 10,000.
 - Changed the text after modifying your CPM so it makes more sense.
 # 1.8.4
-- Removed all Ungodly items. It's just not worth it.
+- Removed all Ungodly items, for the sake of balance.
 # 1.8.3
 - Because I simply don't feel like making only small slimes drop Recall Potions, I decreased the looting level percentage buff from 7% to 3.5%, making the max chance of a slime dropping a Recall Potion with Looting III now 17.5%.
 - Added a /durability command, even though this was purely for testing reasons, kept it in anyways.

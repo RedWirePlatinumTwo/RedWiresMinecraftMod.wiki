@@ -1,5 +1,5 @@
 # 1.8.5
-- Increased the Coins-Per-Minute modification price from 5,000 to 10,000
+- Increased the Coins-Per-Minute modification price from 5,000 to 10,000.
 - Changed the text after modifying your CPM so it makes more sense.
 # 1.8.4
 - Removed all Ungodly items. It's just not worth it.

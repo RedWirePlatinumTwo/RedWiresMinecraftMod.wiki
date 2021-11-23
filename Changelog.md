@@ -1,3 +1,5 @@
+# 1.8.6
+- The cooked egg texture is now completely symmetrical.
 # 1.8.5
 - Increased the Coins-Per-Minute modification price from 5,000 to 10,000.
 - Changed the text after modifying your CPM so it makes more sense.

@@ -1,5 +1,5 @@
 # 1.8.10
-- Fixed issue where picking up a Target, Stick, Bone, or Clarinet crashes the game. (For recipe ids, using capital letters like "WIM_recipe" instead of "wim_recipe" causes the game to crash apparently.)
+- Fixed issue where picking up a Target, Stick, Bone, or Clarinet crashes the game. (When I was typing recipe ids to unlock with the RecipeUnlocker, using capital letters like "WIM_recipe" instead of "wim_recipe" causes the game to crash apparently.)
 # 1.8.9
 - Crafting Lava/Water/TNT Arrows are now easier. Simply place an Arrow and a Lava Bucket/Water Bucket/TNT anywhere on a crafting table to get the arrows you want.
 # 1.8.8

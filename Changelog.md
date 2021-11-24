@@ -29,9 +29,9 @@ The following items are now craftable:
 - Tall Seagrass
 - Cobweb
 - Lilypad
-
 - Additionally, Crying Obsidian can be used in regular and blasting furnaces to turn it into regular Obsidian
 - Removed diamond_horse_armor from the coin shop since it is now craftable.
+- Increased the price of gold_ingot from 500 to 5,000 and gold_block from 4,500 to 45,000 in the coin shop.
 # 1.8.10
 - Fixed issue where picking up a Target, Stick, Bone, or Clarinet crashes the game. (When I was typing recipe ids to unlock with the RecipeUnlocker, using capital letters like "WIM_recipe" instead of "wim_recipe" causes the game to crash apparently.)
 # 1.8.9

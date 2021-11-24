@@ -92,8 +92,8 @@ Items (by their item IDs), and their corresponding buy values:
 - netherite_block - 27,000,000
 - diamond - 10,000
 - diamond_block - 90,000
-- gold_ingot - 500
-- gold_block - 4,500
+- gold_ingot - 5,000
+- gold_block - 45,000
 - tnt - 2,500
 - redstone - 200
 - redstone_block - 1,800

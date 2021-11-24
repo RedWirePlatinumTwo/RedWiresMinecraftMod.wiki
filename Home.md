@@ -15,7 +15,7 @@ no lol, I just thought of mod ideas in my head and then made it real
 - Lava Bow (Combine a Bow and a lava bucket with a smithing table, the crafting recipe for the arrows is shown below:)
  ![](https://imgur.com/p8c0GPV.png)
 - Water Bow (Same as Lava Bow, but with Water Buckets. And no, you can not use this to sneak water into the nether.)
-- TNT Bow (Combine a Bow and a TNT block with a Smithing table, Combine an arrow and a TNT block to get the arrows)
+- TNT Bow (Combine as the Lava Bow once again, but replace the lava bucket with a TNT block.)
 - Block-Placing bow (The block placed is based on the last slot of your Hotbar (slot 8), to craft it, you smith a bow and a Dispenser)
 - Sandgrave Bow (instantly spawns a 9x9x5 (Length, Width, Height) sand pit, used mainly to suffocate an enemy. Totally not a reference to anything in particular)
 
@@ -50,6 +50,7 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 - Recall Potion (Only obtainable in Survival via killing Slimes or Magma Cubes with a 7% chance of success, this percentage chance increases if a slime or magma cube is killed with an item with the Looting Enchantment. Teleports you to the Surface dimension (if you are not already there) and teleports you to your spawn point, similar to how it works in Terraria. If you did not set a spawn point, the default will simply be the world spawn point.)
 
 # Crafting Recipes
+- TNT/Water/Lava Arrows (place an arrow and a (lava bucket/water bucket/tnt block) anywhere on a crafting table and you will get 4 of your desired arrows.)
 - Green Dye (a cactus block makes 1, combining blue and yellow dye makes 2 (they seriously should've added this by now like come on))
 - Feathers (White Wool blocks and sticks in the shape of a feather, recipe shown below:)
 

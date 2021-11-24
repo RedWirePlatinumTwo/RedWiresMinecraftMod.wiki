@@ -1,3 +1,6 @@
+# 1.8.7
+- Renamed "Exploding Bow" to "TNT Bow"
+- Renamed "Exploding Arrow" to "TNT Arrow"
 # 1.8.6
 - The cooked egg texture is now completely symmetrical.
 # 1.8.5

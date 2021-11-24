@@ -1,5 +1,5 @@
 # 1.9.0
-Decided to incorporate my datapack I've had seperately into this mod so now there's quite a few crafting recipes added.
+I've decided to incorporate my datapack I've had seperately into this mod so now there's quite a few crafting recipes added.
 The following items are now craftable:
 - Bamboo
 - Blaze Rod

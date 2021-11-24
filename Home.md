@@ -63,6 +63,35 @@ no lol, I just thought of mod ideas in my head and then made it real
 
 ![](https://imgur.com/i4OXvZc.png)
 
+- Bamboo
+- Blaze Rod
+- Bone Block
+- Chain (overwritten the recipe to 6 iron nuggets instead of 2 iron nuggets and 1 iron ingot)
+- Chainmail Helmet
+- Chainmail Chestplate
+- Chainmail Leggings
+- Chainmail Boots
+- Clay balls
+- Damaged Anvil
+- Enchanted Golden Apple
+- Golden Horse Armor
+- Iron Horse Armor
+- Diamond Horse Armor
+- Magma Block
+- Nametag
+- Nether Wart
+- Saddle
+- Sponge
+- Vine
+- Large Fern
+- Double Tallgrass
+- Peony
+- Lilac
+- Rose Bush
+- Tall Seagrass
+- Cobweb
+- Lilypad
+
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)
 - doKillCreepers (I hate creepers, so I made this so a creeper instantly dies once they target you. If you find this OP, simply don't enable it lol)

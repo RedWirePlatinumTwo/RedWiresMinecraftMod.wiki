@@ -90,7 +90,6 @@ The cost of enchanting is 10,000 + (2,000 * the given enchantment level you want
 Items (by their item IDs), and their corresponding buy values:
 - netherite_ingot - 3,000,000
 - netherite_block - 27,000,000
-- diamond_horse_armor - 80,000
 - diamond - 10,000
 - diamond_block - 90,000
 - gold_ingot - 500

@@ -4,7 +4,7 @@ The following items are now craftable:
 - Bamboo
 - Blaze Rod
 - Bone Block
-- Chain
+- Chain (overwritten the recipe to 6 iron nuggets instead of 2 iron nuggets and 1 iron ingot)
 - Chainmail Helmet
 - Chainmail Chestplate
 - Chainmail Leggings

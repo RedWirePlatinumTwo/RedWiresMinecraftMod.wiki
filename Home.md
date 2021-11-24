@@ -12,14 +12,12 @@ no lol, I just thought of mod ideas in my head and then made it real
 # What does this mod have?
 
 # Weapons + Armors
+- (All bows mentioned below fire automatically with a 1-second cooldown, so you can just hold down the right key.)
 - Lava Bow (Combine a Bow and a lava bucket with a Smithing table)
 - Water Bow (Same as Lava Bow, but with Water Buckets. And no, you can not use this to sneak water into the nether.)
 - TNT Bow (Combine as the Lava Bow once again, but replace the lava bucket with a TNT block.)
 - Block-Placing bow (The block placed is based on the last slot of your Hotbar (slot 8), to craft it, you smith a bow and a Dispenser)
 - Sandgrave Bow (instantly spawns a 9x9x5 (Length, Width, Height) sand pit, used mainly to suffocate an enemy. Totally not a reference to anything in particular)
-
-All bows mentioned above fire automatically with a 1-second cooldown, so you can just hold down the right key.
-
 - Real Knife (Unobtainable in Survival, deals 99 damage)
 
 # Foods
@@ -49,6 +47,7 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 - Recall Potion (Only obtainable in Survival via killing Slimes or Magma Cubes with a 7% chance of success, this percentage chance increases if a slime or magma cube is killed with an item with the Looting Enchantment. Teleports you to the Surface dimension (if you are not already there) and teleports you to your spawn point, similar to how it works in Terraria. If you did not set a spawn point, the default will simply be the world spawn point.)
 
 # Crafting Recipes
+- (Unlocking the recipes requires specifically picking up items off the ground, cause I don't feel like making an advancement for each individual crafting recipe.)
 - TNT/Water/Lava Arrows (place an arrow and a (lava bucket/water bucket/TNT block) anywhere on a crafting table and you will get 4 of your desired arrows.)
 - Green Dye (a cactus block makes 1, combining blue and yellow dye makes 2 (they seriously should've added this by now like come on))
 - Feathers (White Wool blocks and sticks in the shape of a feather, recipe shown below:)
@@ -64,7 +63,6 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 
 ![](https://imgur.com/i4OXvZc.png)
 
-- Unlocking the recipes requires specifically picking up items off the ground, cause I don't feel like making an advancement for each individual crafting recipe.
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)
 - doKillCreepers (I hate creepers, so I made this so a creeper instantly dies once they target you. If you find this OP, simply don't enable it lol)

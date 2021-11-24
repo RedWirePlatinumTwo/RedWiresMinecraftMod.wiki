@@ -1,3 +1,6 @@
+# 1.8.8
+- Retextured the TNT Bow and TNT Arrow to make it resemble a TNT block, instead of the textures being a Hue color edit.
+- Slightly edited the Water Bow texture to make it more water-like.
 # 1.8.7
 - Renamed "Exploding Bow" to "TNT Bow"
 - Renamed "Exploding Arrow" to "TNT Arrow"

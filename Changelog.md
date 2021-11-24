@@ -1,3 +1,5 @@
+# 1.8.9
+- Crafting Lava/Water/TNT Arrows are now easier. Simply place an Arrow and a Lava Bucket/Water Bucket/TNT anywhere on a crafting table to get the arrows you want.
 # 1.8.8
 - Retextured the TNT Bow and TNT Arrow to make it resemble a TNT block, instead of the textures being a Hue color edit.
 - Slightly edited the Water Bow texture to make it more water-like.

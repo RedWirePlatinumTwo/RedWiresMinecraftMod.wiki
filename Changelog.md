@@ -1,3 +1,37 @@
+# 1.9.0
+Decided to incorporate my small datapack I've had into this mod so now there's quite a few crafting recipes added.
+The following items are now craftable:
+- Bamboo
+- Blaze Rod
+- Bone Block
+- Chain
+- Chainmail Helmet
+- Chainmail Chestplate
+- Chainmail Leggings
+- Chainmail Boots
+- Clay balls
+- Damaged Anvil
+- Enchanted Golden Apple
+- Golden Horse Armor
+- Iron Horse Armor
+- Diamond Horse Armor
+- Magma Block
+- Nametag
+- Nether Wart
+- Saddle
+- Sponge
+- Vine
+- Large Fern
+- Double Tallgrass
+- Peony
+- Lilac
+- Rose Bush
+- Tall Seagrass
+- Cobweb
+- Lilypad
+
+- Additionally, Crying Obsidian can be used in regular and blasting furnaces to turn it into regular Obsidian
+- Removed diamond_horse_armor from the coin shop since it is now craftable.
 # 1.8.10
 - Fixed issue where picking up a Target, Stick, Bone, or Clarinet crashes the game. (When I was typing recipe ids to unlock with the RecipeUnlocker, using capital letters like "WIM_recipe" instead of "wim_recipe" causes the game to crash apparently.)
 # 1.8.9

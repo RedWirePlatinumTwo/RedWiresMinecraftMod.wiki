@@ -64,6 +64,7 @@ All bows mentioned above fire automatically with a 1-second cooldown, so you can
 
 ![](https://imgur.com/i4OXvZc.png)
 
+- Unlocking the recipes requires specifically picking up items off the ground, cause I don't feel like making an advancement for each individual crafting recipe.
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)
 - doKillCreepers (I hate creepers, so I made this so a creeper instantly dies once they target you. If you find this OP, simply don't enable it lol)

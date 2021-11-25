@@ -56,7 +56,7 @@ no lol, I just thought of mod ideas in my head and then made it real
 - Bamboo
 - Blaze Rod
 - Bone Block
-- Chain (overwritten the recipe to 6 iron nuggets instead of 2 iron nuggets and 1 iron ingot)
+- Chain (Alternative cheaper recipe that uses 6 iron nuggets)
 - Chainmail Helmet
 - Chainmail Chestplate
 - Chainmail Leggings

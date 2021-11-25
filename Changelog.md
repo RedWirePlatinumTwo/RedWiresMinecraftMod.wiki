@@ -2,6 +2,7 @@
 - Added advancements for each item that is part of a crafting recipe (ex: string will unlock the Saddle, Nametag, and Cobweb recipe). Most of the registry names for these advancements go by "unlock_[itemid]" (so, the string example mentioned would have a registry name of unlock_string). Making this took way longer than expected, but I'd say its worth it, so recipes don't unlock only by picking up items.
 - Removed gamerule UnlockRecipes, since UnlockAdvancements basically does the same thing, but better.
 - Bonemeal can be used on Sugar Canes, which will make a sugar cane grow to a maximum of 5 blocks long.
+- Changed the Cooked Egg registry name from cookedegg to cooked_egg.
 # 1.10.0
 - Replaced the RecipeUnlocker procedure with gamerule UnlockRecipes, which automatically gives you every recipe when you load a world.
 - Added gamerule UnlockAdvancements, cause why not.
@@ -48,8 +49,8 @@ The following items are now craftable:
 - Retextured the TNT Bow and TNT Arrow to make it resemble a TNT block, instead of the textures being a Hue color edit.
 - Slightly edited the Water Bow texture to make it more water-like.
 # 1.8.7
-- Renamed "Exploding Bow" to "TNT Bow"
-- Renamed "Exploding Arrow" to "TNT Arrow"
+- Renamed "Exploding Bow" to "TNT Bow", and changed its registry name to tnt_bow.
+- Renamed "Exploding Arrow" to "TNT Arrow", and changed its registry name to tnt_arrow.
 # 1.8.6
 - The cooked egg texture is now completely symmetrical.
 # 1.8.5

@@ -1,3 +1,7 @@
+# 1.10.0
+- Replaced the RecipeUnlocker procedure with gamerule UnlockRecipes, which automatically gives you every recipe when you load a world.
+- Added gamerule UnlockAdvancements, cause why not.
+- Gave each crafting recipe in this mod its own group so every recipe isn't grouped into one
 # 1.9.0
 I've decided to incorporate most of my datapack (which only had custom crafting recipes) into this mod so now there's quite a few crafting recipes added.
 The following items are now craftable:

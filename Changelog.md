@@ -3,6 +3,7 @@
 - Removed gamerule UnlockRecipes, since UnlockAdvancements basically does the same thing, but better.
 - Bonemeal can be used on Sugar Canes, which will make a sugar cane grow to a maximum of 5 blocks long.
 - Changed the Cooked Egg registry name from cookedegg to cooked_egg.
+- Both the Raw Iron Block and Raw Gold Block can be smelted in a regular Furnace and Blast Furnace cause why not.
 # 1.10.0
 - Replaced the RecipeUnlocker procedure with gamerule UnlockRecipes, which automatically gives you every recipe when you load a world.
 - Added gamerule UnlockAdvancements, cause why not.

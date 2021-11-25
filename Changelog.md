@@ -1,3 +1,7 @@
+# 1.11.0
+- Added advancements for each item that is part of a crafting recipe (ex: string will unlock the Saddle, Nametag, and Cobweb recipe). Most of the registry names for these advancements go by "unlock_[itemid]" (so, the string example mentioned would have a registry name of unlock_string). Making this took way longer than expected, but I'd say its worth it, so recipes don't unlock only by picking up items.
+- Removed gamerule UnlockRecipes, since UnlockAdvancements basically does the same thing, but better.
+- Bonemeal can be used on Sugar Canes, which will make a sugar cane grow to a maximum of 5 blocks long.
 # 1.10.0
 - Replaced the RecipeUnlocker procedure with gamerule UnlockRecipes, which automatically gives you every recipe when you load a world.
 - Added gamerule UnlockAdvancements, cause why not.

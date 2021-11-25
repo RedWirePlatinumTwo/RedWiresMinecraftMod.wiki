@@ -1,3 +1,5 @@
+# 1.11.1
+- Adjusted Sugar Cane Bonemeal particles.
 # 1.11.0
 - Added advancements for each item that is part of a crafting recipe (ex: string will unlock the Saddle, Nametag, and Cobweb recipe). Most of the registry names for these advancements go by "unlock_[itemid]" (so, the string example mentioned would have a registry name of unlock_string). Making this took way longer than expected, but I'd say its worth it, so recipes don't unlock only by picking up items.
 - Removed gamerule UnlockRecipes, since UnlockAdvancements basically does the same thing, but better.

@@ -1,3 +1,5 @@
+# 1.11.2
+- The 'max' value if used on "/coin buy [itemid]" max will instead be based on whatever available inventory slots you have, instead of it being 2,304. The formula for this new max value is (Number of empty inventory slots x 64).
 # 1.11.1
 - Adjusted Sugar Cane Bonemeal particles.
 # 1.11.0

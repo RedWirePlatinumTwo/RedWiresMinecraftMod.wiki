@@ -95,7 +95,7 @@ Command Arguments:
 - set (Lets you manually change your coin value to whatever number you type. You need to have cheats enabled to use this)
 - sell [itemid] [number/max] (Sell a certain number of items)
 - buy [itemid] [number/max] (Buy a certain number of items)
-- cpm [number] (Adds a specific number of coins to your balance every minute, cost to increase your cpm is 10,000).
+- cpm [number/max] (Adds a specific number of coins to your balance every minute, cost to increase your cpm is 10,000).
 - cpm get (sends a chat with your CPM value)
 - cpm set (Lets you change your CPM to whatever number you type. Like /coin get, you need to have cheats enabled)
 - autosmelt (automatically goes through all your items in your inventory and smelts them for a price. The price to smelt an item is (100 x the current number of smeltable items you have). An individual chat will be sent for each item slot smelted.)

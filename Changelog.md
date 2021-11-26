@@ -1,5 +1,5 @@
 # 1.11.2
-- The 'max' value if used on "/coin buy [itemid]" max will instead be based on whatever available inventory slots you have, instead of it being 2,304. The formula for this new max value is (Number of empty inventory slots x 64). Your amount value should also not exceed the max value if it goes above it.
+- The 'max' value if used on "/coin buy [itemid]" max will instead be based on whatever available inventory slots you have, instead of it being 2,304. The formula for this new max value is (Number of empty inventory slots x 64). Your regular amount value should also not exceed the max value if it goes above it.
 - Added '/coin cpm max'. Actual value of 'max' is 999,999.
 # 1.11.1
 - Adjusted Sugar Cane Bonemeal particles.

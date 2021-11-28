@@ -1,3 +1,6 @@
+# 1.11.5
+- The 'max' value when using '/coin buy [itemid] max' should now be completely accurate, therefore preventing you from buying more than what your inventory can hold.
+- Using the '/coin buy' command won't cause lag spikes if buying a lot of items at once.
 # 1.11.4
 - Made the 'max' number more accurate since your armor and shield slots are also considered inventory slots. Those slots are now avoided.
 - Adjusted 'max' formula to ((Number Of Empty Slots x 64) + (64 - Stack count of said item you want to buy for each inventory slot)). The formula for buckets stay the same.

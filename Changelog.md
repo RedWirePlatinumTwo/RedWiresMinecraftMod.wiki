@@ -1,3 +1,6 @@
+# 1.11.4
+- Made the 'max' number more accurate since your armor and shield slots are also considered inventory slots. Those slots are now avoided.
+- Adjusted 'max' formula to ((Number Of Empty Slots x 64) +(64 - Stack count of said item you want to buy for each inventory slot)). The formula for buckets stay the same.
 # 1.11.3
 - Fixed an issue where buying a certain amount of water/lava buckets would make the buckets disappear. This also makes it so if you happen buy above what your inventory can hold, the remaining items will drop in front of you.
 - The formula for the max value if you're buying buckets will just be based on the number of empty inventory slots.

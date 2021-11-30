@@ -1,3 +1,9 @@
+# 1.11.6
+- The vine crafting recipe gives you 4 vines instead of 1
+- The nether wart recipe gives you 9 nether warts instead of 4
+- The lilypad recipe gives you 8 lilypads instead of 1
+- The cobweb recipe gives you 5 cobwebs instead of 1
+- The sponge recipe gives you 4 sponges instead of 1
 # 1.11.5
 - The 'max' value when using '/coin buy [itemid] max' should now be completely accurate, therefore preventing you from buying more than what your inventory can hold.
 - Using the '/coin buy' command will no longer cause mini lag spikes if buying a lot of items at once.

@@ -2,6 +2,7 @@
 Adding another shitpost item cause y not.
 - Added shit block. Works the same way as a dirt block.
 - Added laxatives. Right clicking this item over an animal will make it shart 64 shit blocks. Unobtainable in survival cause there would be no use.
+- Added a fard sound effect.
 # 1.11.6
 - The vine crafting recipe gives you 4 vines instead of 1
 - The nether wart recipe gives you 9 nether warts instead of 4

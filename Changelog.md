@@ -1,3 +1,18 @@
+# 1.13.0
+Now back to the serious stuff.
+(This update was made 12/6/2021 around 9 PM PST, unfortunately there was a power outage so I couldn't write the update.)
+- Changed the flying effect registry name from "flying_effect" to "flying"
+- Changed the invincibility effect registry name from "invincibility_effect" to "invincibility"
+- Decreased the wither potion brew duration from 1,800 ticks to 900 ticks. The time can be reverted to 1,800 ticks with redstone.
+- Added a Debuff Immunity Effect + Potion.
+- Added a Diamerald Apple. This is used to brew the Debuff Immunity potion. Eating it gives you some Enchanted Golden Apple-like effects, and a shorter Debuff Immunity effect. Crafting it requires 4 Diamond Blocks, 4 Emerald Blocks, and an apple.
+The following vanilla effects are now able to be made into potions (as well as with their corresponding brew item)
+- Haste (Golden Pickaxe, Using Fermented Spider Eye on a Haste potion makes a Mining Fatigue potion).
+- Absorption (Golden Apple)
+- Resistance (Enchanted Golden Apple)
+- Nausea (Rotten Flesh)
+Most potions can be modified with glowstone (if an amplifier changes the effect) and redstone to increase the duration time.
+- Originally, brewing a Wither and Flying potion was made with a wither rose/ shulker shell and any potion. Now, these potions can only be brewed with an Awkward potion and the corresponding potion item.
 # 1.12.0
 Adding another shitpost item cause y not.
 - Added shit block. Works the same way as a dirt block.

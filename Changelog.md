@@ -6,7 +6,7 @@ Now back to the serious stuff.
 - Decreased the wither potion brew duration from 1,800 ticks to 900 ticks. The time can be reverted to 1,800 ticks with redstone.
 - Added a Debuff Immunity Effect + Potion.
 - Added a Diamerald Apple. This is used to brew the Debuff Immunity potion. Eating it gives you some Enchanted Golden Apple-like effects, and a shorter Debuff Immunity effect. Crafting it requires 4 Diamond Blocks, 4 Emerald Blocks, and an apple.
-- Added advancements unlock_enchanted_golden_apple, unlock_golden_apple, unlock_glowstone, unlock_redstone, and unlock_rotten_flesh.
+- Added advancements unlock_enchanted_golden_apple, unlock_golden_apple, unlock_golden_pickaxe, unlock_glowstone, unlock_redstone, and unlock_rotten_flesh.
 
 The following vanilla effects are now able to be made into potions (as well as with their corresponding brew item)
 1. Haste (Golden Pickaxe, Using Fermented Spider Eye on a Haste potion makes a Mining Fatigue potion).

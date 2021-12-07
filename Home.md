@@ -47,6 +47,12 @@ no lol, I just thought of mod ideas in my head and then made it real
 - Withering (Uses the wither rose to brew)
 - Invincibility (unbrewable in survival for blatantly obvious reasons)
 - Recall Potion (Only obtainable in Survival via killing Slimes or Magma Cubes with a 7% chance of success, this percentage chance increases if a slime or magma cube is killed with an item with the Looting Enchantment. Teleports you to the Surface dimension (if you are not already there) and teleports you to your spawn point, similar to how it works in Terraria. If you did not set a spawn point, the default will simply be the world spawn point.)
+- Debuff Immunity (brewable with a Diamerald Apple)
+- Haste (brewable with a Golden Pickaxe)
+- Mining Fatigue (brewable with a Haste potion and a Fermented Spider Eye)
+- Absorption (brewable with a Golden Apple)
+- Resistance (brewable with an Enchanted Golden Apple)
+- Nausea (brewable with Rotten Flesh)
 
 # Crafting Recipes
 - TNT/Water/Lava Arrows

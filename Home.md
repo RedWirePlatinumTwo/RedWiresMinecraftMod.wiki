@@ -114,7 +114,7 @@ If you put "max" instead of a number when selling something, the max will be 234
 
 - buyenchantment [enchantmentid] [level] (VERY delicate, since this requires that you type the enchantment name correctly (all lowercase). DO NOT TRY BUYING A LEVEL FOR AN ENCHANTMENT THAT EXCEEDS THE MAX ENCHANTMENT LEVEL (ex. trying to get Fortune 4 when the max is 3). Last but not least, make sure the item you're holding doesn't already have the enchantment you plan to buy. As a final note, this - at the very least - does check if you have an item in your main hand BEFORE attempting to enchant your item).
 
-The cost of enchanting is 10,000 + (2,000 * the given enchantment level you want)
+The cost of enchanting is 100,000 + (10,000 * the given enchantment level you want)
 
 Items (by their item IDs), and their corresponding buy values:
 - netherite_ingot - 3,000,000

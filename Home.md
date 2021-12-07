@@ -55,7 +55,8 @@ no lol, I just thought of mod ideas in my head and then made it real
 - Resistance (brewable with an Enchanted Golden Apple)
 - Nausea (brewable with Rotten Flesh)
 
-# Crafting Recipes
+# Crafting Table Recipes (recipes are unlocked via picking up an item used to craft it)
+- Diamerald Apple
 - TNT/Water/Lava Arrows
 - Green Dye
 - Feathers

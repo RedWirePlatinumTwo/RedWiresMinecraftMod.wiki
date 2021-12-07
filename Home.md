@@ -24,6 +24,7 @@ no lol, I just thought of mod ideas in my head and then made it real
 - Cooked Egg
 - Cooked Cactus (Green Dye is instead crafted like every other dye)
 - Baguette (bread but l o n g, combinable with 2 pieces of bread and heals twice as much, as you'd probably expect)
+- Diamerald Apple (the main point of this is for the Debuff Immunity Effect potion, but eating it does give some Enchanted Golden Apple related effects)
 
 # Shitpost stuff
 - Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regen II and Saturation for 3 seconds every time you get hit just to attempt fully healing yourself when attacked. Not recommended to use against creepers.)

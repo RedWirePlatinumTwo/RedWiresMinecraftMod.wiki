@@ -1,5 +1,5 @@
 # 1.14.0
-- To balance out the Debuff effect, the Diamerald Apple will be a regular item instead of a food.
+- To balance out the Debuff effect, the Diamerald Apple will be a regular item instead of a food item.
 - Moved the Diamerald Apple to the Brewing Category.
 - Added a Dolphins Grace potion. Brewing it uses a tropical fish and a potion of swiftness (any version except swiftness II).
 - Added Luck + Unluck potions. Unobtainable in Survival mode, this is done mainly to make getting the luck effect simpler.

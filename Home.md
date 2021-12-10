@@ -54,6 +54,8 @@ no lol, I just thought of mod ideas in my head and then made it real
 - Absorption (brewable with a Golden Apple)
 - Resistance (brewable with an Enchanted Golden Apple)
 - Nausea (brewable with Rotten Flesh)
+- Dolphins Grace (brewable with a tropical fish + any swiftness potion that isn't swiftness II)
+- Luck + Unluck potions (Unobtainable in survival.)
 
 # Crafting Table Recipes (recipes are unlocked via picking up an item used to craft it)
 - Diamerald Apple

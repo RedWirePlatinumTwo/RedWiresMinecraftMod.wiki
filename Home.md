@@ -24,7 +24,6 @@ no lol, I just thought of mod ideas in my head and then made it real
 - Cooked Egg
 - Cooked Cactus (Green Dye is instead crafted like every other dye)
 - Baguette (bread but l o n g, combinable with 2 pieces of bread and heals twice as much, as you'd probably expect)
-- Diamerald Apple (the main point of this is for the Debuff Immunity Effect potion, but eating it does give some Enchanted Golden Apple related effects)
 
 # Shitpost stuff
 - Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regen II and Saturation for 3 seconds every time you get hit just to attempt fully healing yourself when attacked. Not recommended to use against creepers.)
@@ -41,6 +40,7 @@ no lol, I just thought of mod ideas in my head and then made it real
 - Wolf Item Manager (right-clicking on a wolf - tamed or not - lets them pick up loot. if they currently have something equipped, they'll drop it to you).
 - Block Replacing Stick (replaces any block with the last slot in your Hotbar aka slot 8. you also get the block you replaced back)
 - Auto-Bridger (automatically places block below you, block being based on slot 8 of your inventory, aka the last slot of your hotbar)
+- Diamerald Apple (Like the Glistering Melon, you cannot eat it but you can use it for brewing)
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)

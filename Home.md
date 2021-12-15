@@ -99,12 +99,12 @@ no lol, I just thought of mod ideas in my head and then made it real
 - doKillCreepers (I hate creepers, so I made this so a creeper instantly dies once they target you. If you find this OP, simply don't enable it lol)
 - keepCoins (Resets your coin count to 0 when you die).
 
-# Coin command
-cmd prefix: /coin
+# Shop command
+cmd prefix: /shop
 
 Command Arguments:
-- get (sends a chat with your coin value)
-- set (Lets you manually change your coin value to whatever number you type. You need to have cheats enabled to use this)
+- balance get (sends a chat with your balance aka coin value)
+- balance set (Lets you manually change your balance to whatever number you type. You need to have cheats enabled to use this)
 - sell [itemid] [number/max] (Sell a certain number of items)
 - buy [itemid] [number/max] (Buy a certain number of items)
 - cpm [number/max] (Adds a specific number of coins to your balance every minute, cost to increase your cpm is 10,000).

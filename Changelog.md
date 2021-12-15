@@ -4,6 +4,7 @@
 - Changed /coin to /shop
 - Changed '/coin get' to '/coin balance get'
 - Changed '/coin set' to '/shop balance set'
+- Slightly changed the text that shows after using '/shop balance set'
 # 1.14.0
 - To balance out the Debuff effect, the Diamerald Apple will be a regular item instead of a food item.
 - Moved the Diamerald Apple to the Brewing Category.

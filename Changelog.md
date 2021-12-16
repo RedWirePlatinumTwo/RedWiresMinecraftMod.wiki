@@ -1,3 +1,8 @@
+# 1.14.2
+- Fixed '/shop balance set' not working after the recent change.
+- Adjusted a few other command chat outputs.
+- Added a notifier when coins get added to your balance via CPM, this is on by default.
+- Added the commands with the following arguments: '/shop cpm notify [true/false]'
 # 1.14.1
 - Updated mod title
 - Updated mod description

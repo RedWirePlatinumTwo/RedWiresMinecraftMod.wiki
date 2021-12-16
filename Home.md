@@ -109,6 +109,7 @@ Command Arguments:
 - cpm [number/max] (Adds a specific number of coins to your balance every minute, cost to increase your cpm is 10,000).
 - cpm get (sends a chat with your CPM value)
 - cpm set (Lets you change your CPM to whatever number you type. Like /coin get, you need to have cheats enabled)
+- cpm notify [true/false] (turns the chat notifications on or off)
 - autosmelt (automatically goes through all your items in your inventory and smelts them for a price. The price to smelt an item is (100 x the current number of smeltable items you have). An individual chat will be sent for each item slot smelted.)
 
 If you put "max" instead of a number when selling something, the max will be 2340. The max number when buying an item will be based on empty inventory slots and the number of items that you want you buy that you already have in your inventory.

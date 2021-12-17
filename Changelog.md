@@ -3,6 +3,7 @@
 - You will not get CPM notifications if your CPM is 0.
 - Added chats when using the CPM notify command.
 - Added periods to the end of all command chats.
+- Updated mod title once again.
 # 1.14.2
 - Fixed '/shop balance set' not working after the recent change.
 - Adjusted a few other command chat outputs.

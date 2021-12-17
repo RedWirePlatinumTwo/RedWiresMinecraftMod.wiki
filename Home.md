@@ -6,9 +6,7 @@
 5. you're done :)))
 
 # Does this mod have a specific theme?
-no lol, I just thought of mod ideas in my head and then made it real
-
-# What does this mod have?
+no lol, I just thought of mod ideas in my head and then made it reales this mod have?
 
 # Weapons + Armors
 - (All bows mentioned below fire automatically with a 1-second cooldown, so you can just hold down the right key.)

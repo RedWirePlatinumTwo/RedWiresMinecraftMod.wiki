@@ -54,7 +54,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Dolphins Grace (brewable with a tropical fish + any swiftness potion that isn't swiftness II)
 - Luck + Unluck potions (Unobtainable in survival.)
 
-# Crafting Table Recipes (recipes are unlocked via picking up an item used to craft it)
+# Crafting Table Recipes
 - Diamerald Apple
 - TNT/Water/Lava Arrows
 - Green Dye

@@ -1,4 +1,4 @@
-# How to install my mod?
+# How do I install this mod?
 1. Download Minecraft v1.16.5 - 36.2.0 (If you don't have it, click on this link, which will directly download the installer https://maven.minecraftforge.net/net/minecraftforge/forge/1.16.5-36.2.20/forge-1.16.5-36.2.20-installer.jar)
 2. Run the jar file with java. If you don't have it, you can install java from here https://www.java.com/en/download/
 3. Go to the Java Edition install directory (C:\Users\username\AppData\Roaming\.minecraft) and find a folder named "mods" (or make one)

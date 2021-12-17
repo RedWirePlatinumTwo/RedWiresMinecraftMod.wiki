@@ -94,7 +94,7 @@ no lol, I just thought of mod ideas in my head and then made it reales this mod 
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)
 - doKillCreepers (I hate creepers, so I made this so a creeper instantly dies once they target you. If you find this OP, simply don't enable it lol)
-- keepCoins (Resets your coin count to 0 when you die).
+- keepCoins (Resets your balance and Coins-Per-Minute to 0 when you die).
 
 # Shop command
 cmd prefix: /shop

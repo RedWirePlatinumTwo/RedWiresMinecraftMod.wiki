@@ -4,6 +4,7 @@
 - Removed the durability command due to it causing issues with the mod version upgrade.
 - Slightly modified /shop chat outputs.
 - '/shop balance' should work the same way as '/shop balance get'.
+- Reduced quantity of lava/water/tnt arrows from 4 to 2 when crafting.
 # 1.14.3
 - Fixed the CPM notify command.
 - You will not get CPM notifications if your CPM is 0.

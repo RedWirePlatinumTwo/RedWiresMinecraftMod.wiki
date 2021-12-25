@@ -1,3 +1,9 @@
+# 2.0.0
+- Upgraded mod version from 1.16.5 to 1.17.1 with the help of MCreator 2021.3! However, this does mean that the 1.16.5 forge client will not work with this mod, you can download the new client installer from the wiki home page.
+- Removed unofficial raw gold + raw iron items and blocks.
+- Removed the durability command due to it causing issues with the mod version upgrade.
+- Slightly modified /shop chat outputs.
+- '/shop balance' should work the same way as '/shop balance get'.
 # 1.14.3
 - Fixed the CPM notify command.
 - You will not get CPM notifications if your CPM is 0.

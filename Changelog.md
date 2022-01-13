@@ -1,3 +1,8 @@
+# 2.2.0
+- Added the following advancements: UnlockRawGoldBlock, UnlockRawIronBlock (meaning whenever you get a raw iron or gold block, you will now see that you can smelt or blast it), UnlockRabbitHide and UnlockInkSac
+- Added a Bundle crafting recipe (following the official upcoming recipe, which is 2 strings and 6 rabbit hide)
+- Added a glow squid ink crafting recipe
+- Removed Damaged Anvil crafting recipe
 # 2.1.0
 - Re-did the cooldown system things for all bows, main difference really is now it's visible to see whether you can shoot a bow again or not.
 - There is a visible cooldown for the real knife, but that is only for the slash sound effect.

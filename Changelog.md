@@ -1,7 +1,7 @@
 # 2.3.0
 - Fixed Unluck II potion being named as "Potion of Luck", the name is now "Potion of Bad Luck".
 - Added gamerule doSlimeSpawning, so slimes are no longer a nuisance to superflat worlds. It doesn't actually despawn slimes since actually despawning them causes mob A.I. and other stuff not to work properly, so instead they get teleported to ~ -128 ~.
-- Added gamerule respawnLastClickedBed, which incorporates a part of how the Recall Potion works and uses that if you die and respawn in the overworld.
+- Added gamerule respawnLastClickedBed, which makes it so you respawn to wherever you last right clicked a bed in the overworld, even if it is destroyed.
 - Bow effects will now apply to other players if hit.
 - With bow cooldowns being visible, all bows no longer fire automatically.
 - If you have doKillCreepers enabled and you are holding an item with a Looting enchantment, there is a 50% chance that creepers will drop extra gunpowder to compensate for you not being able to manually kill them. The amount of gunpowder dropped is based on the enchantment level.

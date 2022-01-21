@@ -5,6 +5,7 @@
 - Bow effects will now apply to other players if hit.
 - With bow cooldowns being visible, all bows no longer fire automatically.
 - If you have doKillCreepers enabled and you are holding an item with a Looting enchantment, there is a 50% chance that creepers will drop extra gunpowder to compensate for you not being able to manually kill them. The amount of gunpowder dropped is based on the enchantment level.
+- Reduced the Real Knife slash sound cooldown from 8 ticks to 6 ticks.
 # 2.2.0
 - Added the following advancements: UnlockRawGoldBlock, UnlockRawIronBlock (meaning whenever you get a raw iron or gold block, you will now see that you can smelt or blast it), UnlockRabbitHide and UnlockInkSac
 - Added a Bundle crafting recipe (following the official upcoming recipe, which is 2 strings and 6 rabbit hide)

@@ -68,7 +68,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Chainmail Leggings
 - Chainmail Boots
 - Clay balls
-- Damaged Anvil
 - Enchanted Golden Apple
 - Golden Horse Armor
 - Iron Horse Armor

@@ -9,7 +9,6 @@
 no lol, I just thought of mod ideas in my head and then made it real.
 
 # Weapons + Armors
-- (All bows mentioned below fire automatically with a 1-second cooldown, so you can just hold down the right key.)
 - Lava Bow (Combine a Bow and a lava bucket with a Smithing table)
 - Water Bow (Same as Lava Bow, but with Water Buckets. And no, you can not use this to sneak water into the nether.)
 - TNT Bow (Combine as the Lava Bow once again, but replace the lava bucket with a TNT block.)

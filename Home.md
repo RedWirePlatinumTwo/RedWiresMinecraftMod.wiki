@@ -99,12 +99,12 @@ no lol, I just thought of mod ideas in my head and then made it real.
 cmd prefix: /shop
 
 Command Arguments:
-- balance get (sends a chat with your balance aka coin value)
+- balance / balance get (sends a chat with your balance aka coin value)
 - balance set (Lets you manually change your balance to whatever number you type. You need to have cheats enabled to use this)
 - sell [itemid] [number/max] (Sell a certain number of items)
 - buy [itemid] [number/max] (Buy a certain number of items)
 - cpm [number/max] (Adds a specific number of coins to your balance every minute, cost to increase your cpm is 10,000).
-- cpm get (sends a chat with your CPM value)
+- cpm get (sends a chat with your CPM value. You can also achieve this by simply putting '/shop cpm' and including nothing else.)
 - cpm set (Lets you change your CPM to whatever number you type. Like /coin get, you need to have cheats enabled)
 - cpm notify [true/false] (turns the chat notifications on or off)
 - autosmelt (automatically goes through all your items in your inventory and smelts them for a price. The price to smelt an item is (100 x the current number of smeltable items you have). An individual chat will be sent for each item slot smelted.)

@@ -92,6 +92,8 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)
 - doKillCreepers (I hate creepers, so I made this so a creeper instantly dies once they target you. If you find this OP, simply don't enable it lol)
 - keepCoins (Resets your balance and Coins-Per-Minute to 0 when you die).
+- doSlimeSpawning (toggles whether slimes should spawn or not)
+- respawnLastBedClicked (respawns you to wherever you last right-clicked a bed, whether it's destroyed or not in the overworld.)
 
 # Shop command
 cmd prefix: /shop

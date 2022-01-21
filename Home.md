@@ -30,7 +30,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Wither Spawn Egg
 - Iron Golem Spawn Egg
 - Ender Dragon Spawn Egg
-- Clarinet (this is for making the Wolf Item Manager, currently has no other use)
+- Clarinet (this is for making the Wolf Item Manager, kind of just a funny haha spongebob item really)
 - Wolf Item Manager (right-clicking on a tamed wolf lets them pick up loot. if they currently have something equipped, they'll drop it to you).
 - Block Replacing Stick (replaces any block with the last slot in your Hotbar aka slot 8. you also get the block you replaced back)
 - Auto-Bridger (automatically places block below you, block being based on slot 8 of your inventory, aka the last slot of your hotbar)

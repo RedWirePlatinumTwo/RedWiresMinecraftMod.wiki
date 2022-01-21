@@ -1,3 +1,5 @@
+# 2.3.1
+- '/shop cpm' will now act the same way as '/shop cpm get'.
 # 2.3.0
 - Fixed Unluck II potion being named as "Potion of Luck", the name is now "Potion of Bad Luck".
 - Added gamerule doSlimeSpawning, so slimes are no longer a nuisance to superflat worlds. It doesn't actually despawn slimes since actually despawning them causes mob A.I. and other stuff not to work properly, so instead they get teleported to ~ -128 ~.

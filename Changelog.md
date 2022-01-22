@@ -1,3 +1,6 @@
+# 2.3.3
+- Updated the Wolf Item Manager to work properly in removing armors/weapons of a wolf is holding any (previously used /replaceitem, which is obsolete in 1.17.1)
+- Removed function clearweaponandarmor.
 # 2.3.2
 - Fixed one of the auto-bridger crafting recipes having bone meal instead of white dye.
 # 2.3.1

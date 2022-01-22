@@ -1,3 +1,5 @@
+# 2.3.2
+- Fixed one of the auto-bridger crafting recipes having bone meal instead of white dye.
 # 2.3.1
 - '/shop cpm' will now act the same way as '/shop cpm get'.
 # 2.3.0

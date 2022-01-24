@@ -16,7 +16,8 @@
 - Blindness
 - Hunger
 - Glowing
-- A fermented spider eye can be used to change regeneration potions into poison potions
+- A fermented spider eye can be used to change regeneration potions into poison potions.
+- A poisonous potato is now used to make a nausea potion instead of rotten flesh.
 - Added different brewing variations with the fermented spider eye on the following potions:
 - Levitation (with Flying)
 - Mining Fatigue (with Haste)

@@ -1,3 +1,23 @@
+# 2.4.0
+- Made bows fire automatically again because... yeah. (General confusion with the bows doing the bow animation but not firing an arrow which is why I made the bows fire automatically to begin with, so undoing that was my fault.)
+- Increased the bow cooldown from 20 -> 22 ticks.
+- Removed the 's' at the end of chat results when buying or selling multiple items.
+- The Uno Reverse card should work if other entities are holding it.
+- Added Molotov, which burns a 6x4x6 area and can be thrown slightly further than potions.
+- Added the following vanilla effects into potions:
+- Blindness
+- Hunger
+- Glowing
+- A fermented spider eye can be used to change regeneration potions into poison potions
+- Added different brewing variations with the fermented spider eye on the following potions:
+- Levitation (with Flying)
+- Mining Fatigue (with Haste)
+- Added an NFT shitpost effect + potion. Effected entities shortly realize what happens to them and they game-end themselves. Unobtainable in survival.
+- Added Burger, craftable anywhere on a crafting table with 1 bread and cooked beef and heals 13 hunger bars.
+- Added /clearitems, which is a shortened version of "/kill @e[type=item]". This command can be used without cheats.
+- Added /infbridging, which lets you choose whether or not the Auto-Bridger will let you bridge infinitely with whatever chosen block. Cheats need to be enabled to use this.
+- Added an Illusioner spawn egg.
+- Added the following advancements: unlock_green_stained_glass, unlock_fire_charge and unlock_poisonous_potato.
 # 2.3.3
 - Updated the Wolf Item Manager to work properly in removing armors/weapons of a wolf is holding any (previously used /replaceitem when this mod was in 1.16.5, which is obsolete in 1.17.1)
 - Removed function clearweaponandarmor.

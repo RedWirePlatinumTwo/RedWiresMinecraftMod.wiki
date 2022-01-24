@@ -142,4 +142,4 @@ Items (by their item IDs), and their corresponding buy values:
 # InfBridging Command
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command
-- Literally just '/kill @e[type=item]' but shortened.
+- Literally just '/kill @e[type=item]' but shortened. Can be used without cheats.

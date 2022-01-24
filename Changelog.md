@@ -1,3 +1,5 @@
+# 2.4.5
+- Recall potions will nullify fall damage if used mid-air.
 # 2.4.4
 - Fixed '/shop buy' exploit where you could buy any item not listed on the wiki for free if you put the correct item id.
 # 2.4.3

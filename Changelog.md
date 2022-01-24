@@ -1,3 +1,7 @@
+# 2.4.1
+- Fixed /clearitems from being possibly unusable at all.
+- Added advancement unlock_cooked_beef for the Burger food item.
+- Revived the alt chain recipe because the vanilla chain recipe refuses to be overwritten.
 # 2.4.0
 - Made bows fire automatically again because... yeah. (General confusion with the bows doing the bow animation but not firing an arrow which is why I made the bows fire automatically to begin with, so undoing that was my fault.)
 - Increased the bow cooldown from 20 -> 22 ticks to make it accurate with the time it needs to fully charge a regular bow.

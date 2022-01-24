@@ -1,3 +1,7 @@
+# 2.4.2
+- (Hopefully) fixed infinite bridging.
+- Using laxatives on a chicken will make it fard 64 eggs instead of shit blocks.
+- Made the fard noise play only once when using laxatives instead of attempting to make it play 64 times.
 # 2.4.1
 - Fixed /clearitems from being possibly unusable at all.
 - Added advancement unlock_cooked_beef for the Burger food item.

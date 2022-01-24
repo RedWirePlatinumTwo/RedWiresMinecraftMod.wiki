@@ -17,19 +17,22 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Real Knife (Unobtainable in Survival, deals 99 damage)
 
 # Foods
-- Cooked Egg
-- Cooked Cactus (Green Dye is instead crafted like every other dye)
-- Baguette (bread but l o n g, combinable with 2 pieces of bread and heals twice as much, as you'd probably expect)
+- Cooked Egg (heals 5 hunger bars)
+- Cooked Cactus (Green Dye is instead crafted like every other dye, heals 5 hunger bars)
+- Baguette (bread but l o n g, combinable with 2 pieces of bread and 10 hunger bars (x2 bread), as you'd probably expect)
+- Burger (combination of Bread and Cooked Beef, heals 13 hunger bars)
 
 # Shitpost stuff
 - Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regen II and Saturation for 3 seconds every time you get hit just to attempt fully healing yourself when attacked. Not recommended to use against creepers.)
 - The shit block. Don't think I need to elaborate on this any further
 - Laxatives. Using this on an animal will make it shart 64 shit blocks.
+- NFT Potion + Effect (affected entities say bruh and then fucking die)
 
 # Items + Blocks
 - Wither Spawn Egg
 - Iron Golem Spawn Egg
 - Ender Dragon Spawn Egg
+- Illusioner Spawn Egg
 - Clarinet (this is for making the Wolf Item Manager, kind of just a funny haha spongebob item really)
 - Wolf Item Manager (right-clicking on a tamed wolf lets them pick up loot. if they currently have something equipped, they'll drop it to you).
 - Block Replacing Stick (replaces any block with the last slot in your Hotbar aka slot 8. you also get the block you replaced back)
@@ -47,9 +50,12 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Mining Fatigue (brewable with a Haste potion and a Fermented Spider Eye)
 - Absorption (brewable with a Golden Apple)
 - Resistance (brewable with an Enchanted Golden Apple)
-- Nausea (brewable with Rotten Flesh)
+- Nausea (brewable with Poisonous Potato)
 - Dolphins Grace (brewable with a tropical fish + any swiftness potion that isn't swiftness II)
 - Luck + Unluck potions (Unobtainable in survival.)
+- Glowing (brewable with awkward potion and glowstone dust)
+- Blindness (brewable with a glowing potion and a fermented spider eye)
+- Hunger (brewable with Rotten Flesh)
 
 # Crafting Table Recipes
 - Diamerald Apple

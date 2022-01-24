@@ -1,3 +1,5 @@
+# 2.4.4
+- Fixed '/shop buy' exploit where you could buy any item not listed on the wiki for free.
 # 2.4.3
 - Actually fixed infinite bridging.
 # 2.4.2

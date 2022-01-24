@@ -1,6 +1,6 @@
 # 2.4.0
 - Made bows fire automatically again because... yeah. (General confusion with the bows doing the bow animation but not firing an arrow which is why I made the bows fire automatically to begin with, so undoing that was my fault.)
-- Increased the bow cooldown from 20 -> 22 ticks.
+- Increased the bow cooldown from 20 -> 22 ticks to make it accurate with the time it needs to fully charge a regular bow.
 - Removed the 's' at the end of chat results when buying or selling multiple items.
 - The Uno Reverse card should work if other entities are holding it.
 - Added Molotov, which burns a 6x4x6 area and can be thrown slightly further than potions.

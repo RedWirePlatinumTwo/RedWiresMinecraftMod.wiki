@@ -1,3 +1,5 @@
+# 2.4.3
+- Actually fixed infinite bridging.
 # 2.4.2
 - (Hopefully) fixed infinite bridging.
 - Using laxatives on a chicken will make it fard 64 eggs instead of shit blocks.

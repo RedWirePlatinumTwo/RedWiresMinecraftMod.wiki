@@ -28,7 +28,7 @@
 - Added an NFT shitpost effect + potion. Effected entities shortly realize what happens to them and they game-end themselves. Unobtainable in survival.
 - Added Burger, craftable anywhere on a crafting table with 1 bread and cooked beef and heals 13 hunger bars.
 - Added /clearitems, which is a shortened version of "/kill @e[type=item]". This command can be used without cheats.
-- Added /infbridging, which lets you choose whether or not the Auto-Bridger will let you bridge infinitely with whatever chosen block. Cheats need to be enabled to use this.
+- Added /infbridging, which lets you choose whether or not the Auto-Bridger will let you bridge infinitely with whatever chosen block.
 - Added an Illusioner spawn egg.
 - Added the following advancements: unlock_green_stained_glass, unlock_fire_charge and unlock_poisonous_potato.
 # 2.3.3

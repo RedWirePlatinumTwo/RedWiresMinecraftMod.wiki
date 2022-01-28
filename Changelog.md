@@ -1,3 +1,6 @@
+# 2.4.6
+- Fixed right-clicking any entity playing the fard sound effect due to a fuck-up on version 2.4.2
+- Using a command to change doSlimeSpawning to false will instantly wipe out all slimes.
 # 2.4.5
 - Recall potions will nullify fall damage if used mid-air.
 # 2.4.4

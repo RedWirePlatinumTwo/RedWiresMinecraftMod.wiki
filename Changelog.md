@@ -1,3 +1,5 @@
+# 2.4.7
+- Fixed using laxatives on an animal and only collecting like 2 shit blocks and (assumingly also) the lag if spam-right clicking, at the cost of the shit blocks no longer spreading out in a circle. :pensive:
 # 2.4.6
 - Fixed right-clicking any entity playing the fard sound effect due to a fuck-up on version 2.4.2
 - Using commands/cheats to change doSlimeSpawning to false will instantly wipe out all slimes.

@@ -33,6 +33,7 @@
 - Added different brewing variations with the fermented spider eye on the following potions:
 - Levitation (with Flying)
 - Mining Fatigue (with Haste)
+- Increased the amplifier of all absorption potions by 1 level to make getting it more worthy.
 - Removed the alternate chain crafting recipe and (attempted to) override the vanilla crafting recipe.
 - Added an NFT shitpost effect + potion. Effected entities shortly realize what happens to them and they game-end themselves. Unobtainable in survival.
 - Added Burger, craftable anywhere on a crafting table with 1 bread and cooked beef and heals 13 hunger bars.

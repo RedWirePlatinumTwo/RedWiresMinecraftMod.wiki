@@ -1,3 +1,6 @@
+# 2.4.10
+- Fixed the /clearitems command.
+- Decreased both the Blast Resistance and the Hardness of the shit block to 0.5
 # 2.4.9
 - Replaced keepCoins with keepPoints
 - Changed '/shop cpm' to '/shop ppm'

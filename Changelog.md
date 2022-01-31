@@ -5,6 +5,7 @@
 - Changed laxatives into a food item instead of a regular item.
 - Added vineboom2 sound effect, this sound effect plays if an entity is affected with an NFT potion instead of the fard sound.
 - Decreased the amplifier effects of regeneration and saturation when using the Uno Reverse card so you ACTUALLY get Regen II and Saturation. I literally never found out that you end up getting those effects but with a +1 amplifier until now.
+
 I'll get back to working on non-shitpost stuff I swear.
 # 2.4.7
 - Fixed using laxatives on an animal and only collecting like 2 shit blocks and (assumingly also) the lag if spam-right clicking, at the cost of the shit blocks no longer spreading out in a circle. :pensive:

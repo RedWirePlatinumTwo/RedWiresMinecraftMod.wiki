@@ -2,7 +2,7 @@
 - Added a fard effect. The amount of shit blocks made by an entity is based on both the amount of seconds applied (4 seconds would be 80 blocks) and the amplifier (an amplifier of 2 will make an entity drop 3 blocks per tick instead of 1).
 - Changed how laxatives work so instead an entity gets the fard effect applied to it for 64 ticks to make 64 shit blocks (or eggs if said entity is a chicken.)
 - Laxatives can be used on any entity.
-- Changed laxatives into a food item instead of a regular item.
+- Changed laxatives into a food item instead of a regular item. Heals 1 hunger bar and applies the fard effect to you if eaten and can be eaten even if your hunger bar is full.
 - Added vineboom2 sound effect, this sound effect plays if an entity is affected with an NFT potion instead of the fard sound.
 - Decreased the amplifier effects of regeneration and saturation when using the Uno Reverse card so you ACTUALLY get Regen II and Saturation. I literally never found out that you end up getting those effects but with a +1 amplifier until now.
 

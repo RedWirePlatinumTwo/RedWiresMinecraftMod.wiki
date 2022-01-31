@@ -107,22 +107,20 @@ no lol, I just thought of mod ideas in my head and then made it real.
 cmd prefix: /shop
 
 Command Arguments:
-- balance (sends a chat with your balance aka coin value)
+- balance (sends a chat with your balance)
 - balance set (Lets you manually change your balance to whatever number you type. You need to have cheats enabled to use this)
 - sell [itemid] [number/max] (Sell a certain number of items)
 - buy [itemid] [number/max] (Buy a certain number of items)
-- cpm [number/max] (Adds a specific number of coins to your balance every minute, cost to increase your cpm is 10,000).
-- cpm set (Lets you change your CPM to whatever number you type. Like /coin get, you need to have cheats enabled)
-- cpm notify [true/false] (turns the chat notifications on or off)
+- ppm [number/max] (Adds a specific number of points to your balance every minute, cost to increase your ppm is 10,000).
+- ppm set (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
+- ppm notify [true/false] (turns the chat notifications on or off)
 - autosmelt (automatically goes through all your items in your inventory and smelts them for a price. The price to smelt an item is (100 x the current number of smeltable items you have). An individual chat will be sent for each item slot smelted.)
-
-If you put "max" instead of a number when selling something, the max will be 2340. The max number when buying an item will be based on empty inventory slots and the number of items that you want you buy that you already have in your inventory.
 
 - buyenchantment [enchantmentid] [level] (VERY delicate, since this requires that you type the enchantment name correctly (all lowercase). DO NOT TRY BUYING A LEVEL FOR AN ENCHANTMENT THAT EXCEEDS THE MAX ENCHANTMENT LEVEL (ex. trying to get Fortune 4 when the max is 3). Last but not least, make sure the item you're holding doesn't already have the enchantment you plan to buy. As a final note, this - at the very least - does check if you have an item in your main hand BEFORE attempting to enchant your item).
 
 The cost of enchanting is 100,000 + (10,000 * the given enchantment level you want)
 
-Items (by their item IDs), and their corresponding buy values:
+Items (by their item IDs), and their corresponding prices:
 - netherite_ingot - 3,000,000
 - netherite_block - 27,000,000
 - diamond - 10,000

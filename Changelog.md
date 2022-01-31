@@ -3,7 +3,7 @@
 - Decreased both the Blast Resistance and the Hardness of the shit block to 0.5
 # 2.4.9
 - Replaced keepCoins with keepPoints
-- Changed '/shop cpm' to '/shop ppm'
+- Changed '/shop cpm' to '/shop ppm', with the abbreviation standing for Points-Per-Minute instead of Coins-Per-Minute.
 - Replaced all 'coin' words within the /shop command to 'point' for simplicity purposes.
 # 2.4.8
 - Added a fard effect. The amount of shit blocks made by an entity is based on both the amount of seconds applied (4 seconds would be 80 blocks) and the amplifier (an amplifier of 2 will make an entity drop 3 blocks per tick instead of 1).

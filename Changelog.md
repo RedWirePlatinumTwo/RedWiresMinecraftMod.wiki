@@ -4,6 +4,7 @@
 - Replaced all 'coin' words within the /shop command to 'point' for simplicity purposes.
 # 2.4.8
 - Added a fard effect. The amount of shit blocks made by an entity is based on both the amount of seconds applied (4 seconds would be 80 blocks) and the amplifier (an amplifier of 2 will make an entity drop 3 blocks per tick instead of 1).
+- Added a custom game over text if you died by the nft potion.
 - Changed how laxatives work so instead an entity gets the fard effect applied to it for 64 ticks to make 64 shit blocks (or eggs if said entity is a chicken.)
 - Laxatives can be used on any entity.
 - Changed laxatives into a food item instead of a regular item. Heals 1 hunger bar and applies the fard effect to you if eaten and can be eaten even if your hunger bar is full.

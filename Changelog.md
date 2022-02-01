@@ -1,3 +1,13 @@
+# 2.5.0
+- Decided to make laxatives obtainable in survival via a crafting recipe.
+- Right clicking on withers or ender dragons will not decrease your laxative count since neither entities can be given effects.
+- Added a 10-tick cooldown for the vine boom sound effect that plays when you get damaged.
+- Added the following effects: FragilityCoolDown and VineBoomCooldown, which is only used as a hidden effect for cooldowns on certain effects.
+- Added a Fragility Effect. Effected entity gets x2 more damage taken from all sources, the multiplier increases if there is a greater amplifier.
+- Fragility potions can be brewed with a resistance potion and a fermented spider eye.
+- Added command /bowspam, which toggles cooldowns for the custom bows.
+- Added feedback for the /clearitems command.
+- Added advancement unlock_glass for the laxative crafting recipe.
 # 2.4.10
 - Fixed the /clearitems command.
 - Decreased both the Blast Resistance and the Hardness of the shit block to 0.5

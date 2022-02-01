@@ -1,5 +1,5 @@
 # 2.5.0
-- Decided to make laxatives obtainable in survival via a crafting recipe.
+- Made laxatives obtainable in survival via a crafting recipe. Not that it serves much use unless you want to farm cooked eggs.
 - Right clicking on withers or ender dragons will not decrease your laxative count since neither entities can be given effects.
 - Added a 10-tick cooldown for the vine boom sound effect that plays when you get damaged.
 - Added the following effects: FragilityCoolDown and VineBoomCooldown, which is only used as a hidden effect for cooldowns on certain effects.

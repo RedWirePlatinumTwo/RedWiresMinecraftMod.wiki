@@ -57,7 +57,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Glowing (brewable with awkward potion and glowstone dust)
 - Blindness (brewable with a glowing potion and a fermented spider eye)
 - Hunger (brewable with Rotten Flesh)
-- Fragility (effected entities take x2 more damage from all sources)
+- Fragility (effected entities take x2 more damage from all sources, brewable with a resistance potion and fermented spider eye)
 
 # Crafting Table Recipes
 - Diamerald Apple
@@ -143,3 +143,5 @@ Items (by their item IDs), and their corresponding prices:
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command
 - Literally just '/kill @e[type=item]' but shortened. Can be used without cheats.
+# Bowspam command
+- Lets you choose whether to keep the cooldowns for modded bows off or on.

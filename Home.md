@@ -57,6 +57,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Glowing (brewable with awkward potion and glowstone dust)
 - Blindness (brewable with a glowing potion and a fermented spider eye)
 - Hunger (brewable with Rotten Flesh)
+- Fragility (effected entities take x2 more damage from all sources)
 
 # Crafting Table Recipes
 - Diamerald Apple

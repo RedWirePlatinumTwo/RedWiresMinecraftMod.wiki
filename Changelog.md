@@ -5,7 +5,7 @@
 - Added the following effects: FragilityCoolDown and VineBoomCooldown, which is only used as a hidden effect for cooldowns on certain effects.
 - Added a Fragility Effect. Effected entity gets x2 more damage taken from all sources, the multiplier increases if there is a greater amplifier.
 - Fragility potions can be brewed with a resistance potion and a fermented spider eye.
-- Added command /bowspam, which toggles cooldowns for the custom bows.
+- Added command /bowspam, which toggles cooldowns for modded bows.
 - Added feedback for the /clearitems command.
 - Added advancement unlock_glass for the laxative crafting recipe.
 # 2.4.10

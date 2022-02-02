@@ -139,9 +139,11 @@ Items (by their item IDs), and their corresponding prices:
 - coal_block - 100
 - [oak/spruce/jungle/birch/acacia/dark_oak]_log - 5
 - dirt - 1
-# InfBridging Command
+# InfBridging command
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command
 - Literally just '/kill @e[type=item]' but shortened. Can be used without cheats.
 # Bowspam command
 - Lets you choose whether to keep the cooldowns for modded bows off or on.
+# Infblockplacing command
+- Toggles whether blocks should be consumed when you shoot the block placing bow.

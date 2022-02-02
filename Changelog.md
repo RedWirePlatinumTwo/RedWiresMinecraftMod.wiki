@@ -2,7 +2,7 @@
 - Removed a couple advancements where the pure purpose was to attempt giving you brewing recipes after realizing those advancements basically do nothing.
 - The infinity enchantment now applies to: Lava Bow, TNT Bow, Water Bow and Sandgrave bow.
 - Added command '/infblockplacing', enabling whether or not the Block Placing Bow should consume blocks once shot.
-- The Block Placing Bow now can only be shot if the last slot of your hotbar is a valid block... again.
+- The Block Placing Bow now can only be shot if the last slot of your hotbar is a valid block... again. (I might have accidentally removed this on 2.1.0)
 - Changed text from /bowspam where it would say bow spamming is still on (even though it's not) if you put '/bowspam false'.
 - The block placing bow should immediately remove a given block from your inventory as soon as you shoot the bow, instead of waiting for the arrow to land.
 # 2.5.0

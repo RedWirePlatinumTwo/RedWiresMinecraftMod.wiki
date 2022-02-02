@@ -2,6 +2,7 @@
 - Decreased Recall Potion dropping chance from 7% -> 2% and decreased the looting level increase from 3.5% -. 2% (4% for Looting I, 6% for II, and 8% for III)
 - Increased the max stack count of the Recall Potion from 16 -> 64
 - The block replacing stick can no longer replace bedrock.
+- Increased autosmelting price from 100 points per item to 250.
 # 2.6.1
 - Removed the unlock_poisonous_potato advancement for it yet again being something only used for attempting to give you brewing recipes, which does nothing.
 - Added effect RealKnifeCooldown, which is to slightly redo how the real knife cooldown works.

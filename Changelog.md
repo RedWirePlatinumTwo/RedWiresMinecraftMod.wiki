@@ -1,3 +1,6 @@
+# 2.6.1
+- Removed the unlock_poisonous_potato advancement for it yet again being something only used for attempting to give you brewing recipes, which does nothing.
+- Added effect RealKnifeCooldown, which is to slightly redo how the real knife cooldown works.
 # 2.6.0
 - Removed a couple advancements where the pure purpose was to attempt giving you brewing recipes after realizing those advancements basically do nothing.
 - The infinity enchantment now applies to: Lava Bow, TNT Bow, Water Bow and Sandgrave bow.

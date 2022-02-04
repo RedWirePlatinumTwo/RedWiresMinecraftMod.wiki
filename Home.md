@@ -116,10 +116,7 @@ Command Arguments:
 - ppm set (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
 - ppm notify [true/false] (turns the chat notifications on or off)
 - autosmelt (automatically goes through all your items in your inventory and smelts them for a price. The price to smelt an item is (250 x the current number of smeltable items you have). An individual chat will be sent for each item slot smelted.)
-
-- buyenchantment [enchantmentid] [level] (VERY delicate, since this requires that you type the enchantment name correctly (all lowercase). DO NOT TRY BUYING A LEVEL FOR AN ENCHANTMENT THAT EXCEEDS THE MAX ENCHANTMENT LEVEL (ex. trying to get Fortune 4 when the max is 3). Last but not least, make sure the item you're holding doesn't already have the enchantment you plan to buy. As a final note, this - at the very least - does check if you have an item in your main hand BEFORE attempting to enchant your item).
-
-The cost of enchanting is 100,000 + (10,000 * the given enchantment level you want)
+- buyenchantment [enchantmentid] [level] (Gives you an enchantment book with the provided enchantment and level. Base price for the enchantment book itself is 100,000 points. Certain points get added based on the max level of said enchantment, which goes by the following: 10,000 per level if max is level 5, 12,500 is max is level 4, 16,665 if max is level 3, 25,000 if max is level 2, and 50,000 if the enchantment has no levels/ is just level 1.)
 
 Items (by their item IDs), and their corresponding prices:
 - netherite_ingot - 3,000,000

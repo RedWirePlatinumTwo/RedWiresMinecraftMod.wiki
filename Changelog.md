@@ -1,3 +1,5 @@
+# 2.6.6
+- Replaced "coins" with "points" from Points-Per-Minute notifications.
 # 2.6.5
 - MCreator decided to be fucking annoying and reset the real knife durability to 3,000 so I changed it back to infinite.
 # 2.6.4

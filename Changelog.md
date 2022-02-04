@@ -1,3 +1,12 @@
+# 2.6.7
+'/shop buyenchantment' is no longer a sensitive command that can easily be messed up and make you lose points!! woohoo!! I had to type in the id for E V E R Y enchantment id just to sort out max levels n stuff, but yeah!!
+- Using the '/shop buyenchantment' command gives you an enchantment book instead of attempting to enchant the item you hold. If your inventory is full, you will get a chat saying so.
+- Adjusted the price-per-level when buying an enchantment by such:
+- The price still remains at 10,000 per level if the max enchantment level is 5.
+- If the max enchantment level is 4, the price per level is 12,500.
+- If the max enchantment level is 3, the price per level is 16,665.
+- If the max enchantment level is 2, the price per level is 25,000.
+- If the max enchantment level is 1, will just be 150,000 since there technically isn't a price per level.
 # 2.6.6
 - Replaced "coins" with "points" from Points-Per-Minute notifications.
 # 2.6.5

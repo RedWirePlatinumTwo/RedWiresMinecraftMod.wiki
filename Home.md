@@ -23,7 +23,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Baguette (bread but l o n g, combinable with 2 pieces of bread and 10 hunger bars (x2 bread), as you'd probably expect)
 - Burger (combination of Bread and Cooked Beef, heals 13 hunger bars)
 
-# Items + Blocks
+# Non-food Items
 - Wither Spawn Egg
 - Iron Golem Spawn Egg
 - Ender Dragon Spawn Egg
@@ -33,13 +33,13 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Block Replacing Stick (replaces any block with the last slot in your Hotbar aka slot 8. you also get the block you replaced back)
 - Auto-Bridger (automatically places block below you, block being based on slot 8 of your inventory, aka the last slot of your hotbar)
 - Diamerald Apple (Like the Glistering Melon, you cannot eat it but you can use it for brewing)
+- Recall Potion (Only obtainable in Survival via killing Slimes or Magma Cubes with a 2% chance of success, this percentage chance increases by another 2% for each level of Looting if you kill a slime that has the enchantment. Teleports you to the Surface (if you are not already there) and then to the last place you right clicked a bed. If you did not set a spawn point, the default will simply be the world spawn point. This is named as a potion but I built it off of the base of a food item, shows up in the Brewing category anyway.)
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)
 - Levitation (Use a Fermented Spider Eye and a potion of flying to get this)
 - Withering (Uses the wither rose to brew)
 - Invincibility (unbrewable in survival for blatantly obvious reasons)
-- Recall Potion (Only obtainable in Survival via killing Slimes or Magma Cubes with a 2% chance of success, this percentage chance increases by another 2% for each level of Looting if you kill a slime that has the enchantment. Teleports you to the Surface dimension (if you are not already there) and teleports you to your spawn point. If you did not set a spawn point, the default will simply be the world spawn point.)
 - Debuff Immunity (brewable with a Diamerald Apple)
 - Haste (brewable with a Golden Pickaxe)
 - Mining Fatigue (brewable with a Haste potion and a Fermented Spider Eye)

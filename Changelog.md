@@ -1,3 +1,5 @@
+# 2.6.5
+- MCreator decided to be fucking annoying and reset the real knife durability to 3,000 so I changed it back to infinite.
 # 2.6.4
 - The Real Knife has unlimited durability... again.
 - Fixed a bug where right clicking any entity gives them the laxative effect (despite how I already made a check if you're holding a laxative in your hand??)

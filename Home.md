@@ -8,7 +8,7 @@
 # Does this mod have a specific theme?
 no lol, I just thought of mod ideas in my head and then made it real.
 
-# Weapons + Armors
+# Weapons
 - Lava Bow (Combine a Bow and a lava bucket with a Smithing table)
 - Water Bow (Same as Lava Bow, but with Water Buckets. And no, you can not use this to sneak water into the nether.)
 - TNT Bow (Combine as the Lava Bow once again, but replace the lava bucket with a TNT block.)
@@ -93,9 +93,10 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Rose Bush
 - Tall Seagrass
 - Cobweb
-- Lilypad
+- Lily pad
 - Bundle
 - Glow Squid Ink
+- Laxatives (funni shitpost item)
 
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)
@@ -105,8 +106,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - respawnLastClickedBed (respawns you to wherever you last right-clicked a bed, whether it's destroyed or not in the overworld.)
 
 # Shop command
-cmd prefix: /shop
-
 Command Arguments:
 - balance (sends a chat with your balance)
 - balance set (Lets you manually change your balance to whatever number you type. You need to have cheats enabled to use this)

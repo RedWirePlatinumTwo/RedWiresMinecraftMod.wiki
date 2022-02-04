@@ -22,13 +22,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Baguette (bread but l o n g, combinable with 2 pieces of bread and 10 hunger bars (x2 bread), as you'd probably expect)
 - Burger (combination of Bread and Cooked Beef, heals 13 hunger bars)
 
-# Shitpost stuff
-- Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regen II and Saturation for 3 seconds every time you get hit just to attempt fully healing yourself when attacked. Not recommended to use against creepers.)
-- The shit block. Don't think I need to elaborate on this any further
-- Laxatives. Using this on any entity will make it shart 64 shit blocks, except for chickens which shart eggs instead. Can be consumed for 1 hunger bar and be eaten even if your hunger bar is full to apply the fard effect to yourself.
-- Fard effect, used for laxatives and can't be brewed.
-- NFT Potion + Effect (affected entities say bruh and then fucking die)
-
 # Items + Blocks
 - Wither Spawn Egg
 - Iron Golem Spawn Egg
@@ -104,6 +97,13 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - keepPoints (If you die and keepPoints is enabled, you keep your balance and Points-Per-Minute. If disabled, both are reset to 0.)
 - doSlimeSpawning (toggles whether slimes should spawn or not, Magma Cubes are also included.)
 - respawnLastClickedBed (respawns you to wherever you last right-clicked a bed, whether it's destroyed or not in the overworld.)
+
+# Shitpost stuff
+- Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regen II and Saturation for 3 seconds every time you get hit just to attempt fully healing yourself when attacked. Not recommended to use against creepers.)
+- The shit block. Don't think I need to elaborate on this any further
+- Laxatives. Using this on any entity will make it shart 64 shit blocks, except for chickens which shart eggs instead. Can be consumed for 1 hunger bar and be eaten even if your hunger bar is full to apply the fard effect to yourself.
+- Fard effect, used for laxatives and can't be brewed.
+- NFT Potion + Effect (affected entities say bruh and then fucking die)
 
 # Shop command
 Command Arguments:

@@ -15,6 +15,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Block-Placing bow (The block placed is based on the last slot of your Hotbar (slot 8), to craft it, you smith a bow and a Dispenser)
 - Sandgrave Bow (instantly spawns a 9x9x5 (Length, Width, Height) sand pit, used mainly to suffocate an enemy. Totally not a reference to anything in particular)
 - Real Knife (Unobtainable in Survival, deals 99 damage)
+- Molotov (burns a 6x4x6 area and can be thrown slightly further than potions)
 
 # Foods
 - Cooked Egg (heals 5 hunger bars)

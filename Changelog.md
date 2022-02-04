@@ -1,3 +1,8 @@
+# 2.6.4
+- The Real Knife has unlimited durability... again.
+- Fixed a bug where right clicking any entity gives them the laxative effect (despite how I already made a check if you're holding a laxative in your hand??)
+- Decreased saturation value of Baguette from 1.1 -> 0.6
+- Decreased saturation value of Cooked Egg + Cooked Cactus from 0.6 -> 0.35
 # 2.6.3
 - Increased fire spawn chance (per block) when throwing a molotov from 80% -> 100%.
 - Decreased Molotov max stack size from 64 -> 16 to make it fit in with Snowballs and Eggs.

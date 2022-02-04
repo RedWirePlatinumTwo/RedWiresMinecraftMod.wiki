@@ -1,5 +1,5 @@
 # 2.6.3
-- Increased fire spawn chance when throwing a molotov from 80% -> 100%.
+- Increased fire spawn chance (per block) when throwing a molotov from 80% -> 100%.
 - Decreased Molotov max stack size from 64 -> 16 to make it fit in with Snowballs and Eggs.
 # 2.6.2
 - Decreased Recall Potion dropping chance from 7% -> 2% and decreased the looting level increase from 3.5% -. 2% (4% for Looting I, 6% for II, and 8% for III)

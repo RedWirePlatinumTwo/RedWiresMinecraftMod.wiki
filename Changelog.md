@@ -1,3 +1,7 @@
+# 2.6.8
+- Actually increased the autosmelting price from 100 -> 250.
+- Changed '/shop ppm notify [true/false]' text to make it not as complex-sounding as it used to be.
+- Using the command '/shop ppm notify' will tell you the whether notifications are on or off.
 # 2.6.7
 '/shop buyenchantment' is no longer a sensitive command that can easily be messed up and make you lose points!! woohoo!! I had to type in the id for E V E R Y enchantment id just to sort out max levels n stuff, but yeah!!
 - Using the '/shop buyenchantment' command gives you an enchantment book instead of attempting to enchant the item you hold. If your inventory is full, you will get a chat saying so.

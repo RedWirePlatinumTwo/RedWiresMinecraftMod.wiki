@@ -1,3 +1,6 @@
+# 2.6.9
+- To make the NFT potion more realistic, your balance will immediately be set to -1,000,000,000 upon effect.
+- Replaced the "..." text for the first second of the NFT effect with "*checks balance*". This specific entity will automatically have a chat sent to them saying they have -1B points.
 # 2.6.8
 - Actually increased the autosmelting price from 100 -> 250.
 - Changed '/shop ppm notify [true/false]' text to make it not as complex-sounding as it used to be.

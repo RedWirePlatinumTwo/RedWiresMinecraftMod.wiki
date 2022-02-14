@@ -1,3 +1,9 @@
+# 2.7.0
+- Changing gamerule unlockAdvancements to true with a command will automatically give you the advancements.
+- Adjusted the NFT effect specifically so you stick with -1,000,000,000 points, even after dying (bypassing my own keepPoints gamerule)
+- Added gamerule insanityMode, which gives you the Fragility effect with an amplifier of 255. Cannot be removed with milk or the debuff immunity potion.
+- Added gamerule imFuckingPissedMode, which gives you several benificial effects to let you slay every mob/monster you see because why not take out your pent-up anger on a block game.
+- Changing gamerule imFuckingPissedMode to true will automatically give you the effects that you spawn with initially.
 # 2.6.9
 - To make the NFT potion more realistic, your balance will immediately be set to -1,000,000,000 upon effect.
 - Replaced the "..." text for the first second of the NFT effect with "*checks balance*". This specific entity will automatically have a chat sent to them saying they have -1B points.

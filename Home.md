@@ -115,6 +115,7 @@ Command Arguments:
 - ppm [number/max] (Adds a specific number of points to your balance every minute, cost to increase your ppm is 10,000).
 - ppm set (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
 - ppm notify [true/false] (turns the chat notifications on or off)
+- ppm boost (Boosts your balance by x10 your current PPM value, but you only earn 30% PPM for the next 10 minutes)
 - autosmelt (automatically goes through all your items in your inventory and smelts them for a price. The price to smelt an item is (250 x the current number of smeltable items you have). An individual chat will be sent for each item slot smelted.)
 - buyenchantment [enchantmentid] [level/max] (Gives you an enchantment book with the provided enchantment and level. Base price for the enchantment book itself is 100,000 points. Certain points get added based on the max level of said enchantment, which goes by the following: 10,000 per level if max is level 5, 12,500 if max is level 4, 16,665 if max is level 3, 25,000 if max is level 2, and 50,000 if the enchantment has no levels/ is just level 1.)
 

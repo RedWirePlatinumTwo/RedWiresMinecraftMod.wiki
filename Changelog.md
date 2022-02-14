@@ -1,5 +1,5 @@
 # 2.7.1
-- Added '/shop ppm boost'. You can boost your balance by x10 your current Points-Per-Minute value, but for the next 10 minutes you earn only 30% of Points-Per-Minute.
+- Added '/shop ppm boost'. You can boost your balance by x10 your current Points-Per-Minute value, but you only earn 30% PPM for the next 10 minutes.
 # 2.7.0
 - Changing gamerule unlockAdvancements to true with a command will automatically give you the advancements.
 - Adjusted the NFT effect specifically so you stick with -1,000,000,000 points, even after dying (bypassing my own keepPoints gamerule)

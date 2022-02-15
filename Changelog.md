@@ -1,3 +1,6 @@
+# 2.7.2
+- Made a potion effect that makes entities have a seizure for absolutely no reason. This is also obtainable in survival because why not. Use an ender pearl to brew the seizure potion.
+- Increased PPM boost reduction from 30% -> 40%.
 # 2.7.1
 - Added '/shop ppm boost'. You can boost your balance by x10 your current Points-Per-Minute value, but you only earn 30% PPM for the next 10 minutes.
 # 2.7.0

@@ -52,7 +52,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Blindness (brewable with a glowing potion and a fermented spider eye)
 - Hunger (brewable with Rotten Flesh)
 - Fragility (effected entities take x2 more damage from all sources, brewable with a resistance potion and fermented spider eye)
-- Seizure (Brewable with an ender pearl, violently teleports an entity either by +1 or -1 for its x, y, and z positions)
+- Seizure (Brewable with an ender pearl, violently teleports an entity either by +1 or -1 for its x, y, and z positions. The higher the amplifier, the more violent the seizure)
 
 # Crafting Table Recipes
 - Diamerald Apple

@@ -52,6 +52,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Blindness (brewable with a glowing potion and a fermented spider eye)
 - Hunger (brewable with Rotten Flesh)
 - Fragility (effected entities take x2 more damage from all sources, brewable with a resistance potion and fermented spider eye)
+- Seizure (Brewable with an ender pearl, violently teleports an entity either by +1 or -1 for its x, y, and z positions)
 
 # Crafting Table Recipes
 - Diamerald Apple
@@ -102,7 +103,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 # Shitpost stuff
 - Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regen II and Saturation for 3 seconds every time you get hit just to attempt fully healing yourself when attacked. Not recommended to use against creepers.)
 - The shit block. Don't think I need to elaborate on this any further
-- Laxatives. Using this on any entity will make it shart 64 shit blocks, except for chickens which shart eggs instead. Can be consumed for 1 hunger bar and be eaten even if your hunger bar is full to apply the fard effect to yourself.
+- Laxatives. Using this on any entity will make it shit 64 shit blocks, except for chickens which shit eggs instead. Can be consumed for 1 hunger bar and be eaten even if your hunger bar is full to apply the fard effect to yourself.
 - Fard effect, used for laxatives and can't be brewed.
 - NFT Potion + Effect (affected entities say bruh and then fucking die)
 
@@ -115,7 +116,7 @@ Command Arguments:
 - ppm [number/max] (Adds a specific number of points to your balance every minute, cost to increase your ppm is 10,000).
 - ppm set (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
 - ppm notify [true/false] (turns the chat notifications on or off)
-- ppm boost (Boosts your balance by x10 your current PPM value, but you only earn 30% PPM for the next 10 minutes)
+- ppm boost (Boosts your balance by x10 your current PPM value, but you only earn 40% PPM for the next 10 minutes)
 - autosmelt (automatically goes through all your items in your inventory and smelts them for a price. The price to smelt an item is (250 x the current number of smeltable items you have). An individual chat will be sent for each item slot smelted.)
 - buyenchantment [enchantmentid] [level/max] (Gives you an enchantment book with the provided enchantment and level. Base price for the enchantment book itself is 100,000 points. Certain points get added based on the max level of said enchantment, which goes by the following: 10,000 per level if max is level 5, 12,500 if max is level 4, 16,665 if max is level 3, 25,000 if max is level 2, and 50,000 if the enchantment has no levels/ is just level 1.)
 

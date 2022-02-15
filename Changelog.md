@@ -2,7 +2,7 @@
 - Changed the seizure sfx from vine boom to the enderman tp sound.
 - Changed the seizure potion display name to "Seizure".
 # 2.7.2
-- Made a potion effect that makes entities have a seizure for absolutely no reason. This is also obtainable in survival because why not. Use an ender pearl to brew the seizure potion.
+- Made a potion effect that makes entities have a seizure for absolutely no reason. A higher amplifier increases the random teleportation-ness. This is also obtainable in survival because why not. Use an ender pearl to brew the seizure potion.
 - Increased PPM boost reduction from 30% -> 40%.
 # 2.7.1
 - Added '/shop ppm boost'. You can boost your balance by x10 your current Points-Per-Minute value, but you only earn 30% PPM for the next 10 minutes.

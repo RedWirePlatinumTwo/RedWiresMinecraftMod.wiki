@@ -1,3 +1,5 @@
+# 2.7.6
+- Water, Lava, And TNT bows can be used in creative without having their corresponding arrows in your inventory (forgot to apply this on version 2.6.0)
 # 2.7.5
 - Fixed text error where it sounded like the entirety of Points-Per-Minute was disabled after boosting your balance, when it's just the boosting part that is disabled.
 - Updated the PPM notification to show the accurate amount of points given if PPM boosting was used.

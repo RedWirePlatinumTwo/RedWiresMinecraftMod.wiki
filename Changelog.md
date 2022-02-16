@@ -1,3 +1,6 @@
+# 2.7.5
+- Fixed text error where it sounded like the entirety of Points-Per-Minute was disabled after boosting your balance, when it's just the boosting part that is disabled.
+- Updated the PPM notification to show the accurate amount of points given if PPM boosting was used.
 # 2.7.4
 - Updated the Fragility effect to have effected entities "bounce" again when hit instead of staying completely still, and to have certain enchantments (Looting, Fire Aspect. ex: Pigs with the fragility effect previously wouldn't drop cooked porkchop when killed by an item with the fire aspect enchantment) apply to entities upon death.
 # 2.7.3

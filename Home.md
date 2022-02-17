@@ -107,8 +107,8 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regen II and Saturation for 3 seconds every time you get hit just to attempt fully healing yourself when attacked. Not recommended to use against creepers.)
 - The shit block. Don't think I need to elaborate on this any further
 - Laxatives. Using this on any entity will make it shit 64 shit blocks, except for chickens which shit eggs instead. Can be consumed for 1 hunger bar and be eaten even if your hunger bar is full to apply the fard effect to yourself.
-- Fard effect, used for laxatives and can't be brewed.
-- NFT Potion + Effect (affected entities say bruh and then fucking die)
+- Fard effect, used for laxatives only.
+- NFT Potion + Effect (affected entities go into crippling debt and then fucking die)
 
 # Custom enchantments
 - Mutli-XP. Multiplies the xp you get from killing an entity based on the enchantment level, 1 being x2 and level 2 being x3.

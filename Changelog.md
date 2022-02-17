@@ -1,6 +1,6 @@
 # 2.8.0
 - Added an alternate Diamerald Apple crafting recipe.
-- Added a Multi-XP enchantment. Maximum of 2 levels, level 1 gives x2 exp, and level 2 gives x3. Can be used on any pickaxe, sword or axe.
+- Added a Multi-XP enchantment. Maximum of 2 levels, level 1 gives x2 exp, and level 2 gives x3. Can be used on any pickaxe, sword or axe. This can also be obtained with '/shop buyenchantment', using 'multi_xp' as the enchantment id, given that it _is_ the id.
 - The Debuff Immunity potion now removes the seizure effect.
 - Added a Relentless Fire gamerule. Magma blocks set you on fire, and being on fire will cause more fire to spawn, unless you can put yourself out. Not recommended to enable if you use fire aspect to get food.
 # 2.7.6

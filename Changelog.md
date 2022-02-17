@@ -1,3 +1,8 @@
+# 2.8.0
+- Added an alternate Diamerald Apple crafting recipe.
+- Added a Multi-XP enchantment. Maximum of 2 levels, level 1 gives x2 exp, and level 2 gives x3. Can be used on any pickaxe, sword or axe.
+- The Debuff Immunity potion now removes the seizure effect.
+- Added a Relentless Fire gamerule. Magma blocks set you on fire, and being on fire will cause more fire to spawn, unless you can put yourself out. Not recommended to enable if you use fire aspect to get food.
 # 2.7.6
 - Water, Lava, And TNT bows can be used in creative without having their corresponding arrows in your inventory (forgot to apply this on version 2.6.0)
 # 2.7.5

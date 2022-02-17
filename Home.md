@@ -99,6 +99,8 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - keepPoints (If you die and keepPoints is enabled, you keep your balance and Points-Per-Minute. If disabled, both are reset to 0.)
 - doSlimeSpawning (toggles whether slimes should spawn or not, Magma Cubes are also included.)
 - respawnLastClickedBed (respawns you to wherever you last right-clicked a bed, whether it's destroyed or not in the overworld.)
+- insanityMode (Gives you the fragility effect with an amplifier of 255 and is unremovable)
+- imFuckingPissedMode (the polar opposite of insanityMode where you can one-shot about every entity, for the sake of releasing your anger on block game.)
 - relentlessFire (magma blocks set you on fire + being on fire will spawn more fire on blocks unless you can extinguish yourself)
 
 # Shitpost stuff

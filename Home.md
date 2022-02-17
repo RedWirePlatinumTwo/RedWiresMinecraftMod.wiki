@@ -107,6 +107,9 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Fard effect, used for laxatives and can't be brewed.
 - NFT Potion + Effect (affected entities say bruh and then fucking die)
 
+# Misc stuff
+- Bonemeal is useable on sugarcanes.
+
 # Shop command
 Command Arguments:
 - balance (sends a chat with your balance)

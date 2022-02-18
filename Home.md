@@ -103,18 +103,21 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - imFuckingPissedMode (the polar opposite of insanityMode where you can one-shot about every entity, for the sake of releasing your anger on block game.)
 - relentlessFire (magma blocks set you on fire + being on fire will spawn more fire on blocks unless you can extinguish yourself)
 
+# Custom enchantments
+- Mutli-XP. Multiplies the xp you get from killing an entity based on the enchantment level, 1 being x2 and level 2 being x3.
+
+# Misc stuff
+- Bonemeal is useable on sugarcanes.
+- All wood block variants (except) planks can smelt 6 items instead of 1.5 items.
+- The coal block actually smelts the equivalent to 9 coals, which is 72 items.
+- All boat variants smelt 7.5 items instead of 6.
+
 # Shitpost stuff
 - Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regen II and Saturation for 3 seconds every time you get hit just to attempt fully healing yourself when attacked. Not recommended to use against creepers.)
 - The shit block. Don't think I need to elaborate on this any further
 - Laxatives. Using this on any entity will make it shit 64 shit blocks, except for chickens which shit eggs instead. Can be consumed for 1 hunger bar and be eaten even if your hunger bar is full to apply the fard effect to yourself.
 - Fard effect, used for laxatives only.
 - NFT Potion + Effect (affected entities go into crippling debt and then fucking die)
-
-# Custom enchantments
-- Mutli-XP. Multiplies the xp you get from killing an entity based on the enchantment level, 1 being x2 and level 2 being x3.
-
-# Misc stuff
-- Bonemeal is useable on sugarcanes.
 
 # Shop command
 Command Arguments:
@@ -143,8 +146,17 @@ Items (by their item IDs), and their corresponding prices:
 - lava_bucket - 300
 - iron_ingot - 100
 - iron_block - 900
+- carrot - 25
+- wheat - 25
+- potato - 25
+- beetroot - 25
+- pumpkin - 25
+- melon_slice - 25
 - coal - 10
 - coal_block - 90
+- stone - 10
+- cobblestone - 10
+- smooth_stone - 10
 - [oak/spruce/jungle/birch/acacia/dark_oak]_log - 5
 - dirt - 1
 # InfBridging command

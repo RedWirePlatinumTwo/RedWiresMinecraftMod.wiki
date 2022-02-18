@@ -144,7 +144,7 @@ Items (by their item IDs), and their corresponding prices:
 - iron_ingot - 100
 - iron_block - 900
 - coal - 10
-- coal_block - 100
+- coal_block - 90
 - [oak/spruce/jungle/birch/acacia/dark_oak]_log - 5
 - dirt - 1
 # InfBridging command

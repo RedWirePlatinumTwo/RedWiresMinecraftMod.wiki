@@ -108,8 +108,8 @@ no lol, I just thought of mod ideas in my head and then made it real.
 # Misc stuff
 - Bonemeal is useable on sugarcanes.
 - All wood block variants (except) planks can smelt 6 items instead of 1.5 items.
-- The coal block actually smelts the equivalent to 9 coals, which is 72 items.
-- All boat variants smelt 7.5 items instead of 6.
+- Decreased the coal block smelting time from 16000 -> 14400 ticks (72 items)
+- Increased all wood boat smelting time from 1200 -> 1500 ticks (7.5 items)
 - Increased all wood doors smelt time from 200 -> 600 ticks (3 items)
 - Increased stick smelt time from 100 -> 150 ticks (0.75 items)
 - Increased crafting table smelt time from 150 -> 1200 ticks (6 items)

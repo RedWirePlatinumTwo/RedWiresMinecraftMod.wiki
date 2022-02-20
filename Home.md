@@ -110,6 +110,12 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - All wood block variants (except) planks can smelt 6 items instead of 1.5 items.
 - The coal block actually smelts the equivalent to 9 coals, which is 72 items.
 - All boat variants smelt 7.5 items instead of 6.
+- Increased all wood doors smelt time from 200 -> 600 ticks (3 items)
+- Increased stick smelt time from 100 -> 150 ticks (0.75 items)
+- Increased crafting table smelt time from 150 -> 1200 ticks (6 items)
+- Increased all wood sign smelt time from 150 -> 650 ticks (3.25 items)
+- Increased all wood fence gate smelt time from 150 -> 1200 ticks (6 items)
+- Increased all wood fences smelt time from 150 -> 500 ticks (2.5 items)
 
 # Shitpost stuff
 - Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regen II and Saturation for 3 seconds every time you get hit just to attempt fully healing yourself when attacked. Not recommended to use against creepers.)

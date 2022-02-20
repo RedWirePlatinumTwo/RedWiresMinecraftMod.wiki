@@ -14,11 +14,11 @@ Item smelt duration modifying part 2, electric boogaloo.
 - Decreased the coal block smelting time from 16000 -> 14400 ticks (72 items)
 - Increased all boat variant smelting time from 1200 -> 1500 ticks (7.5 items)
 - Increased points-per-levels by the following (max level, and price):
-- 1: 51,000
-- 2: 25,500
-- 3: 17,000
-- 4: 12,750
-- 5: 10,200
+- 1: 50,000 -> 51,000
+- 2: 25,000 -> 25,500
+- 3: 16,665 -> 17,000
+- 4: 12,500 -> 12,750
+- 5: 10,000 -> 10,200
 - Added cobblestone, smooth_stone, and stone to the shop for 10 points.
 - Added carrot, potato, melon_slice, wheat, pumpkin, and beetroot to the shop for 25 points.
 # 2.8.0

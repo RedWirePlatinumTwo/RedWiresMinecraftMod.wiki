@@ -1,8 +1,24 @@
+# 2.10.0
+Item smelt duration modifying part 2, electric boogaloo.
+- Increased all wood doors smelt time from 200 -> 600 ticks (3 items)
+- Increased stick smelt time from 100 -> 150 ticks (0.75 items)
+- Increased crafting table smelt time from 150 -> 1200 ticks (6 items)
+- Increased all wood sign smelt time from 150 -> 650 ticks (3.25 items)
+- Increased all wood fence gate smelt time from 150 -> 1200 ticks (6 items)
+- Increased all wood fences smelt time from 150 -> 500 ticks (2.5 items)
+- Removed the Invincibility potion.
+- The NFT death effect could previously be avoided if you had armor or the resistance effect on you. Now, the effect removes the resistance potion from you (if active) and deals a solid 9,999 damage.
+
 # 2.9.0
 - Increased all wood variants (log/wood/stripped log/stripped wood) smelting time from 300 ticks (1.5) items to 1200 ticks (6 items)
-- Decreased the coal block smelting time from 16000 ticks (80 items) to 14400 ticks (72 items)
-- Increased all boat variant smelting time from 1200 ticks (6 items) to 1500 ticks (7.5 items)
-- Increased points-per-levels by the following: 51,000 for enchants that only have 1 level, 25,500 if for lvl 2 max enchants, 17,000 for lvl 3 max enchants, 12,750 for lvl 4 max enchants, and 10,200 for lvl 5 max enchants.
+- Decreased the coal block smelting time from 16000 -> 14400 ticks (72 items)
+- Increased all boat variant smelting time from 1200 -> 1500 ticks (7.5 items)
+- Increased points-per-levels by the following (max level, and price):
+- 1: 51,000
+- 2: 25,500
+- 3: 17,000
+- 4: 12,750
+- 5: 10,200
 - Added cobblestone, smooth_stone, and stone to the shop for 10 points.
 - Added carrot, potato, melon_slice, wheat, pumpkin, and beetroot to the shop for 25 points.
 # 2.8.0

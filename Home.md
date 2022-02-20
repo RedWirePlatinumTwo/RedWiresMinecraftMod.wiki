@@ -39,7 +39,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Flying (brewable with a shulker shell)
 - Levitation (Use a Fermented Spider Eye and a potion of flying to get this)
 - Withering (Uses the wither rose to brew)
-- Invincibility (unbrewable in survival for blatantly obvious reasons)
 - Debuff Immunity (brewable with a Diamerald Apple)
 - Haste (brewable with a Golden Pickaxe)
 - Mining Fatigue (brewable with a Haste potion and a Fermented Spider Eye)

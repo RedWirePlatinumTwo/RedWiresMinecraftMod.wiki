@@ -10,9 +10,9 @@ Item smelt duration modifying part 2, electric boogaloo.
 - The NFT death effect could previously be avoided if you had armor or the resistance effect on you. Now, the effect removes the resistance potion from you (if active) and deals a solid 9,999 damage.
 
 # 2.9.0
-- Increased all wood variants (log/wood/stripped log/stripped wood) smelting time from 300 -> 1200 ticks (6 items)
+- Increased all wood blocks (except planks) (log/wood/stripped log/stripped wood) smelting time from 300 -> 1200 ticks (6 items)
 - Decreased the coal block smelting time from 16000 -> 14400 ticks (72 items)
-- Increased all boat variant smelting time from 1200 -> 1500 ticks (7.5 items)
+- Increased all boat smelting time from 1200 -> 1500 ticks (7.5 items)
 - Increased points-per-levels by the following (max level, and price):
 - 1: 50,000 -> 51,000
 - 2: 25,000 -> 25,500

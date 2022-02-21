@@ -1,3 +1,9 @@
+# 2.11.0
+- Seizures are now more violent.
+- Applying Blindness on entities will change their follow range to 2.
+- Updated the Fragility icon.
+- Added effect Buff Immunity. This can be made by using a fermented spider eye on a Debuff Immunity potion. Does the exact opposite of what the Debuff Immunity potion (except it does not remove hero of the village)
+- The Debuff Immunity potion no longer removes bad omen.
 # 2.10.0
 Item smelt duration modifying part 2, electric boogaloo.
 - Increased all wood doors smelt time from 200 -> 600 ticks (3 items)

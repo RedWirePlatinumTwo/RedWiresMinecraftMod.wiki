@@ -37,9 +37,10 @@ no lol, I just thought of mod ideas in my head and then made it real.
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)
-- Levitation (Use a Fermented Spider Eye and a potion of flying to get this)
+- Levitation (brewable with a flying potion and fermented spider eye)
 - Withering (Uses the wither rose to brew)
 - Debuff Immunity (brewable with a Diamerald Apple)
+- Buff Immunity (brewable with a Debuff Immunity potion and a fermented spider eye)
 - Haste (brewable with a Golden Pickaxe)
 - Mining Fatigue (brewable with a Haste potion and a Fermented Spider Eye)
 - Absorption (brewable with a Golden Apple)

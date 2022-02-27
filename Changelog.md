@@ -1,3 +1,18 @@
+# 2.12.0
+- Removed hidden fragility cooldown effect as it became obsolete as of 2.7.4
+- Changed Molotov burn area from 6x4x6 -> 5x5x5.
+- Increased all wooden pressure plate smelt time from 300 -> 600 ticks (3 items)
+- Added a cranking 90's effect. Similar to the seizure potion, except entities continuously move upwards instead of randomly up or down. Brewable with a seizure potion and auto-bridger. The icon is a compressed fortnite jonesy image.
+- Added an Ice Bow + Ice Arrow. Despite its name, you use snow blocks to make the bow and arrows. Traps an entity in ice based on its width and height. Deals less damage than the other bows.
+- Added a Snow Golem spawn egg
+- Added a Slime Trap. Entities that step on it get Slowness II applied to them for 20 seconds. Does not re-apply for entities with Slowness II or higher, but does if they have Slowness I.
+- Added a Land Mine. Explodes on contact.
+- Added an Ender Stick. Allows you to teleport to a specific block if within a raytrace distance of 32 (no clue what that means). Still damages you for 2 hearts like the ender pearl and has a durability of 50.
+- Restored original coal block smelting time with me increasing the smelting time of just about every wood item.
+- Increased coal price from 10 -> 20 points.
+- Increased coal_block price from 90 -> 180 points.
+- Removed PPM boost reduction % once used because why not. (40% -> 100%)
+- Added more advancements for crafting recipes for the added items.
 # 2.11.0
 - Seizures are now more violent.
 - Applying Blindness on entities will change their follow range to 2.

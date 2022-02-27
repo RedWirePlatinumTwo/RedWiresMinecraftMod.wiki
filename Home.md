@@ -16,6 +16,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Sandgrave Bow (instantly spawns a 9x9x5 (Length, Width, Height) sand pit, used mainly to suffocate an enemy. Totally not a reference to anything in particular)
 - Real Knife (Unobtainable in Survival, deals 99 damage)
 - Molotov (burns a 6x4x6 area and can be thrown slightly further than potions)
+- Ice Bow (Traps an entity in ice based off it's width and height. Craftable just like the lava bow except with a snow block)
 
 # Foods
 - Cooked Egg (heals 5 hunger bars)
@@ -34,6 +35,9 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Block Replacing Stick (replaces any block with the last slot in your Hotbar aka slot 8. you also get the block you replaced back)
 - Auto-Bridger (automatically places block below you, block being based on slot 8 of your inventory, aka the last slot of your hotbar)
 - Diamerald Apple (Like the Glistering Melon, you cannot eat it but you can use it for brewing)
+- Slime Trap (Applies Slowness II to an entity upon being stepped on. Does not apply for entities with Slowness II or higher, but does for entities with Slowness I)
+- Land Mine (self explanatory)
+- Ender Stick (Same thing like an ender pearl, except you can right click on a block and you can teleport there if it's within range. Damages you for 4 hearts, same as an ender pearl.)
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)
@@ -52,7 +56,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Blindness (brewable with a glowing potion and a fermented spider eye. When applied to regular entities, their follow range changes to 2)
 - Hunger (brewable with Rotten Flesh)
 - Fragility (effected entities take x2 more damage from all sources, brewable with a resistance potion and fermented spider eye)
-- Seizure (Brewable with an ender pearl, violently teleports an entity either by +1 or -1 for its x, y, and z positions. The higher the amplifier, the more violent the seizure)
 
 # Crafting Table Recipes
 - Diamerald Apple
@@ -123,7 +126,9 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - The shit block. Don't think I need to elaborate on this any further
 - Laxatives. Using this on any entity will make it shit 64 shit blocks, except for chickens which shit eggs instead. Can be consumed for 1 hunger bar and be eaten even if your hunger bar is full to apply the fard effect to yourself.
 - Fard effect, used for laxatives only.
-- NFT Potion + Effect (affected entities go into crippling debt and then fucking die)
+- NFT Potion + Effect (effected entities go into crippling debt and then fucking die)
+- Seizure potion (Makes an entity violently and randomly teleport to random locations for each tick. The higher the amplifier, the more random and violent the teleportation)
+- Cranking 90's Effect (effected entities do the same thing as a seizure potion except they go continuously upward and spawn oak planks below them. Brewable with a seizure potion and autobridger)
 
 # Shop command
 Command Arguments:

@@ -109,7 +109,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 # Misc stuff
 - Bonemeal is useable on sugarcanes.
 - Increased all wood block (except for planks) (log/wood/stripped log/stripped wood) smelting time from 300 -> 1200 ticks (6 items)
-- Decreased the coal block smelting time from 16000 -> 14400 ticks (72 items)
+- Increased all wood pressure plate smelting time from 300 -> 600 ticks (6 items)
 - Increased all wood boat smelting time from 1200 -> 1500 ticks (7.5 items)
 - Increased all wood doors smelt time from 200 -> 600 ticks (3 items)
 - Increased stick smelt time from 100 -> 150 ticks (0.75 items)

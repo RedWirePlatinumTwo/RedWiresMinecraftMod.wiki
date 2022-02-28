@@ -137,7 +137,7 @@ Command Arguments:
 - balance set (Lets you manually change your balance to whatever number you type. You need to have cheats enabled to use this)
 - sell [itemid] [number/max] (Sell a certain number of items)
 - buy [itemid] [number/max] (Buy a certain number of items)
-- ppm [number/max] (Adds a specific number of points to your balance every minute, cost to increase your ppm is 10,000).
+- ppm [number/max] (Adds a specific number of points to your balance every minute, cost to increase your Points-Per-Minute is 1,000 (actually increases by 100 per 1,000 points you have.))
 - ppm set (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
 - ppm notify [true/false] (turns the chat notifications on or off)
 - ppm boost (Boosts your balance by x10 your current PPM value, but you only earn 40% PPM for the next 10 minutes)

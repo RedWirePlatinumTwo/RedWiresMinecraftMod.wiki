@@ -11,7 +11,7 @@
 - Removed hidden fragility cooldown effect as it became obsolete as of 2.7.4
 - Changed Molotov burn area from 6x4x6 -> 5x5x5.
 - Increased all wooden pressure plate smelt time from 300 -> 600 ticks (3 items)
-- Added a cranking 90's effect. Similar to the seizure potion, except entities continuously move upwards instead of randomly up or down. Brewable with a seizure potion and auto-bridger. The icon is a compressed fortnite jonesy image.
+- Added a cranking 90's effect. Similar to the seizure potion, except entities continuously move upwards instead of randomly up or down. Brewable with a seizure potion and auto-bridger. The icon is a compressed fortnite jonesy image because funni.
 - Increased Duration time of all Absorption potions
 - Increased amplifier of the "strong" absorption potion from 2 -> 3.
 - Added an Ice Bow + Ice Arrow. Despite its name, you use snow blocks to make the bow and arrows. Traps an entity in ice based on its width and height. Deals less damage than the other bows.

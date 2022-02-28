@@ -1,3 +1,5 @@
+# 2.12.1
+- Fixed the Ender stick not correctly getting what block you want to tp to by setting your reach distance to 32 (I originally intended to avoid this, however it seems like this is the best way to tp to the correct block.)
 # 2.12.0
 - Removed hidden fragility cooldown effect as it became obsolete as of 2.7.4
 - Changed Molotov burn area from 6x4x6 -> 5x5x5.

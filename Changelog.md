@@ -1,7 +1,8 @@
 # 2.12.2
 - Decreased PPM cost from 10,000 -> 1,000.
 - Decreased PPM increase modifier from 1,000 -> 100.
-- Slightly modified cranking 90's display title + potion durations.
+- Slightly modified cranking 90's display title + slightly increased potion durations.
+- The cranking 90's effect should now place another oak plank under you once the effect ends to prevent you taking fall damage.
 - The Ender Stick will nullify fall damage, similar to Endermen (if they teleport before falling).
 - The Seizure potion now checks if you have the debuff immunity effect enabled to automatically disable itself. This is to prevent teleportation from the seizure effect completely.
 # 2.12.1

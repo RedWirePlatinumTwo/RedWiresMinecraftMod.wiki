@@ -1,3 +1,9 @@
+# 2.12.2
+- Decreased PPM cost from 10,000 -> 1,000.
+- Decreased PPM increase modifier from 1,000 -> 100.
+- Slightly modified cranking 90's display title + potion durations.
+- The Ender Stick will nullify fall damage, similar to Endermen (if they teleport before falling).
+- The Seizure potion now checks if you have the debuff immunity effect enabled to automatically disable itself. This is to prevent teleportation from the seizure effect completely.
 # 2.12.1
 - Fixed the Ender stick sometimes miscalculating your tp location by instead setting your reach distance to 32 (I originally intended to avoid this, however it seems like this is the best way to choose + tp to the correct area.)
 # 2.12.0

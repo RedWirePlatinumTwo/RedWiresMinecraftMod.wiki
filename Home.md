@@ -38,7 +38,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Diamerald Apple (Like the Glistering Melon, you cannot eat it but you can use it for brewing)
 - Slime Trap (Applies Slowness II to an entity upon being stepped on. Does not apply for entities with Slowness II or higher, but does for entities with Slowness I)
 - Land Mine (self explanatory)
-- Ender Stick (Same thing like an ender pearl, except you can right click on a block and you can teleport there if it's within a 32-block range. Damages you for 4 hearts, same as an ender pearl.)
+- Ender Stick (Increases your reach distance to 32 and allows you to teleport anywhere within that range. Damages you for 4 hearts like an ender pearl.)
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)

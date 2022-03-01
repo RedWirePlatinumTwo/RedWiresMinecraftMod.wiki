@@ -1,3 +1,8 @@
+# 2.12.3
+- Added a 10-tick (0.5) second cooldown for the ender stick.
+- Increased ender stick durability from 50 -> 100.
+- Removed dirt from shop command thing.
+- Increased all log prices from 5 -> 15 points.
 # 2.12.2
 - Decreased PPM cost from 10,000 -> 1,000.
 - Decreased PPM increase modifier from 1,000 -> 100.

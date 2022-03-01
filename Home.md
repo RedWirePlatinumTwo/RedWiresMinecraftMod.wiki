@@ -170,12 +170,11 @@ Items (by their item IDs), and their corresponding prices:
 - pumpkin - 25
 - melon_slice - 25
 - coal - 10
-- coal_block - 90
-- stone - 10
+- coal_block - 180
+- stone - 20
 - cobblestone - 10
 - smooth_stone - 10
-- [oak/spruce/jungle/birch/acacia/dark_oak]_log - 5
-- dirt - 1
+- [oak/spruce/jungle/birch/acacia/dark_oak]_log - 15
 # InfBridging command
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command

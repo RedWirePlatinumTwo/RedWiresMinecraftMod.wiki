@@ -1,3 +1,5 @@
+# 2.12.4
+- Fixed bug/exploit where dropping the ender stick while holding it doesn't reset your reach distance back to 5.
 # 2.12.3
 - Added a 10-tick (0.5) second cooldown for the ender stick.
 - Increased ender stick durability from 50 -> 100.

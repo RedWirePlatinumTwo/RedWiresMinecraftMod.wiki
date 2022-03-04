@@ -57,7 +57,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Blindness (brewable with a glowing potion and a fermented spider eye. When applied to regular entities, their follow range changes to 2)
 - Hunger (brewable with Rotten Flesh)
 - Fragility (effected entities take x2 more damage from all sources, brewable with a resistance potion and fermented spider eye)
-- Invincibility (completely prevents all damage from happening. Even void damage)
+- Invincibility (completely prevents all damage from happening, even void damage... except the /kill command, you can't avoid that.)
 - Item Duping (changes the stack count for the item you hold in your main hand to 64 for each tick)
 
 # Crafting Table Recipes

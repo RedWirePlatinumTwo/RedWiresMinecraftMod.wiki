@@ -3,7 +3,7 @@
 - Increased Real Knife attack speed from 1.5 -> 2.
 - Increased Real Knife slash sound cooldown from 6 -> 10 ticks. This is so the attack speed and slash cooldown can sync... also because of the 10-tick cooldown that occurs whenever an entity is damaged.
 - Added a(nother) Invincibility Effect. The Invincibility effect pre-2.10.0 was something only effective on players, and basically used a creative mode aspect where all entities (including monsters) ignore you. Now, the effect works by changing your max health and current health to the following: (20 + damage thats supposed to be taken), and then immediately resetting it back to 20. Only issue with this is that ANY entity is basically going to have their max health changed to 20, regardless of what their "original" max health was. (ex: Iron Golems have a max health of 100)
-- Instead of the Uno Reverse Card giving you the Saturation and Regeration II, you get the Invincibility effect.
+- Instead of the Uno Reverse Card giving you the Saturation and Regeneration II, you get the Invincibility effect.
 - Added an Item Duping effect. This auto-sets the stack count of whatever is in your main hand to 64 for each tick until the effect expires. Not obtainable in survival for.. obvious reasons.
 - Added an "Entity to Spawn Egg Converter". Does not operate correct for entities with custom names. (also fun fact, you could name a wolf "blaze" and you would get a blaze spawn egg, have fun with this information)
 # 2.12.4

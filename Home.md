@@ -38,6 +38,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Slime Trap (Applies Slowness II to an entity upon being stepped on. Does not apply for entities with Slowness II or higher, but does for entities with Slowness I)
 - Land Mine (self explanatory)
 - Ender Stick (Increases your reach distance to 32 and allows you to teleport anywhere within that range. Damages you for 4 hearts like an ender pearl.)
+- Entity to Spawn Egg Converter (has a registry name of entity_egg_converter for the sake of name shortening. Does not work properly with named mobs, though you could rename a mob (ex: a wolf) to another entity (ex: "wither") and you would get the wither spawn egg)
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)
@@ -56,6 +57,8 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Blindness (brewable with a glowing potion and a fermented spider eye. When applied to regular entities, their follow range changes to 2)
 - Hunger (brewable with Rotten Flesh)
 - Fragility (effected entities take x2 more damage from all sources, brewable with a resistance potion and fermented spider eye)
+- Invincibility (completely prevents all damage from happening. Even void damage)
+- Item Duping (changes the stack count for the item you hold in your main hand to 64 for each tick)
 
 # Crafting Table Recipes
 - Diamerald Apple

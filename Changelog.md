@@ -1,6 +1,6 @@
 # 2.13.6
 - Renamed "Diamerald Apple" to "Godly Apple" and changed the id to godly_apple.
-- Replaced the apple in the Godly Apple crafting recipe(s) with an enchanted golden apple.
+- Replaced the apple in the Godly Apple crafting recipe(s) with an enchanted golden apple. (although the recipe ids will still keep the diamerald part)
 - Changed rarity of the Godly Apple from common to epic.
 - The Godly Apple now glows, like the enchanted golden apple.
 # 2.13.5

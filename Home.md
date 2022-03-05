@@ -109,9 +109,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - imFuckingPissedMode (the polar opposite of insanityMode where you can one-shot about every entity, for the sake of releasing your anger on block game.)
 - relentlessFire (magma blocks set you on fire + being on fire will spawn more fire on blocks unless you can extinguish yourself)
 
-# Custom enchantments
-- Mutli-XP. Multiplies the xp you get from killing an entity based on the enchantment level.
-
 # Misc stuff
 - Bonemeal is useable on sugarcanes.
 - Increased all wood block (except for planks) (log/wood/stripped log/stripped wood) smelting time from 300 -> 1200 ticks (6 items)

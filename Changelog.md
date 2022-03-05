@@ -1,4 +1,7 @@
-# 2.12.4
+# 2.13.5
+- You know what fuck it lmao *removes multi-xp enchantment completely despite buffing it 2 hours ago*
+- Added '/shop buylevels' to replace the multi-xp enchantment. The cost to buy each level is 200,000 points. Absolute max level is 1,000,000,000. Max levels you can buy at once is 10,000 to prevent major lag spikes.
+# 2.13.4
 - Increased max level of Multi-XP from 2 -> 5.
 # 2.13.3
 - Increased PPM Increase modifier from 100 -> 200.

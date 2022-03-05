@@ -2,6 +2,7 @@
 - Fixed the whole "effected entities with invincibility will have their max health changed to 20, no matter what it originally was" thing.
 - Instead of removing the resistance effect and dealing 9999 damage, the NFT potion straight up sets your health to 0. This, however, removes the custom death text.
 - Removed Resistance, Regeneration and Saturation effects from the "im-fucking-pissed-mode" in replacement for the Invincibility effect.
+- The Item Duping effect also changes the stack size of your off-hand item to 64.
 # 2.13.0
 - (finally) removed the clarinet item and replaced the wolf item manager crafting recipe with something more logical.
 - Increased Real Knife attack speed from 1.5 -> 2.

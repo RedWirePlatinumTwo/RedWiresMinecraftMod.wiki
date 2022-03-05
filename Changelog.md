@@ -1,3 +1,5 @@
+# 2.12.4
+- Increased max level of Multi-XP from 2 -> 5.
 # 2.13.3
 - Increased PPM Increase modifier from 100 -> 200.
 - Added blaze_powder to the shop for 500,000 points.

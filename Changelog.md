@@ -1,3 +1,6 @@
+# 2.13.2
+- Fixed Item Duping icon not appearing when applied.
+- The Buff Immunity effect removes Item Duping + Invincibility.
 # 2.13.1
 - Fixed the whole "effected entities with invincibility will have their max health changed to 20, no matter what it originally was" thing.
 - Instead of removing the resistance effect and dealing 9999 damage, the NFT potion straight up sets your health to 0. This, however, removes the custom death text.

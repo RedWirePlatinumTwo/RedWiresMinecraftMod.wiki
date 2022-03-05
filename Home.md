@@ -110,7 +110,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - relentlessFire (magma blocks set you on fire + being on fire will spawn more fire on blocks unless you can extinguish yourself)
 
 # Custom enchantments
-- Mutli-XP. Multiplies the xp you get from killing an entity based on the enchantment level, 1 being x2 and level 2 being x3.
+- Mutli-XP. Multiplies the xp you get from killing an entity based on the enchantment level.
 
 # Misc stuff
 - Bonemeal is useable on sugarcanes.

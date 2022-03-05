@@ -1,3 +1,7 @@
+# 2.13.3
+- Increased PPM Increase modifier from 100 -> 200.
+- Added blaze_powder to the shop for 500,000 points.
+- Fixed some Invincibility potions being named as "Potion of Invincibility Potion".
 # 2.13.2
 - Fixed Item Duping icon not appearing when applied.
 - The Buff Immunity effect removes Item Duping + Invincibility.

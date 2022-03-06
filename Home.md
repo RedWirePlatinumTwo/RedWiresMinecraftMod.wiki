@@ -34,7 +34,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Wolf Item Manager (right-clicking on a tamed wolf lets them pick up loot. if they currently have something equipped, they'll drop it to you).
 - Block Replacing Stick (replaces any block with the last slot in your Hotbar aka slot 8. you also get the block you replaced back)
 - Auto-Bridger (automatically places block below you, block being based on slot 8 of your inventory, aka the last slot of your hotbar)
-- Diamerald Apple (Like the Glistering Melon, you cannot eat it but you can use it for brewing)
+- Godly Apple (Like the Glistering Melon, you cannot eat it but you can use it for brewing)
 - Slime Trap (Applies Slowness II to an entity upon being stepped on. Does not apply for entities with Slowness II or higher, but does for entities with Slowness I)
 - Land Mine (self explanatory)
 - Ender Stick (Increases your reach distance to 32 and allows you to teleport anywhere within that range. Damages you for 4 hearts like an ender pearl.)
@@ -44,7 +44,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Flying (brewable with a shulker shell)
 - Levitation (brewable with a flying potion and fermented spider eye)
 - Withering (Uses the wither rose to brew)
-- Debuff Immunity (brewable with a Diamerald Apple)
+- Debuff Immunity (brewable with a Godly Apple)
 - Buff Immunity (brewable with a Debuff Immunity potion and a fermented spider eye)
 - Haste (brewable with a Golden Pickaxe)
 - Mining Fatigue (brewable with a Haste potion and a Fermented Spider Eye)
@@ -61,7 +61,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Item Duping (changes the stack count for the item you hold in your main hand + off hand to 64 for each tick)
 
 # Crafting Table Recipes
-- Diamerald Apple
+- Godly Apple
 - TNT/Water/Lava Arrows
 - Green Dye
 - Feathers

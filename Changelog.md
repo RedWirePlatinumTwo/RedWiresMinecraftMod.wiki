@@ -3,6 +3,7 @@
 - Replaced the apple in the Godly Apple crafting recipe(s) with an enchanted golden apple. (although the recipe ids will still keep the diamerald part)
 - Changed rarity of the Godly Apple from common to epic.
 - The Godly Apple now glows, like the enchanted golden apple.
+- Slightly changed the enderstick tp waypoints to prevent being on the very edge of a block.
 # 2.13.5
 - You know what fuck it lmao *removes multi-xp enchantment completely despite buffing it 2 hours ago*
 - Added '/shop buylevels' to replace the multi-xp enchantment. The cost to buy each level is 200,000 points. Absolute max level is 1,000,000,000. Max levels you can buy at once is 10,000 to prevent major lag spikes.

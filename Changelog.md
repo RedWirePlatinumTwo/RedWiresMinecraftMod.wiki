@@ -1,3 +1,7 @@
+# 2.13.7
+- Made the enchanted golden apple recipe *slightly* more expensive and replaced the regular apple with a golden apple.
+- Added anvil to the shop for 3,100 points.
+- Made enderstick recipe more expensive.
 # 2.13.6
 - Renamed "Diamerald Apple" to "Godly Apple" and changed the id to godly_apple.
 - Replaced the apple in the Godly Apple crafting recipe(s) with an enchanted golden apple. (although the recipe ids will still keep the diamerald part)

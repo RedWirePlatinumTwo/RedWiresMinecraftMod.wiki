@@ -1,3 +1,6 @@
+# 2.13.8
+- The NFT effect purposely gets spammed if applied to an entity through the /effect command instead of doing nothing.
+- Added a milk potion. Brewable with a glass bottle and milk bucket.
 # 2.13.7
 - Made the enchanted golden apple recipe *slightly* more expensive and replaced the regular apple with a golden apple.
 - Added anvil to the shop for 3,100 points.

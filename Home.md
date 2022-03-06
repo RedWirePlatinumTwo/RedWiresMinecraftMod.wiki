@@ -59,6 +59,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Fragility (effected entities take x2 more damage from all sources, brewable with a resistance potion and fermented spider eye)
 - Invincibility (completely prevents all damage from happening, even void damage... except the /kill command, you can't avoid that.)
 - Item Duping (changes the stack count for the item you hold in your main hand + off hand to 64 for each tick)
+- Milk potion (made this purely to not have to remove effects from entities with the /effect command)
 
 # Crafting Table Recipes
 - Godly Apple

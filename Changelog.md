@@ -1,5 +1,6 @@
 # 2.15.0
 - Added a Time Reversing effect that INCREASES the time of all non-instant effects, including itself. Higher amplifier = greater time increase.
+- Updated Item Duping icon to make the infinity icon symmetrical.
 - Increased Fire Extinguisher extinguish area from 3x3x3 -> 5x5x5.
 # 2.14.0
 - Decreased knockback for TNT bow, Water Bow, and Block Placing Bow from 1 -> 0.

@@ -1,3 +1,10 @@
+# 2.14.0
+- Decreased knockback for TNT bow, Water Bow, and Block Placing Bow from 1 -> 0.
+- Updated Godly Apple texture.
+- Changed Godly Apple recipe to an enchanted golden apple and 8 diamond blocks instead of an enchanted golden apple, 4 diamond blocks and 4 emerald blocks.
+- Added Fire Extinguisher. Deals no damage to entities but does knock them backward as if they were hit.
+- Added Flame Thrower.
+- Added Fire Extinguisher bullet. Hidden from the creative categories because it doesn't really serve any use other than just being a texture for a bullet for the fire extinguisher.
 # 2.13.8
 - The NFT effect purposely gets spammed if applied to an entity through the /effect command instead of doing nothing.
 - Added a milk potion. Brewable with a glass bottle and milk bucket.

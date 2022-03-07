@@ -17,6 +17,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Real Knife (Unobtainable in Survival, deals 99 damage)
 - Molotov (burns a 5x5x5 area and can be thrown slightly further than potions)
 - Ice Bow (Traps an entity in ice based off it's width and height. Craftable just like the lava bow except with a snow block)
+- Flame Thrower
 
 # Foods
 - Cooked Egg (heals 5 hunger bars)
@@ -39,6 +40,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Land Mine (self explanatory)
 - Ender Stick (Increases your reach distance to 32 and allows you to teleport anywhere within that range. Damages you for 4 hearts like an ender pearl.)
 - Entity to Spawn Egg Converter (has a registry name of entity_egg_converter for the sake of name shortening. Does not work properly with named mobs, though you could rename a mob (ex: a wolf) to another entity (ex: "wither") and you would get the wither spawn egg)
+- Fire Extinguisher
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)
@@ -60,45 +62,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Invincibility (completely prevents all damage from happening, even void damage... except the /kill command, you can't avoid that.)
 - Item Duping (changes the stack count for the item you hold in your main hand + off hand to 64 for each tick)
 - Milk potion (made this purely to not have to remove effects from entities with the /effect command)
-
-# Crafting Table Recipes
-- Godly Apple
-- TNT/Water/Lava Arrows
-- Green Dye
-- Feathers
-- Flint
-- Clarinet
-- Auto-Bridger
-- Bamboo
-- Blaze Rod
-- Bone Block
-- Chain (Alternative cheaper recipe that uses 6 iron nuggets)
-- Chainmail Helmet
-- Chainmail Chestplate
-- Chainmail Leggings
-- Chainmail Boots
-- Clay balls
-- Enchanted Golden Apple
-- Golden Horse Armor
-- Iron Horse Armor
-- Diamond Horse Armor
-- Magma Block
-- Nametag
-- Nether Wart
-- Saddle
-- Sponge
-- Vine
-- Large Fern
-- Double Tallgrass
-- Peony
-- Lilac
-- Rose Bush
-- Tall Seagrass
-- Cobweb
-- Lily pad
-- Bundle
-- Glow Squid Ink
-- Laxatives (funni shitpost item)
 
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)

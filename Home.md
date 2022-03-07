@@ -62,6 +62,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Invincibility (completely prevents all damage from happening, even void damage... except the /kill command, you can't avoid that.)
 - Item Duping (changes the stack count for the item you hold in your main hand + off hand to 64 for each tick)
 - Milk potion (made this purely to not have to remove effects from entities with the /effect command)
+- Time Reversing (Increases all non-instant effect time on the player, including the effect itself. I don't know why I made this!!!!!!!!!!!! Higher amplifier = greater time increase)
 
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)

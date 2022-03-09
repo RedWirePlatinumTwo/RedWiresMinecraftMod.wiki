@@ -1,5 +1,5 @@
 # 2.15.1
-I did say that updating your mod won't reset your points. However, that is a lie for this version. I recommend you buy whatever you can with your points before updating.
+I did say that updating your mod won't reset your points. However, that is a lie for this version. I recommend you buy whatever you can with your points before updating, so you can sell what you bought and (for the most part) restore your points.
 - Renamed the points variable from "coinValue" to "points", completely removing the "coin" aspect of the mod. For some reason, still having that variable name bothered me as I renamed coins to points a while ago.
 - Renamed the PPM variable from "CoinsPerMinute" to "PointsPerMinute"
 - Fixed weird bug where checking your balance with the shop command then attempting to execute a command within /shop that requires cheats to be enabled justs gives you a chat that says "s".

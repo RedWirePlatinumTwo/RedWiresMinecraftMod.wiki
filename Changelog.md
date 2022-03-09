@@ -7,6 +7,7 @@ I did say that updating your mod won't reset your points. However, that is a lie
 - Swapped the roles of the original and alternate time reversing effects. Now, the alternate time reversing increases its own effect time when applied and the original does not.
 - Updated the imFuckingPissedMode effects to automatically re-apply if they expire through milk or by waiting long enough.
 - the imFuckingPissedMode gamerule now gives you the time reversing alt effect, thus making the effects you get truly infinite.
+- Reduced max PPM purchasing at once from 999,999 -> 10,000 to prevent lag spikes (You can increase your PPM by a maximum of 2,000,000 at a time but you can keep using the command to increase it further).
 # 2.15.0
 - Added a Time Reversing effect that INCREASES the time of all non-instant effects, including itself. Higher amplifier = greater time increase.
 - Updated Item Duping icon to make the infinity symbol symmetrical.

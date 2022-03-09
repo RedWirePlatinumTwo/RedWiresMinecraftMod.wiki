@@ -1,3 +1,5 @@
+# 2.15.2
+- Due to an issue where having the Time Reverse effect and the Flying effect applied at the same time making it impossible to *stop* flying, the Flying potion will no longer attempt to put you into flying mode if applied mid-air.
 # 2.15.1
 I did say that updating your mod won't reset your points. However, that is a lie for this version. I recommend you buy whatever you can with your points before updating, so you can sell what you bought and (for the most part) restore your points.
 - Renamed the points variable from "coinValue" to "points", completely removing the "coin" aspect of the mod. For some reason, still having that variable name bothered me as I renamed coins to points a while ago.

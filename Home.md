@@ -76,6 +76,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 
 # Misc stuff
 - Bonemeal is useable on sugarcanes.
+- Regeneration potions can be made into Poison potions with a fermented spider eye.
 - Increased all wood block (except for planks) (log/wood/stripped log/stripped wood) smelting time from 300 -> 1200 ticks (6 items)
 - Increased all wood pressure plate smelting time from 300 -> 600 ticks (6 items)
 - Increased all wood boat smelting time from 1200 -> 1500 ticks (7.5 items)

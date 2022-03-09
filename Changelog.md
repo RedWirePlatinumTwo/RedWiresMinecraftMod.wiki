@@ -1,3 +1,5 @@
+# 2.15.3
+- Fixed issues with having Flying and Time Reversing applied at the same time.. again. The flying effect will again try making you fly if applied mid-air AND won't have issues with the Time Reversing effect.
 # 2.15.2
 - Due to an issue where having the Time Reverse effect and the Flying effect applied at the same time making it impossible to *stop* flying, the Flying potion will no longer attempt to put you into flying mode if applied mid-air.
 # 2.15.1

@@ -1,3 +1,12 @@
+# 2.15.1
+I did say that updating your mod won't reset your points. However, that is a lie for this version.
+- Renamed the points variable from "coinValue" to "points", completely removing the "coin" aspect of the mod. For some reason, still having that variable name bothered me as I renamed coins to points a while ago.
+- Renamed the PPM variable from "CoinsPerMinute" to "PointsPerMinute"
+- Fixed weird bug where checking your balance with the shop command then attempting to execute a command within /shop that requires cheats to be enabled justs gives you a chat that says "s".
+- Added an alternate time reversing effect.
+- Swapped the roles of the original and alternate time reversing effects. Now, the alternate time reversing increases its own effect time when applied and the original does not.
+- Updated the imFuckingPissedMode effects to automatically re-apply if they expire through milk or by waiting long enough.
+- the imFuckingPissedMode gamerule now gives you the time reversing alt effect, thus making the effects you get truly infinite.
 # 2.15.0
 - Added a Time Reversing effect that INCREASES the time of all non-instant effects, including itself. Higher amplifier = greater time increase.
 - Updated Item Duping icon to make the infinity symbol symmetrical.

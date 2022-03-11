@@ -6,6 +6,7 @@
 - Changed Debuff Immunity effect color to resemble the Godly Apple.
 - Added Amplifier Increaser potion. Name is self explanatory.
 - Increased Recall Potion base drop % chance from 2% -> 4%. Looting levels still remain increasing it by 2% per level.
+- Decreased Laxative craft recipe quantity from 3 -> 1.
 - Added Non Fungible Token, used to brew the NFT potion, can be bought from the shop for 1,000,000 points if cheats are enabled.
 - Added Upvote, used to brew the Amplifier Increaser potion, can be bought from the shop for 1,000,000 points if cheats are enabled.
 - Added Infinity (texture is literally just the symbol) , used to brew the Item Duping potion (And Time Reversing Alt with a regular Time Reversing potion), can be bought from the shop for 1,000,000 points if cheats are enabled.

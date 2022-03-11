@@ -1,7 +1,7 @@
 # 2.16.2
 - After realizing you can't put glass bottles in the potion section of the brewing stand, I have replaced glass bottles with an awkward potion, making the recipe to be just like any other potion. So much for trying to make the milk potion easier to obtain smh.
 # 2.16.1
-- Fixed issue where dying by the NFT potion and then respawning doesn't reset 'DiedByNFT' to false, making it so you would always respawn with -1,000,000,000 points from that point.
+- Fixed issue where dying by the NFT potion and then respawning doesn't reset 'DiedOfNFT' to false, making it so you would always respawn with -1,000,000,000 points from that point.
 # 2.16.0
 - Changed Debuff Immunity effect color to resemble the Godly Apple.
 - Added Amplifier Increaser potion. Name is self explanatory.

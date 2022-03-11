@@ -144,6 +144,12 @@ Items (by their item IDs), and their corresponding prices:
 - cobblestone - 10
 - smooth_stone - 10
 - [oak/spruce/jungle/birch/acacia/dark_oak]_log - 15
+The following can be bought, but only with cheats enabled:
+- Upvote - 1,000,000
+- Hourglass - 1,000,000
+- Heart Of Steel - 1,000,000
+- Infinity - 1,000,000
+- Non Fungible Token - 1,000,000
 # InfBridging command
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command

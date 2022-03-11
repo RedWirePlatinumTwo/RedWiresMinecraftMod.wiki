@@ -58,7 +58,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Glowing (brewable with awkward potion and glowstone dust)
 - Blindness (brewable with a glowing potion and a fermented spider eye. When applied to regular entities, their follow range changes to 2)
 - Hunger (brewable with Rotten Flesh)
-- Fragility (effected entities take x2 more damage from all sources, brewable with a resistance potion and fermented spider eye)
+- Fragility (effected entities take x2 more damage from all sources, brewable with a resistance potion and fermented spider eye. Brewable with a Resistance potion and fermented spider eye)
 - Invincibility (completely prevents all damage from happening, even void damage... except the /kill command, you can't avoid that. Brewable with Heart of Steel)
 - Item Duping (changes the stack count for the item you hold in your main hand + off hand to 64 for each tick. Brewable with the infinity item)
 - Milk potion (made this purely to not have to remove effects from entities with the /effect command)

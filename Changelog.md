@@ -1,3 +1,5 @@
+# 2.16.1
+- Fixed issue where dying by the NFT potion and then respawning doesn't reset 'DiedByNFT' to false, making it so you would always respawn with -1,000,000,000 points from that point.
 # 2.16.0
 - Changed Debuff Immunity effect color to resemble the Godly Apple.
 - Added Amplifier Increaser potion. Name is self explanatory.

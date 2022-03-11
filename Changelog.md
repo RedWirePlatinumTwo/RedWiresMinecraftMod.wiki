@@ -14,7 +14,7 @@
 - Added Heart of Steel, used to brew the Invincibility potion, can be bought from the shop for 1,000,000 points if cheats are enabled.
 - Fixed bug where you can go above the max amount when increasing your Points-Per-Minute or XP levels and potentially lagging the game a *lot*.
 - Increased max PPM + XP level cap (per each command executed) from 10,000 -> 50,000.
-- Fixed '/shop buylevels' from working properly as of 2.15.1.
+- Fixed '/shop buylevels' not working properly as of 2.15.1.
 # 2.15.3
 - Fixed issues with having Flying and Time Reversing applied at the same time.. again. The flying effect will again try making you fly if applied mid-air AND won't have issues with the Time Reversing effect.
 # 2.15.2

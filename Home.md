@@ -61,7 +61,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Fragility (effected entities take x2 more damage from all sources, brewable with a resistance potion and fermented spider eye. Brewable with a Resistance potion and fermented spider eye)
 - Invincibility (completely prevents all damage from happening, even void damage... except the /kill command, you can't avoid that. Brewable with Heart of Steel)
 - Item Duping (changes the stack count for the item you hold in your main hand + off hand to 64 for each tick. Brewable with the infinity item)
-- Milk potion (made this purely to not have to remove effects from entities with the /effect command. Brewable with a glass bottle and bucket of milk.)
+- Milk potion (made this purely to not have to remove effects from entities with the /effect command. Brewable with a bucket of milk)
 - Time Reversing (Increases all non-instant effect time on the player. I don't know why I made this!!!!!!!!!!!! Higher amplifier = greater time increase. Brewable with the Hourglass)
 - Time Reversing Alt (Time Reversing, except it also increases its own time. Brewable with an Infinity item and a Time Reversing potion)
 - Amplifier Increaser (self explanatory. Brewable with Upvote)

@@ -41,6 +41,11 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Ender Stick (Increases your reach distance to 32 and allows you to teleport anywhere within that range. Damages you for 4 hearts like an ender pearl.)
 - Entity to Spawn Egg Converter (has a registry name of entity_egg_converter for the sake of name shortening. Does not work properly with named mobs, though you could rename a mob (ex: a wolf) to another entity (ex: "wither") and you would get the wither spawn egg)
 - Fire Extinguisher (Extinguishes a 5x5x5 area)
+- Upvote, used to make  the Amplifier Increaser potion
+- Heart Of Steel, used to make Invincibility potion
+- Infinity, used to make the Item Duping and Time Reversing Alt potions if used with a regular Time Reversing potion
+- Hourglass, used to make the Time Reversing potion
+- Non Fungible Token, used to make the NFT potion
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)

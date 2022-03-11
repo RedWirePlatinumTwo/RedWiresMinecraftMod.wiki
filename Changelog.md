@@ -1,3 +1,14 @@
+# 2.16.0
+- Changed Debuff Immunity effect color to resemble the Godly Apple.
+- Added Amplifier Increaser potion. Name is self explanatory.
+- Added Non Fungible Token, used to brew the NFT potion, can be bought from the shop for 1,000,000 points if cheats are enabled.
+- Added Upvote, used to brew the Amplifier Increaser potion, can be bought from the shop for 1,000,000 points if cheats are enabled.
+- Added Infinity (texture is literally just the symbol) , used to brew the Item Duping potion (And Time Reversing Alt with a regular Time Reversing potion), can be bought from the shop for 1,000,000 points if cheats are enabled.
+- Added Hourglass, used to brew the Time Reversing potion, can be bought from the shop for 1,000,000 points if cheats are enabled.
+- Added Heart of Steel, used to brew the Invincibility potion, can be bought from the shop for 1,000,000 points if cheats are enabled.
+- Fixed bug where you can go above the max amount when increasing your Points-Per-Minute or XP levels and potentially lagging the game a *lot*.
+- Increased max PPM + XP level cap (per each command executed) from 10,000 -> 50,000.
+- Fixed '/shop buylevels' from working properly as of 2.15.2.
 # 2.15.3
 - Fixed issues with having Flying and Time Reversing applied at the same time.. again. The flying effect will again try making you fly if applied mid-air AND won't have issues with the Time Reversing effect.
 # 2.15.2

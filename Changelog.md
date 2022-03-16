@@ -1,3 +1,11 @@
+# 2.17.0
+- Entities can no longer spread fire if gamerule relentlessFire is on AND they have fire resistance.
+- Added Chainsaw. Deals 100,000 damage and has unlimited durability.
+- Added tags cooked_meat and raw_meat under the mod namespace.
+- Added a fling effect. Semi-self explanatory.
+- Added a death countdown effect.
+- Added gamerule nightmareMode. A concept that a friend thought of in addition the Time Reversing effect, then I tried to do what I could to include the mode aspects. 
+- Added a /back command. Teleports you back to where you last died, cheats do not need to be enabled.
 # 2.16.3
 - Changed Time Reversing + Time Reversing Alt icons to the hourglass texture.
 - The oak planks that get placed from the cranking 90's effect delete themselves a second after being placed to reduce clutter... except for the very last block that gets placed once the effect ends.

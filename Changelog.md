@@ -4,7 +4,7 @@
 - Added tags cooked_meat and raw_meat under the mod namespace.
 - Added a fling effect. Semi-self explanatory.
 - Added a death countdown effect.
-- Added gamerule nightmareMode. A concept that a friend thought of in addition the Time Reversing effect, then I tried to do what I could to include the mode aspects. 
+- Added gamerule nightmareMode. A concept that a friend thought of in addition the Time Reversing effect, then I tried to do what I could to include the mode aspects. Check the wiki for info on this mode.
 - Added a /back command. Teleports you back to where you last died, cheats do not need to be enabled.
 # 2.16.3
 - Changed Time Reversing + Time Reversing Alt icons to the hourglass texture.

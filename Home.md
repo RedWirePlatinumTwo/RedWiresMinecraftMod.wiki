@@ -93,6 +93,10 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Ender dragon hits have a 10% chance to launch you off the map (through applying fling III for 2 seconds)
 - Pillager commanders wield chainsaws.
 - Taking drowning damage (or any damage while drowning) pushes you into the water, similar to early minecraft versions.
+- Automatically changes a few other gamerules to the following:
+- universalAnger: true
+- forgiveDeadPlayers: false
+- doKillCreepers: false
 - Oh... and don't try drinking milk to get rid of the death countdown effect. That's only going to kill you faster.)
 
 # Misc stuff

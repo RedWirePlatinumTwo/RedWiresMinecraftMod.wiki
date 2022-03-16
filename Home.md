@@ -18,6 +18,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Molotov (burns a 5x5x5 area and can be thrown slightly further than potions)
 - Ice Bow (Traps an entity in ice based off it's width and height. Craftable just like the lava bow except with a snow block)
 - Flame Thrower (Burns a 3x3x3 area)
+- Chainsaw (Added as part of nightmareMode, deals 100,000 damage.)
 
 # Foods
 - Cooked Egg (heals 5 hunger bars)
@@ -70,6 +71,8 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Time Reversing (Increases all non-instant effect time on the player. I don't know why I made this!!!!!!!!!!!! Higher amplifier = greater time increase. Brewable with the Hourglass)
 - Time Reversing Alt (Time Reversing, except it also increases its own time. Brewable with an Infinity item and a Time Reversing potion)
 - Amplifier Increaser (self explanatory. Brewable with Upvote)
+- Death Countdown. self explanatory.
+- Fling. Higher amplifier = more intense fling.
 
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)
@@ -80,6 +83,16 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - insanityMode (Gives you the fragility effect with an amplifier of 255 and is unremovable)
 - imFuckingPissedMode (the polar opposite of insanityMode where you can one-shot about every entity, for the sake of releasing your anger on block game.)
 - relentlessFire (magma blocks set you on fire + being on fire will spawn more fire on blocks unless you can extinguish yourself)
+- nightmareMode (Makes minecraft *even harder*, an idea my friend came up with. What this mode does:
+- Gives you a death countdown that is 20 minutes long. Chests are scattered around the map that have the time reversing potion that push the countdown back by 3 minutes.
+- Begin with 10 health points instead of 20. Increasing your max health is by equipping armor with a protection value over 10.
+- Creepers have an explosion force of 64 instead of 3.
+- Raw meat has a 90% chance to give you poison III for 50 seconds.
+- Cooked meat has a 5% chance to give you poison I for 20 seconds.
+- Being lit on fire gives you the fragility effect for 60 seconds.
+- Ender dragon hits have a 10% chance to launch you off the map (through applying fling III for 2 seconds)
+- Pillager commanders wield chainsaws.
+- Taking drowning damage (or any damage while drowning) pushes you into the water, similar to early minecraft versions.
 
 # Misc stuff
 - Bonemeal is useable on sugarcanes.

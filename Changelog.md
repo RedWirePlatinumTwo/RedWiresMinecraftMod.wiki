@@ -1,3 +1,9 @@
+# 2.17.1
+- Applied curse of vanishing to chainsaws for pillager commanders in nightmareMode just to prevent players from possibly picking it up.
+- nightmareMode automatically changes the gamerules to the following:
+- universalAnger: true
+- forgiveDeadPlayers: false
+- doKillCreepers: false
 # 2.17.0
 - Entities can no longer spread fire if gamerule relentlessFire is on AND they have fire resistance.
 - Added Chainsaw. Deals 100,000 damage and has unlimited durability.

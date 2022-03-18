@@ -25,7 +25,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Cooked Cactus (Green Dye is instead crafted like every other dye, heals 5 hunger bars)
 - Baguette (bread but l o n g, combinable with 2 pieces of bread and 10 hunger bars (x2 bread), as you'd probably expect)
 - Burger (combination of Bread and Cooked Beef, heals 13 hunger bars)
-- Recall Potion (Only obtainable in Survival via killing Slimes or Magma Cubes with a 4% chance of success, this percentage chance increases by another 2% for each level of Looting if you kill a slime that has the enchantment. Teleports you to the Surface (if you are not already there) and then to the last place you right clicked a bed. If you did not set a spawn point, the default will simply be the world spawn point. This is named as a potion but it's built off of the base of a food item, I made it show up in the Brewing category anyway.)
+- Recall Potion (Only obtainable in Survival via killing Slimes or Magma Cubes (small ones only) with a 6% chance of success, this increases by another 3% for each level of Looting. Teleports you to the Surface (if you are not already there) and then to the last place you right clicked a bed. If you did not set a spawn point, the default will simply be the world spawn point. This is named as a potion but it's built off of the base of a food item, I made it show up in the Brewing category anyway.)
 
 # Non-food Items
 - Wither Spawn Egg

@@ -1,3 +1,7 @@
+# 2.17.3
+- Recall Potions now only get dropped from the smallest slimes / magma cubes.
+- Increased Recall Potion base % chance of being dropped from 4% -> 6%.
+- Increased Looting level % increase from 2% -> 3%.
 # 2.17.2
 - Seems like using '/item replace' doesn't work with replacing an entities main-hand item as soon as they spawn, so I switched to using the '/data modify' method for pillager commanders in nightmareMode.
 # 2.17.1

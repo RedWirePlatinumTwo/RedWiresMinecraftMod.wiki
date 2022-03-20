@@ -1,3 +1,5 @@
+# 2.17.6
+- Changed display name of the time reverse alt effect from "Time Reversing (Alternate)" to "Infinite Time" due to the effect name being too long.
 # 2.17.5
 - Removed Heart of Steel.
 - Due to issues where setting your health to 0 isn't counted as a death, therefore you can't teleport to your death location using /back, you instead deal 100,000 damage from the nft and death countdown effect.

@@ -1,3 +1,6 @@
+# 2.17.4
+- Removed Invincibility again because it was pissing me off, replacing anything that was supposed to give you it with Regeneration 255, Resistance 255, and Slow Falling
+- The Uno Reverse Card Procedure gives you Saturation, Regeneration, Slow Falling and Resistance, all at the highest levels.
 # 2.17.3
 - Recall Potions now only get dropped from the smallest slimes / magma cubes.
 - Increased Recall Potion base % chance of being dropped from 4% -> 6%.

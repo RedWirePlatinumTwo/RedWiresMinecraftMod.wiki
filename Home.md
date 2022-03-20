@@ -43,7 +43,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Entity to Spawn Egg Converter (has a registry name of entity_egg_converter for the sake of name shortening. Does not work properly with named mobs, though you could rename a mob (ex: a wolf) to another entity (ex: "wither") and you would get the wither spawn egg)
 - Fire Extinguisher (Extinguishes a 5x5x5 area)
 - Upvote, used to make  the Amplifier Increaser potion
-- Heart Of Steel, used to make Invincibility potion
 - Infinity, used to make the Item Duping and Time Reversing Alt potions if used with a regular Time Reversing potion
 - Hourglass, used to make the Time Reversing potion
 - Non Fungible Token, used to make the NFT potion
@@ -65,7 +64,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Blindness (brewable with a glowing potion and a fermented spider eye. When applied to regular entities, their follow range changes to 2)
 - Hunger (brewable with Rotten Flesh)
 - Fragility (effected entities take x2 more damage from all sources, brewable with a resistance potion and fermented spider eye. Brewable with a Resistance potion and fermented spider eye)
-- Invincibility (completely prevents *most* damage from happening unlike Resistance V... except for the /kill command, and chainsaw damage apparently. The NFT and death cooldown effects, however, set your health to 0 instead of dealing large amounts of damage, so it doesn't count as damage. Brewable with Heart of Steel)
 - Item Duping (changes the stack count for the item you hold in your main hand + off hand to 64 for each tick. Brewable with the infinity item)
 - Milk potion (made this purely to not have to remove effects from entities with the /effect command. Brewable with a bucket of milk)
 - Time Reversing (Increases all non-instant effect time on the player. I don't know why I made this!!!!!!!!!!!! Higher amplifier = greater time increase. Brewable with the Hourglass)
@@ -113,7 +111,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Increased all wood fences smelt time from 150 -> 500 ticks (2.5 items)
 
 # Shitpost stuff
-- Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you the Invincibility effect for 3 seconds upon being hit and then damages the entity for what they tried to damage you for.)
+- Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regeneration, Saturation, Resistance and Slow Falling and damages the enemy.)
 - The shit block. Don't think I need to elaborate on this any further
 - Laxatives. Using this on any entity will make it shit 64 shit blocks, except for chickens which shit eggs instead. Can be consumed for 1 hunger bar and be eaten even if your hunger bar is full to apply the fard effect to yourself.
 - Fard effect, used for laxatives only.

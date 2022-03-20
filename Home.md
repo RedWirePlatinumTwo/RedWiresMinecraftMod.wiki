@@ -169,7 +169,6 @@ Items (by their item IDs), and their corresponding prices:
 The following can be bought, but only with cheats enabled:
 - Upvote - 1,000,000
 - Hourglass - 1,000,000
-- Heart Of Steel - 1,000,000
 - Infinity - 1,000,000
 - Non Fungible Token - 1,000,000
 # InfBridging command

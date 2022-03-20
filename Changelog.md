@@ -2,6 +2,7 @@
 - Removed Heart of Steel.
 - Due to issues where setting your health to 0 isn't counted as a death, therefore you can't teleport to your death location using /back, you instead deal 100,000 damage from the nft and death countdown effect.
 - The Death Countdown will remove any held totems of undying and the resistance effect before damaging you. The NFT effect, however, will give you a special message if you manage to survive the damage using the methods above.
+- Added alternative invincibility potions, which instead give you Resistance V and slow falling.
 # 2.17.4
 - Removed Invincibility again because it was pissing me off, replacing anything that was supposed to give you it with Regeneration 255, Resistance 255, and Slow Falling
 - The Uno Reverse Card Procedure gives you Saturation, Regeneration, Slow Falling and Resistance, all at the highest levels.

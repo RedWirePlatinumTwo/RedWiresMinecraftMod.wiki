@@ -179,3 +179,5 @@ The following can be bought, but only with cheats enabled:
 - Lets you choose whether to keep the cooldowns for modded bows off or on.
 # Infblockplacing command
 - Toggles whether blocks should be consumed when you shoot the block placing bow.
+# Back command
+- Teleports you back to your last death spot. Apparently this was a thing in early minecraft versions, so I simply added it back.

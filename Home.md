@@ -111,7 +111,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Increased all wood fences smelt time from 150 -> 500 ticks (2.5 items)
 
 # Shitpost stuff
-- Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regeneration, Saturation, Resistance and Slow Falling and damages the enemy.)
+- Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regeneration, Saturation, Resistance and Slow Falling (unless a player is holding it, then they get Flying instead) and damages the enemy.)
 - The shit block. Don't think I need to elaborate on this any further
 - Laxatives. Using this on any entity will make it shit 64 shit blocks, except for chickens which shit eggs instead. Can be consumed for 1 hunger bar and be eaten even if your hunger bar is full to apply the fard effect to yourself.
 - Fard effect, used for laxatives only.

@@ -1,3 +1,6 @@
+# 2.17.7
+- Slightly changed the PPM tick count thing to ensure it works in multiplayer servers.
+- Attempting to use PPM boosting when it is disabled will tell you how long you need to wait.
 # 2.17.6
 - Changed display name of the time reverse alt effect from "Time Reversing (Alternate)" to "Infinite Time" due to the effect name being too long.
 # 2.17.5

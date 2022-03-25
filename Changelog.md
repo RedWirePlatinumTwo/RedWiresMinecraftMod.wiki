@@ -1,3 +1,5 @@
+# 2.17.8
+- NightmareMode drowning damage is slightly less brutal.
 # 2.17.7
 - Slightly changed the PPM tick count thing to ensure it works in multiplayer servers.
 - Attempting to use PPM boosting when it is disabled will tell you how long you need to wait.

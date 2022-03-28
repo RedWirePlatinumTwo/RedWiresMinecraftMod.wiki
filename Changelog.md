@@ -1,3 +1,5 @@
+# 2.17.9
+- Killing entities now gives you points based on their max health x5, except for the wither which gives 6,000,000 points and the ender dragon giving 24,000,000.
 # 2.17.8
 - NightmareMode drowning damage is slightly less brutal.
 # 2.17.7

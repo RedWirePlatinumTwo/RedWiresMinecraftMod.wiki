@@ -155,6 +155,7 @@ Items (by their item IDs), and their corresponding prices:
 - lava_bucket - 300
 - iron_ingot - 100
 - iron_block - 900
+- apple - 500
 - carrot - 25
 - wheat - 25
 - potato - 25

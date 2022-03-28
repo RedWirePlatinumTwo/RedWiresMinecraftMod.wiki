@@ -1,3 +1,6 @@
+# 2.17.10
+- Doubled the duration of all resistance potions.
+- Added apple to the shop for 500 points (the price being rather high for reasons like it being *really* hard to get naturally, but also because you can make the enchanted + godly apple with it)
 # 2.17.9
 - Killing entities now gives you points based on their max health x5, except for the wither which gives 6,000,000 points and the ender dragon giving 24,000,000.
 # 2.17.8

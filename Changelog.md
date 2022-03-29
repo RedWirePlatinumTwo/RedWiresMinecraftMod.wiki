@@ -1,3 +1,7 @@
+# 2.17.11
+- Increased point reward for killing the ender dragon from 24,000,000 -> 27,000,000.
+- Increased point reward for killing the wither from 6,000,000 -> 9,000,000.
+- Increased point reward for killing non-boss entities from (max health x 5) to (max health x 10).
 # 2.17.10
 - Doubled the duration of all resistance potions.
 - Added apple to the shop for 500 points (the price being rather high for reasons like it being *really* hard to get naturally, but also because you can make the enchanted + godly apple with it)

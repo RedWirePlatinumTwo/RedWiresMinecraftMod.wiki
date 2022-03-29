@@ -109,7 +109,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Increased all wood sign smelt time from 150 -> 650 ticks (3.25 items)
 - Increased all wood fence gate smelt time from 150 -> 1200 ticks (6 items)
 - Increased all wood fences smelt time from 150 -> 500 ticks (2.5 items)
-- Killing entities gives you points based on their max health x5, except for the wither which gives 6,000,000 points and the ender dragon giving 24,000,000.
+- Killing entities gives you points based on their max health x10, except for the wither which gives 9,000,000 points and the ender dragon giving 27,000,000.
 - Crying obsidian can be smelted or blasted into regular obsidian
 
 # Shitpost stuff

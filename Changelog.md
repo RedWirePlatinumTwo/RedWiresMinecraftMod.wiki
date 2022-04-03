@@ -1,3 +1,5 @@
+# 2.17.12
+- The shop command is now disabled in nightmare mode.
 # 2.17.11
 - Increased point reward for killing the ender dragon from 24,000,000 -> 27,000,000.
 - Increased point reward for killing the wither from 6,000,000 -> 9,000,000.

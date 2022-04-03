@@ -90,6 +90,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Being lit on fire gives you the fragility effect for 60 seconds.
 - Ender dragon hits have a 10% chance to launch you off the map (through applying fling III for 2 seconds)
 - Pillager commanders wield chainsaws.
+- The /shop command cannot be used.
 - Taking drowning damage (or any damage while drowning) pushes you into the water, similar to early minecraft versions.
 - Automatically changes a few other gamerules to the following:
 - universalAnger: true

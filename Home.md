@@ -132,7 +132,6 @@ Command Arguments:
 - ppm set (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
 - ppm notify [true/false] (turns the chat notifications on or off)
 - ppm boost (Boosts your balance by x10 your current PPM value, which has a 10 minute cooldown.)
-- autosmelt (automatically goes through all your items in your inventory and smelts them for a price. The price to smelt an item is (250 x the current number of smeltable items you have). An individual chat will be sent for each item slot smelted.)
 - buyenchantment [enchantmentid] [level/max] (Gives you an enchantment book with the provided enchantment and level. Base price for the enchantment book itself is 100,000 points. Certain points get added based on the max level of said enchantment, which goes by the following: (max level, and the price per level)
 - 1: 51,000
 - 2: 25,500
@@ -185,3 +184,8 @@ The following can be bought, but only with cheats enabled:
 - Toggles whether blocks should be consumed when you shoot the block placing bow.
 # Back command
 - Teleports you back to your last death spot. Apparently this was a thing in early minecraft versions, so I simply added it back.
+# Autosmelt command
+- Executing this will go through your inventory and smelt items that can be smelted if you have enough fuel; if you don't, the command stops. The following sub-commands are as follows:
+- autosmelt addfuel - Adds fuel, only accepts charcoal, coal or coal blocks.
+- autosmelt getfuel - tells you your current fuel amount
+- autosmelt setfuel - allows you to set your fuel to any amount, requires cheats to be enabled.

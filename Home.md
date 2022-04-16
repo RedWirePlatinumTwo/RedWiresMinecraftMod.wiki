@@ -185,7 +185,7 @@ The following can be bought, but only with cheats enabled:
 # Back command
 - Teleports you back to your last death spot. Apparently this was a thing in early minecraft versions, so I simply added it back.
 # Autosmelt command
-- Executing this will go through your inventory and smelt items that can be smelted if you have enough fuel; if you don't, the command stops. The following sub-commands are as follows:
+- Executing this will go through your inventory and smelt items that can be smelted if you have enough fuel; if you don't, the command stops. The command itself can be executed without cheats. The following sub-commands are as follows:
 - autosmelt addfuel - Adds fuel, only accepts charcoal, coal or coal blocks.
 - autosmelt getfuel - tells you your current fuel amount
 - autosmelt setfuel - allows you to set your fuel to any amount, requires cheats to be enabled.

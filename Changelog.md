@@ -1,3 +1,10 @@
+# 2.17.13
+- Re-nerfed the coal block from 16000 ticks to 14400 ticks for smelting, making it true again to its crafting recipe.
+- Removed '/shop autosmelt'.
+- Added '/autosmelt'. This now makes smelting items free... kind of. Executing this will go through your inventory and smelt items that can be smelted if you have enough fuel; if you don't, the command stops. The following sub-commands are as follows
+- autosmelt addfuel - Adds fuel, only accepts charcoal, coal or coal blocks.
+- autosmelt getfuel - tells you your current fuel amount
+- autosmelt setfuel - allows you to set your fuel to any amount, requires cheats to be enabled.
 # 2.17.12
 - The shop command is now disabled in nightmare mode.
 # 2.17.11

@@ -25,6 +25,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Cooked Cactus (Green Dye is instead crafted like every other dye, heals 5 hunger bars)
 - Baguette (bread but l o n g, combinable with 2 pieces of bread and 10 hunger bars (x2 bread), as you'd probably expect)
 - Burger (combination of Bread and Cooked Beef, heals 13 hunger bars)
+- Godly Apple (Gives the same effects of an enchanted golden apple but with a +1 amplifier to most effects)
 - Recall Potion (Only obtainable in Survival via killing Slimes or Magma Cubes (small ones only) with a 6% chance of success, this increases by another 3% for each level of Looting. Teleports you to the Surface (if you are not already there) and then to the last place you right clicked a bed. If you did not set a spawn point, the default will simply be the world spawn point. This is named as a potion but it's built off of the base of a food item, I made it show up in the Brewing category anyway.)
 
 # Non-food Items
@@ -36,7 +37,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Wolf Item Manager (right-clicking on a tamed wolf lets them pick up loot. if they currently have something equipped, they'll drop it to you).
 - Block Replacing Stick (replaces any block with the last slot in your Hotbar aka slot 8. you also get the block you replaced back)
 - Auto-Bridger (automatically places block below you, block being based on slot 8 of your inventory, aka the last slot of your hotbar)
-- Godly Apple (Like the Glistering Melon, you cannot eat it but you can use it for brewing)
 - Slime Trap (Applies Slowness II to an entity upon being stepped on. Does not apply for entities with Slowness II or higher, but does for entities with Slowness I)
 - Land Mine (self explanatory)
 - Ender Stick (Increases your reach distance to 32 and allows you to teleport anywhere within that range. Damages you for 4 hearts like an ender pearl.)
@@ -127,9 +127,9 @@ no lol, I just thought of mod ideas in my head and then made it real.
 Command Arguments:
 - balance (sends a chat with your balance)
 - balance set (Lets you manually change your balance to whatever number you type. You need to have cheats enabled to use this)
-- sell [itemid] [number/max] (Sell a certain number of items)
+- sell [itemid] [number/max] (Sell a certain number of items, selling gives 80% of the buying price)
 - buy [itemid] [number/max] (Buy a certain number of items)
-- ppm [number/max] (Adds a specific number of points to your balance every minute, cost to increase your Points-Per-Minute is 1,000 (actually increases by 200 per 1,000 points you have.) Max you can increase your ppm for each command executed is 50,000 times to prevent major lag spikes)
+- ppm [number/max] (Adds a specific number of points to your balance every minute, cost to increase your Points-Per-Minute is 1,000 (actually increases by 150 per 1,000 points you have.) Max you can increase your ppm for each command executed is 50,000 times to prevent major lag spikes)
 - ppm set (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
 - ppm notify [true/false] (turns the chat notifications on or off)
 - ppm boost (Boosts your balance by x10 your current PPM value, which has a 10 minute cooldown.)
@@ -168,6 +168,7 @@ Items (by their item IDs), and their corresponding prices:
 - stone - 20
 - cobblestone - 10
 - smooth_stone - 10
+- dirt - 1
 - [oak/spruce/jungle/birch/acacia/dark_oak]_log - 15
 
 The following can be bought, but only with cheats enabled:

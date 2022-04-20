@@ -1,5 +1,6 @@
 # 2.18.0
 - The Godly Apple can be eaten again, giving the effects of an enchanted golden apple except with a +1 amplifier to the effects (except for fire resistance as it does nothing)
+- Moved the Godly Apple to the Food category.
 - Re-added dirt back to the shop for 1 point.
 - Selling items with the shop command give 80% of the buying price (diamonds can be bought for 10,000 points, selling gives you 8,000)
 - Decreased the PPM modifier from 200 -> 150.

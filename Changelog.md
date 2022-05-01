@@ -1,3 +1,14 @@
+# 2.18.1
+- Points-Per-Minute boosting is no more due to how broken I ended up making it.
+- Points-Per-Minute price increased from 1,000 -> 5,000.
+- Points-Per-Minute increment increased from 150 -> 750.
+- Increased coal price from 20 -> 40 points.
+- Increased coal block price from 180 -> 360 points.
+- Added charcoal to the shop for 40 points.
+- Increased iron_ingot price from 100 -> 200 points.
+- Increased iron_block price from 900 -> 1,800 points.
+- Increased anvil price from 3,100 -> 6,200 points.
+- Increased water/lava bucket prices from 300 -> 600 points.
 # 2.18.0
 - The Godly Apple can be eaten again, giving the effects of an enchanted golden apple except with a +1 amplifier to the effects (except for fire resistance as it does nothing)
 - Moved the Godly Apple to the Food category.

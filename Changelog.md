@@ -1,3 +1,6 @@
+# 2.18.2
+- Completely removed all PPM boosting aspects + the "PPMBoostRemain" variable.
+- Renamed variable "NotifyCPM" to "NotifyPPM", which most likely resets itself to true if you disabled PPM notifications.
 # 2.18.1
 - Points-Per-Minute boosting is no more due to how broken I ended up making it.
 - Points-Per-Minute price increased from 1,000 -> 5,000.

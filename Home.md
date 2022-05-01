@@ -150,11 +150,12 @@ Items (by their item IDs), and their corresponding prices:
 - gold_block - 45,000
 - tnt - 2,500
 - redstone - 200
+- anvil - 6,200
 - redstone_block - 1,800
-- water_bucket - 300
-- lava_bucket - 300
-- iron_ingot - 100
-- iron_block - 900
+- water_bucket - 600
+- lava_bucket - 600
+- iron_ingot - 200
+- iron_block - 1,800
 - apple - 500
 - carrot - 25
 - wheat - 25
@@ -162,13 +163,14 @@ Items (by their item IDs), and their corresponding prices:
 - beetroot - 25
 - pumpkin - 25
 - melon_slice - 25
-- coal - 10
-- coal_block - 180
+- coal - 40
+- charcoal - 40
+- coal_block - 360
 - stone - 20
 - cobblestone - 10
 - smooth_stone - 10
 - dirt - 1
-- [oak/spruce/jungle/birch/acacia/dark_oak]_log - 15
+- [oak/spruce/jungle/birch/acacia/dark_oak]_log - 20
 
 The following can be bought, but only with cheats enabled:
 - Upvote - 1,000,000

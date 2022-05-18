@@ -19,6 +19,7 @@ I think I accidentally deleted the Water Bow when working on the update.. woops.
 - Added Bandages. Takes 3 seconds to use and heals you up to 15 health. Every monster has a 15% chance to drop one, and increases for another 15% for each level of Looting.
 - Added Mini Shields. Takes 2.5 seconds to use and can give you up to 30 health. (Max health resets back to 20 upon going above 20 health)
 - Added Shield Potion. Takes 5 seconds to use and can give you up to 40 health. (Max health resets back to 20 upon going above 20 health)
+- Added Potion of Lethal Poison (which is Poison + Fragility, essentially withering except you can die faster)
 # 2.18.2
 - Completely removed all PPM boosting aspects + the "PPMBoostRemain" variable.
 - Renamed variable "NotifyCPM" to "NotifyPPM", which most likely resets itself to true if you disabled PPM notifications.

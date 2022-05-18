@@ -88,7 +88,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - insanityMode (Gives you the fragility effect with an amplifier of 255 and is unremovable)
 - imFuckingPissedMode (the polar opposite of insanityMode where you can one-shot about every entity, for the sake of releasing your anger on block game.)
 - relentlessFire (magma blocks set you on fire + being on fire will spawn more fire on blocks unless you can extinguish yourself)
-
 - nightmareMode (Makes minecraft *even harder*, an idea my friend came up with. What this mode does:
 - Gives you a death countdown that is 20 minutes long. Chests are scattered around the map that have the time reversing potion that push the countdown back by 3 minutes.
 - Begin with 10 health points instead of 20. Increasing your max health is by equipping armor with a protection value over 10.
@@ -105,7 +104,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - forgiveDeadPlayers: false
 - doKillCreepers: false
 - Oh... and don't try drinking milk to get rid of the death countdown effect. That's only going to kill you faster.)
-
 - ImmunityNeutrality (toggles whether or not Buff Immunity and Debuff Immunity can co-exist as potion effects)
 # Misc stuff
 - Bonemeal is useable on sugarcanes.

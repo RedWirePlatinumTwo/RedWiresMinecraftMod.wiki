@@ -19,6 +19,8 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Ice Bow (Traps an entity in ice based off it's width and height. Craftable just like the lava bow except with a snow block)
 - Flame Thrower (Burns a 3x3x3 area)
 - Chainsaw (Added as part of nightmareMode, deals 100,000 damage.)
+- Grenade (convenient but deals 1/2 the damage of a TNT)
+- Sniper (x2 the damage of most mod bows and far shoot range but with a 2 second cooldown)
 
 # Foods
 - Cooked Egg (heals 5 hunger bars)
@@ -46,6 +48,10 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Infinity, used to make the Item Duping and Time Reversing Alt potions if used with a regular Time Reversing potion
 - Hourglass, used to make the Time Reversing potion
 - Non Fungible Token, used to make the NFT potion
+- Mini Shield
+- Shield Potion
+- Bandage
+- Medkit
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)
@@ -81,6 +87,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - insanityMode (Gives you the fragility effect with an amplifier of 255 and is unremovable)
 - imFuckingPissedMode (the polar opposite of insanityMode where you can one-shot about every entity, for the sake of releasing your anger on block game.)
 - relentlessFire (magma blocks set you on fire + being on fire will spawn more fire on blocks unless you can extinguish yourself)
+
 - nightmareMode (Makes minecraft *even harder*, an idea my friend came up with. What this mode does:
 - Gives you a death countdown that is 20 minutes long. Chests are scattered around the map that have the time reversing potion that push the countdown back by 3 minutes.
 - Begin with 10 health points instead of 20. Increasing your max health is by equipping armor with a protection value over 10.
@@ -98,6 +105,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - doKillCreepers: false
 - Oh... and don't try drinking milk to get rid of the death countdown effect. That's only going to kill you faster.)
 
+- ImmunityNeutrality (toggles whether or not Buff Immunity and Debuff Immunity can co-exist as potion effects)
 # Misc stuff
 - Bonemeal is useable on sugarcanes.
 - Regeneration potions can be made into Poison potions with a fermented spider eye.
@@ -129,7 +137,7 @@ Command Arguments:
 - balance set (Lets you manually change your balance to whatever number you type. You need to have cheats enabled to use this)
 - sell [itemid] [number/max] (Sell a certain number of items, selling gives 80% of the buying price)
 - buy [itemid] [number/max] (Buy a certain number of items)
-- ppm [number/max] (Adds a specific number of points to your balance every minute, cost to increase your Points-Per-Minute is 1,000 (actually increases by 150 per 1,000 points you have.) Max you can increase your ppm for each command executed is 50,000 times to prevent major lag spikes)
+- ppm [number/max] (Adds a specific number of points to your balance every minute, cost to increase your Points-Per-Minute is 10,000 (actually increases by 1,500 per 10,000 points you have.) Max you can increase your ppm for each command executed is 50,000 times to prevent major lag spikes)
 - ppm set (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
 - ppm notify [true/false] (turns the chat notifications on or off)
 - buyenchantment [enchantmentid] [level/max] (Gives you an enchantment book with the provided enchantment and level. Base price for the enchantment book itself is 100,000 points. Certain points get added based on the max level of said enchantment, which goes by the following: (max level, and the price per level)
@@ -139,6 +147,7 @@ Command Arguments:
 - 4: 12,750
 - 5: 10,200
 - buylevels (Cost to buy each level is 200,000 points. Absolute max level you can have in-game is 1,000,000,000. There is a 50,000 limit for each time the command is run to prevent the game from lagging a lot)
+- gacha (I fucking hate games with gacha)
 
 Items (by their item IDs), and their corresponding prices:
 - netherite_ingot - 3,000,000

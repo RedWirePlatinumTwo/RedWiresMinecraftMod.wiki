@@ -1,3 +1,21 @@
+# 3.0.0
+- Upgraded mod version from 1.17.1 to 1.18.2!
+- Removed gamerule doKillCreepers.
+- Added gamerule weakenCreepers, which lowers explosion power of creepers from 3 to 2. Explosions are still a threat, but at least not an insta-kill thing. Does not do anything if nightmareMode is also enabled.
+- The Flying effect now nullifies fall damage for all entities instead of just the player, making it slow falling... without the slow falling.
+- Replaced Slow Falling with Flying for the Invincibility potion.
+- Increased points per minute base price from 5,000 -> 10,000.
+- Increased points per minute increase modifier from 750 -> 1,500.
+- Added a custom Mod Items category for creative mode and moved every mod item to that category.. except for potions.
+- Added gamerule ImmunityNeutrality. With this enabled, Debuff Immunity and Buff Immunity can both co-exist, cancelling out both good and bad effects. With it disabled, Debuff Immunity will automatically cancel Buff Immunity (if applied beforehand) and vice versa. This is set to true by default.
+- Added Grenades. These can be thrown about x2 as far as potions, but deal 1/2 as much damage as TNT.
+- Added Sniper. This deals x2 as much damage as most modded bows and shoots very far, but has a 2 second cooldown.
+- Added Sniper Bullets.
+- Added Mod Item Icon, which isnt put in any creative category as it does nothing.
+- Added MedKit. Takes 10 seconds to use and fully heals you.
+- Added Bandages. Takes 3 seconds to use and heals you up to 15 health. Every monster has a 15% chance to drop one, and increases for another 15% for each level of Looting.
+- Added Mini Shields. Takes 2.5 seconds to use and can give you up to 30 health. (Max health resets back to 20 upon going above 20 health)
+- Added Shield Potion. Takes 5 seconds to use and can give you up to 40 health. (Max health resets back to 20 upon going above 20 health)
 # 2.18.2
 - Completely removed all PPM boosting aspects + the "PPMBoostRemain" variable.
 - Renamed variable "NotifyCPM" to "NotifyPPM", which most likely resets itself to true if you disabled PPM notifications.

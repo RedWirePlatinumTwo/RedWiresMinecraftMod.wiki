@@ -50,7 +50,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Non Fungible Token, used to make the NFT potion
 - Mini Shield
 - Shield Potion
-- Bandage
+- Bandage (every monster has a 15% chance to drop this item, increases by another 15% for each level of looting)
 - Medkit
 
 # Potions (and effects)

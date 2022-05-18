@@ -1,3 +1,5 @@
+# 3.0.1
+I think MCreator killed my Water Bow when upgrading the minecraft mod version.. woops
 # 3.0.0
 - Upgraded mod version from 1.17.1 to 1.18.2!
 - Removed gamerule doKillCreepers.

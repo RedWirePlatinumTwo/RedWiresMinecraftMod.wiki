@@ -1,3 +1,5 @@
+# 3.0.2
+- Fixed grenades making a more powerful explosion when hitting an entity.
 # 3.0.1
 I think I accidentally deleted the Water Bow when working on the update.. woops.
 # 3.0.0

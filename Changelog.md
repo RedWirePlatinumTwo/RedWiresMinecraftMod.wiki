@@ -13,6 +13,7 @@ I think I accidentally deleted the Water Bow when working on the update.. woops.
 - Added Grenades. These can be thrown about x2 as far as potions, but deal 1/2 as much damage as TNT.
 - Added Sniper. This deals x2 as much damage as most modded bows and shoots very far, but has a 2 second cooldown.
 - Added Sniper Bullets.
+- Added a '/shop gacha' command shitpost because I fucking hate gacha games.
 - Added Mod Item Icon, which isnt put in any creative category as it does nothing.
 - Added MedKit. Takes 10 seconds to use and fully heals you.
 - Added Bandages. Takes 3 seconds to use and heals you up to 15 health. Every monster has a 15% chance to drop one, and increases for another 15% for each level of Looting.

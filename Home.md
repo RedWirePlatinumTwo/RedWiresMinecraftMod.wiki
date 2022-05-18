@@ -77,6 +77,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Amplifier Increaser (self explanatory. Brewable with Upvote)
 - Death Countdown. self explanatory.
 - Fling. Higher amplifier = more intense fling.
+- Lethal Poison (Combo of Poison + Fragility, brewable with a Poison Potion and a wither rose)
 
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)

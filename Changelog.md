@@ -1,3 +1,5 @@
+# 3.1.5
+- ANY entity has a chance to drop bandages and/or medmists instead of just monsters.
 # 3.1.4
 I made a miscalculation when making the sniper and it was dealing x8 more damage than expected. So I corrected that and nerfed.. just about every ranged weapon.
 

@@ -1,3 +1,13 @@
+# 3.1.0
+- Increased Sugar Cane bonemeal max block height from 5 -> 20 blocks.
+- Increased Grenade Explosion power from 2 -> 3.
+- Added a grenade particle thing
+- Grenades now have a 1.5 second delay before exploding, placing a grenade particle which is (mostly) accurate to where an explosion will occur.
+- Added Shotgun, range-based damage that can go up to 10 damage.
+- Added Med-mist, has a duration of only 30 but heals just as fast as food saturation does.
+- Added gamerule Insta-Explosion Creepers, which sets their Fuse value to 0, making it so creepers immediately explode when close enough.
+- Added gamerule Auto-Ignited Creepers, which makes creepers spawn only to explode basically.
+- Added gamerule nothingPersonalKid, which makes entities immediately teleport right to you upon targeting.
 # 3.0.2
 - Fixed grenades making a more powerful explosion when hitting an entity.
 - Made the '/shop gacha' command shitpost do its thing properly.

@@ -1,6 +1,8 @@
 # 3.1.4
 I made a miscalculation when making the sniper and it was dealing x8 more damage than expected. So I corrected that and nerfed.. just about every ranged weapon.
+
 I thought ranged weapon damage was calculated by `(Projectile Damage x 2)` but it was ACTUALLY `(Projectile Damage) * (Projectile Power) x 2` (also rounded up to the nearest tenth.. I think)
+
 The sniper has a power of 8 and damage of 10.. so 8x10x2 is 160. woops.
 - Sniper Projectile Damage decreased from 10 -> 1.25.
 - Shotgun Projectile Power decreased from 3.2 -> 2.

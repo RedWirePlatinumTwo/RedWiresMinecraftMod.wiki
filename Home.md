@@ -109,6 +109,9 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Oh... and don't try drinking milk to get rid of the death countdown effect. That's only going to kill you faster.)
 ---
 - ImmunityNeutrality (toggles whether or not Buff Immunity and Debuff Immunity can co-exist as potion effects)
+- Insta-Explosion Creepers (sets their Fuse value to 0, making it so creepers immediately explode when close enough)
+- Auto-Ignited Creepers (sets the ignited value of creepers to true upon spawning, making creepers live only to explode right after. Deadly when combined with insta-explosion creepers)
+- nothingPersonalKid (makes entities immediately teleport right to you upon targeting)
 # Misc stuff
 - Bonemeal is useable on sugarcanes.
 - Regeneration potions can be made into Poison potions with a fermented spider eye.

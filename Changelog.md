@@ -1,3 +1,6 @@
+# 3.1.1
+- Actually excluded creepers from tp-ing to you upon targeting cause i forgot to do that lmao
+- Added a shitpost where feeding a cookie to a dog causes it to fucking explode (Cheats need to be enabled)
 # 3.1.0
 - Increased Sugar Cane bonemeal max block height from 5 -> 20 blocks.
 - Increased Grenade Explosion power from 2 -> 3.

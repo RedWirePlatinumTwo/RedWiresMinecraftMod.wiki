@@ -1,3 +1,8 @@
+# 3.1.3
+- Increased Bandage drop % from 15% -> 20%.
+- Increased Looting % increase for Bandages per level from 10% -> 20%.
+- Increased Med-mist drop % from 5% -> 10%.
+- Increased Looting % increase for Med-Mists per level from 5% -> 10%.
 # 3.1.2
 - The cookie-feeding applies ONLY to wolves because I once again forgot to include a check for entities lmao
 - The Med-mist cannot be used if you are at full health to preserve the duration.

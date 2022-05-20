@@ -136,6 +136,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - NFT Potion + Effect (effected entities go into crippling debt and then fucking die)
 - Seizure potion (Makes an entity violently and randomly teleport to random locations for each tick. The higher the amplifier, the more random and violent the teleportation)
 - Cranking 90's Effect (effected entities do the same thing as a seizure potion except they go continuously upward and spawn oak planks below them. Brewable with a seizure potion and autobridger)
+- feeding a cookie to a dog causes it to fucking explode (Cheats need to be enabled)
 
 # Shop command
 Command Arguments:

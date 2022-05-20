@@ -1,5 +1,6 @@
 # 3.1.2
 - The cookie-feeding applies ONLY to wolves because I once again forgot to include a check for entities lmao
+- The Med-mist cannot be used if you are at full health to preserve the duration.
 # 3.1.1
 - Actually excluded creepers from tp-ing to you upon targeting cause i forgot to do that lmao
 - Added a shitpost where feeding a cookie to a dog causes it to fucking explode (Cheats need to be enabled)

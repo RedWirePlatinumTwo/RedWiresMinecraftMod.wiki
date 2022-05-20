@@ -21,6 +21,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Chainsaw (Added as part of nightmareMode, deals 100,000 damage.)
 - Grenade (convenient but deals 1/2 the damage of a TNT)
 - Sniper (x2 the damage of most mod bows and far shoot range but with a 2 second cooldown)
+- Shotgun (range-based damage, can deal up to 10 damage)
 
 # Foods
 - Cooked Egg (heals 5 hunger bars)
@@ -52,6 +53,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Shield Potion
 - Bandage (every monster has a 15% chance to drop this item, increases by another 15% for each level of looting)
 - Medkit
+- Medmist
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)

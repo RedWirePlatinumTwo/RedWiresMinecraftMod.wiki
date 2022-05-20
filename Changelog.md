@@ -1,3 +1,6 @@
+# 3.1.6
+- Increased Shotgun Bullet max stack size from 32 -> 64 because I personally felt like it was absurd to lower it to begin with.
+- More than 1 bandage can be dropped by entities depending on the level of the Looting enchantment.
 # 3.1.5
 - ANY entity has a chance to drop bandages and/or medmists instead of just monsters.
 # 3.1.4

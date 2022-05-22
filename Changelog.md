@@ -1,3 +1,8 @@
+# 3.1.7
+- Decreased chances for entities to drop bandages + medmists to 0%... because you can craft them now xddddd
+- Water/Lava/Block Placing/TNT bows Projectile Damage decreased from 3.348 -> 2.5. (11 to 8 damage points)
+- Decreased Ice Bow Projectile Damage from 2 -> 1.563 (7 to 5 damage points)
+- Decreased Flamethrower Projectile damage from 2 -> 1.25.
 # 3.1.6
 - Increased Shotgun Bullet max stack size from 32 -> 64 because I personally felt like it was absurd to lower it to begin with.
 - More than 1 bandage can be dropped by entities depending on the level of the Looting enchantment.

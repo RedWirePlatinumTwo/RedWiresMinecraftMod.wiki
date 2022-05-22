@@ -1,3 +1,7 @@
+# 3.1.8
+- Because Water/Lava/Block Placing bows now replace blocks instead of replacing next to wherever the arrows land, you now get the replaced block back if you have available space for it.
+- The Block Replacing Stick can now replace bedrock again because why not.
+- The Block Replacing Stick has an unlimited durability.
 # 3.1.7
 - Decreased chances for entities to drop bandages + medmists to 0%... because you can craft them now xddddd
 - Water/Lava/Block Placing/TNT bows Projectile Damage decreased from 3.348 -> 2.5. (11 to 8 damage points)

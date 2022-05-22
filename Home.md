@@ -20,7 +20,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Flame Thrower (Burns a 3x3x3 area)
 - Chainsaw (Added as part of nightmareMode, deals 100,000 damage.)
 - Grenade (convenient but deals 1/2 the damage of a TNT)
-- Sniper (x2 the damage of most mod bows and far shoot range but with a 2 second cooldown)
+- Sniper (deals 20 damage and has a very high range but with a 2 second cooldown)
 - Shotgun (range-based damage, can deal up to 10 damage)
 
 # Foods

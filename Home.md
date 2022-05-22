@@ -198,7 +198,7 @@ The following can be bought, but only with cheats enabled:
 # Clearitems command
 - Literally just '/kill @e[type=item]' but shortened. Can be used without cheats.
 # weaponspam command
-- Lets you choose whether to keep the cooldowns for modded bows off or on.
+- Lets you choose whether to keep the cooldowns for modded bows + guns off or on.
 # Infblockplacing command
 - Toggles whether blocks should be consumed when you shoot the block placing bow.
 # Back command

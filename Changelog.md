@@ -1,3 +1,6 @@
+# 3.1.9
+- Renamed '/bowspam' to '/weaponspam'
+- Snipers and Grenades are now affected if weaponspam is set to true.
 # 3.1.8
 - Because Water/Lava/Block Placing bows now replace blocks instead of replacing next to wherever the arrows land, you now get the replaced block back if you have available space for it.
 - The Block Replacing Stick can now replace bedrock again because why not.

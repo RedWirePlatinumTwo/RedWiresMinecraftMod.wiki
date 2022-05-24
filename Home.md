@@ -19,7 +19,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Ice Bow (Traps an entity in ice based off it's width and height. Craftable just like the lava bow except with a snow block)
 - Flame Thrower (Burns a 3x3x3 area)
 - Chainsaw (Added as part of nightmareMode, deals 100,000 damage.)
-- Grenade (convenient but deals 1/2 the damage of a TNT)
+- Grenade (convenient but deals the same damage as a creeper explosion, which is exactly 3/4 the damage of TNT)
 - Sniper (deals 20 damage and has a very high range but with a 2 second cooldown)
 - Shotgun (range-based damage, can deal up to 10 damage)
 

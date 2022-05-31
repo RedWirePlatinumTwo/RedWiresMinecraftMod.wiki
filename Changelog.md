@@ -1,5 +1,5 @@
 # 3.1.10
-- Because the Block Placing Bow replaces blocks instead of placing next to blocks, the bow has been renamed to "Block Replacing Bow".
+- Because the Block Placing Bow replaces blocks instead of placing next to blocks ~~totally something I did and not against my own will whatsoever~~, the bow has been renamed to "Block Replacing Bow".
 - Changed registry id of the Block Placing Bow to "block_replacing_bow".
 - Land Mines destroyed by explosions will also create an explosion with a 0.25 second delay.
 # 3.1.9

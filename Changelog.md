@@ -1,3 +1,7 @@
+# 3.2.0
+- Modified the Shotgun Bullet texture so it represents the copper ingot portion from the crafting recipe.
+- Added a Jerry Can, has a durability of 128.
+- Added Oil, can be lit on fire with flint and steel or a fire charge and ignites other nearby oil blocks.
 # 3.1.10
 - Because the Block Placing Bow replaces blocks instead of placing next to blocks ~~totally something I did and not against my own will whatsoever~~, the bow has been renamed to "Block Replacing Bow".
 - Changed registry id of the Block Placing Bow to "block_replacing_bow".

@@ -22,6 +22,8 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Grenade (convenient but deals the same damage as a creeper explosion, which is exactly 3/4 the damage of TNT)
 - Sniper (deals 20 damage and has a very high range but with a 2 second cooldown)
 - Shotgun (range-based damage, can deal up to 10 damage)
+- Land Mine
+- Jerry Can
 
 # Foods
 - Cooked Egg (heals 5 hunger bars)
@@ -41,7 +43,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Block Replacing Stick (replaces any block with the last slot in your Hotbar aka slot 8. you also get the block you replaced back)
 - Auto-Bridger (automatically places block below you, block being based on slot 8 of your inventory, aka the last slot of your hotbar)
 - Slime Trap (Applies Slowness II to an entity upon being stepped on. Does not apply for entities with Slowness II or higher, but does for entities with Slowness I)
-- Land Mine (self explanatory)
 - Ender Stick (Increases your reach distance to 32 and allows you to teleport anywhere within that range. Damages you for 4 hearts like an ender pearl.)
 - Entity to Spawn Egg Converter (has a registry name of entity_egg_converter for the sake of name shortening. Does not work properly with named mobs, though you could rename a mob (ex: a wolf) to another entity (ex: "wither") and you would get the wither spawn egg)
 - Fire Extinguisher (Extinguishes a 5x5x5 area)

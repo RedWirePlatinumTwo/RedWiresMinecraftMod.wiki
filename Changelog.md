@@ -1,3 +1,7 @@
+# 3.2.1
+- Oil blocks now ignite the same block if it is a block higher.
+- The Jerry Can will now place oil above any non-solid block - excluding fluids - instead of just anything with air above it.
+- If Oil is lit on fire by a fire charge, that fire charge will be removed from your inventory like lighting a regular fire. If lit by a flint and steel, it will take 1 damage.
 # 3.2.0
 - Modified the Shotgun Bullet texture so it represents the copper ingot portion from the crafting recipe.
 - Added a Jerry Can, has a durability of 128.

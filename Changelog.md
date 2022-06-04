@@ -1,3 +1,5 @@
+# 3.2.2
+- Added an Agony Effect. Upon being damaged with this applied, you keep taking that damage until either the effect expires or you simply die, it's like a high-level poison or wither effect except there is no damage cap.
 # 3.2.1
 - Oil blocks now ignite the same block if it is a block higher.
 - The Jerry Can will now place oil above any non-solid block - excluding fluids - instead of just anything with air above it.

@@ -1,3 +1,5 @@
+# 3.2.3
+- Reverted a change so oil can only be placed if a block has air above it because attempting to do the non-air thing (and adding something else) was way too complicated to deal with.
 # 3.2.2
 - Added an Agony Effect. Upon being damaged with this applied, you keep taking that damage until either the effect expires or you simply die, it's like a high-level poison or wither effect except there is no damage cap.
 # 3.2.1

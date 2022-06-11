@@ -1,7 +1,7 @@
 # 3.2.5
 - Creepers will automatically be updated if gamerules autoIgnitedCreepers, instaExplodeCreepers, and weakenCreepers are changed with a command.
 - Removed gamerule nothingPersonalKid because I thought the teleportation event would only fire once when an entity targets you. I was wrong.
-- Replaced gamerule nothingPersonalKid with gottaGoFast, which instead gives entities Swiftness II upon targeting you.
+- Replaced gamerule nothingPersonalKid with gottaGoFast, which instead gives entities Swiftness II upon targeting any other entity.
 # 3.2.4
 - Decreased apple price from 500 -> 25 points.
 - Increased redstone price from 200 -> 400 points.

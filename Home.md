@@ -195,6 +195,9 @@ Items (by their item IDs), and their corresponding prices:
 - Hourglass - 1,000,000,000
 - Infinity - 1,000,000,000
 - Non Fungible Token - 1,000,000,000
+
+Any item sold through the shop command gives 80% of the original price... except for the NFT, you get nothing.
+
 # InfBridging command
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command

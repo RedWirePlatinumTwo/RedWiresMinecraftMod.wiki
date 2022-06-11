@@ -51,8 +51,8 @@ I thought ranged weapon damage was calculated by `(Projectile Damage x 2)` but i
 
 The sniper has a power of 8 and damage of 10.. so 8x10x2 is 160. woops.
 - Sniper Projectile Damage decreased from 10 -> 1.25. (160 to 20 damage points)
-- Shotgun Projectile Power decreased from 3.2 -> 2. (7 to 1 damage points (if the bullet shoots an entity from far away))
-- Shotgun Projectile Damage decreased from 1 -> 0.25.
+- Shotgun Projectile Power decreased from 3.2 -> 2.
+- Shotgun Projectile Damage decreased from 1 -> 0.25. (7 to 1 damage points (if the bullet shoots an entity from far away))
 - Water/Lava/Block Placing/TNT bows Projectile Damage decreased from 5 -> 3.348. (16 to 11 damage points).
 - Modified shotgun sfx so it doesn't abruptly cut off.
 # 3.1.3

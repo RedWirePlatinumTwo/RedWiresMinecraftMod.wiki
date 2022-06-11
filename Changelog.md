@@ -5,7 +5,7 @@
 # 3.2.4
 - Decreased apple price from 500 -> 25 points.
 - Increased redstone price from 200 -> 400 points.
-- Increased redstone_block price from 1800 -> 3600 points.
+- Increased redstone_block price from 1,800 -> 3,600 points.
 - (Finally) Added emerald to the shop for 100 points.
 - Added emerald_block to the shop for 900 points.
 - non_fungible_token, upvote, infinity and hourglass can now be purchased without cheats being enabled

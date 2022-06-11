@@ -1,3 +1,15 @@
+# 3.2.4
+- Decreased apple price from 500 -> 25 points.
+- Increased redstone price from 200 -> 400 points.
+- Increased redstone_block price from 1800 -> 3600 points.
+- (Finally) Added emerald to the shop for 100 points.
+- Added emerald_block to the shop for 900 points.
+- non_fungible_token, upvote, infinity and hourglass can now be purchased without cheats being enabled
+- Increased price of non_fungible_token from 1,000,000 -> 1,000,000,000 points.
+- non_fungible_tokens will be sold for 0 points.
+- Increased price of upvote from 1,000,000 -> 1,000,000,000 points.
+- Increased price of hourglass from 1,000,000 -> 1,000,000,000 points.
+- Increased price of infinity (the item xd) from 1,000,000 -> 1,000,000,000 points.
 # 3.2.3
 - Reverted a change so oil can only be placed if a block has air above it because attempting to do the non-air thing (and adding something else) was way too complicated to deal with. That changed also messed up using the jerry can in general so... yeah.
 # 3.2.2

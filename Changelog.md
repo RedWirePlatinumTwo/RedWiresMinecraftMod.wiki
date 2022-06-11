@@ -6,7 +6,7 @@
 - Added emerald_block to the shop for 900 points.
 - non_fungible_token, upvote, infinity and hourglass can now be purchased without cheats being enabled
 - Increased price of non_fungible_token from 1,000,000 -> 1,000,000,000 points.
-- non_fungible_tokens will be sold for 0 points.
+- a non_fungible_token will be sold for 0% of its original price.
 - Increased price of upvote from 1,000,000 -> 1,000,000,000 points.
 - Increased price of hourglass from 1,000,000 -> 1,000,000,000 points.
 - Increased price of infinity (the item xd) from 1,000,000 -> 1,000,000,000 points.

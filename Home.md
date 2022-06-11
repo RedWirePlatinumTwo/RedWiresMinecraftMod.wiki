@@ -144,7 +144,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 Command Arguments:
 - balance (sends a chat with your balance)
 - balance set (Lets you manually change your balance to whatever number you type. You need to have cheats enabled to use this)
-- sell [itemid] [number/max] (Sell a certain number of items, selling gives 80% of the buying price)
+- sell [itemid] [number/max] (Sell a certain number of items, selling gives 80% of the buying price.. except for NFTs cause you get nothing xddddd)
 - buy [itemid] [number/max] (Buy a certain number of items)
 - ppm [number/max] (Adds a specific number of points to your balance every minute, cost to increase your Points-Per-Minute is 10,000 (actually increases by 1,500 per 10,000 points you have.) Max you can increase your ppm for each command executed is 50,000 times to prevent major lag spikes)
 - ppm set (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
@@ -195,9 +195,6 @@ Items (by their item IDs), and their corresponding prices:
 - Hourglass - 1,000,000,000
 - Infinity - 1,000,000,000
 - Non Fungible Token - 1,000,000,000
-
-Any item sold through the shop command gives 80% of the original price... except for the NFT, you get nothing.
-
 # InfBridging command
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command

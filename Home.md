@@ -167,14 +167,16 @@ Items (by their item IDs), and their corresponding prices:
 - gold_ingot - 5,000
 - gold_block - 45,000
 - tnt - 2,500
-- redstone - 200
+- redstone - 400
+- redstone_block - 3,600
 - anvil - 6,200
-- redstone_block - 1,800
 - water_bucket - 600
 - lava_bucket - 600
 - iron_ingot - 200
 - iron_block - 1,800
-- apple - 500
+- emerald - 100
+- emerald_block - 1800
+- apple - 25
 - carrot - 25
 - wheat - 25
 - potato - 25
@@ -189,12 +191,10 @@ Items (by their item IDs), and their corresponding prices:
 - smooth_stone - 10
 - dirt - 1
 - [oak/spruce/jungle/birch/acacia/dark_oak]_log - 20
-
-The following can be bought, but only with cheats enabled:
-- Upvote - 1,000,000
-- Hourglass - 1,000,000
-- Infinity - 1,000,000
-- Non Fungible Token - 1,000,000
+- Upvote - 1,000,000,000
+- Hourglass - 1,000,000,000
+- Infinity - 1,000,000,000
+- Non Fungible Token - 1,000,000,000
 # InfBridging command
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command

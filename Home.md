@@ -81,6 +81,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Death Countdown. self explanatory.
 - Fling. Higher amplifier = more intense fling.
 - Lethal Poison (Combo of Poison + Fragility, brewable with a Poison Potion and a wither rose)
+- Agony (any entity that takes damage will keep taking that damage until the effect wears off or they die, essentially poison/withering but without a damage cap)
 
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)

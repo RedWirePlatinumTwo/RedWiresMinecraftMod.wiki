@@ -37,7 +37,7 @@
 - Decreased chances for entities to drop bandages + medmists to 0%... because you can craft them now xddddd
 - Water/Lava/Block Placing/TNT bows Projectile Damage decreased from 3.348 -> 2.5. (11 to 8 damage points)
 - Decreased Ice Bow Projectile Damage from 2 -> 1.563 (7 to 5 damage points)
-- Decreased Flamethrower Projectile damage from 2 -> 1.25.
+- Decreased Flamethrower Projectile damage from 2 -> 1.25. (7 to 2 damage points)
 - The MedKit recipe uses more bandages and less iron ingots.
 # 3.1.6
 - Increased Shotgun Bullet max stack size from 32 -> 64 because I personally felt like it was absurd to lower it to begin with.
@@ -50,8 +50,8 @@ I made a miscalculation when making the sniper and it was dealing x8 more damage
 I thought ranged weapon damage was calculated by `(Projectile Damage x 2)` but it was ACTUALLY `(Projectile Damage) * (Projectile Power (how far it shoots)) x 2` (also rounded up to the nearest tenth.. I think)
 
 The sniper has a power of 8 and damage of 10.. so 8x10x2 is 160. woops.
-- Sniper Projectile Damage decreased from 10 -> 1.25.
-- Shotgun Projectile Power decreased from 3.2 -> 2.
+- Sniper Projectile Damage decreased from 10 -> 1.25. (160 to 20 damage points)
+- Shotgun Projectile Power decreased from 3.2 -> 2. (7 to 1 damage points (if the bullet shoots an entity from far away))
 - Shotgun Projectile Damage decreased from 1 -> 0.25.
 - Water/Lava/Block Placing/TNT bows Projectile Damage decreased from 5 -> 3.348. (16 to 11 damage points).
 - Modified shotgun sfx so it doesn't abruptly cut off.

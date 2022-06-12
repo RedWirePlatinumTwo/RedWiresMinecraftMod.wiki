@@ -1,3 +1,7 @@
+# 3.2.6
+On second thought.. it felt kinda dumb to make grenades not as powerful as TNT despite including tnt in the recipe.
+- Increased Grenade Explosion Power from 3 -> 4.
+- Decreased Grenade crafting recipe quantity from 4 -> 2.
 # 3.2.5
 - Creepers will automatically be updated if gamerules autoIgnitedCreepers, instaExplodeCreepers, and weakenCreepers are changed with a command.
 - Removed gamerule nothingPersonalKid because I thought the teleportation event would only fire once when an entity targets you. I was wrong.

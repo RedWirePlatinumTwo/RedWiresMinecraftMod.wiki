@@ -1,3 +1,5 @@
+# 3.2.7
+- Corrected Shotgun damage.
 # 3.2.6
 On second thought.. it felt kinda dumb to make grenades not as powerful as TNT despite including tnt in the recipe.
 - Increased Grenade Explosion Power from 3 -> 4.

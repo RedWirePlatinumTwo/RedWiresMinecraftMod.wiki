@@ -1,3 +1,5 @@
+# 3.2.9
+- Modified the Med-Mist crafting recipe.
 # 3.2.8
 - The laxative effect is now stackable and can be applied multiple times to entities.
 # 3.2.7

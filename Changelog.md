@@ -1,6 +1,7 @@
 # 3.2.10
 - Increased Cranking 90s max block height from 255 -> 319.
 - Increased Cranking 90s potion duration.
+- Added a totem of undying crafting recipe.
 # 3.2.9
 - Modified the Med-Mist crafting recipe.
 # 3.2.8

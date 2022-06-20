@@ -192,10 +192,10 @@ Items (by their item IDs), and their corresponding prices:
 - smooth_stone - 10
 - dirt - 1
 - [oak/spruce/jungle/birch/acacia/dark_oak]_log - 20
-- Upvote - 2,000,000,000
-- Hourglass - 2,000,000,000
-- Infinity - 2,000,000,000
-- Non Fungible Token - 2,000,000,000
+- Upvote - 2,147,483,647
+- Hourglass - 2,147,483,647
+- Infinity - 2,147,483,647
+- Non Fungible Token - 2,147,483,647
 # InfBridging command
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command

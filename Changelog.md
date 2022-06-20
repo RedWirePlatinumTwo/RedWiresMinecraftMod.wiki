@@ -1,5 +1,5 @@
 # 3.2.12
-- Due to an issue with buying non-vanilla items with the shop command, item ids and enchantment ids will require that you type out the FULL item id. (ex: diamonds will have to be typed out like "minecraft:diamond" and upvotes with "redwiresmod:upvote")
+- Due to an issue with buying non-vanilla items with the shop command, item ids and enchantment ids will require that you type out the FULL item and enchantment id. (ex: diamonds will have to be typed out like "minecraft:diamond" and upvotes with "redwiresmod:upvote", enchantments being "minecraft:fire_aspect" etc)
 # 3.2.11
 Due to how OP the upvote, infinity, Non Fungible Token and hourglass is, I feel like it's only right I make the items as painfully expensive as I can. so I did.
 - Increased prices of the upvote + Non Fungible Token + Hourglass + infinity from 1,000,000,000 -> 2,147,483,647.

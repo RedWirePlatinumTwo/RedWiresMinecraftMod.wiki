@@ -1,3 +1,7 @@
+# 3.2.14
+- Made Lava/Water/Block Placing bows place blocks again instead of replacing them as long as the block above wherever the arrow lands is not solid.
+- Re-removed dirt from the shop.
+- To balance the effectiveness of being able to smelt items instantly with the /autosmelt command, adding fuel has been cut in half. (Ex: coals would add 8 fuel, now it would add 4 instead.)
 # 3.2.13
 - Fixed PPM Notification issue where text would be spammed in the chat section.
 # 3.2.12

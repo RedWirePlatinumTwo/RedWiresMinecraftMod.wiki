@@ -190,8 +190,7 @@ Items (by their item IDs), and their corresponding prices:
 - stone - 20
 - cobblestone - 10
 - smooth_stone - 10
-- dirt - 1
-- [oak/spruce/jungle/birch/acacia/dark_oak]_log - 20
+- [oak/spruce/jungle/birch/acacia/dark_oak]_log - 30
 - Upvote - 2,147,483,647
 - Hourglass - 2,147,483,647
 - Infinity - 2,147,483,647

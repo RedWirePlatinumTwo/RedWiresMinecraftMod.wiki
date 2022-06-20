@@ -1,3 +1,6 @@
+# 3.2.11
+Due to how OP the upvote, infinity, Non Fungible Token and hourglass is, I feel like it's only right I make the items as painfully expensive as I can. so I did.
+- Increased prices of the upvote + Non Fungible Token + Hourglass + infinity from 1,000,000,000 -> 2,000,000,000.
 # 3.2.10
 - Increased Cranking 90s max block height from 255 -> 319.
 - Increased Cranking 90s potion duration.

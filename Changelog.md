@@ -1,6 +1,3 @@
-# 3.2.16
-- Oil can now burn with blocks diagonal from it + improved oil burn spreading.
-- Made Oil burn spreading slightly faster.
 # 3.2.15
 There was a bug where if you specifically only had 1 block and tried launching it with the block placing bow, it simply wouldn't be placed and you lose the block. That has been fixed BUT the Block Placing Bow will be "locked" on cooldown mode until the arrow lands.
 # 3.2.14

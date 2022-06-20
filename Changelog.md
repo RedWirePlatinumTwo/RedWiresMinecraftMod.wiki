@@ -1,3 +1,5 @@
+# 3.2.13
+- Fixed PPM Notification issue where text would be spammed in the chat section.
 # 3.2.12
 - Due to an issue with buying non-vanilla items with the shop command, item ids and enchantment ids will require that you type out the FULL item and enchantment id. (ex: diamonds will have to be typed out like "minecraft:diamond" and upvotes with "redwiresmod:upvote", enchantments being "minecraft:fire_aspect" etc)
 # 3.2.11

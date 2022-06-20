@@ -1,3 +1,5 @@
+# 3.2.15
+There was a bug where if you specifically only had 1 block and tried launching it with the block placing bow, it simply wouldn't be placed. That has been fixed BUT the Block Placing Bow will be "locked" on cooldown mode until the arrow lands.
 # 3.2.14
 - Made Lava/Water/Block Placing bows place blocks again instead of replacing them as long as the block above wherever the arrow lands is not solid.
 - Renamed "Block Replacing Bow" back to "Block Placing Bow".

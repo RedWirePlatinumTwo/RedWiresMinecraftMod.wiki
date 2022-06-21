@@ -160,41 +160,49 @@ Command Arguments:
 - gacha (I fucking hate games with gacha)
 
 Items (by their item IDs), and their corresponding prices:
-- netherite_ingot - 3,000,000
-- netherite_block - 27,000,000
-- blaze_powder - 500,000
-- diamond - 10,000
-- diamond_block - 90,000
-- gold_ingot - 5,000
-- gold_block - 45,000
-- tnt - 2,500
-- redstone - 400
-- redstone_block - 3,600
-- anvil - 6,200
-- water_bucket - 600
-- lava_bucket - 600
-- iron_ingot - 200
-- iron_block - 1,800
-- emerald - 100
-- emerald_block - 1800
-- apple - 25
-- carrot - 25
-- wheat - 25
-- potato - 25
-- beetroot - 25
-- pumpkin - 25
-- melon_slice - 25
-- coal - 40
-- charcoal - 40
-- coal_block - 360
-- stone - 20
-- cobblestone - 10
-- smooth_stone - 10
-- [oak/spruce/jungle/birch/acacia/dark_oak]_log - 30
-- Upvote - 2,147,483,647
-- Hourglass - 2,147,483,647
-- Infinity - 2,147,483,647
-- Non Fungible Token - 2,147,483,647
+- minecraft:netherite_ingot - 3,000,000
+- minecraft:netherite_block - 27,000,000
+- minecraft:blaze_powder - 500,000
+- minecraft:diamond - 10,000
+- minecraft:diamond_block - 90,000
+- minecraft:gold_ingot - 5,000
+- minecraft:gold_block - 45,000
+- minecraft:tnt - 2,500
+- minecraft:redstone - 400
+- minecraft:redstone_block - 3,600
+- minecraft:anvil - 6,200
+- minecraft:water_bucket - 600
+- minecraft:lava_bucket - 600
+- minecraft:iron_ingot - 200
+- minecraft:iron_block - 1,800
+- minecraft:emerald - 100
+- minecraft:emerald_block - 1800
+- minecraft:apple - 25
+- minecraft:carrot - 25
+- minecraft:wheat - 25
+- minecraft:potato - 25
+- minecraft:beetroot - 25
+- minecraft:pumpkin - 25
+- minecraft:melon_slice - 25
+- minecraft:coal - 40
+- minecraft:charcoal - 40
+- minecraft:coal_block - 360
+- minecraft:stone - 20
+- minecraft:cobblestone - 10
+- minecraft:smooth_stone - 10
+- minecraft:oak_log - 30
+- minecraft:jungle_log - 30
+- minecraft:spruce_log - 30
+- minecraft:acacia_log - 30
+- minecraft:dark_oak_log - 30
+- redwiresmod:upvote - 2,147,483,647
+- redwiresmod:hourglass - 2,147,483,647
+- redwiresmod:Infinity - 2,147,483,647
+- redwiresmod:non_fungible_token - 2,147,483,647
+- redwiresmod:uno_reverse_card - 2,147,483,647
+- redwiresmod:entity_provoker - 2,147,483,647
+- redwiresmod:entity_egg_converter - 2,147,483,647
+
 # InfBridging command
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command
@@ -207,6 +215,6 @@ Items (by their item IDs), and their corresponding prices:
 - Teleports you back to your last death spot. Apparently this was a thing in early minecraft versions, so I simply added it back.
 # Autosmelt command
 - Executing this will go through your inventory and smelt items that can be smelted if you have enough fuel; if you don't, the command stops. The command itself can be executed without cheats. The following sub-commands are as follows:
-- autosmelt addfuel - Adds fuel, only accepts charcoal, coal or coal blocks.
+- autosmelt addfuel - Adds fuel, only accepts charcoal, coal or coal blocks. (to balance the powerfulness of being able to smelt items instantly, fuel items only give half their fuel)
 - autosmelt getfuel - tells you your current fuel amount
 - autosmelt setfuel - allows you to set your fuel to any amount, requires cheats to be enabled.

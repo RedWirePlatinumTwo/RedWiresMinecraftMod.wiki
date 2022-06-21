@@ -1,6 +1,10 @@
+# 3.3.2
+- Slightly modified the Repair Torch Texture.
+- Flipped the Repair Torch recipe.
+- Added support for the Repair Torch and Totem of Undying recipe.
 # 3.3.1
-- Improved Entity Provoker aiming
-- Added a Repair Torch cause I kinda forgor to do that in 3.3.0
+- Improved Entity Provoker aiming.
+- Added a Repair Torch cause I kinda forgor to do that in 3.3.0.
 # 3.3.0
 - For whatever reason, the TNT bow only had a durability of 100, so I have corrected it back to 384.
 - Revived the /durability command.

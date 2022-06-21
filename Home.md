@@ -221,3 +221,8 @@ Items (by their item IDs), and their corresponding prices:
 - autosmelt addfuel - Adds fuel, only accepts charcoal, coal or coal blocks. (to balance the powerfulness of being able to smelt items instantly, fuel items only give half their fuel)
 - autosmelt getfuel - tells you your current fuel amount
 - autosmelt setfuel - allows you to set your fuel to any amount, requires cheats to be enabled.
+# Durability command
+Similar to the /enchantment command, this is based on the item you hold in your main hand.
+- durability set - sets the durability of the item.
+- durability damage - damages the durability by the given amount.
+- durability reset - makes the item good as new.

@@ -3,6 +3,7 @@ Haha, three.
 - Item Duping, Agony, and Uno Reverse are now affected by both versions of Time Reversing. (and fixed a couple other vanilla effects that didn't work properly)
 - Debuff Immunity removes Agony.
 - Buff Immunity Removes Uno Reverse.
+- Amplifier Increaser applies to Uno Reverse.
 # 3.3.2
 - Slightly modified the Repair Torch Texture.
 - Flipped the Repair Torch recipe.

@@ -210,7 +210,7 @@ Items (by their item IDs), and their corresponding prices:
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command
 - Literally just '/kill @e[type=item]' but shortened. Can be used without cheats.
-# weaponspam command
+# Weaponspam command
 - Lets you choose whether to keep the cooldowns for modded bows + guns off or on.
 # Infblockplacing command
 - Toggles whether blocks should be consumed when you shoot the block placing bow.

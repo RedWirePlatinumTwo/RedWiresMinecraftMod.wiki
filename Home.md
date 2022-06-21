@@ -50,8 +50,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Infinity, used to make the Item Duping and Time Reversing Alt potions if used with a regular Time Reversing potion
 - Hourglass, used to make the Time Reversing potion
 - Non Fungible Token, used to make the NFT potion
-- Mini Shield
-- Shield Potion
 - Bandage
 - Medkit
 - Medmist

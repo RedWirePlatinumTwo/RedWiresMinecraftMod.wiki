@@ -1,5 +1,6 @@
 # 3.3.0
 - For whatever reason, the TNT bow only had a durability of 100, so I have corrected it back to 384.
+- Revived the /durability command.
 - Made the Uno Reverse Card into a potion effect because idk. Higher amplifier = damage reflected to entity * amplifier
 - Added a Repair Torch. Has a duration of 200 and repairs whatever item you hold in your off-hand. Has a 0.15-second cooldown and repairs 2 damage points per use.
 - Added an Entity Provoker. Upon right-clicking any entity with it, it will automatically rotate itself to a certain position and shoot an arrow that deals 0 damage. This is to get any entity that gets hit from the arrow to attack it (ex: you can make an iron golem kill a pig)

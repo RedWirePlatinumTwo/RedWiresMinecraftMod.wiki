@@ -33,7 +33,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Godly Apple (Gives the same effects of an enchanted golden apple but with a +1 amplifier to most effects)
 - Recall Potion (Only obtainable in Survival via killing Slimes or Magma Cubes (small ones only) with a 6% chance of success, this increases by another 3% for each level of Looting. Teleports you to the Surface (if you are not already there) and then to the last place you right clicked a bed. If you did not set a spawn point, the default will simply be the world spawn point. This is named as a potion but it's built off of the base of a food item, I made it show up in the Brewing category anyway.)
 
-# Non-food Items
+# Misc. Items
 - Wither Spawn Egg
 - Iron Golem Spawn Egg
 - Ender Dragon Spawn Egg
@@ -55,6 +55,8 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Bandage
 - Medkit
 - Medmist
+- Repair Torch
+- Entity Provoker
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)
@@ -115,7 +117,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Insta-Explosion Creepers (sets their Fuse value to 0, making it so creepers immediately explode when close enough)
 - Auto-Ignited Creepers (sets the ignited value of creepers to true upon spawning, making creepers live only to explode right after. Deadly when combined with insta-explosion creepers)
 - nothingPersonalKid (makes entities immediately teleport right to you upon targeting)
-# Misc stuff
+# Other random mod details
 - Bonemeal is useable on sugarcanes.
 - Regeneration potions can be made into Poison potions with a fermented spider eye.
 - Decreased the coal block smelting time from 16000 -> 14400 ticks (72 items), making it true to its crafting recipe.

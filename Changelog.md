@@ -2,6 +2,7 @@
 - Slightly modified the Repair Torch Texture.
 - Flipped the Repair Torch recipe.
 - Added support for the Repair Torch and Totem of Undying recipe.
+- Removed Mini Shield and Shield Potion because it didn't work the way I hoped it would.
 # 3.3.1
 - Improved Entity Provoker aiming.
 - Added a Repair Torch cause I kinda forgor to do that in 3.3.0.

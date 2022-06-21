@@ -55,7 +55,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Bandage
 - Medkit
 - Medmist
-- Repair Torch
+- Repair Torch (Has a duration of 200 and repairs whatever item you hold in your off-hand. Has a 0.15-second cooldown and repairs 2 damage points per use.)
 - Entity Provoker
 
 # Potions (and effects)

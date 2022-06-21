@@ -56,7 +56,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Medkit
 - Medmist
 - Repair Torch (Has a duration of 200 and repairs whatever item you hold in your off-hand. Has a 0.15-second cooldown and repairs 2 damage points per use.)
-- Entity Provoker
+- Entity Provoker (Upon right-clicking any entity with it, it will automatically rotate itself to a certain position and shoot an arrow that deals 0 damage. This is to get any entity that gets hit from the arrow to attack it (ex: you can make an iron golem kill a pig))
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)
@@ -84,6 +84,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Fling. Higher amplifier = more intense fling.
 - Lethal Poison (Combo of Poison + Fragility, brewable with a Poison Potion and a wither rose)
 - Agony (any entity that takes damage will keep taking that damage until the effect wears off or they die, essentially poison/withering but without a damage cap)
+- Uno Reverse (literally just the uno reverse card but in potion form except you can increase the amplifier to multiply the damage reflected)
 
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)

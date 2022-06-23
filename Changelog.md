@@ -1,3 +1,5 @@
+# 3.3.4
+- Fixed the Repair Torch dealing 2 damage to itself upon each use instead of 1 like every other tool.
 # 3.3.3
 Haha, three.
 - Item Duping, Agony, and Uno Reverse are now affected by both versions of Time Reversing. (and fixed a couple other vanilla effects that didn't work properly)

@@ -1,8 +1,6 @@
 # 3.3.9
 - Fixed Lava and Water bow projectiles being invisible.
-- Renamed "Ice Bow" to "Snow Bow" and changed the registry id to snow_bow.
-- Removed Ice Arrow.
-- The Snow Bow will shoot snow blocks instead of ice arrows.
+- Removed Ice Bow and Ice Arrow.
 # 3.3.8
 - Removed Lava Arrow and Water Arrows.
 - Instead of shooting Water Arrows from a Water Bow (same to Lava Bow), the bows now use water buckets or lava buckets as ammo. You will get an empty bucket as soon as an arrow is shot.

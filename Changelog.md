@@ -1,3 +1,8 @@
+# 3.3.5
+- Replaced "bought" with "purchased" in the shop purchase message because why not.
+- Removed brackets from the item names when buying/selling items
+- Replaced TNT Bow with Grenade Launcher.
+- Removed TNT Arrow.
 # 3.3.4
 - Fixed the Repair Torch dealing 2 damage to itself upon each use instead of 1 like every other tool.
 # 3.3.3

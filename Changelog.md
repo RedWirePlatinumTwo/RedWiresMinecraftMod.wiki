@@ -1,3 +1,5 @@
+# 3.3.6
+- Fixed NFT effect displaying the wrong message upon dying.
 # 3.3.5
 - Replaced "bought" with "purchased" in the shop purchase message because why not.
 - Removed brackets from the item names when buying/selling items

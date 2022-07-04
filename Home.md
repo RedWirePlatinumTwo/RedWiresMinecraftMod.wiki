@@ -11,7 +11,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 # Weapons
 - Lava Bow (Combine a Bow and a lava bucket with a Smithing table)
 - Water Bow (Same as Lava Bow, but with Water Buckets. And no, you can not use this to sneak water into the nether.)
-- TNT Bow (Combine as the Lava Bow once again, but replace the lava bucket with a TNT block.)
+- Grenade Launcher (Combine as the Lava Bow once again, but replace the lava bucket with a grenade.)
 - Block-Placing bow (The block placed is based on the last slot of your Hotbar (slot 8), to craft it, you smith a bow and a Dispenser)
 - Sandgrave Bow (instantly spawns a 9x9x5 (Length, Width, Height) sand pit, used mainly to suffocate an enemy. Totally not a reference to anything in particular)
 - Real Knife (Unobtainable in Survival, deals 99 damage)

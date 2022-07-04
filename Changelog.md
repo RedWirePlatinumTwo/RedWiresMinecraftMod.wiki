@@ -1,3 +1,6 @@
+# 3.3.7
+- Made some more minor shop adjustments.
+- *Actually* fixed the NFT message.
 # 3.3.6
 - Fixed NFT effect displaying the wrong message upon dying.
 # 3.3.5

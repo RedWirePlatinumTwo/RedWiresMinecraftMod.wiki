@@ -1,3 +1,7 @@
+# 3.3.8
+- Removed Lava Arrow and Water Arrows.
+- Instead of shooting Water Arrows from a Water Bow (same to Lava Bow), the bows now use water buckets or lava buckets as ammo. You will get an empty bucket as soon as an arrow is shot.
+- Due to a bug existing a while ago that acted weird when buying buckets *finally* being patched, the namespace is no longer needed when buying/selling items. It does still apply for buying enchantment books however.
 # 3.3.7
 - Made some more minor shop adjustments.
 - *Actually* fixed the NFT message.

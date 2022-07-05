@@ -2,6 +2,7 @@
 - Fixed Lava and Water bow projectiles being invisible.
 - Removed Ice Bow and Ice Arrow.
 - Gave the Grenade Launcher a brown-ish tint due to it blending in with the inventory colors a bit too much.
+- Grenade Launcher projectile stats are the same as water and lava arrow projectiles (I forgot to change them from the default MCreator bow stats)
 # 3.3.8
 - Removed Lava Arrow and Water Arrows.
 - Instead of shooting Water Arrows from a Water Bow (same to Lava Bow), the bows now use water buckets or lava buckets as ammo. You will get an empty bucket as soon as an arrow is shot.

@@ -1,3 +1,8 @@
+# 3.4.1
+- The Sandgrave bow will only replace air blocks with sand.
+- Changed Sandgrave projectile texture to a sand block.
+- Changed Block Placing Bow projectile texture to a grass block.
+- The Frozen effect will do nothing if Debuff Immunity is applied instead of freezing you for 0.05 seconds.
 # 3.4.0
 - Remastered the Ice bow, now named "Freeze bow", better than before!
 - Added a "Frozen" effect. When active, it forces entities to stay in place and covers them in ice (only replaces air blocks). When the effect ends, the ice disappears. Blazes will also have Fragility applied, making it take x2 damage.

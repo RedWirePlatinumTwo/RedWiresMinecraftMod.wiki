@@ -23,6 +23,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Shotgun (range-based damage, can deal up to 10 damage)
 - Land Mine
 - Jerry Can (Duration of 128, places oil blocks that can spread fires quickly)
+- Freeze Bow
 
 # Foods
 - Cooked Egg (heals 5 hunger bars)

@@ -23,7 +23,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Shotgun (range-based damage, can deal up to 10 damage)
 - Land Mine
 - Jerry Can (Duration of 128, places oil blocks that can spread fires quickly)
-- Freeze Bow
+- Freeze Bow (Freezes entities for 3 seconds, additionally applies Fragility to Blazes.)
 
 # Foods
 - Cooked Egg (heals 5 hunger bars)
@@ -73,7 +73,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Blindness (brewable with a glowing potion and a fermented spider eye. When applied to regular entities, their follow range changes to 2)
 - Hunger (brewable with Rotten Flesh)
 - Fragility (effected entities take x2 more damage from all sources, brewable with a resistance potion and fermented spider eye. Brewable with a Resistance potion and fermented spider eye)
-- Item Duping (changes the stack count for the item you hold in your main hand + off hand to 64 for each tick. Brewable with the infinity item)
+- Item Duping (changes the stack count for the item you hold in your main hand + off-hand to 64 for each tick. Brewable with the infinity item)
 - Milk potion (made this purely to not have to remove effects from entities with the /effect command. Brewable with a bucket of milk)
 - Time Reversing (Increases all non-instant effect time on the player. I don't know why I made this!!!!!!!!!!!! Higher amplifier = greater time increase. Brewable with the Hourglass)
 - Time Reversing Alt (Time Reversing, except it also increases its own time. Brewable with an Infinity item and a Time Reversing potion)
@@ -83,6 +83,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Lethal Poison (Combo of Poison + Fragility, brewable with a Poison Potion and a wither rose)
 - Agony (any entity that takes damage will keep taking that damage until the effect wears off or they die, essentially poison/withering but without a damage cap)
 - Uno Reverse (literally just the uno reverse card but in potion form except you can increase the amplifier to multiply the damage reflected)
+- Frozen (Forces entities to stay still and places ice relative to their width and height, suffocating the entity.)
 
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)
@@ -94,7 +95,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - imFuckingPissedMode (the polar opposite of insanityMode where you can one-shot about every entity, for the sake of releasing your anger on block game.)
 - relentlessFire (magma blocks set you on fire + being on fire will spawn more fire on blocks unless you can extinguish yourself)
 ---
-- nightmareMode (Makes minecraft *even harder*, an idea my friend came up with. What this mode does:
+- nightmareMode (Makes Minecraft *even harder*, an idea my friend came up with. What this mode does:
 - Gives you a death countdown that is 20 minutes long. Chests are scattered around the map that have the time reversing potion that push the countdown back by 3 minutes.
 - Begin with 10 health points instead of 20. Increasing your max health is by equipping armor with a protection value over 10.
 - Creepers have an explosion force of 64 instead of 3.
@@ -104,7 +105,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Ender dragon hits have a 10% chance to launch you off the map (through applying fling III for 2 seconds)
 - Pillager commanders wield chainsaws.
 - The /shop command cannot be used.
-- Taking drowning damage (or any damage while drowning) pushes you into the water, similar to early minecraft versions.
+- Taking drowning damage (or any damage while drowning) pushes you into the water, similar to early Minecraft versions.
 - Automatically changes a few other gamerules to the following:
 - universalAnger: true
 - forgiveDeadPlayers: false
@@ -212,7 +213,7 @@ Items (by their item IDs), and their corresponding prices:
 # Infblockplacing command
 - Toggles whether blocks should be consumed when you shoot the block placing bow.
 # Back command
-- Teleports you back to your last death spot. Apparently this was a thing in early minecraft versions, so I simply added it back.
+- Teleports you back to your last death spot. Apparently this was a thing in early Minecraft versions, so I simply added it back.
 # Autosmelt command
 - Executing this will go through your inventory and smelt items that can be smelted if you have enough fuel; if you don't, the command stops. The command itself can be executed without cheats. The following sub-commands are as follows:
 - autosmelt addfuel - Adds fuel, only accepts charcoal, coal or coal blocks. (to balance the powerfulness of being able to smelt items instantly, fuel items only give half their fuel)

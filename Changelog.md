@@ -1,3 +1,8 @@
+# 3.4.0
+- Remastered the Ice bow, now named "Freeze bow", better than before!
+- Added a "Frozen" effect. When active, it forces entities to stay in place and covers them in ice (only replaces air blocks). When the effect ends, the ice disappears. Blazes will also have Fragility applied, making it take x2 damage.
+- The Debuff Immunity effect removes the Frozen Effect.
+- Time Reversing + Time Reversing alt effects increase Freezing time.
 # 3.3.9
 - Fixed Lava and Water bow projectiles being invisible.
 - Removed Ice Bow and Ice Arrow.

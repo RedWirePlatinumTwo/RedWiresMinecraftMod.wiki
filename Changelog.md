@@ -1,3 +1,5 @@
+# 3.4.2
+- Entities killed from being frozen will automatically thaw out instead of having the ice blocks remain.
 # 3.4.1
 - The Sandgrave bow will only replace air blocks with sand.
 - Changed Sandgrave projectile texture to a sand block.

@@ -1,3 +1,8 @@
+# 3.5.1
+- The Block Replacing Stick can no longer replace bedrock.. again.
+- Decreased Block Replacing Stick duration from inf -> 384.
+- *slightly* Decreased Freeze Bow damage from 5 -> 4 damage points per projectile.
+- Decreased Flamethrower Damage from 4 -> 2 damage points per projectile.
 # 3.5.0
 - Removed Diamonds from the Ender Stick recipe.
 - Decreased Ender Stick duration from 100 -> 50.

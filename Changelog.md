@@ -1,3 +1,6 @@
+# 3.5.2
+- Increased Time Chest spawn probability for nightmare mode (per 1,000,000 chunks) from 100,000 -> 200,000.
+- Time Chests can spawn in any dimension instead of just the surface.
 # 3.5.1
 - The Block Replacing Stick can no longer replace bedrock.. again.
 - Decreased Block Replacing Stick duration from inf -> 384.

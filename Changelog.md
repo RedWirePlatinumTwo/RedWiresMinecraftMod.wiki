@@ -1,6 +1,8 @@
 # 3.5.2
-- Fixed Time Chest structure spawning so they *should* spawn like bonus chests.
+It's come to my concern that chests with the Time Reversing potion spawn a block under the world instead of directly on blocks like bonus chests. Another thing is that the chests were *way too easy* to find.
 - Time Chests can spawn in any dimension instead of just the surface.
+- Set Time Chest structure offset to 0 1 0.
+- Decreased Time Chest spawn probability (per 1,000,000 chunks) from 100,000 -> 10,000.
 # 3.5.1
 - The Block Replacing Stick can no longer replace bedrock.. again.
 - Decreased Block Replacing Stick duration from inf -> 384.

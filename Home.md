@@ -31,7 +31,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Baguette (bread but l o n g, combinable with 2 pieces of bread and 10 hunger bars (x2 bread), as you'd probably expect)
 - Burger (combination of Bread and Cooked Beef, heals 13 hunger bars)
 - Godly Apple (Gives the same effects of an enchanted golden apple but with a +1 amplifier to most effects)
-- Recall Potion (Only obtainable in Survival via killing Slimes or Magma Cubes (small ones only) with a 6% chance of success, this increases by another 3% for each level of Looting. Teleports you to the Surface (if you are not already there) and then to the last place you right clicked a bed. If you did not set a spawn point, the default will simply be the world spawn point. This is named as a potion but it's built off of the base of a food item because it's easier to make slimes drop it code-wise.)
 
 # Misc. Items
 - Wither Spawn Egg
@@ -39,6 +38,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Ender Dragon Spawn Egg
 - Illusioner Spawn Egg
 - Snow Golem Spawn Egg
+- Recall Potion (teleports you wherever you last right-clicked a bed in the surface world, or to just the default world spawn if you never right clicked on a bed. Slimes have a chance to drop this, and increases for each level of Looting.)
 - Wolf Item Manager (right-clicking on a tamed wolf lets them pick up loot. if they currently have something equipped, they'll drop it to you).
 - Block Replacing Stick (replaces any block with the last slot in your Hotbar aka slot 8. you also get the block you replaced back)
 - Auto-Bridger (automatically places block below you, block being based on slot 8 of your inventory, aka the last slot of your hotbar)

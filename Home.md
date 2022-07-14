@@ -110,6 +110,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - universalAnger: true
 - forgiveDeadPlayers: false
 - doKillCreepers: false
+- Spiders can latch onto you, dealing constant damage like fire. However, it makes spiders able to be insta-killed.
 - Oh... and don't try drinking milk to get rid of the death countdown effect. That's only going to kill you faster.)
 ---
 - ImmunityNeutrality (toggles whether or not Buff Immunity and Debuff Immunity can co-exist as potion effects)

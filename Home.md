@@ -9,21 +9,21 @@
 no lol, I just thought of mod ideas in my head and then made it real.
 
 # Weapons
-- Lava Bow (Combine a Bow and a lava bucket with a Smithing table)
-- Water Bow (Same as Lava Bow, but with Water Buckets.)
-- Grenade Launcher (Same as the Lava Bow once again, but replace the lava bucket with a grenade.)
-- Block-Placing bow (The block placed is based on the last slot of your Hotbar (slot 8), to craft it, you smith a bow and a Dispenser)
+- Lava Bow (Uses lava buckets as ammo, places lava wherever the projectile lands, deals 8 damage per hit)
+- Water Bow (Uses water buckets as ammo, places water wherever the projectile lands... except when in the nether. deals 8 damage per hit)
+- Grenade Launcher (Launches grenades that explode instantly instead of having a 1.5s delay.)
+- Block-Placing bow (The block placed is based on the last slot of your Hotbar (slot 8))
 - Sandgrave Bow (instantly spawns a 9x9x5 (Length, Width, Height) sand pit, used mainly to suffocate an enemy. Totally not a reference to anything in particular)
 - Real Knife (Unobtainable in Survival, deals 99 damage)
-- Molotov (burns a 5x5x5 area and can be thrown slightly further than potions)
-- Flame Thrower (Burns a 3x3x3 area)
+- Molotov (burns a 5x5x5 area and can be thrown slightly further than potions, deals 4 damage if the molotov directly hits an entity.)
+- Flame Thrower (Burns a 3x3x3 area, deals 2 damage per projectile)
 - Chainsaw (Added as part of nightmareMode, deals 100,000 damage.)
-- Grenade (Same explosion power as TNT, with a delay of a creeper ignition)
-- Sniper (deals 20 damage and has a very high range but with a 2 second cooldown)
+- Grenade (Somewhat like TNT, has a 1.5s delay before exploding)
+- Sniper (deals 20 damage and has a very high range with a 2-second cooldown)
 - Shotgun (range-based damage, can deal up to 10 damage)
-- Land Mine
+- Land Mine (Instantly explodes upon touch, can also cause chain explosions with other land mines)
 - Jerry Can (Duration of 128, places oil blocks that can spread fires quickly)
-- Freeze Bow (Freezes entities for 3 seconds, additionally applies Fragility to Blazes.)
+- Freeze Bow (Freezes entities for 3 seconds, additionally applies Fragility to Blazes. Deals 4 damage per hit, has lower damage to compensate for the suffocation gimmick.)
 
 # Foods
 - Cooked Egg (heals 5 hunger bars)

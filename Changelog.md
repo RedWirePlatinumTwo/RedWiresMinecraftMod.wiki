@@ -2,6 +2,7 @@
 - Removed Diamonds from the Ender Stick recipe.
 - Decreased Ender Stick duration from 100 -> 50.
 - Increased Ender Stick cooldown from 0.5s -> 1s.
+- The Ender Stick can no longer be used to break blocks.
 - In nightmare mode, spiders can latch onto you, dealing constant damage. However, they can be one-shot upon latching onto you.
 - Removed the 'IsFlying' Variable. With this, the only time the flying effect *won't* automatically attempt to make you fly is if you have the Time Reversing or Time Reversing Alt effects applied.
 # 3.4.2

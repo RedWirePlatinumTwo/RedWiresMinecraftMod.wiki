@@ -11,7 +11,7 @@
 - Applied bow cooldown to the freeze bow because I accidentally made this bow spammable without cheats.
 - Changed the freeze bow projectile texture to a snowflake.
 - The frozen effect replaces all blocks with ice around an entity to ensure it is frozen instead of just replacing air blocks.
-- Improved the Freeze Effect.
+- Improved the Frozen Effect.
 - Fixed a minor bug where feeding wolves cookies in creative mode (with cheats also enabled) would remove the cookie from your inventory, despite the fact the cookie is only supposed to be removed if you're *not* in creative mode.
 - *Actually* Increased Ender Stick cooldown time from 0.5s -> 1s.
 - Added Entity Dragger. Right-click on an entity and it'll follow your cursor, right-click on it again to release the entity.

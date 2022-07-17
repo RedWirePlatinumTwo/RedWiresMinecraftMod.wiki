@@ -1,3 +1,20 @@
+# 3.6.0
+- Removed all of the following hidden effects:
+1. fling
+2. farding
+3. real knife cooldown
+4. vine boom cooldown
+5. eat cooldown
+6. ender stick cooldown
+- because it just doesn't fit in terms of being "potion" effects. All the above effects are now NBT data stuff stored in entities.
+- Fixed a (very annoying) bug where if you manage to hit yourself with a freeze bow projectile, you become constantly frozen with little to no way to escape.
+- Applied bow cooldown to the freeze bow because I accidentally made this bow spammable without cheats.
+- Changed the freeze bow projectile texture to a snowflake.
+- Improved the Freeze Effect.
+- Fixed a minor bug where feeding wolves cookies in creative mode (with cheats also enabled) would remove the cookie from your inventory, despite the fact the cookie is only supposed to be removed if you're *not* in creative mode.
+- *Actually* Increased Ender Stick cooldown time from 0.5s -> 1s.
+- Added Entity Dragger. Right-click on an entity and it'll follow your cursor, right-click on it again to release the entity.
+- Flame Throwers and Fire Extinguishers now extinguish/create fires if the projectile hits a player.
 # 3.5.2
 It's come to my concern that chests with the Time Reversing potion spawn a block under the world instead of directly on blocks like bonus chests. Another thing is that the chests were *way too easy* to find.
 - Time Chests can spawn in any dimension instead of just the surface.

@@ -15,7 +15,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Block-Placing bow (The block placed is based on the last slot of your Hotbar (slot 8))
 - Sandgrave Bow (instantly spawns a 9x9x5 (Length, Width, Height) sand pit, used mainly to suffocate an enemy. Totally not a reference to anything in particular)
 - Real Knife (Unobtainable in Survival, deals 99 damage)
-- Molotov (burns a 5x5x5 area and can be thrown slightly further than potions, deals 4 damage if the molotov directly hits an entity.)
+- Molotov (burns a 5x5x5 area and can be thrown slightly further than potions, deals 4 damage if the Molotov directly hits an entity.)
 - Flame Thrower (Burns a 3x3x3 area, deals 2 damage per projectile)
 - Chainsaw (Added as part of nightmareMode, deals 100,000 damage.)
 - Grenade (Somewhat like TNT, has a 1.5s delay before exploding)
@@ -23,7 +23,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Shotgun (range-based damage, can deal up to 10 damage)
 - Land Mine (Instantly explodes upon touch, can also cause chain explosions with other land mines)
 - Jerry Can (Duration of 128, places oil blocks that can spread fires quickly)
-- Freeze Bow (Freezes entities for 3 seconds, additionally applies Fragility to Blazes. Deals 4 damage per hit, has lower damage to compensate for the suffocation gimmick.)
+- Freeze Bow (Freezes entities for 3 seconds, additionally applies Fragility to Blazes. Deals 4 damage per hit, and has lower damage to compensate for the suffocation gimmick.)
 
 # Foods
 - Cooked Egg (heals 5 hunger bars)
@@ -38,10 +38,10 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Ender Dragon Spawn Egg
 - Illusioner Spawn Egg
 - Snow Golem Spawn Egg
-- Recall Potion (teleports you wherever you last right-clicked a bed in the surface world, or to just the default world spawn if you never right clicked on a bed. Slimes have a chance to drop this, and increases for each level of Looting.)
+- Recall Potion (teleports you wherever you last right-clicked a bed in the surface world, or to just the default world spawn if you never right-clicked on a bed. Slimes have a chance to drop this, and it increases for each level of Looting.)
 - Wolf Item Manager (right-clicking on a tamed wolf lets them pick up loot. if they currently have something equipped, they'll drop it to you).
 - Block Replacing Stick (replaces any block with the last slot in your Hotbar aka slot 8. you also get the block you replaced back)
-- Auto-Bridger (automatically places block below you, block being based on slot 8 of your inventory, aka the last slot of your hotbar)
+- Auto-Bridger (automatically places block below you, block being based on slot 8 of your inventory, aka the last slot of your Hotbar)
 - Slime Trap (Applies Slowness II to an entity upon being stepped on. Does not apply for entities with Slowness II or higher, but does for entities with Slowness I)
 - Ender Stick (Increases your reach distance to 32 and allows you to teleport anywhere within that range. Damages you for 4 hearts like an ender pearl.)
 - Entity to Spawn Egg Converter (has a registry name of entity_egg_converter for the sake of name shortening. Does not work properly with named mobs, though you could rename a mob (ex: a wolf) to another entity (ex: "wither") and you would get the wither spawn egg)
@@ -53,8 +53,9 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Bandage
 - Medkit
 - Medmist
-- Repair Torch (Has a duration of 200 and repairs whatever item you hold in your off-hand. Has a 0.15-second cooldown and repairs 2 damage points per use. Cannot repair other Repair Torches to prevent infinite tool repairing.)
-- Entity Provoker (Upon right-clicking any entity with it, it will automatically rotate itself to a certain position and shoot an arrow that deals 0 damage. This is to get any entity that gets hit from the arrow to attack it (ex: you can make an iron golem kill a pig))
+- Repair Torch (Has a duration of 200 and repairs whatever item you have in your off-hand. Has a 0.15-second cooldown and repairs 2 damage points per use. Cannot repair other Repair Torches to prevent infinite tool repairing.)
+- Entity Provoker (Upon right-clicking any entity with it, it will automatically rotate itself to a certain position and shoot an arrow that deals 0 damage. This is to get any entity that gets hit by the arrow to attack it (ex: you can make an iron golem kill a pig))
+- Entity Dragger (right-click on an entity with this item to drag it wherever with your cursor, and right-click on it again with the item to release it.)
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)
@@ -77,9 +78,8 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Milk potion (made this purely to not have to remove effects from entities with the /effect command. Brewable with a bucket of milk)
 - Time Reversing (Increases all non-instant effect time on the player. I don't know why I made this!!!!!!!!!!!! Higher amplifier = greater time increase. Brewable with the Hourglass)
 - Time Reversing Alt (Time Reversing, except it also increases its own time. Brewable with an Infinity item and a Time Reversing potion)
-- Amplifier Increaser (self explanatory. Brewable with Upvote)
-- Death Countdown. self explanatory.
-- Fling. Higher amplifier = more intense fling.
+- Amplifier Increaser (self-explanatory. Brewable with Upvote)
+- Death Countdown. self-explanatory.
 - Lethal Poison (Combo of Poison + Fragility, brewable with a Poison Potion and a wither rose)
 - Agony (any entity that takes damage will keep taking that damage until the effect wears off or they die, essentially poison/withering but without a damage cap)
 - Uno Reverse (literally just the uno reverse card but in potion form except you can increase the amplifier to multiply the damage reflected)
@@ -95,7 +95,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - relentlessFire (magma blocks set you on fire + being on fire will spawn more fire on blocks unless you can extinguish yourself)
 ---
 - nightmareMode (Makes Minecraft *even harder*, an idea my friend came up with. What this mode does:
-- Gives you a death countdown that is 20 minutes long. Chests are scattered around the map that have the time reversing potion that push the countdown back by 3 minutes.
+- Gives you a death countdown that is 20 minutes long. Chests are scattered around the map that have the time-reversing potion that push the countdown back by 3 minutes.
 - Begin with 10 health points instead of 20. Increasing your max health is by equipping armor with a protection value over 10.
 - Creepers have an explosion force of 64 instead of 3.
 - Raw meat has a 90% chance to give you poison III for 50 seconds.

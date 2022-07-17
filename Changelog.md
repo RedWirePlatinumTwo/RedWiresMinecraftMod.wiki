@@ -15,6 +15,8 @@
 - *Actually* Increased Ender Stick cooldown time from 0.5s -> 1s.
 - Added Entity Dragger. Right-click on an entity and it'll follow your cursor, right-click on it again to release the entity.
 - Flame Throwers and Fire Extinguishers now extinguish/create fires if the projectile hits a player.
+- Withers can be frozen with the freeze bow, but get frozen for 1.5 seconds instead of 3 seconds.
+- Withers can no longer be constipated (you can give them laxatives because funny)
 # 3.5.2
 It's come to my concern that chests with the Time Reversing potion spawn a block under the world instead of directly on blocks like bonus chests. Another thing is that the chests were *way too easy* to find.
 - Time Chests can spawn in any dimension instead of just the surface.

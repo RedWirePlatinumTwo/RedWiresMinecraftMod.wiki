@@ -131,6 +131,8 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Increased all wood fences smelt time from 150 -> 500 ticks (2.5 items)
 - Killing entities gives you points based on their max health x10, except for the wither which gives 9,000,000 points and the ender dragon giving 27,000,000.
 - Crying obsidian can be smelted or blasted into regular obsidian
+- Entities can be flung if you change ForgeData.Fling to true because why not
+- If weaponspam is set to true, freeze time will stack for withers.
 
 # Shitpost stuff
 - Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regeneration, Saturation, Resistance and Slow Falling (unless a player is holding it, then they get Flying instead) and damages the enemy.)

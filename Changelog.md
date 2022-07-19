@@ -1,3 +1,7 @@
+# 3.6.1
+- Decreased NightmareMode enderdragon fling time, but increased the fling velocity.
+- Entities can be flung if you change ForgeData.Fling to true because why not
+- If weaponspam is set to true, freeze time will stack for withers.
 # 3.6.0
 - Removed all of the following hidden effects:
 1. fling

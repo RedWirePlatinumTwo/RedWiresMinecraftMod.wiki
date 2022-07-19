@@ -1,3 +1,6 @@
+# 3.6.2
+- Increased Freeze Bow cooldown time from 1.1s -> 3s.
+- Increased Grenade Launcher cooldown time from 1.1s -> 1.5s.
 # 3.6.1
 - Decreased NightmareMode enderdragon fling time, but increased the fling velocity.
 - Entities can be flung if you change ForgeData.Fling to true because why not

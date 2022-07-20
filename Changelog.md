@@ -10,6 +10,7 @@
 - Entities can be flung if you change ForgeData.Fling to true because why not
 - If weaponspam is set to true, freeze time will stack for withers.
 # 3.6.0
+- slightly changed the Seizure effect
 - Removed all of the following hidden effects:
 1. fling
 2. farding

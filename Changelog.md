@@ -1,6 +1,6 @@
 # 3.6.3
 - Flame Throwers and Fire extinguisher projectiles now float and have a max lifespan of 5 seconds.
-- Upscaled + blurred the Fire Extinguisher smoke texture.
+- Upscaled + blurred the Fire Extinguisher projectile texture.
 - Slightly modified the Points-Per-Minute tick counter (instead of adding up to 1200 and resetting to 0, it decreases to 0 and resets to 1200)
 # 3.6.2
 - Increased Freeze Bow cooldown time from 1.1s -> 3s.

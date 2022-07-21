@@ -2,6 +2,8 @@
 - Flame Throwers and Fire extinguisher projectiles now float and have a max lifespan of 5 seconds.
 - Upscaled + blurred the Fire Extinguisher projectile texture.
 - Slightly modified the Points-Per-Minute tick counter (instead of adding up to 1200 and resetting to 0, it decreases to 0 and resets to 1200)
+-Tweaked Medkit healing (instead of just healing to 20 health exactly, it heals to your full health)
+- changed gottaGoFast Swiftness from Swiftness II to Swiftness III
 # 3.6.2
 - Increased Freeze Bow cooldown time from 1.1s -> 3s.
 - Increased Grenade Launcher cooldown time from 1.1s -> 1.5s.

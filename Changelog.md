@@ -1,3 +1,5 @@
+# 3.6.4
+- Bandages heal up to 3/4 of your max health instead of just up to 15 health points.
 # 3.6.3
 - Flame Throwers and Fire extinguisher projectiles now float and have a max lifespan of 5 seconds.
 - Upscaled + blurred the Fire Extinguisher projectile texture.

@@ -1,5 +1,5 @@
 # 3.7.0
-- Added a /shop donate command, allowing you to donate points to other players. You could even donate to yourself if you want.
+- Added a '/shop donate' command, allowing you to donate points to other players. You could even donate to yourself if you want.
 # 3.6.4
 - Bandages heal up to 3/4 of your max health instead of just up to 15 health points.
 # 3.6.3

@@ -233,4 +233,4 @@ Similar to the /enchantment command, this is based on the item you hold in your 
 # Cmdrepeat command
 - Lets you repeat a command a given amount of times, max 50,000.
 # Sethealth command
-- Lets you set the health of specified entities. Minimum health limit is 0.
+- Lets you set the health of specified entities. Minimum health limit is 1.

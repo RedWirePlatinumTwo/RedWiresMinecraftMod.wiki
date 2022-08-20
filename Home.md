@@ -116,6 +116,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Insta-Explosion Creepers (sets their Fuse value to 0, making it so creepers immediately explode when close enough)
 - Auto-Ignited Creepers (sets the ignited value of creepers to true upon spawning, making creepers live only to explode right after. Deadly when combined with insta-explosion creepers)
 - gottaGoFast (makes entities that target you (or other entities) gain Swiftness III)
+
 # Other random mod details
 - Bonemeal is useable on sugarcanes.
 - Regeneration potions can be made into Poison potions with a fermented spider eye.
@@ -133,6 +134,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Crying obsidian can be smelted or blasted into regular obsidian
 - Entities can be flung if you change ForgeData.Fling to true because why not
 - If weaponspam is set to true, freeze time will stack for withers.
+- Harvesting wheat with an item with the Fortune command will give you more wheat instead of just more seeds.
 
 # Shitpost stuff
 - Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regeneration, Saturation, Resistance and Slow Falling (unless a player is holding it, then they get Flying instead) and damages the enemy.)

@@ -154,7 +154,7 @@ Command Arguments:
 - ppm `[amount]` (Adds a specific number of points to your balance every minute, cost to increase your Points-Per-Minute is 10,000 (actually increases by 1,500 per 10,000 points you have.) Max you can increase your ppm for each command executed is 50,000 times to prevent major lag spikes)
 - ppm set (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
 - ppm chatnotifs `[boolean]` (turns the chat notifications on or off)
-- buyenchantment `[fullenchantmentid]` `[level]` (Gives you an enchantment book with the provided enchantment and level. Base price for the enchantment book itself is 100,000 points. When buying an enchantment (such as sharpness for example), you HAVE to type it out like this: "minecraft:sharpness"` (including quotes). Certain points get added based on the max level of said enchantment, which goes by the following: (max level, and the price per level)
+- buyenchantment `[fullenchantmentid]` `[level]` (Gives you an enchantment book with the provided enchantment and level. Base price for the enchantment book itself is 100,000 points. When buying an enchantment (such as sharpness for example), you HAVE to type it out like this: `"minecraft:sharpness"` (including quotes). Certain points get added based on the max level of said enchantment, which goes by the following: (max level, and the price per level)
 - 1: 51,000
 - 2: 25,500
 - 3: 17,000

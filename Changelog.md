@@ -1,3 +1,5 @@
+# 3.8.2
+- Decreased Y axis TP for slimes (when doSlimeSpawning is off) from -128 -> -2000.
 # 3.8.1
 - Set number limits for a majority of shop commands.
 - '/shop buyenchantment' no longer gives you an enchanted book with a level of 0 or a blank book entirely if the enchantment id is invalid.

@@ -158,7 +158,7 @@ Command Arguments:
 - 3: 17,000
 - 4: 12,750
 - 5: 10,200
-- buylevels (Cost to buy each level is 200,000 points. Absolute max level you can have in-game is 1,000,000,000. There is a 50,000 limit for each time the command is run to prevent the game from lagging a lot)
+- buylevels `[level]` (Cost to buy each level is 200,000 points. Absolute max level you can have in-game is 1,000,000,000. There is a 50,000 limit for each time the command is run to prevent the game from lagging a lot)
 - gacha (I fucking hate games with gacha)
 - donate `[player]` `[amount]` (gives the specified player an amount of points. If the amount is above your max balance then it will be set to your balance. If it is negative, then it will be set to 0)
 
@@ -223,6 +223,12 @@ Items (by their item IDs), and their corresponding prices:
 - autosmelt setfuel - allows you to set your fuel to any amount, requires cheats to be enabled.
 # Durability command
 Similar to the /enchantment command, this is based on the item you hold in your main hand.
-- durability set - sets the durability of the item.
-- durability damage - damages the durability by the given amount.
+- durability set `[amount]` - sets the durability of the item.
+- durability damage `[amount]` - damages the durability by the given amount.
 - durability reset - makes the item good as new.
+# Fling command
+- Flings specified entities.
+# Cmdrepeat command
+- Lets you repeat a command a given amount of times, max 50,000.
+# Sethealth command
+- Lets you set the health of specified entities. Minimum health limit is 0.

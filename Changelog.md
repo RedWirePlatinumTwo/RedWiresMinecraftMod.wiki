@@ -1,6 +1,6 @@
 # 3.8.0
 - Fixed a bug where my dumbass COMPLETELY disabled the cooldown for the Ender stick.
-- With MCreator 2022.2 being out, all commands finally have their own parameter names! No more seeing <arguments> and having to rely purely on the wiki for mod params.. for the most part anyway.
+- With MCreator 2022.2 being out, all commands finally have their own parameter names! No more seeing `[<arguments>]` and having to rely purely on the wiki for mod params.. for the most part anyway.
 - Changed Mod title to "RedWire's Miscellaneous Mod"
 - Changed "/shop ppm notify" to "/shop ppm chatnotifs"
 - Removed "/shop buy [itemid] max"

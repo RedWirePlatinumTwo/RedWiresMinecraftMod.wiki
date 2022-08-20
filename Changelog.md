@@ -3,10 +3,10 @@
 - With MCreator 2022.2 being out, all commands finally have their own parameter names! No more seeing `[<arguments>]` and having to rely purely on the wiki for mod params.. for the most part anyway.
 - Changed Mod title to "RedWire's Miscellaneous Mod"
 - Changed "/shop ppm notify" to "/shop ppm chatnotifs"
-- Removed "/shop buy [itemid] max"
+- Removed "/shop buy `[itemid]` max"
 - Removed "/shop buylevels max"
 - Removed "/shop ppm max"
-- Removed "/shop buyenchantment max"
+- Removed "/shop buyenchantment `[fullenchantmentid]` max"
 - Added an Iron Key item. Allows you to open Iron Doors without a button, pressure plate, etc. Essentially works like a portable button.
 - Changed the "EnderDragonFling" NBT name to "Fling"
 - Removed the "Fling" boolean value, replacing it with a number value instead.

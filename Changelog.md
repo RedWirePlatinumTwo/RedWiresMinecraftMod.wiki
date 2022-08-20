@@ -1,5 +1,6 @@
 # 3.8.1
 - Set number limits for a majority of shop commands.
+- '/shop buyenchantment' no longer gives you an enchanted book with a level of 0 or a blank book entirely if the enchantment id is invalid.
 # 3.8.0
 - Fixed a bug where my dumbass COMPLETELY disabled the cooldown for the Ender stick.
 - With MCreator 2022.2 being out, all commands finally have their own parameter names! No more seeing `[<arguments>]` and having to rely purely on the wiki for mod params.. for the most part anyway.

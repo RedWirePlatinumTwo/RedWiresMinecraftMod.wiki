@@ -3,6 +3,7 @@
 - With MCreator 2022.2 being out, all commands finally have their own parameter names! No more seeing `[<arguments>]` and having to rely purely on the wiki for mod params.. for the most part anyway.
 - Changed Mod title to "RedWire's Miscellaneous Mod"
 - If you don't have enough fuel to auto-smelt something, the error message will specify what item didn't get smelted.
+- Increased Entity Provoker arrow power from 3 -> 9.
 - Changed "/shop ppm notify" to "/shop ppm chatnotifs"
 - Removed "/shop buy `[itemid]` max"
 - Removed "/shop buylevels max"

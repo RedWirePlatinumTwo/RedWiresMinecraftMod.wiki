@@ -147,12 +147,12 @@ no lol, I just thought of mod ideas in my head and then made it real.
 Command Arguments:
 - balance (sends a chat with your balance)
 - balance set (Lets you manually change your balance to whatever number you type. You need to have cheats enabled to use this)
-- sell [itemid] [amount] (Sell a certain number of items, selling gives 80% of the buying price.. except for NFTs cause you get nothing xddddd)
-- buy [itemid] [amount] (Buy a certain number of items)
+- sell [itemid] `[amount]` (Sell a certain number of items, selling gives 80% of the buying price.. except for NFTs cause you get nothing xddddd)
+- buy [itemid] `[amount]` (Buy a certain number of items)
 - ppm [amount] (Adds a specific number of points to your balance every minute, cost to increase your Points-Per-Minute is 10,000 (actually increases by 1,500 per 10,000 points you have.) Max you can increase your ppm for each command executed is 50,000 times to prevent major lag spikes)
 - ppm set (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
-- ppm chatnotifs [boolean] (turns the chat notifications on or off)
-- buyenchantment [fullenchantmentid] [level] (Gives you an enchantment book with the provided enchantment and level. Base price for the enchantment book itself is 100,000 points. If buying a vanilla enchantment, then you can write `sharpness` instead of `"minecraft:sharpness"`. Certain points get added based on the max level of said enchantment, which goes by the following: (max level, and the price per level)
+- ppm chatnotifs `[boolean]` (turns the chat notifications on or off)
+- buyenchantment `[fullenchantmentid]` `[level]` (Gives you an enchantment book with the provided enchantment and level. Base price for the enchantment book itself is 100,000 points. If buying a vanilla enchantment, then you can write `sharpness` instead of `"minecraft:sharpness"`. Certain points get added based on the max level of said enchantment, which goes by the following: (max level, and the price per level)
 - 1: 51,000
 - 2: 25,500
 - 3: 17,000

@@ -1,3 +1,18 @@
+# 3.8.0
+- Fixed a bug where my dumbass COMPLETELY disabled the cooldown for the Ender stick.
+- With MCreator 2022.2 being out, all commands finally have their own parameter names! No more seeing <arguments> and having to rely purely on the wiki for mod params.. for the most part anyway.
+- Changed "/shop ppm notify" to "/shop ppm chatnotifs"
+- Removed "/shop buy [itemid] max"
+- Removed "/shop buylevels max"
+- Removed "/shop ppm max"
+- Removed "/shop buyenchantment max"
+- Added an Iron Key item. Allows you to open Iron Doors without a button, pressure plate, etc. Essentially works like a portable button.
+- Changed the "EnderDragonFling" NBT name to "Fling"
+- Removed the "Fling" boolean value, replacing it with a number value instead.
+- New misc function: Harvesting wheat with an item with the Fortune command will give you more wheat instead of just more seeds.
+- Added a "/fling" command, allowing you to fling any specified entity.
+- Added a "/cmdrepeat" command, allowing you to repeat a command a given amount of times.
+- Added a "/sethealth" command, allowing you to change the health to anything (but 0).
 # 3.7.0
 - Added a '/shop donate' command, allowing you to donate points to other players. You could even donate to yourself if you want.
 # 3.6.4

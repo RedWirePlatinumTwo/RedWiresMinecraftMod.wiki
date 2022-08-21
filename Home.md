@@ -101,7 +101,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Raw meat has a 90% chance to give you poison III for 50 seconds.
 - Cooked meat has a 5% chance to give you poison I for 20 seconds.
 - Being lit on fire gives you the fragility effect for 60 seconds.
-- Ender dragon hits have a 10% chance to launch you off the map (through applying fling III for 2 seconds)
+- Ender dragon hits have a 10% chance to launch you off the map
 - Pillager commanders wield chainsaws.
 - The /shop command cannot be used.
 - Taking drowning damage (or any damage while drowning) pushes you into the water, similar to early Minecraft versions.
@@ -132,7 +132,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Increased all wood fences smelt time from 150 -> 500 ticks (2.5 items)
 - Killing entities gives you points based on their max health x10, except for the wither which gives 9,000,000 points and the ender dragon giving 27,000,000.
 - Crying obsidian can be smelted or blasted into regular obsidian
-- Entities can be flung if you change ForgeData.Fling to true because why not
 - If weaponspam is set to true, freeze time will stack for withers.
 - Harvesting wheat with an item with the Fortune command will give you more wheat instead of just more seeds.
 

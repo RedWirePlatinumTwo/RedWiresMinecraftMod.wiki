@@ -1,3 +1,6 @@
+# 3.8.3
+- (Significantly) Decreased cmdrepeat max repeat number from 50,000 -> 1,000.
+- The cmdrepeat command will not execute the given command if there is another cmdrepeat inside of it. (Ex: "cmdrepeat 2 cmdrepeat 2 summon pig")
 # 3.8.2
 - Decreased Y axis TP for slimes (when doSlimeSpawning is off) from -128 -> -2000.
 # 3.8.1

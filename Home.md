@@ -229,6 +229,6 @@ Similar to the /enchantment command, this is based on the item you hold in your 
 # Fling command
 - Flings specified entities.
 # Cmdrepeat command
-- Lets you repeat a command a given amount of times, max 50,000.
+- Lets you repeat a command a given amount of times, max 1,000.
 # Sethealth command
 - Lets you set the health of specified entities. Minimum health limit is 1.

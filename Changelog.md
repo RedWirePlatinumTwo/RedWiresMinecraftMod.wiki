@@ -17,7 +17,7 @@
 - Added an Iron Key item. Allows you to open Iron Doors without a button, pressure plate, etc. Essentially works like a portable button.
 - Changed the "EnderDragonFling" NBT name to "Fling"
 - Removed the "Fling" boolean value, replacing it with a number value instead.
-- New misc function: Harvesting wheat with an item with the Fortune command will give you more wheat instead of just more seeds.
+- New misc procedure: Harvesting wheat with an item with the Fortune command will give you more wheat instead of just more seeds.
 - Added a "/fling" command, allowing you to fling any specified entity.
 - Added a "/cmdrepeat" command, allowing you to repeat a command a given amount of times.
 - Added a "/sethealth" command, allowing you to change the health to anything (but 0).

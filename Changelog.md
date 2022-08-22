@@ -1,7 +1,7 @@
 # 3.8.4
 - The Entity Provoker and Entity to Spawn Egg converter will only activate if the entity is a living entity (ex: NOT item frames, armor stands, etc)
 - Converted all mod tags to forge tags.
-- In addition to Bedrock, the Block Replacing stick can no longer replace the following:
+- In addition to Bedrock, doors, and beds, the Block Replacing stick can additionally no longer replace the following:
 * End portal frames (and the portal block things)
 * Nether portal blocks
 * Pistons

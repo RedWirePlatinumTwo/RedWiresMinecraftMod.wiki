@@ -1,3 +1,16 @@
+# 3.8.4
+- The Entity Provoker and Entity to Spawn Egg converter will only activate if the entity is a living entity (ex: NOT item frames, armor stands, etc)
+- Converted all mod tags to forge tags.
+- In addition to Bedrock, the Block Replacing stick can no longer replace the following:
+* End portal frames (and the portal block things)
+* Nether portal blocks
+* Pistons
+* Mob Spawners
+* Fire + Soul Fire
+* 2-block tall plants (to prevent plant duping)
+* Slabs
+* Snow (the thin layer of snow, not the snow block)
+* Potted plants
 # 3.8.3
 - (Significantly) Decreased cmdrepeat max repeat number from 50,000 -> 1,000.
 - The cmdrepeat command will not execute the given command if there is another cmdrepeat inside of it. (Ex: "cmdrepeat 2 cmdrepeat 2 summon pig")

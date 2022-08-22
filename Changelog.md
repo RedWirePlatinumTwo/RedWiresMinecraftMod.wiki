@@ -11,6 +11,7 @@
 * Slabs
 * Snow (the thin layer of snow, not the snow block)
 * Potted plants
+* Shulker boxes
 - Created a forge:replace_ignore_blocks tag for everything listed above.
 # 3.8.3
 - (Significantly) Decreased cmdrepeat max repeat number from 50,000 -> 1,000.

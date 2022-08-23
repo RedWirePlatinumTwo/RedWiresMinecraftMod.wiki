@@ -1,3 +1,5 @@
+# 3.8.5
+- Decreased Block Placing Bow cooldown from 1.1s -> 0.5s in compensation for the whole "cooldown-lock" thing when a projectile is flying.
 # 3.8.4
 - The Entity Provoker and Entity to Spawn Egg converter will only activate if the entity is a living entity (ex: NOT item frames, armor stands, etc)
 - Converted all mod tags to forge tags.

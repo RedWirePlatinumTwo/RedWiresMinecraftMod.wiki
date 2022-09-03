@@ -1,3 +1,5 @@
+# 3.9.2
+- All mod spawn eggs will work like vanilla spawn eggs when right-clicked on a Spawner instead of spawning an entity on top of the spawner.
 # 3.9.1
 - Decreased enchantment book price from 151,000 -> 150,000.
 # 3.9.0

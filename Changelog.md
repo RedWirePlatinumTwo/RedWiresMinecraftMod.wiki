@@ -1,3 +1,5 @@
+# 3.9.3
+- If an amount is not specified when using '/shop ppm add' or '/shop buylevels', the default will be 1.
 # 3.9.2
 - All mod spawn eggs will work like vanilla spawn eggs when right-clicked on a Spawner instead of spawning an entity on top of the spawner.
 # 3.9.1

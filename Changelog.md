@@ -7,7 +7,13 @@
 - '/shop buyenchantment `[fullenchantmentid]`' automatically goes for the highest level in an enchantment instead of having you type in a level.
 - Typing '/shop buy `[itemid]`' makes you purchase 1 of the given item instead of giving you an error. same thing with '/shop sell `[itemid]`'.
 - Re-added '/shop buy `[itemid]` max' and '/shop sell `[itemid]` max'.
-
+- The autosmelt command will be used when typing '/autosmelt usefuel' instead of '/autosmelt'.
+- Added '/autosmelt setfuel inf'.
+- Added '/shop ppm add max'.
+- Added '/shop buylevels max'.
+- Added a Trident crafting recipe.
+- Added gamerule 'craftSpecialItems'. When enabled, lets you craft a bunch of items that are normally only accessible in creative mode (The craftable items in question are end portal frames, mob spawners, heads/skulls (crafting a player head automatically changes the head to your skin), Elytras, and the rest are all spawn eggs).
+- Added command /getmoditem, only usable if craftSpecialItems is on.
 # 3.8.5
 - Decreased Block Placing Bow cooldown from 1.1s -> 0.5s in compensation for the whole "cooldown-lock" thing when a projectile is flying.
 # 3.8.4

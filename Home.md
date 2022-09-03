@@ -151,7 +151,7 @@ Command Arguments:
 - sell `[itemid]` `[amount/max]` (Sell a certain number of items, selling gives 80% of the buying price.. except for NFTs cause you get nothing xddddd)
 - buy `[itemid]` `[amount/max]` (Buy a certain number of items)
 - ppm `[?get]` (sends a chat with your current points-per-minute)
-- ppm `[amount/max]` (Adds a specific number of points to your balance every minute, the Points-Per-Minute formula is 1,500 points per each 10,000 you spend.)
+- ppm add `[amount/max]` (Adds a specific number of points to your balance every minute, the Points-Per-Minute formula is 1,500 points per each 10,000 you spend.)
 - ppm set `[amount/inf]` (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
 - ppm chatnotifs `[boolean]` (turns the chat notifications on or off)
 - buyenchantment `[fullenchantmentid]` (Gives you an enchantment book with the provided enchantment and level. Base price for the enchantment book itself is 100,000 points. When buying an enchantment (such as sharpness for example), you HAVE to type it out like this: `"minecraft:sharpness"` (including quotes). Certain points get added based on the max level of said enchantment, which goes by the following: (max level, and the price per level)

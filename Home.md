@@ -115,6 +115,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Insta-Explosion Creepers (sets their Fuse value to 0, making it so creepers immediately explode when close enough)
 - Auto-Ignited Creepers (sets the ignited value of creepers to true upon spawning, making creepers live only to explode right after. Deadly when combined with insta-explosion creepers)
 - gottaGoFast (makes entities that target you (or other entities) gain Swiftness III)
+- craftSpecialItems (When enabled, lets you craft a bunch of items that are normally only accessible in creative mode (The craftable items in question are end portal frames, mob spawners, heads/skulls (crafting a player head automatically changes the head to your skin), Elytras, and the rest are all spawn eggs))
 
 # Other random mod details
 - Bonemeal is useable on sugarcanes.
@@ -145,20 +146,21 @@ no lol, I just thought of mod ideas in my head and then made it real.
 
 # Shop command
 Command Arguments:
-- balance (sends a chat with your balance)
-- balance set (Lets you manually change your balance to whatever number you type. You need to have cheats enabled to use this)
-- sell `[itemid]` `[amount]` (Sell a certain number of items, selling gives 80% of the buying price.. except for NFTs cause you get nothing xddddd)
-- buy `[itemid]` `[amount]` (Buy a certain number of items)
-- ppm `[amount]` (Adds a specific number of points to your balance every minute, cost to increase your Points-Per-Minute is 10,000 (actually increases by 1,500 per 10,000 points you have.) Max you can increase your ppm for each command executed is 50,000 times to prevent major lag spikes)
-- ppm set (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
+- balance `[?get]` (sends a chat with your balance)
+- balance set `[amount/inf]` (Lets you manually change your balance to whatever number you type. You need to have cheats enabled to use this)
+- sell `[itemid]` `[amount/max]` (Sell a certain number of items, selling gives 80% of the buying price.. except for NFTs cause you get nothing xddddd)
+- buy `[itemid]` `[amount/max]` (Buy a certain number of items)
+- ppm `[?get]` (sends a chat with your current points-per-minute)
+- ppm `[amount/max]` (Adds a specific number of points to your balance every minute, the Points-Per-Minute formula is 1,500 points per each 10,000 you spend.)
+- ppm set `[amount/inf]` (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
 - ppm chatnotifs `[boolean]` (turns the chat notifications on or off)
-- buyenchantment `[fullenchantmentid]` `[level]` (Gives you an enchantment book with the provided enchantment and level. Base price for the enchantment book itself is 100,000 points. When buying an enchantment (such as sharpness for example), you HAVE to type it out like this: `"minecraft:sharpness"` (including quotes). Certain points get added based on the max level of said enchantment, which goes by the following: (max level, and the price per level)
+- buyenchantment `[fullenchantmentid]` (Gives you an enchantment book with the provided enchantment and level. Base price for the enchantment book itself is 100,000 points. When buying an enchantment (such as sharpness for example), you HAVE to type it out like this: `"minecraft:sharpness"` (including quotes). Certain points get added based on the max level of said enchantment, which goes by the following: (max level, and the price per level)
 - 1: 51,000
 - 2: 25,500
 - 3: 17,000
 - 4: 12,750
 - 5: 10,200
-- buylevels `[amount]` (Cost to buy each level is 200,000 points. Absolute max level you can have in-game is 1,000,000,000. There is a 50,000 limit for each time the command is run to prevent the game from lagging a lot)
+- buylevels `[amount/max]` (Cost to buy each level is 200,000 points. Absolute max level you can have in-game is 1,000,000,000. There is a 50,000 limit for each time the command is run to prevent the game from lagging a lot)
 - gacha (I fucking hate games with gacha)
 - donate `[player]` `[amount]` (gives the specified player an amount of points. If the amount is above your max balance then it will be set to your balance.)
 
@@ -217,10 +219,10 @@ Items (by their item IDs), and their corresponding prices:
 # Back command
 - Teleports you back to your last death spot. Apparently this was a thing in early Minecraft versions, so I simply added it back.
 # Autosmelt command
-- Executing this will go through your inventory and smelt items that can be smelted if you have enough fuel; if you don't, the command stops. The command itself can be executed without cheats. The following sub-commands are as follows:
+- autosmelt usefuel - goes through your inventory and smelts items that can be smelted if you have enough fuel; if you don't, the command stops. The command itself can be executed without cheats.
 - autosmelt addfuel - Adds fuel, only accepts charcoal, coal or coal blocks. (to balance the powerfulness of being able to smelt items instantly, fuel items only give half their fuel)
 - autosmelt getfuel - tells you your current fuel amount
-- autosmelt setfuel - allows you to set your fuel to any amount, requires cheats to be enabled.
+- autosmelt setfuel `[amount/inf]` - allows you to set your fuel to any amount, requires cheats to be enabled.
 # Durability command
 Similar to the /enchantment command, this is based on the item you hold in your main hand.
 - durability set `[amount]` - sets the durability of the item.

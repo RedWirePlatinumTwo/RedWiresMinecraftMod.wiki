@@ -1,6 +1,7 @@
 # 3.9.1
 - Decreased enchantment book price from 151,000 -> 150,000.
 # 3.9.0
+- Created a forge:meat tag specifically for the wolf spawn egg recipe.
 - Replaced the `Mod Item Icon` item with `Mod Item`.
 - '/shop balance get' does the same thing as '/shop balance'.
 - '/shop ppm get' does the same thing as '/shop ppm'.

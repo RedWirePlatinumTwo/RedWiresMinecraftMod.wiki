@@ -1,4 +1,5 @@
 # 3.9.0
+- Replaced the `Mod Item Icon` item with `Mod Item`.
 - '/shop balance get' does the same thing as '/shop balance'.
 - '/shop ppm get' does the same thing as '/shop ppm'.
 - Changed '/shop ppm `[amount]`' to '/shop ppm add `[amount]`'.
@@ -14,6 +15,13 @@
 - Added a Trident crafting recipe.
 - Added gamerule 'craftSpecialItems'. When enabled, lets you craft a bunch of items that are normally only accessible in creative mode (The craftable items in question are end portal frames, mob spawners, heads/skulls (crafting a player head automatically changes the head to your skin), Elytras, and the rest are all spawn eggs).
 - Added command /getmoditem, only usable if craftSpecialItems is on.
+- Added custom death messages when a player gets killed by a Real Knife or Chainsaw.
+If killed by the Real Knife, a message will either say:
+"[killer] thought [player] was free EXP."
+or 
+"[player] was in [killer]'s way."
+If killed by the Chainsaw, the message will say:
+"Stupid cunt was decapitated by [killer]'s chainsaw."
 # 3.8.5
 - Decreased Block Placing Bow cooldown from 1.1s -> 0.5s in compensation for the whole "cooldown-lock" thing when a projectile is flying.
 # 3.8.4

@@ -154,12 +154,7 @@ Command Arguments:
 - ppm add `[amount/max]` (Adds a specific number of points to your balance every minute, the Points-Per-Minute formula is 1,500 points per each 10,000 you spend.)
 - ppm set `[amount/inf]` (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
 - ppm chatnotifs `[boolean]` (turns the chat notifications on or off)
-- buyenchantment `[fullenchantmentid]` (Gives you an enchantment book with the provided enchantment and level. Base price for the enchantment book itself is 100,000 points. When buying an enchantment (such as sharpness for example), you HAVE to type it out like this: `"minecraft:sharpness"` (including quotes). Certain points get added based on the max level of said enchantment, which goes by the following: (max level, and the price per level)
-- 1: 51,000
-- 2: 25,500
-- 3: 17,000
-- 4: 12,750
-- 5: 10,200
+- buyenchantment `[fullenchantmentid]` (Gives you an enchantment book with the provided enchantment and max level for that enchantment.)
 - buylevels `[amount/max]` (Cost to buy each level is 200,000 points. Absolute max level you can have in-game is 1,000,000,000. There is a 50,000 limit for each time the command is run to prevent the game from lagging a lot)
 - gacha (I fucking hate games with gacha)
 - donate `[player]` `[amount]` (gives the specified player an amount of points. If the amount is above your max balance then it will be set to your balance.)

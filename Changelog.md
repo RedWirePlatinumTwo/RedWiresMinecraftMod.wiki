@@ -1,3 +1,11 @@
+# 3.9.0
+- '/shop balance get' does the same thing as '/shop balance'.
+- '/shop ppm get' does the same thing as '/shop ppm'.
+- Changed '/shop ppm `[amount]`' to '/shop ppm add `[amount]`'.
+- Added '/shop balance set inf'.
+- Added '/shop ppm set inf'.
+- '/shop buyenchantment `[fullenchantmentid]`' automatically goes for the highest level in an enchantment instead of having you type in a level.
+- Typing '/shop buy `[itemid]`' makes you purchase 1 of the given item instead of giving you an error. same thing with '/shop sell `[itemid]`'.
 # 3.8.5
 - Decreased Block Placing Bow cooldown from 1.1s -> 0.5s in compensation for the whole "cooldown-lock" thing when a projectile is flying.
 # 3.8.4

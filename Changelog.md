@@ -20,6 +20,7 @@
 - Added '/shop ppm add max'.
 - Added '/shop buylevels max'.
 - Added a Trident crafting recipe.
+- Decreased chicken egg fard drops when using laxatives on it from 64 -> 16.
 - Added gamerule 'craftSpecialItems'. When enabled, lets you craft a bunch of items that are normally only accessible in creative mode (The craftable items in question are end portal frames, mob spawners, heads/skulls (crafting a player head automatically changes the head to your skin), Elytras, and the rest are all spawn eggs).
 - Added command /getmoditem, only usable if craftSpecialItems is on.
 - Added custom death messages when a player gets killed by a Real Knife or Chainsaw.

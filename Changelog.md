@@ -1,3 +1,6 @@
+# 3.9.4
+- Added an NFT death message.
+- Made some minor changes to the shop command.
 # 3.9.3
 - If an amount is not specified when using '/shop ppm add' or '/shop buylevels', the default will be 1.
 # 3.9.2

@@ -1,5 +1,5 @@
 # 3.9.5
-- Fixed a bug where, when making minor changes to the shop command, accidentally made '/shop buy `[itemid]` `[amount]` work like '/shop buy `[itemid]` max'.
+- Fixed a bug where, when making minor changes to the shop command, accidentally made '/shop buy `[itemid]` `[amount]`' work like '/shop buy `[itemid]` max'.
 # 3.9.4
 - Added an NFT death message.
 - Made some minor changes to the shop command.

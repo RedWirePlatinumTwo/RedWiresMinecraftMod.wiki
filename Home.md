@@ -195,13 +195,13 @@ Items (by their item IDs), and their corresponding prices:
 - spruce_log - 30
 - acacia_log - 30
 - dark_oak_log - 30
-- upvote - 92,233,72,036,854,775,807
-- hourglass - 92,233,72,036,854,775,807
-- Infinity - 92,233,72,036,854,775,807
-- non_fungible_token - 92,233,72,036,854,775,807
-- uno_reverse_card - 92,233,72,036,854,775,807
-- entity_provoker - 92,233,72,036,854,775,807
-- entity_egg_converter - 92,233,72,036,854,775,807
+- upvote - 9,223,372,036,854,775,807
+- hourglass - 9,223,372,036,854,775,807
+- Infinity - 9,223,372,036,854,775,807
+- non_fungible_token - 9,223,372,036,854,775,807
+- uno_reverse_card - 9,223,372,036,854,775,807
+- entity_provoker - 9,223,372,036,854,775,807
+- entity_egg_converter - 9,223,372,036,854,775,807
 
 # InfBridging command
 - Toggles whether blocks should be consumed when you use the auto-bridger.

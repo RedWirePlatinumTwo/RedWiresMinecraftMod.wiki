@@ -1,3 +1,6 @@
+# 3.9.7
+- Water Bows deal 6 damage if it hits a blaze.
+- The Freeze Bow will not place ice blocks if the bow projectile kills the entity on hit.
 # 3.9.6
 Balance change time!
 - Decreased Grenade Launcher projectile damage from 8 -> 0. (main source of damage is explosions anyway)

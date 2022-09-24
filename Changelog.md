@@ -1,3 +1,5 @@
+# 3.9.8
+- The Iron Key can now also open Iron Trapdoors.
 # 3.9.7
 - Water Bows deal 8 damage if it hits a blaze.
 - The Freeze Bow will not place ice blocks if the bow projectile kills the entity on hit.

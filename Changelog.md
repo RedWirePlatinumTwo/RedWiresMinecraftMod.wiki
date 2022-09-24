@@ -1,3 +1,12 @@
+# 3.9.6
+Balance change time!
+- Decreased Grenade Launcher projectile damage from 8 -> 0 (main source of damage is explosions anyway).
+- Decreased Water Bow projectile damage from 8 - > 2.
+- Decreased Lava Bow projectile damage from 8 -> 2.
+- Decreased Block Placing Bow projectile damage from 8 -> 2.
+- Turns out that my update from 2.7.4 where entities used to not bounce when hit + enchantments do nothing on death to entities was a bug. So instead of decreasing your health by the base damage number, it simply deals extra damage. This helps a *LOT* (ex: skeleton arrows deal 4 damage. when wearing a full set of netherite armor, you only recieve ~0.5 damage. with fragility, arrows would decrease your health by 8 points instead of ~1 point. thankfully, that is no longer a problem.)
+- So you know how I set some really OP item prices in the shop command to the 32-bit integer limit. turns out there's a way to go higher. so I went higher.
+- Increased the price of Upvote, Infinity, Hourglass, Non Fungible Token, Uno Reverse Card, Entity Provoker, and the Entity to Spawn Egg Converter from 2,147,483,647 -> 92,233,72,036,854,775,807. This value is as *absolutely* high as I can go. It's the same value as `/shop balance set inf`
 # 3.9.5
 - Fixed a bug where, when making minor changes to the shop command, accidentally made '/shop buy `[itemid]` `[amount]`' work like '/shop buy `[itemid]` max'.
 # 3.9.4

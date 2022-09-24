@@ -8,7 +8,7 @@ Balance change time!
 - Decreased Block Placing Bow projectile damage from 8 -> 2.
 - Turns out that my update from 2.7.4 where entities used to not bounce when hit with the fragility effect applied + enchantments do nothing on death to entities was a bug. So instead of decreasing your health by the base damage number, it simply deals extra damage like how it used to. This helps a *LOT* (ex: skeleton arrows deal 4 damage. when wearing a full set of netherite armor, you only recieve ~0.5 damage. with fragility, arrows would decrease your health by 8 points instead of ~1 point. thankfully, that is no longer a problem.) 
 
-tl;dr: Fragility used to be really OP, now it's not so OP.
+tl;dr: Fragility used to be really OP, now isn't. still makes u take extra damage lmao
 - Added a "FragilityCooldown" NBT value for the fragility effect.
 
 So you know how I set some really OP item prices in the shop command to the 32-bit integer limit. turns out there's a way to go higher. so I went higher.

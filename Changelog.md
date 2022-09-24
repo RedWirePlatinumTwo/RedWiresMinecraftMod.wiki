@@ -1,6 +1,7 @@
 # 3.9.7
 - Water Bows deal 8 damage if it hits a blaze.
 - The Freeze Bow will not place ice blocks if the bow projectile kills the entity on hit.
+- The Sandgrave Bow no longer only creates replaces air blocks with sand blocks.
 # 3.9.6
 Balance change time!
 - Decreased Grenade Launcher projectile damage from 8 -> 0. (main source of damage is explosions anyway)

@@ -14,7 +14,7 @@ Balance change time!
 tl;dr: Fragility used to be really OP, now isn't. still makes u take extra damage lmao
 - Added a "FragilityCooldown" NBT value for the fragility effect.
 
-So you know how I set some really OP item prices in the shop command to the 32-bit integer limit. turns out there's a way to go higher. so I went higher.
+So you know how I set some really OP item prices in the shop command to the 32-bit integer limit? turns out there's a way to go higher. so I went higher.
 
 - Increased the price of Upvote, Infinity, Hourglass, Non Fungible Token, Uno Reverse Card, Entity Provoker, and the Entity to Spawn Egg Converter from 2,147,483,647 -> 9,223,372,036,854,775,807. This value is as *absolutely* high as I can go. It's the same value as `/shop balance set inf`
 # 3.9.5

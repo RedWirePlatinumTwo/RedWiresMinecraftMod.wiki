@@ -1,7 +1,8 @@
 # 3.9.11
-Unironically I feel like laxatives are too good cause you can get a ton of blocks and use it for auto-bridging so i nerfed thing
+Unironically I feel like laxatives are too good cause you can get a ton of blocks and use it for auto-bridging so i nerfed it. Also nerfed recall potion.
 - Decreased max laxative stack count from 64 -> 1.
 - Laxatives damage you 1 per tick each time while active. (Also has a custom death message)
+- Decreased Recall Potion stack count from 64 -> 1.
 # 3.9.10
 - Added parameter "ignoreblocks" for the autosmelt command.
 - Added parameter "onlysmeltfood" for the autosmelt command.

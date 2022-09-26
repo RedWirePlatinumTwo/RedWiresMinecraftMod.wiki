@@ -1,3 +1,6 @@
+# 3.9.10
+- Added parameter "ignoreblocks" for the autosmelt command.
+- Added parameter "onlysmeltfood" for the autosmelt command.
 # 3.9.9
 - Decreased Fragility bonus damage per level from 100% -> 50%. (Instead of 200%, 300% and 400% it will now be 150%, 200% and 250%)
 - Shotguns will deal extra damage if the Fragility effect is applied.

@@ -220,8 +220,7 @@ Items (by their item IDs), and their corresponding prices:
 - autosmelt getfuel - tells you your current fuel amount
 - autosmelt setfuel `[amount/inf]` - allows you to set your fuel to any amount, requires cheats to be enabled.
 - autosmelt ignoreblocks `[boolean]` - sets if blocks should be smelted or not. not putting a boolean value will tell you what the value is currently set to.
-
--autosmelt onlysmeltfood `[boolean]` - sets if only food should be smelted. not putting a boolean value will tell you what the value is currently set to.
+- autosmelt onlysmeltfood `[boolean]` - sets if only food should be smelted. not putting a boolean value will tell you what the value is currently set to.
 # Durability command
 Similar to the /enchantment command, this is based on the item you hold in your main hand.
 - durability set `[amount]` - sets the durability of the item.

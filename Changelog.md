@@ -1,3 +1,7 @@
+# 3.9.9
+- Decreased Fragility bonus damage per level from 100% -> 50%. (Instead of 200%, 300% and 400% it will now be 150%, 200% and 250%)
+- Shotguns will deal extra damage if the Fragility effect is applied.
+- The Water Bow will deal even more damage to blazes if they have the Fragility effect applied.
 # 3.9.8
 - The Iron Key can now also open Iron Trapdoors.
 # 3.9.7

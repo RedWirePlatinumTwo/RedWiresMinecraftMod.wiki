@@ -1,3 +1,14 @@
+# 3.9.12
+More custom death messages cause why not
+- Your player name will show in death messages instead of just seeing "you".
+- Removed the real knife and chainsaw death messages because they aren't actual.. well.. death messages.
+- Added a death message for the Potion of Agony effect.
+- Added a death message when killed by a spider when latched in nightmare mode.
+- Added a death message when someone gets killed with a shotgun.
+- Added a death message for the Fragility effect.
+- Added a seperate death message when someone gets killed with a shotgun AND they have the fragility effect.
+- Added a death message for the Uno Reverse Card (and uno reverse effect).
+- Added a death message when the Death Countdown effect expires.
 # 3.9.11
 Unironically I feel like laxatives are too good cause you can get a ton of blocks and use it for auto-bridging so i nerfed it. Also nerfed recall potion.
 - Decreased max laxative stack count from 64 -> 1.

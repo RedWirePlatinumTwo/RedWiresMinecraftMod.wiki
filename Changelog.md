@@ -2,6 +2,7 @@
 More custom death messages cause why not
 - Your player name will show in death messages instead of just seeing "you".
 - Removed the real knife and chainsaw death messages because they aren't actual.. well.. death messages.
+- Slightly changed the Laxative and NFT death messages.
 - Added a death message for the Potion of Agony effect.
 - Added a death message when killed by a spider when latched in nightmare mode.
 - Added a death message when someone gets killed with a shotgun.

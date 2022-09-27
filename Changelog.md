@@ -2,6 +2,7 @@
 - Fixed the game crashing when holding an Uno Reverse Card.
 - Fixed (an even MORE annoying bug) where if you get killed by a spider in nightmareMode, it doesn't only crash the game, but makes the level unloadable.
 - Fixed some death messages not displaying properly.
+- Added NBT data "VineboomCooldown" since the vine boom sound on damage decided to spam itself.
 # 3.9.12
 More custom death messages cause why not
 - Your player name will show in death messages instead of just seeing "you".

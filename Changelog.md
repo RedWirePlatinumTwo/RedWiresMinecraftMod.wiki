@@ -1,6 +1,6 @@
 # 3.9.13
 - Fixed the game crashing when holding an Uno Reverse Card.
-- Fixed (an even MORE annoying bug) where if you get killed by a spider in nightmareMode, it doesn't only crash the game, but makes the level unloadable.
+- Fixed (an even MORE annoying bug) where if you get killed by a spider in nightmareMode, it doesn't only crash the game, it also makes the level unloadable.
 - Fixed some death messages not displaying properly. Also fixed bug where the spider damages itself instead of you.
 - Added NBT data "VineboomCooldown" since the vine boom sound on damage decided to spam itself.
 # 3.9.12

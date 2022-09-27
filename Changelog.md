@@ -3,7 +3,7 @@ More custom death messages cause why not
 - Your player name will show in death messages instead of just seeing "you".
 - Removed the real knife and chainsaw death messages because they aren't actual.. well.. death messages.
 - Slightly changed the Laxative and NFT death messages.
-- Dying from Ender Stick damage will show "`player` hit the ground to hard" like ender pearl deaths.
+- Dying from Ender Stick damage will show "`player` hit the ground too hard" like ender pearl deaths.
 - Added a death message for the Potion of Agony effect.
 - Added a death message when killed by a spider when latched in nightmare mode.
 - Added a death message when someone gets killed with a shotgun.

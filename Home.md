@@ -233,3 +233,7 @@ Similar to the /enchantment command, this is based on the item you hold in your 
 - Lets you repeat a command a given amount of times, max 1,000.
 # Sethealth command
 - Lets you set the health of specified entities. Minimum health limit is 1.
+# Despawn command
+- Basically the kill command, but entities can die instantly and - therefore - peacefully. Will ignore players.
+# Dealdamage command
+- Deals a specified amount of damage to the given entities.

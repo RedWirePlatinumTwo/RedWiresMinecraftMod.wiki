@@ -3,6 +3,7 @@
 - The prices of items are no longer stored as NBT data (as of 3.9.4) in entities, although the values will still remain (unless killed).
 - Fixed bug where if a spider kills you in nightmareMode while latched onto you, it'll re-latch itself when you respawn (since it still has the spider latching effect).
 - Latched spiders can be one-shotted again.
+- Changed the spider latch death message.
 - Added an Omori With A Gun item, allowing you to brew the potion of agony.
 - Added a /despawn command, letting entities die peacefully. This will ignore players if you attempt to despawn players.
 - Added a /dealdamage command. (Also has a death message with it)

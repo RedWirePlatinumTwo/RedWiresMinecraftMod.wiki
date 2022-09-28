@@ -2,6 +2,7 @@
 - Changed buying and selling from the shop.. again. Instead of typing out the itemid, you get the entire item list of the game, but only the items listed in the wiki can be purchased/sold.
 - The prices of items are no longer stored as NBT data (as of 3.9.4) in entities, although the values will still remain (unless killed).
 - Fixed bug where if a spider kills you in nightmareMode while latched onto you, it'll re-latch itself when you respawn (since it still has the spider latching effect).
+- Changed shop buy/sell error message from "Invalid item id." to "Invalid shop item."
 - Latched spiders can be one-shotted again.
 - Changed the spider latch death message.
 - Added an Omori With A Gun item, allowing you to brew the potion of agony.

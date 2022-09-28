@@ -149,8 +149,8 @@ no lol, I just thought of mod ideas in my head and then made it real.
 Command Arguments:
 - balance `[?get]` (sends a chat with your balance)
 - balance set `[amount/inf]` (Lets you manually change your balance to whatever number you type. You need to have cheats enabled to use this)
-- sell `[itemid]` `[amount/max]` (Sell a certain number of items, selling gives 80% of the buying price.. except for NFTs cause you get nothing xddddd)
-- buy `[itemid]` `[amount/max]` (Buy a certain number of items)
+- sell `[item]` `[amount/max]` (Sell a certain number of items, selling gives 80% of the buying price.. except for NFTs cause you get nothing xddddd)
+- buy `[item]` `[amount/max]` (Buy a certain number of items)
 - ppm `[?get]` (sends a chat with your current points-per-minute)
 - ppm add `[amount/max]` (Adds a specific number of points to your balance every minute, the Points-Per-Minute formula is 1,500 points per each 10,000 you spend.)
 - ppm set `[amount/inf]` (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
@@ -160,50 +160,50 @@ Command Arguments:
 - gacha (I fucking hate games with gacha)
 - donate `[player]` `[amount]` (gives the specified player an amount of points. If the amount is above your max balance then it will be set to your balance.)
 
-Items (by their item IDs), and their corresponding prices:
-- netherite_ingot - 3,000,000
-- netherite_block - 27,000,000
-- blaze_powder - 500,000
-- diamond - 10,000
-- diamond_block - 90,000
-- gold_ingot - 5,000
-- gold_block - 45,000
-- tnt - 2,500
-- redstone - 400
-- redstone_block - 3,600
-- anvil - 6,200
-- water_bucket - 600
-- lava_bucket - 600
-- iron_ingot - 200
-- iron_block - 1,800
-- emerald - 100
-- emerald_block - 1800
-- apple - 25
-- carrot - 25
-- wheat - 25
-- potato - 25
-- beetroot - 25
-- pumpkin - 25
-- melon_slice - 25
-- coal - 40
-- charcoal - 40
-- coal_block - 360
-- stone - 20
-- cobblestone - 10
-- smooth_stone - 10
-- oak_log - 30
-- jungle_log - 30
-- spruce_log - 30
-- acacia_log - 30
-- dark_oak_log - 30
-- upvote - 9,223,372,036,854,775,807
-- hourglass - 9,223,372,036,854,775,807
+Items and their corresponding prices:
+- Netherite Ingot - 3,000,000
+- Netherite Block - 27,000,000
+- Blaze Powder - 500,000
+- Diamond - 10,000
+- Diamond Block - 90,000
+- Gold Ingot - 5,000
+- Gold Block - 45,000
+- TNT - 2,500
+- Redstone - 400
+- Redstone Block - 3,600
+- Anvil - 6,200
+- Water Bucket - 600
+- Lava Bucket - 600
+- Iron Ingot - 200
+- Iron Block - 1,800
+- Emerald - 100
+- Emerald Block - 1800
+- Apple - 25
+- Carrot - 25
+- Wheat - 25
+- Potato - 25
+- Beetroot - 25
+- Pumpkin - 25
+- Melon Slice - 25
+- Coal - 40
+- Charcoal - 40
+- Coal Block - 360
+- Stone - 20
+- Cobblestone - 10
+- Smooth Stone - 10
+- Oak Log - 30
+- Jungle Log - 30
+- Spruce Log - 30
+- Acacia Log - 30
+- Dark Oak Log - 30
+- Upvote - 9,223,372,036,854,775,807
+- Hourglass - 9,223,372,036,854,775,807
 - Infinity - 9,223,372,036,854,775,807
-- non_fungible_token - 9,223,372,036,854,775,807
-- uno_reverse_card - 9,223,372,036,854,775,807
-- entity_provoker - 9,223,372,036,854,775,807
-- entity_egg_converter - 9,223,372,036,854,775,807
-
+- Non Fungible Token - 9,223,372,036,854,775,807
+- Uno Reverse Card - 9,223,372,036,854,775,807
+- Entity Provoker - 9,223,372,036,854,775,807
+- Entity (to spawn) Egg Converter - 9,223,372,036,854,775,807
+- Omori With A Gun - 9,223,372,036,854,775,807
 # InfBridging command
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command

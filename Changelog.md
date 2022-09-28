@@ -11,6 +11,7 @@
 - Laxatives are no longer stackable on entities. They are still stackable on yourself, however.
 - Entities no longer fard if dead.
 - Chickens no longer only fard 16 eggs (they die after like 31 eggs anyway)
+- Removed the Wolf Item Manager crafting recipe. Instead, it can be purchased from the shop for 7,500 points.
 # 3.9.13
 - Fixed the game crashing when holding an Uno Reverse Card.
 - Fixed (an even MORE annoying bug) where if you get killed by a spider in nightmareMode, it doesn't only crash the game, it also makes the level unloadable. (since the game saves shortly before it crashes)

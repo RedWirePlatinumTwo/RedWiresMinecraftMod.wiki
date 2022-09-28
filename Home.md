@@ -208,7 +208,7 @@ Items and their corresponding prices:
 # InfBridging command
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command
-- Literally just '/kill @e[type=item]' but shortened. Can be used without cheats.
+- Literally just '/kill @e[type=item]' but shortened.
 # Weaponspam command
 - Lets you choose whether to keep the cooldowns for modded bows + guns off or on.
 # Infblockplacing command

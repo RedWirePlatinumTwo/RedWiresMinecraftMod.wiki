@@ -5,7 +5,7 @@
 - Latched spiders can be one-shotted again.
 - Added an Omori With A Gun item, allowing you to brew the potion of agony.
 - Added a /despawn command, letting entities die peacefully. This will ignore players if you attempt to despawn players.
-- Added a /dealdamage command.
+- Added a /dealdamage command. (Also has a death message with it)
 - The /clearitems command now requires cheats to be used.
 - Added a Turtle spawn egg recipe.
 - Laxatives are no longer stackable on entities. They are still stackable on yourself, however.

@@ -168,6 +168,7 @@ Items and their corresponding prices:
 - Diamond Block - 90,000
 - Gold Ingot - 5,000
 - Gold Block - 45,000
+- Wolf Item Manager - 7,500
 - TNT - 2,500
 - Redstone - 400
 - Redstone Block - 3,600

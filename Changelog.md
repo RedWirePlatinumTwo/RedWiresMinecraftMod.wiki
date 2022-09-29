@@ -1,3 +1,7 @@
+# 3.10.3
+- Moved the Auto Bridger to the Mod Items category.
+- The Block Replacing Stick can no longer break blocks.
+- Instead of right-clicking on a block with a Block Replacing Stick in your hand, you left-click on it. Because of some issues with this in creative, the block replacing stick will simply not work in creative mode.
 # 3.10.2
 - (To make things simpler..) Instead of the `Block Placing Bow`, `Block Replacing Stick`, and `Auto-Bridger` using the last block placed on your hotbar (slot 8 of your inventory), the following items will now rely on the block you have in your off-hand. This, however, no longer allows you to use the Auto-Bridger in your off-hand.
 # 3.10.1

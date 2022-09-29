@@ -1,3 +1,5 @@
+# 3.10.1
+- The repair torch now repairs tools by 8 duration points, but damages itself for 4 duration points.
 # 3.10.0
 - Changed buying and selling from the shop.. again. Instead of typing out the itemid, you get the entire item list of the game, but only the items listed in the wiki can be purchased/sold (obviously).
 - The prices of items are no longer stored as NBT data (as of 3.9.4) in entities, although the values will still remain (unless killed).

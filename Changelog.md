@@ -1,3 +1,5 @@
+# 3.10.2
+- (To make things simpler..) Instead of the Block Placing Bow, Block Replacing Stick, and Auto-Bridger using the last block placed on your hotbar, the following items will now rely on the block you have in your off-hand. This, however, no longer allows you to use the Auto-Bridger in your off-hand.
 # 3.10.1
 - The repair torch now repairs tools by 8 duration points, but damages itself for 4 duration points.
 # 3.10.0

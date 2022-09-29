@@ -53,7 +53,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Bandage
 - Medkit
 - Medmist
-- Repair Torch (Has a duration of 200 and repairs whatever item you have in your off-hand. Has a 0.15-second cooldown and repairs 2 damage points per use. Cannot repair other Repair Torches to prevent infinite tool repairing.)
+- Repair Torch (Has a duration of 200 and repairs whatever item you have in your off-hand. Has a 0.15-second cooldown and repairs 8 damage points per use, and damages itself for half that amount. Cannot repair other Repair Torches to prevent infinite tool repairing.)
 - Entity Provoker (Upon right-clicking any entity with it, it will automatically rotate itself to a certain position and shoot an arrow that deals 0 damage. This is to get any entity that gets hit by the arrow to attack it (ex: you can make an iron golem kill a pig))
 - Entity Dragger (right-click on an entity with this item to drag it wherever with your cursor, and right-click on it again with the item to release it.)
 - Iron Key (basically a portable button, letting you open Iron Doors and Iron Trapdoors.)

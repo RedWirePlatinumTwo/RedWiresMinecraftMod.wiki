@@ -57,6 +57,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Entity Provoker (Upon right-clicking any entity with it, it will automatically rotate itself to a certain position and shoot an arrow that deals 0 damage. This is to get any entity that gets hit by the arrow to attack it (ex: you can make an iron golem kill a pig))
 - Entity Dragger (right-click on an entity with this item to drag it wherever with your cursor, and right-click on it again with the item to release it.)
 - Iron Key (basically a portable button, letting you open Iron Doors and Iron Trapdoors.)
+- Omori With A Gun, used to make the potion of Agony
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)
@@ -82,7 +83,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Amplifier Increaser (self-explanatory. Brewable with Upvote)
 - Death Countdown. self-explanatory.
 - Lethal Poison (Combo of Poison + Fragility, brewable with a Poison Potion and a wither rose)
-- Agony (any entity that takes damage will keep taking that damage until the effect wears off or they die, essentially poison/withering but without a damage cap)
+- Agony (any entity that takes damage will keep taking that damage until the effect wears off or they die, essentially poison/withering but without a damage cap, brewable with Omori With A Gun)
 - Uno Reverse (literally just the uno reverse card but in potion form except you can increase the amplifier to multiply the damage reflected)
 - Frozen (Forces entities to stay still and places ice relative to their width and height, suffocating the entity. Although this is primarily a negative effect, it does extinguish entities if they're burning.)
 

@@ -12,7 +12,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Lava Bow (Uses lava buckets as ammo, places lava wherever the projectile lands, deals 8 damage per hit)
 - Water Bow (Uses water buckets as ammo, places water wherever the projectile lands... except when in the nether. deals 8 damage per hit)
 - Grenade Launcher (Launches grenades that explode instantly instead of having a 1.5s delay.)
-- Block-Placing bow (The block placed is based on the last slot of your Hotbar (slot 8))
+- Block-Placing bow (The block placed is based on what you have in your off-hand)
 - Sandgrave Bow (instantly spawns a 9x9x5 (Length, Width, Height) sand pit, used mainly to suffocate an enemy. Totally not a reference to anything in particular)
 - Real Knife (Unobtainable in Survival, deals 99 damage)
 - Molotov (burns a 5x5x5 area and can be thrown slightly further than potions, deals 4 damage if the Molotov directly hits an entity.)
@@ -39,9 +39,9 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Illusioner Spawn Egg
 - Snow Golem Spawn Egg
 - Recall Potion (teleports you wherever you last right-clicked a bed in the surface world, or to just the default world spawn if you never right-clicked on a bed.)
-- Wolf Item Manager (right-clicking on a tamed wolf lets them pick up loot. if they currently have something equipped, they'll drop it to you).
-- Block Replacing Stick (replaces any block with the last slot in your Hotbar aka slot 8. you also get the block you replaced back)
-- Auto-Bridger (automatically places block below you, block being based on slot 8 of your inventory, aka the last slot of your Hotbar)
+- Wolf Item Manager (right-clicking on a tamed wolf lets them pick up loot. if they currently have something equipped, they'll drop it to you.)
+- Block Replacing Stick (replaces any block with the block in your off-hand. you also get the block you replaced back.)
+- Auto-Bridger (automatically places the blocks in your off-hand below you, allowing you to easily bridge across platforms.)
 - Slime Trap (Applies Slowness II to an entity upon being stepped on. Does not apply for entities with Slowness II or higher, but does for entities with Slowness I)
 - Ender Stick (Increases your reach distance to 32 and allows you to teleport anywhere within that range. Damages you for 4 hearts like an ender pearl.)
 - Entity to Spawn Egg Converter (has a registry name of entity_egg_converter for the sake of name shortening. Does not work properly with named mobs, though you could rename a mob (ex: a wolf) to another entity (ex: "wither") and you would get the wither spawn egg)

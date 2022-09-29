@@ -40,7 +40,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Snow Golem Spawn Egg
 - Recall Potion (teleports you wherever you last right-clicked a bed in the surface world, or to just the default world spawn if you never right-clicked on a bed.)
 - Wolf Item Manager (right-clicking on a tamed wolf lets them pick up loot. if they currently have something equipped, they'll drop it to you.)
-- Block Replacing Stick (replaces any block with the block in your off-hand. you also get the block you replaced back.)
+- Block Replacing Stick (replaces any block with the block in your off-hand by left-clicking on it. Does not break blocks and does not work in Creative mode.)
 - Auto-Bridger (automatically places the blocks in your off-hand below you, allowing you to easily bridge across platforms.)
 - Slime Trap (Applies Slowness II to an entity upon being stepped on. Does not apply for entities with Slowness II or higher, but does for entities with Slowness I)
 - Ender Stick (Increases your reach distance to 32 and allows you to teleport anywhere within that range. Damages you for 4 hearts like an ender pearl.)

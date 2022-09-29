@@ -234,6 +234,6 @@ Similar to the /enchantment command, this is based on the item you hold in your 
 # Sethealth command
 - Lets you set the health of specified entities. Minimum health limit is 1.
 # Despawn command
-- Basically the kill command, but entities can die instantly and - therefore - peacefully. Will ignore players.
+- Lets you despawn certain entities if you don't want to hear their death sound (like wolves). Will ignore players.
 # Dealdamage command
 - Deals a specified amount of damage to the given entities.

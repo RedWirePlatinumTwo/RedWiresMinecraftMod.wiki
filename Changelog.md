@@ -1,3 +1,6 @@
+# 3.10.4
+- Changed Cooked Egg itemid to from "redwiresmod:cookedegg" to "redwiresmod:cooked_egg".
+- Increased Grenade Launcher durability from 100 -> 128.
 # 3.10.3
 - Moved the Auto Bridger to the Mod Items category.
 - The Block Replacing Stick can no longer break blocks.

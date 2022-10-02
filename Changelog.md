@@ -1,3 +1,8 @@
+# 3.10.7
+The autosmelt usefuel thing makes more sense now lmao
+- Added "/autosmelt addfuel `[amount]`"
+- Added "/autosmelt addfuel max"
+- Not specifying an amount of fuel to add will only add 1 fuel instead of the maximum.
 # 3.10.6
 - The Recall Potion now glows.
 - (In addition to leaves) The Auto-Bridger will no longer drain the count of the following blocks:

@@ -1,3 +1,6 @@
+# 3.10.5
+- Improved oil fire spread.
+- Replaced all shit block sounds with fard for no reason in particular.
 # 3.10.4
 - Changed Cooked Egg itemid to from "redwiresmod:cookedegg" to "redwiresmod:cooked_egg".
 - Increased Grenade Launcher durability from 100 -> 128.

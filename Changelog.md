@@ -1,3 +1,12 @@
+# 3.10.6
+- The Recall Potion now glows.
+- (In addition to leaves) The Auto-Bridger will no longer drain the count of the following blocks:
+1. ice
+2. slime blocks
+3. honey blocks
+4. beacons
+5. glass blocks
+6. scaffoldings
 # 3.10.5
 - Improved oil fire spread.
 - Replaced all shit block sounds with fard for no reason in particular.

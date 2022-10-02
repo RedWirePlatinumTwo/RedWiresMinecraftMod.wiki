@@ -7,6 +7,7 @@
 4. beacons
 5. glass blocks
 6. scaffoldings
+- Added tag forge:autobridge_ignore for the above patch note.
 # 3.10.5
 - Improved oil fire spread.
 - Replaced all shit block sounds with fard for no reason in particular.

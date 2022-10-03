@@ -1,3 +1,9 @@
+# 3.11.2
+- The hitboxes on Slime Trap, Land Mine, and Portal blocks no longer suck.
+- Added Velocity when going through portals instead of it being a generic TP thing.
+- Added seperate portal variables so you can place portals in the Nether and End.
+- Fixed Jerry Can and Portal Gun not placing items in certain areas.
+- Getting Launched from a portal grants temporary immunity to fall damage until you land on a block.
 # 3.11.1
 - Fixed a bug where placing down a blue/orange portal where the same portal has previously been makes it auto-destroy itself.
 # 3.11.0

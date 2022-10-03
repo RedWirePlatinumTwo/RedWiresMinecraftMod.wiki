@@ -1,5 +1,5 @@
 # 3.11.0
-- Did.. something to decrease the mods file size by ~500kb.
+- Deleted unused/out-of-date textures from this mod, decreasing the jar file size by ~500kb (not that it really matters anyway).
 - Decreased Med-Kit use time from 10s -> 5s.
 - Decreased Bandage use time from 2.5s -> 1.5s.
 - Added boolean value "HasDied" incase of a very rare circumstance where you die exactly at coordinates 0,0,0 and can't tp back to your death spot with the /back command.

@@ -1,3 +1,12 @@
+# 3.11.0
+- Decreased Med-Kit use time from 10s -> 5s.
+- Decreased Bandage use time from 2.5s -> 1.5s.
+- Added boolean value "HasDied" incase of a very rare circumstance where you die exactly at coordinates 0,0,0 and can't tp back to your death spot with the /back command.
+- Made Flamethrower fire creation slightly better.
+- Added a Blue Portal block.
+- Added an Orange Portal block.
+- Added a Portal Gun. Shoots Blue + Orange portals with a 1 second cooldown. attempting to place down more than one orange/blue portal destroys the previous portal automatically. Stepping on either portal block nullifies fall damage and has a portal cooldown of 2s.
+- Added a Portal Gun crafting recipe.
 # 3.10.7
 The autosmelt usefuel thing makes more sense now lmao
 - Added "/autosmelt addfuel `[amount]`"

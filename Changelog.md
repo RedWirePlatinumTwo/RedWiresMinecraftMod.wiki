@@ -1,3 +1,5 @@
+# 3.11.1
+- Fixed a bug where placing down a blue/orange portal where the same portal has previously been makes it auto-destroy itself.
 # 3.11.0
 - Deleted unused/out-of-date textures from this mod, decreasing the jar file size by ~500kb (not that it really matters anyway).
 - Decreased Med-Kit use time from 10s -> 5s.

@@ -58,6 +58,9 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Entity Dragger (right-click on an entity with this item to drag it wherever with your cursor, and right-click on it again with the item to release it.)
 - Iron Key (basically a portable button, letting you open Iron Doors and Iron Trapdoors.)
 - Omori With A Gun, used to make the potion of Agony
+- Blue Portal block
+- Orange Portal block
+- Portal Gun (Shoots Blue + Orange portals with a 1 second cooldown. attempting to place down more than one orange/blue portal destroys the previous portal automatically. Stepping on either portal block nullifies fall damage and has a portal cooldown of 2s.)
 
 # Potions (and effects)
 - Flying (brewable with a shulker shell)

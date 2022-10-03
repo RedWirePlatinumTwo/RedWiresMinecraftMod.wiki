@@ -3,6 +3,7 @@
 - Decreased Bandage use time from 2.5s -> 1.5s.
 - Added boolean value "HasDied" incase of a very rare circumstance where you die exactly at coordinates 0,0,0 and can't tp back to your death spot with the /back command.
 - Made Flamethrower fire creation slightly better.
+- Changed the Slime Trap + Land Mine item display icon to show the pressure plate face, mostly because it looks better when displayed on an item frame.
 - Added a Blue Portal block.
 - Added an Orange Portal block.
 - Added a Portal Gun. Shoots Blue + Orange portals with a 1 second cooldown. attempting to place down more than one orange/blue portal destroys the previous portal automatically. Stepping on either portal block nullifies fall damage and has a portal cooldown of 2s.

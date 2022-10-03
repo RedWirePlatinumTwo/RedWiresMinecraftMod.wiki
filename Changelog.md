@@ -1,5 +1,6 @@
 # 3.11.2
 - The hitboxes on Slime Trap, Land Mine, and Portal blocks no longer suck.
+- Improved the portal cooldown thing.
 - Added Velocity when going through portals instead of it being a generic TP thing.
 - Added seperate portal variables so you can place portals in the Nether and End.
 - Fixed the Jerry Can and Portal Gun not placing their given blocks in certain areas.

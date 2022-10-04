@@ -1,3 +1,13 @@
+# 3.12.0
+- Portals only work if placed by the portal gun or manually in creative mode. (This is to prevent portal confusion from portals placed from commands or other players)
+- Decreased Portal Gun Cooldown from 1s -> 0.5s.
+- The Portal Gun projectile now floats.
+- Increased Repair Torch Durability from 200 -> 800.
+- Increased Repair Torch tool repair from 8 -> 20.
+- Increased Repair Torch self-damage from 4 -> 10.
+- Added Slime Boots, not only nullifying fall damage but also making you bounce from heights.. unless you crouch.
+- Added /sethunger, letting you set the hunger value to players.
+- Added /canbuild, letting you enable/disable building for players.
 # 3.11.2
 - The hitboxes on Slime Trap, Land Mine, and Portal blocks no longer suck.
 - Improved the portal cooldown thing, decreasing the portal cooldown time to 0.25s and additionally checking if you're not standing on a portal.

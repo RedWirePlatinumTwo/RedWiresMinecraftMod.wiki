@@ -241,3 +241,7 @@ Similar to the /enchantment command, this is based on the item you hold in your 
 - Lets you despawn certain entities if you don't want to hear their death sound (like wolves). Will ignore players.
 # Dealdamage command
 - Deals a specified amount of damage to the given entities.
+# Sethunger command
+- Lets you set the hunger to specified players.
+# Canbuild
+- Lets you choose whether to let players build or not.

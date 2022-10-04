@@ -60,7 +60,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Omori With A Gun, used to make the potion of Agony
 - Blue Portal block
 - Orange Portal block
-- Portal Gun (Unlimited durability, deals 0 damage if an entity is hit. Shoots Blue + Orange portals with a 1 second cooldown. attempting to place down more than one orange/blue portal destroys the previous portal automatically. Stepping on either portal block nullifies fall damage. Getting launched from a portal also grants temporary immunity to fall damage until you land. The portals don't launch in creative mode as of now, but hopefully I can find a work-around to it)
+- Portal Gun (Unlimited durability, deals 0 damage if an entity is hit. Shoots Blue + Orange portals with a 1 second cooldown. attempting to place down more than one orange/blue portal destroys the previous portal automatically. Stepping on either portal block nullifies fall damage. Getting launched from a portal also grants temporary immunity to fall damage until you land. The portals don't launch you in creative mode.)
 - Slime Boots (Works like slime blocks, nullifying fall damage and making you bounce unless you crouch. Can be crafted with gamerule craftSpecialItems on. Will not bounce in creative mode or with the flying effect since they override the fall distance to 0, and..well.. the fall distance is important for this to work.)
 # Potions (and effects)
 - Flying (brewable with a shulker shell)

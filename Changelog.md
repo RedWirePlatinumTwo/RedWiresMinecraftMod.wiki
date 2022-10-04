@@ -1,3 +1,5 @@
+# 3.12.1
+- Fixed Portal Launch velocity being inconsistent sometimes and not launching you at all, additionally allowing you to bounce with slime boots. Unfortunately (because this is based on when you fall), Portals will not launch you in creative mode.
 # 3.12.0
 - Portals only work if placed by the portal gun or manually in creative mode. (This is to prevent portal confusion from portals placed from commands or other players)
 - Decreased Portal Gun Cooldown from 1s -> 0.5s.

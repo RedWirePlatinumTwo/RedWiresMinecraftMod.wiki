@@ -243,5 +243,5 @@ Similar to the /enchantment command, this is based on the item you hold in your 
 - Deals a specified amount of damage to the given entities.
 # Sethunger command
 - Lets you set the hunger to specified players.
-# Canbuild
+# Canbuild command
 - Lets you choose whether to let players build or not.

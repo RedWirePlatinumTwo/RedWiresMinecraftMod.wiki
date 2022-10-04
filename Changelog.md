@@ -5,7 +5,7 @@
 - Increased Repair Torch Durability from 200 -> 800.
 - Increased Repair Torch tool repair from 8 -> 20.
 - Increased Repair Torch self-damage from 4 -> 10.
-- Added Slime Boots, not only nullifying fall damage but also making you bounce from heights.. unless you crouch.
+- Added Slime Boots, not only nullifying fall damage but also making you bounce from heights.. unless you crouch. Because I figured this would be _too op_, this can only be crafted with craftSpecialItems on.
 - Added /sethunger, letting you set the hunger value to players.
 - Added /canbuild, letting you enable/disable building for players.
 # 3.11.2

@@ -106,7 +106,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Raw meat has a 90% chance to give you poison III for 50 seconds.
 - Cooked meat has a 5% chance to give you poison I for 20 seconds.
 - Being lit on fire gives you the fragility effect for 60 seconds.
-- Ender dragon hits have a 10% chance to launch you off the map.
 - Pillager commanders wield chainsaws.
 - The /shop command cannot be used.
 - Taking drowning damage (or any damage while drowning) pushes you into the water, similar to early Minecraft versions.

@@ -5,7 +5,7 @@
 - Added command /lightning, letting you strike lightning wherever you please.
 - Added command /mount, letting you be able to make one entity ride another.
 - Added Armor Swapping. This works by right clicking with an armor item in your hand, and it'll swap out the current item you're wearing and equip the item in your hand.
-- Added tags forge:helmets, forge:chestplates, forge:leggings, and forge:boots for the patch note above.
+- Added tags `forge:helmets`, `forge:chestplates`, `forge:leggings`, and `forge:boots` for the patch note above.
 # 3.12.1
 - Fixed Portal Launch velocity being inconsistent sometimes and not launching you at all, additionally allowing you to bounce with slime boots. Unfortunately (because this is based on when you fall), Portals will not launch you in creative mode.
 # 3.12.0
@@ -52,7 +52,7 @@ The autosmelt usefuel thing makes more sense now lmao
 4. beacons
 5. glass blocks
 6. scaffoldings
-- Added tag forge:autobridge_ignore for the above patch note.
+- Added tag `forge:autobridge_ignore` for the above patch note.
 # 3.10.5
 - Improved oil fire spread.
 - Replaced all shit block sounds with fard for no reason in particular.
@@ -147,7 +147,7 @@ So you know how I set some really OP item prices in the shop command to the 32-b
 # 3.9.1
 - Decreased enchantment book price from 151,000 -> 150,000.
 # 3.9.0
-- Created a forge:meat tag specifically for the wolf spawn egg recipe.
+- Created a `forge:meat` tag specifically for the wolf spawn egg recipe.
 - Replaced the `Mod Item Icon` item with `Mod Item`.
 - '/shop balance get' does the same thing as '/shop balance'.
 - '/shop ppm get' does the same thing as '/shop ppm'.
@@ -197,7 +197,7 @@ If killed by the Chainsaw, the message will say:
 * Candles
 * Anvils
 * Cake (to prevent infinite hunger bar regaining from one cake)
-- Created a forge:replace_ignore_blocks tag for everything listed above.
+- Created a `forge:replace_ignore_blocks` tag for everything listed above.
 # 3.8.3
 - (Significantly) Decreased cmdrepeat max repeat number from 50,000 -> 1,000.
 - The cmdrepeat command will not execute the given command if there is another cmdrepeat inside of it. (Ex: "cmdrepeat 2 cmdrepeat 2 summon pig")
@@ -541,7 +541,7 @@ I think I accidentally deleted the Water Bow when working on the update.. woops.
 # 2.17.0
 - Entities can no longer spread fire if gamerule relentlessFire is on AND they have fire resistance.
 - Added Chainsaw. Deals 100,000 damage and has unlimited durability.
-- Added tags cooked_meat and raw_meat under the mod namespace.
+- Added tags `cooked_meat` and `raw_meat` under the mod namespace.
 - Added a fling effect. Semi-self explanatory.
 - Added a death countdown effect.
 - Added gamerule nightmareMode. A concept that a friend thought of in addition the Time Reversing effect, then I tried to do what I could to include the mode aspects. Check the wiki for info on this mode.
@@ -1016,7 +1016,7 @@ The following items are now craftable:
 - Fixed Coins-Per-Minute after changing the variable type for tickCount in 1.7.5, assuming it would still work the same. That change has been reverted.
 # 1.7.5
 - /coin autosmelt now avoids smelting armors and tools, after accidentally doing so myself.
-- Added tag redwiresmod:ignoresmelt, which is specifically for the above patch note.
+- Added tag `redwiresmod:ignoresmelt`, which is specifically for the above patch note.
 # 1.7.4
 - Recall Potions no longer leave a Glass Bottle when used. (for the sake of potion shape differences)
 - Recall Potions can be used even if you have a full hunger bar. (forgot to do that before, woops)

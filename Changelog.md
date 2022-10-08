@@ -5,6 +5,7 @@
 - Added command /lightning, letting you strike lightning wherever you please.
 - Added command /mount, letting you be able to make one entity ride another.
 - Added Armor Swapping. This works by right clicking with an armor item in your hand, and it'll swap out the current item you're wearing and equip the item in your hand.
+- Added tags forge:helmets, forge:chestplates, forge:leggings, and forge:boots for the patch note above.
 # 3.12.1
 - Fixed Portal Launch velocity being inconsistent sometimes and not launching you at all, additionally allowing you to bounce with slime boots. Unfortunately (because this is based on when you fall), Portals will not launch you in creative mode.
 # 3.12.0

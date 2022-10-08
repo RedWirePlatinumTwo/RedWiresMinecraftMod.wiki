@@ -148,6 +148,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Seizure potion (Makes an entity violently and randomly teleport to random locations for each tick. The higher the amplifier, the more random and violent the teleportation)
 - Cranking 90's Effect (effected entities do the same thing as a seizure potion except they go continuously upward and spawn oak planks below them. Brewable with a seizure potion and autobridger)
 - feeding a cookie to a dog causes it to fucking explode (Cheats need to be enabled)
+- Armor Swapping. This works by right clicking with an armor item in your hand, and it'll swap out the current item you're wearing and equip the item in your hand.
 
 # Shop command
 Command Arguments:
@@ -245,3 +246,9 @@ Similar to the /enchantment command, this is based on the item you hold in your 
 - Lets you set the hunger to specified players.
 # Canbuild command
 - Lets you choose whether to let players build or not.
+# Explosion command
+- Lets you make an explosion at a specified position with a specified explosion power.
+# Lightning command
+- Smite your enemies.
+# Mount command
+- Makes the first entity in the command ride the second entity.

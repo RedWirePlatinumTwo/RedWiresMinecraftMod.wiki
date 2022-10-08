@@ -1,3 +1,10 @@
+# 3.13.0
+- Crouching with the slime boots simply stops the bouncing, so you still won't take fall damage. Mainly because the slime boot bouncing / portal launching thing is absurdly difficult to deal with.
+- Fixed sethunger and canbuild command output messages from looking wonky.
+- Added command /explosion, letting you make an explosion at a specific position with a custom explosion power.
+- Added command /lightning, letting you strike lightning wherever you please.
+- Added command /mount, letting you be able to make one entity ride another.
+- Added Armor Swapping. This works by right clicking with an armor item in your hand, and it'll swap out the current item you're wearing and equip the item in your hand.
 # 3.12.1
 - Fixed Portal Launch velocity being inconsistent sometimes and not launching you at all, additionally allowing you to bounce with slime boots. Unfortunately (because this is based on when you fall), Portals will not launch you in creative mode.
 # 3.12.0

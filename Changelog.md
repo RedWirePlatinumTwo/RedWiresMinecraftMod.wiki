@@ -1,6 +1,10 @@
+# 3.13.1
+- The ender dragon no longer can launch you off the map due to things being too damn complicated.
+- The fling command will ignore players.
 # 3.13.0
 - Crouching with the slime boots simply stops the bouncing, so you still won't take fall damage. Mainly because the slime boot bouncing / portal launching thing is absurdly difficult to deal with.
 - Fixed sethunger and canbuild command output messages from looking wonky.
+- Changed how the /durability command works.
 - Added command /explosion, letting you make an explosion at a specific position with a custom explosion power.
 - Added command /lightning, letting you strike lightning wherever you please.
 - Added command /mount, letting you be able to make one entity ride another.

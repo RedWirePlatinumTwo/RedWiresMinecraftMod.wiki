@@ -1,3 +1,6 @@
+# 3.13.3
+- Fixed bug where attempting to make a mob mount itself with the /mount command causes the game to freeze.
+- Added Carved Pumpkin and Mob heads to `forge:helmets`.
 # 3.13.2
 - Fixed a _big_ issue with the armor swapping thing where right-clicking with any non-armor item in your hand causes the game to crash.
 - Added the Elytra to `forge:chestplates`, letting you swap out chestplates with elytras or vice versa.

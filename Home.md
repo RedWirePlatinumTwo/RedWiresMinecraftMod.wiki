@@ -227,10 +227,10 @@ Items and their corresponding prices:
 - autosmelt ignoreblocks `[boolean]` - sets if blocks should be smelted or not. not putting a boolean value will tell you what the value is currently set to.
 - autosmelt onlysmeltfood `[boolean]` - sets if only food should be smelted. not putting a boolean value will tell you what the value is currently set to.
 # Durability command
-Similar to the /enchantment command, this is based on the item you hold in your main hand.
-- durability set `[amount]` - sets the durability of the item.
-- durability damage `[amount]` - damages the durability by the given amount.
-- durability reset - makes the item good as new.
+Similar to the /enchantment command, this is based on the whatever entities are holding in their main hand.
+- durability `[entity]` set `[amount]` - Sets the item durability to the given amount
+- durability `[entity]` damage `[amount]` - damages the item by the given amount.
+- durability `[entity]` reset - makes the item good as new.
 # Fling command
 - Flings specified entities.
 # Cmdrepeat command

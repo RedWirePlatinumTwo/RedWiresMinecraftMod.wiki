@@ -1,3 +1,6 @@
+# 3.13.2
+- Fixed a _big_ issue with the armor swapping thing where right-clicking with any non-armor item in your hand causes the game to crash.
+- Added the Elytra to `forge:chestplates`, letting you swap out chestplates with elytras or vice versa.
 # 3.13.1
 - The ender dragon no longer can launch you off the map due to things being too damn complicated.
 - The fling command will ignore players.

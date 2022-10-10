@@ -1,3 +1,6 @@
+# 3.13.4
+- Fixed Portal + Slime Boot bounciness so the bounce height _isn't_ constant if you fall from a height high enough.
+- Because of the above patch note, Slime Boots have returned to not nullifying fall damage if you crouch.
 # 3.13.3
 - Fixed bug where attempting to make a mob mount itself with the /mount command causes the game to freeze.
 - Added Carved Pumpkin and Mob heads to `forge:helmets`.

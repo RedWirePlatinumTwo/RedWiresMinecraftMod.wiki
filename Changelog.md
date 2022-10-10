@@ -1,5 +1,5 @@
 # 3.13.4
-- Fixed Portal + Slime Boot bounciness so the bounce height _isn't_ constant if you fall from a height high enough.
+- Fixed Portal + Slime Boot bounciness so the bounce height _isn't_ constant if you fall from a height high enough. (basically i found how to make the bouncy thing not difficult to deal with. not so sure if i can find a way to make this also work in creative though ;( )
 - Because of the above patch note, Slime Boots have returned to not nullifying fall damage if you crouch.
 # 3.13.3
 - Fixed bug where attempting to make a mob mount itself with the /mount command causes the game to freeze.

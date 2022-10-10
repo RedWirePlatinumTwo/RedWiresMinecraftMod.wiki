@@ -1,3 +1,5 @@
+# 3.13.7
+- The cranking 90s effect now has a build spam sound instead of vine boom.
 # 3.13.6
 - Shit blocks and slime traps should no longer naturally generate in worlds (just in case)
 # 3.13.5

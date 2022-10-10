@@ -1,3 +1,5 @@
+# 3.13.6
+- Shit blocks and slime traps should no longer naturally generate in worlds (just in case)
 # 3.13.5
 - The vine boom sound effect will no longer play if you don't actually take damage from something. (ex: being on fire and having the fire resistance effect)
 # 3.13.4

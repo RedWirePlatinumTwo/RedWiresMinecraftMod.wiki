@@ -1,3 +1,5 @@
+# 3.13.8
+- Certain sounds will no longer play more than once for mod items. (Specifically the real knife, iron key, ender stick, and slime boots) 
 # 3.13.7
 - The cranking 90s effect now has a build spam sound instead of vine boom.
 # 3.13.6

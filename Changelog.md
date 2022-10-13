@@ -1,6 +1,7 @@
 # 3.13.9
 - Removed mod message when joining worlds.
 - The fragility effect no longer ignores armor when dealing extra damage.
+- Removed the "VineBoomCooldown" NBT value.
 # 3.13.8
 - Certain sounds will no longer play more than once for mod items. (Specifically the real knife, iron key, ender stick, and slime boots) 
 # 3.13.7

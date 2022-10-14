@@ -1,3 +1,6 @@
+# 3.13.11
+- The snowflake is now a craftable item.
+- The Freeze Bow now uses the snowflake as bullets (and to craft the bow) instead of a snow block.
 # 3.13.10
 - Removed the "FragilityCooldown" NBT value.
 - The vine boom sound will no longer play twice at once if you have the fragility effect.

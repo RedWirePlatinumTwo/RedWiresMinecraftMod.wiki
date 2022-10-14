@@ -1,3 +1,6 @@
+# 3.13.10
+- Removed the "FragilityCooldown" NBT value.
+- The vine boom sound will no longer play twice at once if you have the fragility effect.
 # 3.13.9
 - Removed mod message when joining worlds.
 - The fragility effect no longer ignores armor when dealing extra damage.

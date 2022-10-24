@@ -1,3 +1,6 @@
+# 3.14.0
+- Added a safe block. You can input a password (if a password isnt already set) and then enter it again to have it emit a redstone signal.
+- Changed the shid block texture.
 # 3.13.11
 - The snowflake is now a craftable item.
 - The Freeze Bow now uses the snowflake as bullets (and to craft the bow) instead of a snow block.

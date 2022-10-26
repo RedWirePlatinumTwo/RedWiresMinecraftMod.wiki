@@ -1,3 +1,11 @@
+# 3.15.0
+- Safes now double as a storage unit as well as a redstone emitting block.
+- Safes cannot be broken unless the Safe is "powered" (the correct password was typed) mainly to make it more "secure" so people can't just break safes and hijack them.
+
+I've noticed an issue where procedures that deal custom damage (ex: laxative damage, shotgun damage, spider latch, etc) basically ignores armor completely, so I've added something temporary intil MCreator (hopefully) fixes it.
+- Agony, Spider Latching, Laxative, Shotgun, and Uno Reverse cards deal 4% less damage with each armor point you have (up to 80%).
+- Added /grounditem command, basically `/summon Item ~ ~ ~ {Item:{id:"minecraft:diamond_sword",Count:1b}}` but simplified.. kind of.
+- The /dealdamage command now has a true/false parameter for whether or not you want the damage taken to ignore armor points.
 # 3.14.0
 - Added a safe block. You can input a password (if a password isnt already set) and then enter it again to have it emit a redstone signal.
 - Changed the shid block texture.

@@ -252,3 +252,9 @@ Similar to the /enchantment command, this is based on the whatever entities are 
 - Smite your enemies.
 # Mount command
 - Makes the first entity in the command ride the second entity.
+# Grounditem command
+- Required params: `item` and `pos`
+- Optional params:
+- `amount`: the stack size of the ground item.
+- `pickupdelayinticks`: the pick up delay.. in ticks. just as it says.
+- `candespawn`: whether or not this item will despawn after a while.

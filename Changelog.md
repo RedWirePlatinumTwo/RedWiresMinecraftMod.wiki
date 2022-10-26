@@ -1,3 +1,5 @@
+# 3.15.1
+- Slightly changed the positions of the safe item drop + grounditem command.
 # 3.15.0
 - Safes now double as a storage unit as well as a redstone emitting block.
 - Safes cannot be broken unless the Safe is "powered" (the correct password was typed) mainly to make it more "secure" so people can't just break safes and hijack them.

@@ -1,3 +1,5 @@
+# 3.15.2
+- Fixed some things I overlooked when making things deal less damage with armor.
 # 3.15.1
 - Slightly changed the positions of the safe item drop + grounditem command.
 # 3.15.0

@@ -7,6 +7,7 @@
 
 I've noticed an issue where procedures that deal custom damage (ex: laxative damage, shotgun damage, spider latch, etc) basically ignores armor completely, so I've added something temporary intil MCreator (hopefully) fixes it.
 - Agony, Spider Latching, Laxative, Shotgun, and Uno Reverse cards deal 4% less damage with each armor point you have (up to 80%).
+- Latched spiders can deal 3 damage instead of 2 if you're on hard mode.
 - Added /grounditem command, basically `/summon Item ~ ~ ~ {Item:{id:"minecraft:diamond_sword",Count:1b}}` but simplified.. kind of.
 - The /dealdamage command now has a true/false parameter for whether or not you want the damage taken to ignore armor points.
 # 3.14.0

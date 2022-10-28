@@ -1,3 +1,7 @@
+# 3.16.1
+- Brightened the safe block textures to make it easier to differentiate between it and the trash block.
+- The Trash block, Land Mine, and Slime Trap can now be broken faster with pickaxes.
+- The shid block can be broken faster with shovels.
 # 3.16.0
 - If a password was entered on a safe block, that password will now save if the safe block is destroyed.
 - Added a Trash block, letting you get rid of things cluttering your inventory.

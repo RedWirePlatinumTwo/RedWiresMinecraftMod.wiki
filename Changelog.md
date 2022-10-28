@@ -1,3 +1,5 @@
+# 3.16.3
+- Replaced the Iron Key in the safe recipe with a Trapped Chest.
 # 3.16.2
 - Added higherpitchedfard sound specifically so the shit block doesn't play the fard sound at a lower pitch.
 # 3.16.1

@@ -1,3 +1,6 @@
+# 3.16.0
+- If a password was entered on a safe block, that password will now save if the safe block is destroyed.
+- Added a Trash block, letting you get rid of things cluttering your inventory.
 # 3.15.2
 - Fixed some things I overlooked when making things deal less damage with armor.
 # 3.15.1

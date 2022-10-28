@@ -1,3 +1,5 @@
+# 3.16.2
+- Added higherpitchedfard sound specifically so the shit block doesn't play the fard sound at a lower pitch.
 # 3.16.1
 - Brightened the safe block textures to make it easier to differentiate between it and the trash block.
 - The Trash block, Land Mine, and Slime Trap can now be broken faster with pickaxes.

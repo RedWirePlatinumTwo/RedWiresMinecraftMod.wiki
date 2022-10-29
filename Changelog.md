@@ -1,6 +1,6 @@
 # 3.17.0
 Revamped the shop... entirely!
-- Added a Market block. This should make things **_WAY_** simpler for anyone that isn't... me. Also the crafting recipe for this totally isn't a cock joke.
+- Added a Market block. This should make things **_WAY_** simpler for anyone that isn't... me.
 - Removed the '/shop' command. You will be missed.
 - '/shop donate' has been changed to '/donate'.
 - Added text to the Safe GUI.

@@ -1,3 +1,6 @@
+# 3.17.0
+Revamped the shop... entirely!
+- test 1 2 3
 # 3.16.3
 - Replaced the Iron Key in the safe recipe with a Trapped Chest.
 # 3.16.2

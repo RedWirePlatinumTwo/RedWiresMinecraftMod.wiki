@@ -151,7 +151,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - feeding a cookie to a dog causes it to fucking explode (Cheats need to be enabled)
 - Armor Swapping. This works by right clicking with an armor item in your hand, and it'll swap out the current item you're wearing and equip the item in your hand.
 
-# Shop command
+# The Market block:tm:
 Command Arguments:
 - balance `[?get]` (sends a chat with your balance)
 - balance set `[amount/inf]` (Lets you manually change your balance to whatever number you type. You need to have cheats enabled to use this)

@@ -151,20 +151,17 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - feeding a cookie to a dog causes it to fucking explode (Cheats need to be enabled)
 - Armor Swapping. This works by right clicking with an armor item in your hand, and it'll swap out the current item you're wearing and equip the item in your hand.
 
-# The Market block:tm:
-Command Arguments:
-- balance `[?get]` (sends a chat with your balance)
-- balance set `[amount/inf]` (Lets you manually change your balance to whatever number you type. You need to have cheats enabled to use this)
-- sell `[item]` `[amount/max]` (Sell a certain number of items, selling gives 80% of the buying price.. except for NFTs cause you get nothing xddddd)
-- buy `[item]` `[amount/max]` (Buy a certain number of items)
-- ppm `[?get]` (sends a chat with your current points-per-minute)
-- ppm add `[amount/max]` (Adds a specific number of points to your balance every minute, the Points-Per-Minute formula is 1,500 points per each 10,000 you spend.)
-- ppm set `[amount/inf]` (Lets you change your PPM to whatever number you type. You need to have cheats enabled)
-- ppm chatnotifs `[boolean]` (turns the chat notifications on or off)
-- buyenchantment `[fullenchantmentid]` (Gives you an enchantment book with the provided enchantment and max level for that enchantment.)
-- buylevels `[amount/max]` (Cost to buy each level is 200,000 points. Absolute max level you can have in-game is 1,000,000,000. There is a 50,000 limit for each time the command is run to prevent the game from lagging a lot)
-- gacha (I fucking hate games with gacha)
-- donate `[player]` `[amount]` (gives the specified player an amount of points. If the amount is above your max balance then it will be set to your balance.)
+# The Market Block:tm:
+Previously was a command-based thing, up until v3.17.0.
+- Block options
+1. Buy/Sell listed items. Selling gives you 80% of the purchase price for balancing or something idk
+2. Increase your Points-Per-Minute (PPM) OR collect the points gained from said PPM.
+3. Buy Enchantments if you don't feel like aggressively RNG-ing with a villager until they offer that one book you want.
+4. Buy levels, because why not I guess.
+- Cheat menu options
+1. Set your balance to whatever number you want.
+2. Set your Points-Per-Minute to whatever number you want.
+3. Press the funni gacha button
 
 Items and their corresponding prices:
 - Netherite Ingot - 3,000,000
@@ -259,3 +256,5 @@ Similar to the /enchantment command, this is based on the whatever entities are 
 - `amount`: the stack size of the ground item.
 - `pickupdelayinticks`: the pick up delay.. in ticks. just as it says.
 - `candespawn`: whether or not this item will despawn after a while.
+# Donate command
+- Donates a specified amount of points you have to one player.

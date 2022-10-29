@@ -1,6 +1,12 @@
 # 3.17.0
 Revamped the shop... entirely!
-- test 1 2 3
+- Added a Market block. This should make things **_WAY_** simpler for anyone that isn't... me.
+- Removed the '/shop' command. You will be missed.
+- '/shop donate' has been changed to '/donate'.
+- Added text to the Safe GUI.
+- Instead of Points-Per-Minute automatically adding to your balance, you have to manually collect it within the Market block. This is (mainly) to prevent getting points into an afk-to-win kind of thing.
+- Removed the PPM chat notifs, and the option to enable/disable it.. since it doesn't exist anymore.
+- Increased Enchantment purchasing price from 150,000 -> 250,000.
 # 3.16.3
 - Replaced the Iron Key in the safe recipe with a Trapped Chest.
 # 3.16.2

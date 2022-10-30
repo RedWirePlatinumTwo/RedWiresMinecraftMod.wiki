@@ -1,6 +1,7 @@
 # 3.18.1
 - Fixed bug where the Soul Furnace fuel converter doesn't count the number of items used for fuel (ex: 12 coals would count as 1)
 - Changed the Safe password GUI... again.
+- Added a "fuel" label to the soul furnace GUI so the fuel value isn't just... there.
 - You no longer have to press the "Submit" button twice to access the safe storage for safes without a set password.
 # 3.18.0
 - The Market Block ShopItem NBT value will reset itself to 0 if you deliberately change it above 44 or below 0.

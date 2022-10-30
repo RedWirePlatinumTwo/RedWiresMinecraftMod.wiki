@@ -1,6 +1,8 @@
 # 3.18.0
 - The Market Block ShopItem NBT value will reset itself to 0 if you deliberately change it above 44 or below 0.
 - Changed a majority of textboxes to labels in Market Block sub-GUIs.
+- Added preview text for the level buying GUI.
+- "Removed" the spacing in text labels for the safe password GUI.
 - Removed /autosmelt.
 - Removed /donate.
 - Removed the "AutoSmeltFuel", "IgnoreBlocks" and "OnlySmeltFood" mod variables.

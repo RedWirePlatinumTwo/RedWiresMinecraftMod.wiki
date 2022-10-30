@@ -218,13 +218,6 @@ Items and their corresponding prices:
 - Toggles whether blocks should be consumed when you shoot the block placing bow.
 # Back command
 - Teleports you back to your last death spot. Apparently this was a thing in early Minecraft versions, so I simply added it back.
-# Autosmelt command
-- autosmelt usefuel - goes through your inventory and smelts items that can be smelted if you have enough fuel; if you don't, the command stops. The command itself can be executed without cheats.
-- autosmelt addfuel - Adds fuel, only accepts charcoal, coal or coal blocks. (to balance the powerfulness of being able to smelt items instantly, fuel items only give half their fuel)
-- autosmelt getfuel - tells you your current fuel amount
-- autosmelt setfuel `[amount/inf]` - allows you to set your fuel to any amount, requires cheats to be enabled.
-- autosmelt ignoreblocks `[boolean]` - sets if blocks should be smelted or not. not putting a boolean value will tell you what the value is currently set to.
-- autosmelt onlysmeltfood `[boolean]` - sets if only food should be smelted. not putting a boolean value will tell you what the value is currently set to.
 # Durability command
 Similar to the /enchantment command, this is based on the whatever entities are holding in their main hand.
 - durability `[entity]` set `[amount]` - Sets the item durability to the given amount
@@ -256,5 +249,3 @@ Similar to the /enchantment command, this is based on the whatever entities are 
 - `amount`: the stack size of the ground item.
 - `pickupdelayinticks`: the pick up delay.. in ticks. just as it says.
 - `candespawn`: whether or not this item will despawn after a while.
-# Donate command
-- Donates a specified amount of points you have to one player.

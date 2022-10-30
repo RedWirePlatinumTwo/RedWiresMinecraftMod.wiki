@@ -1,3 +1,13 @@
+# 3.18.0
+- The Market Block ShopItem NBT value will reset itself to 0 if you deliberately change it above 44 or below 0.
+- Changed a majority of textboxes to labels in Market Block sub-GUIs.
+- Removed /autosmelt.
+- Removed /donate.
+- You can now donate through the Market block instead of using the donate command to do so. This is also to _potentially_ fix an exploit where someone could use `/execute as @[entity]` and steal points from other players.
+- Fixed a minor bug where breaking a safe without a set password and picking it up will put itself in a separate slot.
+- Added "Soul Furnace", the replacement for the autosmelt command. Fuel will still be cut in half for balancing purposes (ex: coal will add 4 fuel instead of 8). The fuel number is stored on the block instead of on players and will save if the block is broken, life the password on safes. The fuel value is capped at 999,999, primarily for GUI purposes.
+- The sniper and shotgun bullet recipes now include gunpowder in the middle.
+- Added a Time Bomb. This has an explosion power of 6, a minimum detonation time of 1 second and a maximum of 10 seconds.
 # 3.17.0
 Revamped the shop... entirely!
 - Added a Market block. This should make things **_WAY_** simpler for anyone that isn't... me.

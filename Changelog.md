@@ -1,3 +1,5 @@
+# 3.18.5
+- Because of an issue where some fuel items add no fuel to the Soul Furnace, this block will exclusively only use coal, charcoal and coal blocks. (just like how /autosmelt used to be)
 # 3.18.4
 - The Safe can now only be destroyed in survival mode by accessing the storage and pressing the "Break Block" button. (the password will still save, don't worry)
 # 3.18.3

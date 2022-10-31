@@ -1,3 +1,5 @@
+# 3.18.4
+- The Safe can now only be destroyed in survival mode by accessing the storage and pressing the "Break Block" button.
 # 3.18.3
 - Decreased Sniper damage from 20 -> 10.
 # 3.18.2

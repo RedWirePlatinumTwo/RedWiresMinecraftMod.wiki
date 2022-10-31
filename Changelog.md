@@ -1,3 +1,6 @@
+# 3.18.2
+- Fixed a minor bug where the smooth stone doesn't show up in the Market list and instead shows cobblestone a second time.
+- The Market Block will now save the last item you looked at instead of constantly having to click the < and > buttons to get back to that one item.
 # 3.18.1
 - Fixed bug where the Soul Furnace fuel converter doesn't count the number of items used for fuel (ex: 12 coals would count as 1)
 - Changed the Safe password GUI... again.

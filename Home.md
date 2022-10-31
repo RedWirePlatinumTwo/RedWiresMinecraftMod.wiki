@@ -63,7 +63,8 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Portal Gun (Unlimited durability, deals 0 damage if an entity is hit. Shoots Blue + Orange portals with a 1 second cooldown. attempting to place down more than one orange/blue portal destroys the previous portal automatically. Stepping on either portal block nullifies fall damage. Getting launched from a portal also grants temporary immunity to fall damage until you land. The portals don't launch you in creative mode.)
 - Slime Boots (Works like slime blocks, nullifying fall damage and making you bounce unless you crouch. Can be crafted with gamerule craftSpecialItems on. Will not bounce in creative mode or with the flying effect since they override the fall distance to 0, and..well.. the fall distance is important for this to work.)
 - Safe block (lets you input (or create) a password and emits a redstone signal if the password written matches the password saved on the safe. Also doubles as a storage unit.)
-- Soul Furnace block (Converted fuel be cut in half for balancing purposes (ex: coal will add 4 fuel instead of 8). The fuel number is stored on the block and will save if the block is broken, life the password on safes. The fuel value is capped at 999,999, primarily for GUI purposes)
+- Soul Furnace block (Converted fuel be cut in half for balancing purposes (ex: coal will add 4 fuel instead of 8). The fuel number is stored on the block and will save if the block is broken, like the password on safes. The fuel value is capped at 999,999, primarily for GUI purposes)
+- Time Bomb (has an explosion power of 6, a minimum detonation time of 1 second and a maximum of 10 seconds)
 - Trash block
 # Potions (and effects)
 - Flying (brewable with a shulker shell)

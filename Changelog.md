@@ -1,3 +1,5 @@
+# 3.18.3
+- Decreased Sniper damage from 20 -> 10.
 # 3.18.2
 - Fixed a minor bug where the smooth stone doesn't show up in the Market list and instead shows cobblestone a second time.
 - The Market Block will now save the last item you looked at instead of constantly having to click the < and > buttons to get back to that one item.

@@ -9,8 +9,8 @@
 no lol, I just thought of mod ideas in my head and then made it real.
 
 # Weapons
-- Lava Bow (Uses lava buckets as ammo, places lava wherever the projectile lands, deals 8 damage per hit)
-- Water Bow (Uses water buckets as ammo, places water wherever the projectile lands... except when in the nether. deals 8 damage per hit)
+- Lava Bow (Uses lava buckets as ammo, places lava wherever the projectile lands, deals 2 damage per hit)
+- Water Bow (Uses water buckets as ammo, places water wherever the projectile lands... except when in the nether. deals 2 damage per hit)
 - Grenade Launcher (Launches grenades that explode instantly instead of having a 1.5s delay.)
 - Block-Placing bow (The block placed is based on what you have in your off-hand)
 - Sandgrave Bow (instantly spawns a 9x9x5 (Length, Width, Height) sand pit, used mainly to suffocate an enemy. Totally not a reference to anything in particular)
@@ -19,7 +19,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Flame Thrower (Burns a 3x3x3 area, deals 2 damage per projectile)
 - Chainsaw (Added as part of nightmareMode, deals 100,000 damage.)
 - Grenade (Somewhat like TNT, has a 1.5s delay before exploding)
-- Sniper (deals 20 damage and has a very high range with a 2-second cooldown)
+- Sniper (deals 10 damage and has a very high range with a 2-second cooldown)
 - Shotgun (range-based damage, can deal up to 10 damage)
 - Land Mine (Instantly explodes upon touch, can also cause chain explosions with other land mines)
 - Jerry Can (Duration of 128, places oil blocks that can spread fires quickly)

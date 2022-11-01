@@ -1,6 +1,7 @@
 # 3.19.0
 I finally did something i've been avoiding for too long now... modeling.
 - Added bullet models for the shotgun and sniper.
+- Made the "bullet" part for the sniper bullet item texture slightly longer.
 - Removed the Fire Extinguisher bullet item as it didn't really serve and purpose other than being an texture for the fire extinguisher (before i learned how modeling worked, lmao.)
 - Slightly improved the look of the Safe block.
 - _Greatly_ improved the look of the Trash block.

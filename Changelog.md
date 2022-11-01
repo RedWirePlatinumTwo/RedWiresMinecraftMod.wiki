@@ -5,7 +5,7 @@ I finally did something i've been avoiding for too long now... modeling.
 - Slightly improved the look of the Safe block.
 - _Greatly_ improved the look of the Trash block.
 - The Oil, Blue Portal, and Orange Portals no longer use the pressure plate model.
-- Removed the "fuel" system from the soul furnace, letting you instantly smelt whatever.
+- Removed the "fuel" system from the soul furnace, letting you instantly smelt whatever with no limits.
 - The auto-bridger can no longer replace slime traps, land mines, and portals.
 - Made a model for shid block because funny.
 # 3.18.5

@@ -1,3 +1,13 @@
+# 3.19.0
+I finally did something i've been avoiding for too long now... modeling.
+- Added bullet models for the shotgun and sniper.
+- Removed the Fire Extinguisher bullet item as it didn't really serve and purpose other than being an texture for the fire extinguisher (before i learned how modeling worked, lmao.)
+- Slightly improved the look of the Safe block.
+- _Greatly_ improved the look of the Trash block.
+- The Oil, Blue Portal, and Orange Portals no longer use the pressure plate model.
+- Removed the "fuel" system from the soul furnace, letting you instantly smelt whatever.
+- The auto-bridger can no longer replace slime traps, land mines, and portals.
+- Made a model for shid block because funny.
 # 3.18.5
 - Because of an issue where some fuel items add no fuel to the Soul Furnace, this block will exclusively only use coal, charcoal and coal blocks. (just like how /autosmelt used to be)
 # 3.18.4

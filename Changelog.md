@@ -1,3 +1,7 @@
+# 3.19.2
+- Increased Time Bomb explosion power from 6 -> 8.
+- Added more gun powder to the Time Bomb recipe.
+- Players can no longer stack laxative damage to other players by right clicking them.
 # 3.19.1
 - The soul furnace now properly drops itself.
 # 3.19.0

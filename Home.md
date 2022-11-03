@@ -65,7 +65,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Safe block (lets you input (or create) a password and emits a redstone signal if the password written matches the password saved on the safe. Also doubles as a storage unit.)
 - Soul Furnace (instantly be able to smelt items because im an impatient little shit)
 - Time Bomb (has an explosion power of 8, a minimum detonation time of 1 second and a maximum of 10 seconds)
-- Trash
+- Trash (clear out things taking up space in your inventory)
 # Potions (and effects)
 - Flying (brewable with a shulker shell)
 - Levitation (brewable with a flying potion and fermented spider eye)
@@ -145,7 +145,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 
 # Shitpost stuff
 - Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regeneration, Saturation, Resistance and Slow Falling (unless a player is holding it, then they get Flying instead) and damages the enemy.)
-- The shit block. Don't think I need to elaborate on this any further
+- shit. Don't think I need to elaborate on this any further
 - Laxatives (Using this on any entity will make it shit 64 shit blocks, except for chickens which shit eggs instead. Can be consumed for 1 hunger bar and damages you while shidding. if you end up dying then you get a funny death message)
 - NFT Potion + Effect (effected entities go into crippling debt and then fucking die)
 - Seizure potion (Makes an entity violently and randomly teleport to random locations for each tick. The higher the amplifier, the more random and violent the teleportation)

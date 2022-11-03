@@ -1,3 +1,5 @@
+# 3.19.1
+- The soul furnace now properly drops itself.
 # 3.19.0
 I finally did something i've been avoiding for too long now... modeling.
 - Added bullet models for the shotgun and sniper.

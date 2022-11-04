@@ -1,3 +1,8 @@
+# 3.19.3
+So, the labels that show you your points/points-per-minute/points to collect are all capped at the 32 bit integer overflow number. I _could_ just show the "original" values in non-integer format, but I simply do not like it.
+- Reverted the change where I changed some textboxes to labels. So now, the labels are textboxes.
+- Increased Grenade defuse time from 1.5s -> 2s.
+- Increased Time Bomb min fuse time from 1s -> 2s.
 # 3.19.2
 - Increased Time Bomb explosion power from 6 -> 8.
 - Added more gunpowder to the Time Bomb recipe.

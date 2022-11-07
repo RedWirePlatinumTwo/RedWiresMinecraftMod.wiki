@@ -1,3 +1,5 @@
+# 4.0.1
+- Fixed the oil item icon having a black border around it + the block itself being invisible.
 # 4.0.0
 - Upgraded mod version from 1.18.2 to 1.19.2.
 - Removed gamerule gottaGoFast because the main thing that makes this work is now considered deprecated and will soon be removed from forge.

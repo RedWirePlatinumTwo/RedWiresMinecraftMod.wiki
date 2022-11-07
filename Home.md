@@ -122,7 +122,6 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - ImmunityNeutrality (toggles whether or not Buff Immunity and Debuff Immunity can co-exist as potion effects)
 - Insta-Explosion Creepers (sets their Fuse value to 0, making it so creepers immediately explode when close enough)
 - Auto-Ignited Creepers (sets the ignited value of creepers to true upon spawning, making creepers live only to explode right after. Deadly when combined with insta-explosion creepers)
-- gottaGoFast (makes entities that target you (or other entities) gain Swiftness III)
 - craftSpecialItems (When enabled, lets you craft a bunch of items that are normally only accessible in creative mode (The craftable items in question are end portal frames, mob spawners, heads/skulls (crafting a player head automatically changes the head to your skin), Elytras, and the rest are all spawn eggs))
 
 # Other random mod details

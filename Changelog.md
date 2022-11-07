@@ -1,3 +1,7 @@
+# 4.0.0
+- Upgraded mod version from 1.18.2 to 1.19.2.
+- Removed gamerule gottaGoFast because the main thing that makes this work is now considered deprecated and will soon be removed from forge.
+- In nightmareMode, wardens will have 0 attack damage but 1000 attack knockback.
 # 3.19.3
 So, the labels that show you your points/points-per-minute/points to collect are all capped at the 32 bit integer overflow number, so the number may not represent the *actual* value if your number is above the 32 bit integer limit. I _could_ just show the "original" values in non-integer format, but I simply do not like it.
 - Reverted the change where I changed some textboxes to labels. So now, the labels are textboxes.

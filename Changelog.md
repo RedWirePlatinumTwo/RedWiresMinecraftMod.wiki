@@ -1,3 +1,5 @@
+# 4.0.2
+- Fixed smelting issues with the Soul Furnace.
 # 4.0.1
 - Fixed the oil item icon having a black border around it + the block itself being invisible.
 # 4.0.0

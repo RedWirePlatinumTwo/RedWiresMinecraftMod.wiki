@@ -127,6 +127,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 
 # Other random mod details
 - Bonemeal is useable on sugarcanes.
+- Overwritten the magma block and cactus smelting recipes. Making green dye is done through the crafting table instead of the furnace.
 - Regeneration potions can be made into Poison potions with a fermented spider eye.
 - Decreased the coal block smelting time from 16000 -> 14400 ticks (72 items), making it true to its crafting recipe.
 - Increased all wood block (except for planks) (log/wood/stripped log/stripped wood) smelting time from 300 -> 1200 ticks (6 items)

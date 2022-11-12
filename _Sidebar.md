@@ -12,7 +12,6 @@ Table of Contents
      - [Grenade](_Grenade)
      - [Sniper](_Sniper)
      - [Shotgun](_Shotgun)
-     - [Land Mine](_Land%20Mine)
      - [Freeze Bow](_Freeze%20Bow)
 - Foods
      - [Cooked Egg](Cooked%20Egg)
@@ -23,3 +22,5 @@ Table of Contents
 - Tools
      - [Fire Extinguisher](_Fire%20Extinguisher)
      - [Jerry Can](_Jerry%20Can)
+- Blocks
+     - [Land Mine](_Land%20Mine)

@@ -9,7 +9,6 @@
 - Nothing.. really. I guess you could call this a quality-of-life mod with a side of shitposting.
 
 # Weapons
-- Flame Thrower (Burns a 3x3x3 area, deals 2 damage per projectile)
 - Chainsaw (Added as part of nightmareMode, deals 100,000 damage.)
 - Grenade (Somewhat like TNT, has a 1.5s delay before exploding)
 - Sniper (deals 10 damage and has a very high range with a 2-second cooldown)

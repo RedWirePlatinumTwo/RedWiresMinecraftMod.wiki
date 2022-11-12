@@ -3,7 +3,7 @@
 # Obtaining
 - This weapon is only obtainable through creative mode or with commands.
 # Mechanic
-- Wielded by [Raid Captains](https://minecraft.fandom.com/wiki/Raid_captain) if gamerule nightmareMode is enabled, enchanted with Curse of Vanishing to ensure they don't drop it on death.
+- Wielded by [Raid Captains](https://minecraft.fandom.com/wiki/Raid_captain) if gamerule [nightmareMode](_nightmareMode) is enabled, enchanted with Curse of Vanishing to ensure they don't drop it on death.
 # Stats
 - Damage: 100,000
 - Durability: inf

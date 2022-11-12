@@ -1,2 +1,2 @@
 seggs
-- [i fucked youre mom](https://www.youtube.com)
+- [i fucked youre mom](_no)

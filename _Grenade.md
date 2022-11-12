@@ -8,3 +8,4 @@
 # Stats
 - Projectile damage: 0 (The explosion is the main source of damage)
 - Max Stack Size: 16
+- Cooldown: 1s

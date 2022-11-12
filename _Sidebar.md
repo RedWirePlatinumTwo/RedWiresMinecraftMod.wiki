@@ -8,5 +8,5 @@ Table of Contents
      - [Real Knife](_Real%20Knife)
      - [Molotov](_Molotov)
      - [Flame Thrower](_Flame%20Thrower)
+- Tools
      - [Fire Extinguisher](_Fire%20Extinguisher)
-***

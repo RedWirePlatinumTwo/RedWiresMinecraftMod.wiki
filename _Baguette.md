@@ -1,0 +1,9 @@
+# Item texture
+![baguette upscaled](https://user-images.githubusercontent.com/85127483/201497337-52b7342f-e3c7-4c17-b7c1-b56ef4c9acc9.png)
+# Stats
+- Hunger bar regain: 10
+- Saturation: 0.6
+- Always consumable: no
+- Max stack size: 64
+# Fun fact
+- This is semi-inspired from Phoenix SC's [Big Brain Minecraft II video](https://www.youtube.com/watch?v=UHuAXvxFnv0)

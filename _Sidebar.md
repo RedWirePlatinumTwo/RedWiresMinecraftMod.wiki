@@ -14,7 +14,9 @@ Table of Contents
      - [Shotgun](_Shotgun)
      - [Land Mine](_Land%20Mine)
      - [Freeze Bow](_Freeze%20Bow)
-      
+- Foods
+     - [Cooked Egg](Cooked%20Egg)
+     - [Cooked Cactus](Cooked%20Cactus)
 - Tools
      - [Fire Extinguisher](_Fire%20Extinguisher)
      - [Jerry Can](_Jerry%20Can)

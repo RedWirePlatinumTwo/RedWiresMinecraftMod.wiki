@@ -5,7 +5,7 @@
 4. Copy (or cut) and Paste RedWiresMod.jar into that folder
 5. you're done :)))
 
-# What is this mod about.
+# What is this mod about?
 - Nothing.. really. I guess you could call this a quality-of-life mod with a side of shitposting.
 
 # Weapons

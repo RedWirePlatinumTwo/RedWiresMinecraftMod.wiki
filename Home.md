@@ -66,6 +66,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 - Soul Furnace (instantly be able to smelt items because im an impatient little shit)
 - Time Bomb (has an explosion power of 8, a minimum detonation time of 2 seconds and a maximum of 10 seconds)
 - Trash (clear out things taking up space in your inventory)
+- Reforger (lets you upgrade tools, armors and horse armors up to diamonds, letting you keep enchantments and so you can make use of your wooden tools by upgrading them.)
 # Potions (and effects)
 - Flying (brewable with a shulker shell)
 - Levitation (brewable with a flying potion and fermented spider eye)
@@ -169,7 +170,6 @@ Previously was a command-based thing, up until v3.17.0.
 Items and their corresponding prices:
 - Netherite Ingot - 3,000,000
 - Netherite Block - 27,000,000
-- Blaze Powder - 500,000
 - Diamond - 10,000
 - Diamond Block - 90,000
 - Gold Ingot - 5,000

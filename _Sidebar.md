@@ -12,5 +12,6 @@ Table of Contents
      - [Grenade](_Grenade)
      - [Sniper](_Sniper)
      - [Shotgun](_Shotgun)
+     - [Land Mine](_Land%20Mine)
 - Tools
      - [Fire Extinguisher](_Fire%20Extinguisher)

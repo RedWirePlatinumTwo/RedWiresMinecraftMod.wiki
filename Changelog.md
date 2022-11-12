@@ -1,4 +1,5 @@
 # 4.1.2
+I'm revamping the wiki, and oh boy.. it's gonna take a while. I'll update this text when i'm done.
 - Removed the little extra knockback from the Water Bow and Molotov.
 - Changed the crafting recipes for a couple mod items.
 - Removed all smelting value changes for vanilla items.

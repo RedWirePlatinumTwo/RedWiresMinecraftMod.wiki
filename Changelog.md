@@ -1,3 +1,7 @@
+# 4.1.2
+- Removed the little extra knockback from the Water Bow and Molotov.
+- Changed the crafting recipes for a couple mod items.
+- Removed all smelting value changes for vanilla items.
 # 4.1.1
 - Flipped the top block faces of the Market and Reforger blocks upside down.
 - Changed one of the sides of the Reforger.

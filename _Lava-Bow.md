@@ -4,4 +4,7 @@
 - This weapon is obtainable by combining a [bow](https://minecraft.fandom.com/wiki/Bow) and [lava bucket](https://minecraft.fandom.com/wiki/Lava_Bucket) together with a [smithing table](https://minecraft.fandom.com/wiki/Smithing_Table)
 # Mechanic
 - Uses [lava buckets](https://minecraft.fandom.com/wiki/Lava_Bucket) as bullets and places lava wherever the projectile lands.
-- The projectile deals 2 damage, mainly due to the fact that the lava is considered the main source of damage.
+# Stats
+- Projectile damage: 2
+- Durability: 384
+- Cooldown: 1.1s

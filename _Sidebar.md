@@ -1,4 +1,4 @@
 Mod Wiki
 - Weapons
-     - [Lava Bow](_Lava_Bow)
+     - [Lava Bow](_Lava Bow)
 ***

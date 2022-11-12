@@ -4,6 +4,7 @@
 - This weapon is obtainable with 2 [Iron Ingots](https://minecraft.fandom.com/wiki/Iron_Ingot), 1 [String](https://minecraft.fandom.com/wiki/String), 1 [Fire Charge](https://minecraft.fandom.com/wiki/Fire_Charge), and one [Flint and Steel](https://minecraft.fandom.com/wiki/Flint_and_Steel) through the [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 # Mechanic
 - Does not use anything for bullets.
+- Burns a 3x3x3 area.
 - Like Ghast Fireballs, the projectiles float but have a max lifespan of 5 seconds.
 # Stats
 - Projectile damage: 2

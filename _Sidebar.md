@@ -1,2 +1,3 @@
 Mod Wiki
-- [i fucked youre mom](_no)
+- Weapons
+1. Lava Bow

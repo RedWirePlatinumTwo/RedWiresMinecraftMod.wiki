@@ -1,1 +1,1 @@
-aAAAAA
+* aAAAAA

@@ -11,5 +11,6 @@ Table of Contents
      - [Chainsaw](_Chainsaw)
      - [Grenade](_Grenade)
      - [Sniper](_Sniper)
+     - [Shotgun](_Shotgun)
 - Tools
      - [Fire Extinguisher](_Fire%20Extinguisher)

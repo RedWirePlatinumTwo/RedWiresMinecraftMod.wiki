@@ -10,7 +10,7 @@ no lol, I just thought of mod ideas in my head and then made it real.
 
 # Weapons
 - Lava Bow (Uses lava buckets as ammo, places lava wherever the projectile lands, deals 2 damage per hit)
-- Water Bow (Uses water buckets as ammo, places water wherever the projectile lands... except when in the nether. deals 2 damage per hit)
+- Water Bow (Uses water buckets as ammo, places water wherever the projectile lands... except when in the nether. deals 4 damage per hit. Blazes deal 8 damage when hit.)
 - Grenade Launcher (Launches grenades that explode instantly instead of having a 1.5s delay.)
 - Block-Placing bow (The block placed is based on what you have in your off-hand)
 - Sandgrave Bow (instantly spawns a 9x9x5 (Length, Width, Height) sand pit, used mainly to suffocate an enemy. Totally not a reference to anything in particular)

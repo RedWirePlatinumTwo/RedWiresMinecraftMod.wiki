@@ -3,7 +3,7 @@
 # Obtaining
 - This weapon is obtainable by combining a [Bow](https://minecraft.fandom.com/wiki/Bow) and [Grenade](_Grenade) together with a [Smithing table](https://minecraft.fandom.com/wiki/Smithing_Table)
 # Mechanic
-- Shoots a grenade, exploding instantly upon impact.
+- Shoots a Grenade, exploding instantly upon impact.
 # Stats
 - Projectile damage: 0 (The explosion is the main source of damage)
 - Durability: 128

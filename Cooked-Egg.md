@@ -3,3 +3,4 @@
 # Stats
 - Hunger bar regain: 5
 - Saturation: 0.35
+- Always consumable: no

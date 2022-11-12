@@ -4,4 +4,5 @@ Mod Wiki
      - [Water Bow](_Water%20Bow)
      - [Block Placing Bow](_Block%20Placing%20Bow)
      - [Sandgrave Bow](_Sandgrave%20Bow)
+     - [Grenade Launcher](_Grenade%20Launcher)
 ***

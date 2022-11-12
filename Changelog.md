@@ -1,3 +1,6 @@
+# 4.1.1
+- Flipped the top block faces of the Market and Reforger blocks upside down.
+- Changed one of the sides of the Reforger.
 # 4.1.0
 - Increased Water Bow damage from 2 -> 4. (Blaze bonus damage still remains at 8)
 - Removed the alternate chain crafting recipe, and the chainmail armor recipes purely because I can't overwrite the vanilla chain recipe for whatever godforsaken reason.

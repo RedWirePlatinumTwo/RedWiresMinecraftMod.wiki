@@ -17,6 +17,9 @@ Table of Contents
 - Foods
      - [Cooked Egg](Cooked%20Egg)
      - [Cooked Cactus](Cooked%20Cactus)
+     - [Baguette](_Baguette)
+     - [Burger](_Burger)
+     - [Godly Apple](_Godly%20Apple)
 - Tools
      - [Fire Extinguisher](_Fire%20Extinguisher)
      - [Jerry Can](_Jerry%20Can)

@@ -13,7 +13,7 @@ Table of Contents
      - [Sniper](_Sniper)
      - [Shotgun](_Shotgun)
      - [Land Mine](_Land%20Mine)
-     - [Freeze Bow](Freeze%20Bow)
+     - [Freeze Bow](_Freeze%20Bow)
       
 - Tools
      - [Fire Extinguisher](_Fire%20Extinguisher)

@@ -1,3 +1,8 @@
+# 4.1.0
+- Increased Water Bow damage from 2 -> 4. (Blaze bonus damage still remains at 8)
+- Removed Blaze Powder from the Market. (I only really added this for myself to spite going to the nether, but... it takes away the whole needing-to-kill-blazes thing.)
+- Changed the look of the Soul Furnace GUI.
+- Added a Reforger block. This lets you upgrade Tools, Armors, and Horse Armors up to diamond! The main usage of this is to pass on enchantments that you have to the upgraded version of the item.
 # 4.0.2
 - Fixed smelting issues with the Soul Furnace.
 # 4.0.1

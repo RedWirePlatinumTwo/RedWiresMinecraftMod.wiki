@@ -9,7 +9,6 @@
 - Nothing.. really. I guess you could call this a quality-of-life mod with a side of shitposting.
 
 # Weapons
-- Sniper (deals 10 damage and has a very high range with a 2-second cooldown)
 - Shotgun (range-based damage, can deal up to 10 damage)
 - Land Mine (Instantly explodes upon touch, can also cause chain explosions with other land mines)
 - Jerry Can (Duration of 128, places oil blocks that can spread fires quickly)

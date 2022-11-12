@@ -10,5 +10,6 @@ Table of Contents
      - [Flame Thrower](_Flame%20Thrower)
      - [Chainsaw](_Chainsaw)
      - [Grenade](_Grenade)
+     - [Sniper](_Sniper)
 - Tools
      - [Fire Extinguisher](_Fire%20Extinguisher)

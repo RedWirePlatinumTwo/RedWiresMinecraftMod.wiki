@@ -11,4 +11,4 @@
 - Durability: 384
 - Cooldown: 1.1s
 # Fun fact
-- ..Apparently I [copied Terraria](https://terraria.fandom.com/wiki/Sandgun). Haha woops
+- ..Apparently I [copied Terraria's sandgun](https://terraria.fandom.com/wiki/Sandgun). Haha woops

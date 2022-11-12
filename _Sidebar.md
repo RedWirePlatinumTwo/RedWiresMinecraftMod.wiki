@@ -1,3 +1,5 @@
 Mod Wiki
 - Weapons
--- Lava Bow
+
+***
+ Lava Bow

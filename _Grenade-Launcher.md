@@ -1,12 +1,10 @@
 # Item texture
-![sandgrave bow upscaled](https://user-images.githubusercontent.com/85127483/201491373-d75c1e92-4936-4b95-a889-8d46d1253abb.png)
+![grenade launcher upscaled](https://user-images.githubusercontent.com/85127483/201491962-a2a29ec2-8216-445d-b92c-e1d759d887b5.png)
 # Obtaining
-- This weapon is only obtainable through creative mode or with commands.
+- This weapon is obtainable by combining a [Bow](https://minecraft.fandom.com/wiki/Bow) and Grenade together with a [Smithing table](https://minecraft.fandom.com/wiki/Smithing_Table)
 # Mechanic
-- Creates a huge pile of sand above an entity, suffocating it to death.
-- Uses regular arrows as bullets.
-- Literally just a reference to Deltarune's [snowgrave [DELTARUNE CH2 SPOILERS]](https://deltarune.fandom.com/wiki/Snowgrave_Route).
+- Shoots a grenade, exploding instantly upon impact.
 # Stats
 - Projectile damage: 0 (The explosion is the main source of damage)
-- Durability: 384
+- Durability: 128
 - Cooldown: 1.1s

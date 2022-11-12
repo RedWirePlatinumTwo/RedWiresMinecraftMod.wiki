@@ -5,7 +5,7 @@
 # Mechanic
 - Creates a huge pile of sand above an entity, suffocating it to death.
 - Uses regular arrows as bullets.
-- Literally just a deltarune reference.
+- Literally just a reference to Deltarune's [snowgrave [DELTARUNE SPOILERS]](https://deltarune.fandom.com/wiki/Snowgrave_Route).
 # Stats
 - Projectile damage: 2
 - Durability: 384

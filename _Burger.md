@@ -4,4 +4,5 @@
 - Hunger bar regain: 13
 - Saturation: 0.75
 - Always consumable: no
+- Is food meat: yes
 - Max stack size: 64

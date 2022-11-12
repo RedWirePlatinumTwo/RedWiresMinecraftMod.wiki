@@ -5,4 +5,5 @@ Mod Wiki
      - [Block Placing Bow](_Block%20Placing%20Bow)
      - [Sandgrave Bow](_Sandgrave%20Bow)
      - [Grenade Launcher](_Grenade%20Launcher)
+     - [Real Knife](_Real%20Knife)
 ***

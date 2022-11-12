@@ -9,7 +9,6 @@
 - Nothing.. really. I guess you could call this a quality-of-life mod with a side of shitposting.
 
 # Weapons
-- Molotov (burns a 5x5x5 area and can be thrown slightly further than potions, deals 4 damage if the Molotov directly hits an entity.)
 - Flame Thrower (Burns a 3x3x3 area, deals 2 damage per projectile)
 - Chainsaw (Added as part of nightmareMode, deals 100,000 damage.)
 - Grenade (Somewhat like TNT, has a 1.5s delay before exploding)

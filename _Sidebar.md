@@ -7,5 +7,5 @@ Table of Contents
      - [Grenade Launcher](_Grenade%20Launcher)
      - [Real Knife](_Real%20Knife)
      - [Molotov](_Molotov)
-     - [FlameThrower](_Flame%20Thrower)
+     - [Flame Thrower](_Flame%20Thrower)
 ***

@@ -4,6 +4,7 @@
 - Removed Blaze Powder from the Market. (I only really added this for myself to spite going to the nether, but... it takes away the whole needing-to-kill-blazes thing.)
 - Changed the look of the Soul Furnace GUI.
 - Added a Reforger block. This lets you upgrade Tools, Armors, and Horse Armors up to diamond! It's basically like the smithing table but it uses more than 1 item for upgrading. The main usage of this is to pass on enchantments that you have to the upgraded version of the item, and to also upgrade wooden tools so you don't have to throw them out as soon as you get cobblestone.
+- Added the following forge tags for the Reforger: `forge:horse_armors`, `forge:hoes`, `forge:shovels`, `forge:swords`, `forge:axes`, `forge:pickaxes`, `forge:leather_armor`, `forge:wooden_tools`, `forge:golden_tools`, `forge:chainmail_armor`, `forge:iron_tools`, `forge:stone_tools`
 # 4.0.2
 - Fixed smelting issues with the Soul Furnace.
 # 4.0.1

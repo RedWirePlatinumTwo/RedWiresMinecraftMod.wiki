@@ -6,5 +6,5 @@
 - Uses [Sniper Bullets](_Sniper%20Bullet) and has a very high bullet speed
 # Stats
 - Projectile damage: 10
-- Durability: 384
+- Durability: 360
 - Cooldown: 2s

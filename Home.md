@@ -8,13 +8,6 @@
 # What is this mod about?
 - Nothing.. really. I guess you could call this a quality-of-life mod with a side of shitposting.
 
-# Foods
-- Cooked Egg (heals 5 hunger bars)
-- Cooked Cactus (Green Dye is instead crafted like every other dye, heals 5 hunger bars)
-- Baguette (bread but l o n g, combinable with 2 pieces of bread and 10 hunger bars (x2 bread), as you'd probably expect)
-- Burger (combination of Bread and Cooked Beef, heals 13 hunger bars)
-- Godly Apple (Gives the same effects of an enchanted golden apple but with a +1 amplifier to most effects)
-
 # Misc. Items
 - Wither Spawn Egg
 - Iron Golem Spawn Egg

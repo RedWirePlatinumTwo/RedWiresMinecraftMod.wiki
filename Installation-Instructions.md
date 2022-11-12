@@ -5,8 +5,8 @@
 4. Copy (or cut) and Paste RedWiresMod.jar into that folder
 5. you're done :)))
 
-# Does this mod have a specific theme?
-no lol, I just thought of mod ideas in my head and then made it real.
+# What is this mod about.
+- Nothing.. really. I guess you could call this a quality-of-life mod with a side of shitposting.
 
 # Weapons
 - Lava Bow (Uses lava buckets as ammo, places lava wherever the projectile lands, deals 2 damage per hit)

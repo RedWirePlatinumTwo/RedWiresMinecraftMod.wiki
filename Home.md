@@ -8,11 +8,6 @@
 # What is this mod about?
 - Nothing.. really. I guess you could call this a quality-of-life mod with a side of shitposting.
 
-# Weapons
-- Land Mine (Instantly explodes upon touch, can also cause chain explosions with other land mines)
-- Jerry Can (Duration of 128, places oil blocks that can spread fires quickly)
-- Freeze Bow (Freezes entities for 3 seconds, additionally applies Fragility to Blazes. Deals 4 damage per hit, and has lower damage to compensate for the suffocation gimmick.)
-
 # Foods
 - Cooked Egg (heals 5 hunger bars)
 - Cooked Cactus (Green Dye is instead crafted like every other dye, heals 5 hunger bars)

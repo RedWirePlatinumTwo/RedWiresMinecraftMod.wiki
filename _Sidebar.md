@@ -1,4 +1,4 @@
-Mod Wiki
+Table of Contents
 - Weapons
      - [Lava Bow](_Lava%20Bow)
      - [Water Bow](_Water%20Bow)

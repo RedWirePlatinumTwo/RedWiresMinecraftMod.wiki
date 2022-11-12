@@ -9,7 +9,6 @@
 - Nothing.. really. I guess you could call this a quality-of-life mod with a side of shitposting.
 
 # Weapons
-- Grenade (Somewhat like TNT, has a 1.5s delay before exploding)
 - Sniper (deals 10 damage and has a very high range with a 2-second cooldown)
 - Shotgun (range-based damage, can deal up to 10 damage)
 - Land Mine (Instantly explodes upon touch, can also cause chain explosions with other land mines)

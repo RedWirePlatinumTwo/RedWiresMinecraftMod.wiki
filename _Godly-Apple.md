@@ -1,7 +1,7 @@
 # Item texture
 ![godly apple upscaled](https://user-images.githubusercontent.com/85127483/201497696-ec0bde7c-7e1d-4d09-8f92-15715fac36ca.png)
 # Obtaining
-- This item is obtainable with 1 [Enchanted Golden Apple](https://minecraft.fandom.com/wiki/Enchanted_Golden_Apple) and 8 [Diamond Blocks(https://minecraft.fandom.com/wiki/Block_of_Diamond)
+- This item is obtainable with 1 [Enchanted Golden Apple](https://minecraft.fandom.com/wiki/Enchanted_Golden_Apple) and 8 [Diamond Blocks](https://minecraft.fandom.com/wiki/Block_of_Diamond) through the [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 # Special effects
 - Upon eaten, the Godly Apple will give these effects:
 1. [Absorption](https://minecraft.fandom.com/wiki/Absorption) V

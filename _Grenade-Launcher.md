@@ -8,3 +8,5 @@
 - Projectile damage: 0 (The explosion is the main source of damage)
 - Durability: 128
 - Cooldown: 1.1s
+# Fun fact
+- This used to be a TNT Bow, up until the Grenade was added. Eventually, I got rid of it and revamped it to this.

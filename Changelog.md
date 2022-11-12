@@ -26,6 +26,7 @@ So, the labels that show you your points/points-per-minute/points to collect are
 # 3.19.0
 I finally did something i've been avoiding for too long now... modeling.
 - Added bullet models for the shotgun and sniper.
+- All bows no longer shoot automatically.
 - Made the "bullet" part for the sniper bullet item texture slightly longer.
 - Removed the Fire Extinguisher bullet item as it didn't really serve any purpose other than being an texture for the fire extinguisher (before i learned how modeling worked, lmao.)
 - Slightly improved the look of the Safe block.

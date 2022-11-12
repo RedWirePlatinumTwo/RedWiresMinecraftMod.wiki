@@ -3,8 +3,8 @@
 # Obtaining
 - This weapon is obtainable with 3 Green [Stained Glass](https://minecraft-archive.fandom.com/wiki/Stained_Glass), 1 [Fire Charge](https://minecraft-archive.fandom.com/wiki/Fire_Charge), and 1 [String](https://minecraft-archive.fandom.com/wiki/String) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 # Mechanic
-- Uses [Lava buckets](https://minecraft.fandom.com/wiki/Lava_Bucket) as bullets and places lava wherever the projectile lands.
+- Burns a 5x5x5 area upon landing.
+- Can be thrown approximately 2x as far as potions.
 # Stats
-- Projectile damage: 2
-- Durability: 384
-- Cooldown: 1.1s
+- Projectile damage: 3
+- Max Stack Size: 16

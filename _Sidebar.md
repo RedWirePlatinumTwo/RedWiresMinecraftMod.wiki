@@ -7,5 +7,5 @@ Mod Wiki
      - [Grenade Launcher](_Grenade%20Launcher)
      - [Real Knife](_Real%20Knife)
      - [Molotov](_Molotov)
-     - [Flamethrower](_Flamethrower)
+     - [FlameThrower](_Flame%20Thrower)
 ***

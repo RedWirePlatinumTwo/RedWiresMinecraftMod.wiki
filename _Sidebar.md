@@ -9,5 +9,6 @@ Table of Contents
      - [Molotov](_Molotov)
      - [Flame Thrower](_Flame%20Thrower)
      - [Chainsaw](_Chainsaw)
+     - [Grenade](_Grenade)
 - Tools
      - [Fire Extinguisher](_Fire%20Extinguisher)

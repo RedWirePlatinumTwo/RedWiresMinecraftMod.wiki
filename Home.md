@@ -9,11 +9,6 @@
 - Nothing.. really. I guess you could call this a quality-of-life mod with a side of shitposting.
 
 # Weapons
-- Lava Bow (Uses lava buckets as ammo, places lava wherever the projectile lands, deals 2 damage per hit)
-- Water Bow (Uses water buckets as ammo, places water wherever the projectile lands... except when in the nether. deals 4 damage per hit. Blazes deal 8 damage when hit.)
-- Grenade Launcher (Launches grenades that explode instantly instead of having a 1.5s delay.)
-- Block-Placing bow (The block placed is based on what you have in your off-hand)
-- Sandgrave Bow (instantly spawns a 9x9x5 (Length, Width, Height) sand pit, used mainly to suffocate an enemy. Totally not a reference to anything in particular)
 - Real Knife (Unobtainable in Survival, deals 99 damage)
 - Molotov (burns a 5x5x5 area and can be thrown slightly further than potions, deals 4 damage if the Molotov directly hits an entity.)
 - Flame Thrower (Burns a 3x3x3 area, deals 2 damage per projectile)

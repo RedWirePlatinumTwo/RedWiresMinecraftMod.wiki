@@ -7,6 +7,3 @@
 - Will not work properly for entities with custom names, since this uses their display names instead of ID's (I don't think I can get entity ID strings on MCreator, lmao)
 # Stats
 - Max Stack Size: 1
-- Durability: 50
-- Cooldown: 1s
-- Can break blocks: no

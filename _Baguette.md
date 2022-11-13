@@ -2,6 +2,7 @@
 ![baguette upscaled](https://user-images.githubusercontent.com/85127483/201497337-52b7342f-e3c7-4c17-b7c1-b56ef4c9acc9.png)
 # Obtaining
 - This item is obtainable with 2 [Bread](https://minecraft.fandom.com/wiki/Bread) through the [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
+![baguette recipe](https://user-images.githubusercontent.com/85127483/201545718-1d5cfc05-be4d-4d8e-9911-c352777301eb.png)
 # Stats
 - Hunger bar regain: 10
 - Saturation: 0.6

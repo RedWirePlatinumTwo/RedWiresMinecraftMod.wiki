@@ -27,7 +27,6 @@ Table of Contents
      - [Block Replacing Stick](_Block%20Replacing%20Stick)
      - [Auto-Bridger](_Auto-Bridger)
      - [Ender Stick](_Ender%20Stick)
-     - [Entity to Spawn Egg Converter](_Entity%20to%20Spawn%20Egg%20Converter)
      - [Repair Torch](_Repair%20Torch)
 - Misc. Items
      - [Spawn Eggs](_Spawn%20Eggs)
@@ -42,6 +41,7 @@ Table of Contents
         - [Hourglass](_Brewing%20Items#hourglass)
         - [Non Fungible Token](_Brewing%20Items#non-fungible-token)
         - [Omori with a gun](_Brewing%20Items#omori-with-a-gun)
+    - [Entity to Spawn Egg Converter](_Entity%20to%20Spawn%20Egg%20Converter)
     - [Bandage](_Bandage)
     - [Med Kit](_Med%20Kit)
     - [Med Mist](_Med%20Mist)

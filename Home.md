@@ -11,7 +11,6 @@
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)
 # Misc. Items
-- Entity Dragger (right-click on an entity with this item to drag it wherever with your cursor, and right-click on it again with the item to release it.)
 - Iron Key (basically a portable button, letting you open Iron Doors and Iron Trapdoors.)
 - Blue Portal block
 - Orange Portal block

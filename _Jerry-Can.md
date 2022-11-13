@@ -5,6 +5,5 @@
 # Mechanic
 - Places down [Oil](_Oil) that has a special fire spread, letting it spread diagonally or with other Oil blocks 1 block above/below it.
 # Stats
-- Projectile damage: 0
-- Durability: 328
-- Cooldown: none.
+- Durability: 128
+- Max Stack Size: 1

@@ -35,3 +35,4 @@ Table of Contents
         - [Ender Dragon Spawn Egg](_Spawn%20Eggs#ender-dragon-spawn-egg)
 - Blocks
      - [Land Mine](_Land%20Mine)
+     - [Slime Trap](_Slime%20Trap)

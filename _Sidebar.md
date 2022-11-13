@@ -29,7 +29,7 @@ Table of Contents
 - Misc. Items
      - [Spawn Eggs](_Spawn%20Eggs)
         - [Iron Golem Spawn Egg](_Spawn%20Eggs#iron-golem-spawn-egg)
-        - [Wither Spawn Egg](__Spawn%20Eggs#wither-spawn-egg)
+        - [Wither Spawn Egg](_Spawn%20Eggs#wither-spawn-egg)
         - [Snow Golem Spawn Egg](_Spawn%20Eggs#snow-golem-spawn-egg)
         - [Illusioner Spawn Egg](_Spawn%20Eggs#illusioner-spawn-egg)
         - [Ender Dragon Spawn Egg](_Spawn%20Eggs#ender-dragon-spawn-egg)

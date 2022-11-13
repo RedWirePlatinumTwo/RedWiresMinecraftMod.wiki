@@ -23,6 +23,7 @@ Table of Contents
      - [Fire Extinguisher](_Fire%20Extinguisher)
      - [Jerry Can](_Jerry%20Can)
      - [Recall Potion](_Recall%20Potion)
+     - [Wolf Item Manager](_Wolf%20Item%20Manager)
 - Misc. Items
      - [Spawn Eggs](_Spawn%20Eggs)
 - Blocks

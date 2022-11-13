@@ -1,4 +1,4 @@
-# Block texture
+# Block image
 ![2022-11-13_12 45 44](https://user-images.githubusercontent.com/85127483/201543878-6da55c0e-73cc-4b52-927f-9466d28f0b86.png)
 # Obtaining
 - This block is obtainable with 2 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot), 1 [TNT](https://minecraft-archive.fandom.com/wiki/TNT), and 1 [Stone Pressure Plate](https://minecraft-archive.fandom.com/wiki/Pressure_Plate) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)

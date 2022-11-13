@@ -9,6 +9,8 @@
 2. [Regeneration](https://minecraft.fandom.com/wiki/Regeneration) III for 20s
 2. [Fire Resistance](https://minecraft.fandom.com/wiki/Fire_Resistance) for 300s
 2. [Resistance](https://minecraft.fandom.com/wiki/Resistance) II for 120s
+# Usage
+- Can be used to brew [Debuff Immunity](_Debuff%20Immunity)
 # Stats
 - Hunger bar regain: 4
 - Saturation: 1.2

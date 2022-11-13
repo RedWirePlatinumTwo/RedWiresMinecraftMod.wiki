@@ -31,6 +31,7 @@ Table of Contents
      - [Bandage](_Bandage)
      - [Med Kit](_Med%20Kit)
      - [Med Mist](_Med%20Mist)
+     - [Iron Key](_Iron%20Key)
 - Misc. Items
      - [Spawn Eggs](_Spawn%20Eggs)
         - [Iron Golem Spawn Egg](_Spawn%20Eggs#iron-golem-spawn-egg)

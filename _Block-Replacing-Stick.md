@@ -24,3 +24,4 @@
 16. [Reforgers](_Reforger)
 # Stats
 - Max Stack Size: 1
+- Durability: 384

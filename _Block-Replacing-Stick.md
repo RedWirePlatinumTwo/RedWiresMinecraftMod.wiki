@@ -6,7 +6,7 @@
 - Replaces most blocks with the block in your off-hand by left-clicking on it.
 - The following are the blocks that will NOT be replaced by this item:
 * End portal frames (and the portal block things)
-* [Nether portal blocks](https://minecraft.fandom.com/wiki/Nether_Portal_(block)
+* [Nether portal blocks](https://minecraft.fandom.com/wiki/Nether_Portal_(block))
 * [Pistons](https://minecraft.fandom.com/wiki/Piston)
 * [Mob Spawners](https://minecraft.fandom.com/wiki/Spawner)
 * [Fire + Soul Fire](https://minecraft.fandom.com/wiki/Fire)

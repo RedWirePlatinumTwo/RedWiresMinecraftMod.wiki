@@ -19,5 +19,7 @@
 * [Candles](https://minecraft.fandom.com/wiki/Candle)
 * [Anvils](https://minecraft.fandom.com/wiki/Anvil)
 * [Cake](https://minecraft.fandom.com/wiki/Cake) (to prevent infinite hunger bar regaining from one cake)
+* [Safes](_Safe)
+* [Reforgers](_Reforger)
 # Stats
 - Max Stack Size: 1

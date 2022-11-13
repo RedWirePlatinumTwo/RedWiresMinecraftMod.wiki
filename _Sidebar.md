@@ -40,7 +40,7 @@ Table of Contents
         - [Infinity](_Brewing%20Items#infinity)
         - [Hourglass](_Brewing%20Items#hourglass)
         - [Non Fungible Token](_Brewing%20Items#non-fungible-token)
-        - [Omori with a gun] (_Brewing%20Items#omori-with-a-gun)
+        - [Omori with a gun](_Brewing%20Items#omori-with-a-gun)
 - Blocks
      - [Land Mine](_Land%20Mine)
      - [Slime Trap](_Slime%20Trap)

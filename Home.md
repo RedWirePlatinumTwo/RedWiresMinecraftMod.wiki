@@ -11,11 +11,6 @@
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)
 # Misc. Items
-- Wither Spawn Egg
-- Iron Golem Spawn Egg
-- Ender Dragon Spawn Egg
-- Illusioner Spawn Egg
-- Snow Golem Spawn Egg
 - Recall Potion (teleports you wherever you last right-clicked a bed in the surface world, or to just the default world spawn if you never right-clicked on a bed.)
 - Wolf Item Manager (right-clicking on a tamed wolf lets them pick up loot. if they currently have something equipped, they'll drop it to you.)
 - Block Replacing Stick (replaces any block with the block in your off-hand by left-clicking on it.)

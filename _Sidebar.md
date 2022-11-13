@@ -25,6 +25,7 @@ Table of Contents
      - [Recall Potion](_Recall%20Potion)
      - [Wolf Item Manager](_Wolf%20Item%20Manager)
      - [Block Replacing Stick](_Block%20Replacing%20Stick)
+     - [Auto-Bridger](_Auto-Bridger)
 - Misc. Items
      - [Spawn Eggs](_Spawn%20Eggs)
 - Blocks

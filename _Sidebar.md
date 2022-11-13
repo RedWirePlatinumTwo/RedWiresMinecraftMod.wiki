@@ -24,6 +24,7 @@ Table of Contents
      - [Jerry Can](_Jerry%20Can)
      - [Recall Potion](_Recall%20Potion)
      - [Wolf Item Manager](_Wolf%20Item%20Manager)
+     - [Block Replacing Stick](_Block%20Replacing%20Stick)
 - Misc. Items
      - [Spawn Eggs](_Spawn%20Eggs)
 - Blocks

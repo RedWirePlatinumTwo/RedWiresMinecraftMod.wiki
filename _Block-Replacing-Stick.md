@@ -4,20 +4,20 @@
 - This weapon is obtainable by combining a [Stick](https://minecraft.fandom.com/wiki/Stick) and [Target](https://minecraft.fandom.com/wiki/Target) together with a [Smithing table](https://minecraft.fandom.com/wiki/Smithing_Table)
 # Mechanic
 - Replaces most blocks with the block in your off-hand by left-clicking on it.
-- The following are some of the blocks that will NOT be replaced by this item:
+- The following are the blocks that will NOT be replaced by this item:
 * End portal frames (and the portal block things)
-* Nether portal blocks
-* Pistons
-* Mob Spawners
-* Fire + Soul Fire
-* 2-block tall plants (to prevent plant duping)
-* Slabs
-* Snow (the thin layer of snow, not the snow block)
-* Potted plants
-* Shulker boxes
-* Turtle Eggs
-* Candles
-* Anvils
-* Cake (to prevent infinite hunger bar regaining from one cake)
+* [Nether portal blocks](https://minecraft.fandom.com/wiki/Nether_Portal_(block)
+* [Pistons](https://minecraft.fandom.com/wiki/Piston)
+* [Mob Spawners](https://minecraft.fandom.com/wiki/Spawner)
+* [Fire + Soul Fire](https://minecraft.fandom.com/wiki/Fire)
+* [2-block tall plants](https://minecraft.fandom.com/wiki/Plant#Blocks) (to prevent plant duping)
+* [Slabs](https://minecraft.fandom.com/wiki/Slab)
+* [Snow](https://minecraft.fandom.com/wiki/Snow)
+* [Potted plants](https://minecraft.fandom.com/wiki/Flower_Pot)
+* [Shulker boxes](https://minecraft.fandom.com/wiki/Shulker_Box)
+* [Turtle Eggs](https://minecraft.fandom.com/wiki/Turtle_Egg)
+* [Candles](https://minecraft.fandom.com/wiki/Candle)
+* [Anvils](https://minecraft.fandom.com/wiki/Anvil)
+* [Cake](https://minecraft.fandom.com/wiki/Cake) (to prevent infinite hunger bar regaining from one cake)
 # Stats
 - Max Stack Size: 1

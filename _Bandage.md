@@ -8,3 +8,5 @@
 # Stats
 - Max Stack Size: 64
 - Consume time: 1.5s
+# Fun fact
+- This is a reference to the [Bandages in fortnite](https://fortnite-archive.fandom.com/wiki/Bandage)

@@ -43,6 +43,7 @@ Table of Contents
         - [Omori with a gun](_Brewing%20Items#omori-with-a-gun)
     - [Bandage](_Bandage)
     - [Med Kit](_Med%20Kit)
+    - [Med Mist](_Med%20Mist)
 - Blocks
      - [Land Mine](_Land%20Mine)
      - [Slime Trap](_Slime%20Trap)

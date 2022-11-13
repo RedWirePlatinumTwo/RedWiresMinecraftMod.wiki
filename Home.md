@@ -11,10 +11,6 @@
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)
 # Misc. Items
-- Upvote, used to make  the Amplifier Increaser potion
-- Infinity, used to make the Item Duping and Time Reversing Alt potions if used with a regular Time Reversing potion
-- Hourglass, used to make the Time Reversing potion
-- Non Fungible Token, used to make the NFT potion
 - Bandage
 - Medkit
 - Medmist
@@ -22,7 +18,6 @@ For info on items, see the Table of Contents.
 - Entity Provoker (Upon right-clicking any entity with it, it will automatically rotate itself to a certain position and shoot an arrow that deals 0 damage. This is to get any entity that gets hit by the arrow to attack it (ex: you can make an iron golem kill a pig))
 - Entity Dragger (right-click on an entity with this item to drag it wherever with your cursor, and right-click on it again with the item to release it.)
 - Iron Key (basically a portable button, letting you open Iron Doors and Iron Trapdoors.)
-- Omori With A Gun, used to make the potion of Agony
 - Blue Portal block
 - Orange Portal block
 - Portal Gun (Unlimited durability, deals 0 damage if an entity is hit. Shoots Blue + Orange portals with a 1 second cooldown. attempting to place down more than one orange/blue portal destroys the previous portal automatically. Stepping on either portal block nullifies fall damage. Getting launched from a portal also grants temporary immunity to fall damage until you land. The portals don't launch you in creative mode.)

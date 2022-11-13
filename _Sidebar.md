@@ -35,6 +35,7 @@ Table of Contents
         - [Snow Golem Spawn Egg](_Spawn%20Eggs#snow-golem-spawn-egg)
         - [Illusioner Spawn Egg](_Spawn%20Eggs#illusioner-spawn-egg)
         - [Ender Dragon Spawn Egg](_Spawn%20Eggs#ender-dragon-spawn-egg)
+    - [Items that really only exist to brew custom potion effects](_Brewing%20Items)
 - Blocks
      - [Land Mine](_Land%20Mine)
      - [Slime Trap](_Slime%20Trap)

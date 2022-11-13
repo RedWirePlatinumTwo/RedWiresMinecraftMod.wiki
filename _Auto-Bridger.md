@@ -4,5 +4,12 @@
 - This weapon is obtainable with 3 [Stone](https://minecraft-archive.fandom.com/wiki/Stone), 1 [Paper](https://minecraft.fandom.com/wiki/Paper), 1 [Blue Dye](https://minecraft-archive.fandom.com/wiki/Blue_Dye), 1 [White Dye](https://minecraft-archive.fandom.com/wiki/White_Dye), and, 1 [Wooden Pickaxe](https://minecraft-archive.fandom.com/wiki/Pickaxe) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 # Mechanic
 - When held in your main-hand, will automatically place a block below you based on the block in your off-hand.
+- The following blocks aren't considered "solid" but can be used to bridge if you wish to:
+1. ice
+2. slime blocks
+3. honey blocks
+4. beacons
+5. glass blocks
+6. scaffoldings
 # Stats
 - Max Stack Size: 1

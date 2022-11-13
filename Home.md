@@ -7,7 +7,9 @@
 
 # What is this mod about?
 - Nothing.. really. I guess you could call this a quality-of-life mod with a side of shitposting.
-
+#
+For info on items, see the Table of Contents.
+(also this wiki is currently under re-construction)
 # Misc. Items
 - Wither Spawn Egg
 - Iron Golem Spawn Egg

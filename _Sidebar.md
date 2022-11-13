@@ -14,8 +14,8 @@ Table of Contents
      - [Shotgun](_Shotgun)
      - [Freeze Bow](_Freeze%20Bow)
 - Foods
-     - [Cooked Egg](Cooked%20Egg)
-     - [Cooked Cactus](Cooked%20Cactus)
+     - [Cooked Egg](_Cooked%20Egg)
+     - [Cooked Cactus](_Cooked%20Cactus)
      - [Baguette](_Baguette)
      - [Burger](_Burger)
      - [Godly Apple](_Godly%20Apple)

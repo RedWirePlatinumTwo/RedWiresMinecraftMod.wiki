@@ -5,6 +5,7 @@
 ![enderstick recipe](https://user-images.githubusercontent.com/85127483/201546198-d2ef1920-93fb-45f7-bdcf-2617a3b23f06.png)
 # Mechanic
 - When in your main-hand, increases your reach distance to 32, letting you teleport to any block within that distance by right-clicking on it. Also deals 4 damage on teleportation.
+- Nullifies fall damage on teleportation.
 # Stats
 - Max Stack Size: 1
 - Durability: 50

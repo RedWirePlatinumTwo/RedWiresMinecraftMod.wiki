@@ -5,7 +5,7 @@
 
 ![repair torch recipe](https://user-images.githubusercontent.com/85127483/201549464-a319099d-a7a7-4266-a48e-0431819184f1.png)
 # Mechanic
-- When used, repairs 20 durability points on the item in your off-hand, and deals 10 damage to itself.
+- When used, repairs 20 durability points on the item in your off-hand, and deals 10 damage to itself. Cannot repair other repair torches.
 # Stats
 - Max Stack Size: 1
 - Cooldown: 1.5s

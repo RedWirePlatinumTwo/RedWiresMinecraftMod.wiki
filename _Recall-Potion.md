@@ -6,5 +6,6 @@
 - When consumed, teleports you back to the [Overworld](https://minecraft.fandom.com/wiki/Overworld) to the last spot you used a [Bed](https://minecraft.fandom.com/wiki/Bed) whether destroyed or not, or the default world spawn point if you haven't used a bed.
 # Stats
 - Max Stack Size: 1
+- Consume time: 1.6s (like food items)
 # Fun fact
 - This is blatantly obvious reference to [Terraria's Recall Potion](https://terraria.fandom.com/wiki/Recall_Potion), the only difference being the item texture. This also is intentional, unlike the [Sandgrave Bow](_Sandgrave%20Bow)

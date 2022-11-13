@@ -11,7 +11,6 @@
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)
 # Misc. Items
-- Entity to Spawn Egg Converter (has a registry name of entity_egg_converter for the sake of name shortening. Does not work properly with named mobs, though you could rename a mob (ex: a wolf) to another entity (ex: "wither") and you would get the wither spawn egg)
 - Upvote, used to make  the Amplifier Increaser potion
 - Infinity, used to make the Item Duping and Time Reversing Alt potions if used with a regular Time Reversing potion
 - Hourglass, used to make the Time Reversing potion

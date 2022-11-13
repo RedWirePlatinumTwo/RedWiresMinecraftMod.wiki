@@ -26,6 +26,7 @@ Table of Contents
      - [Wolf Item Manager](_Wolf%20Item%20Manager)
      - [Block Replacing Stick](_Block%20Replacing%20Stick)
      - [Auto-Bridger](_Auto-Bridger)
+     - [Ender Stick](_Ender%20Stick)
 - Misc. Items
      - [Spawn Eggs](_Spawn%20Eggs)
         - [Iron Golem Spawn Egg](_Spawn%20Eggs#iron-golem-spawn-egg)

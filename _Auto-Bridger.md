@@ -5,7 +5,7 @@
 # Mechanic
 - When held in your main-hand, will automatically place a block below you based on the block in your off-hand.
 - The following blocks aren't considered "solid" but can be used to bridge if you wish to:
-1. ice
+1. [Ice (all forms)](https://minecraft.fandom.com/wiki/Ice)
 2. slime blocks
 3. honey blocks
 4. beacons

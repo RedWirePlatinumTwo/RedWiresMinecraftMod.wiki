@@ -12,4 +12,4 @@
 - Cooldown: 0.25s
 - Durability: 30
 # Fun fact
-- This is a reference to the [MedKit in fortnite](https://fortnite-archive.fandom.com/wiki/Medkit)
+- This is a reference to the [MedMist in fortnite](https://fortnite.fandom.com/wiki/Med-Mist)

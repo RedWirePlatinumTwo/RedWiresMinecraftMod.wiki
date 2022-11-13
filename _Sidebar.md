@@ -27,6 +27,7 @@ Table of Contents
      - [Block Replacing Stick](_Block%20Replacing%20Stick)
      - [Auto-Bridger](_Auto-Bridger)
      - [Ender Stick](_Ender%20Stick)
+     - [Entity to Spawn Egg Converter](_Entity%20to%20Spawn%20Egg%20Converter)
 - Misc. Items
      - [Spawn Eggs](_Spawn%20Eggs)
         - [Iron Golem Spawn Egg](_Spawn%20Eggs#iron-golem-spawn-egg)

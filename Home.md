@@ -148,14 +148,6 @@ Items and their corresponding prices:
 - Spruce Log - 30
 - Acacia Log - 30
 - Dark Oak Log - 30
-- Upvote - 9,223,372,036,854,775,807
-- Hourglass - 9,223,372,036,854,775,807
-- Infinity - 9,223,372,036,854,775,807
-- Non Fungible Token - 9,223,372,036,854,775,807
-- Uno Reverse Card - 9,223,372,036,854,775,807
-- Entity Provoker - 9,223,372,036,854,775,807
-- Entity (to spawn) Egg Converter - 9,223,372,036,854,775,807
-- Omori With A Gun - 9,223,372,036,854,775,807
 # InfBridging command
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command

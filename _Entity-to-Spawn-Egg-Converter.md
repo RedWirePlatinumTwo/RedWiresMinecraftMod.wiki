@@ -7,3 +7,5 @@
 - Will not work properly for entities with custom names, since this uses their display names instead of ID's (I don't think I can get entity ID strings on MCreator, lmao)
 # Stats
 - Max Stack Size: 1
+# Fun fact
+- The item id is shortened to `entity_egg_converter` because typing out the full name would be a pain.

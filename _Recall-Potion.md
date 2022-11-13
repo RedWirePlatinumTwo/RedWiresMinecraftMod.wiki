@@ -3,6 +3,6 @@
 # Obtaining
 - This item is obtainable with 1 [Ender Pearl](https://minecraft.fandom.com/wiki/Ender_Pearl), 1 [Glass Bottle](https://minecraft.fandom.com/wiki/Glass_Bottle), and 1 [Compass](https://minecraft.fandom.com/wiki/Compass) through the [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 # Mechanic
-- When consumed, teleports you back to the [Overworld](https://minecraft.fandom.com/wiki/Overworld) to the last spot you used a [Bed] whether destroyed or not(https://minecraft.fandom.com/wiki/Bed), or the default world spawn point if you haven't used a bed.
+- When consumed, teleports you back to the [Overworld](https://minecraft.fandom.com/wiki/Overworld) to the last spot you used a [Bed](https://minecraft.fandom.com/wiki/Bed) whether destroyed or not, or the default world spawn point if you haven't used a bed.
 # Stats
 - Max Stack Size: 1

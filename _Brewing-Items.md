@@ -7,3 +7,10 @@
 # Hourglass
 ![hourglass upscaled](https://user-images.githubusercontent.com/85127483/201546818-3944ecea-ebbb-4f67-9624-4c86ea8ab8f2.png)
 - Used to brew [Infinite Time/Time Reversing Alt](_Infinite%20Time)
+# Non Fungible Token
+![nft upscaled](https://user-images.githubusercontent.com/85127483/201547088-91302819-6e1b-476f-8ba4-561dc6bd3825.png)
+- Used to brew [NFT](_NFT)
+# Omori with a gun
+![omori with a gun](https://user-images.githubusercontent.com/85127483/201547163-7724fdf1-a11b-426a-ab3e-6bb54d2486a6.png)
+- Used to brew [Agony](_Agony)
+- Fun fact: [Play OMORI right fucking now](https://store.steampowered.com/app/1150690/OMORI/)

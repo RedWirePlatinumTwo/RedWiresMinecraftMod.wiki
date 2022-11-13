@@ -46,6 +46,7 @@ Table of Contents
         - [Omori with a gun](_Brewing%20Items#omori-with-a-gun)
     - [Entity to Spawn Egg Converter](_Entity%20to%20Spawn%20Egg%20Converter)
     - [Entity Provoker](_Entity%20Provoker)
+    - [Entity Dragger](_Entity%20Dragger)
 - Blocks
      - [Land Mine](_Land%20Mine)
      - [Slime Trap](_Slime%20Trap)

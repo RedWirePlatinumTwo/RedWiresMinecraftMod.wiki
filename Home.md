@@ -11,7 +11,6 @@
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)
 # Misc. Items
-- Wolf Item Manager (right-clicking on a tamed wolf lets them pick up loot. if they currently have something equipped, they'll drop it to you.)
 - Block Replacing Stick (replaces any block with the block in your off-hand by left-clicking on it.)
 - Auto-Bridger (automatically places the blocks in your off-hand below you, allowing you to easily bridge across platforms.)
 - Slime Trap (Applies Slowness II to an entity upon being stepped on. Does not apply for entities with Slowness II or higher, but does for entities with Slowness I)

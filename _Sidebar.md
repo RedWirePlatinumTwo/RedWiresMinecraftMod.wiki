@@ -28,6 +28,9 @@ Table of Contents
      - [Auto-Bridger](_Auto-Bridger)
      - [Ender Stick](_Ender%20Stick)
      - [Repair Torch](_Repair%20Torch)
+     - [Bandage](_Bandage)
+     - [Med Kit](_Med%20Kit)
+     - [Med Mist](_Med%20Mist)
 - Misc. Items
      - [Spawn Eggs](_Spawn%20Eggs)
         - [Iron Golem Spawn Egg](_Spawn%20Eggs#iron-golem-spawn-egg)
@@ -42,9 +45,7 @@ Table of Contents
         - [Non Fungible Token](_Brewing%20Items#non-fungible-token)
         - [Omori with a gun](_Brewing%20Items#omori-with-a-gun)
     - [Entity to Spawn Egg Converter](_Entity%20to%20Spawn%20Egg%20Converter)
-    - [Bandage](_Bandage)
-    - [Med Kit](_Med%20Kit)
-    - [Med Mist](_Med%20Mist)
+    - [Entity Provoker](_Entity%20Provoker)
 - Blocks
      - [Land Mine](_Land%20Mine)
      - [Slime Trap](_Slime%20Trap)

@@ -5,5 +5,19 @@
 # Mechanic
 - Replaces most blocks with the block in your off-hand by left-clicking on it.
 - The following are some of the blocks that will NOT be replaced by this item:
+* End portal frames (and the portal block things)
+* Nether portal blocks
+* Pistons
+* Mob Spawners
+* Fire + Soul Fire
+* 2-block tall plants (to prevent plant duping)
+* Slabs
+* Snow (the thin layer of snow, not the snow block)
+* Potted plants
+* Shulker boxes
+* Turtle Eggs
+* Candles
+* Anvils
+* Cake (to prevent infinite hunger bar regaining from one cake)
 # Stats
 - Max Stack Size: 1

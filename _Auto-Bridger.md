@@ -6,10 +6,10 @@
 - When held in your main-hand, will automatically place a block below you based on the block in your off-hand.
 - The following blocks aren't considered "solid" but can be used to bridge if you wish to:
 1. [Ice (all forms)](https://minecraft.fandom.com/wiki/Ice)
-2. slime blocks
-3. honey blocks
-4. beacons
-5. glass blocks
-6. scaffoldings
+2. [Slime blocks](https://minecraft.fandom.com/wiki/Slime_Block)
+3. [Honey blocks](https://minecraft.fandom.com/wiki/Honey_Block)
+4. [Beacons](https://minecraft.fandom.com/wiki/Beacon)
+5. [Glass](https://minecraft.fandom.com/wiki/Glass)
+6. [Scaffolding](https://minecraft.fandom.com/wiki/Scaffolding)
 # Stats
 - Max Stack Size: 1

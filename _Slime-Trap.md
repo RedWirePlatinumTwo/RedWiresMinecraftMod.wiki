@@ -3,7 +3,7 @@
 # Obtaining
 - This block is obtainable with 2 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot), 3 [Slime balls](https://minecraft-archive.fandom.com/wiki/Slime_Balls), and 1 [Stone Pressure Plate](https://minecraft-archive.fandom.com/wiki/Pressure_Plate) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 # Mechanic
-- Creates an explosion as soon as it's stepped on. Any other land mines destroyed from explosions create a delayed 0.25 second explosion.
+- When stepped on by an entity, applies [Slowness](https://minecraft.fandom.com/wiki/Slowness) II for 20s.
 - Can be mined faster with [Pickaxes](https://minecraft.fandom.com/wiki/Pickaxe)
 # Stats
 - Max Stack Size: 64

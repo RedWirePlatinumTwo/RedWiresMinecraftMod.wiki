@@ -28,6 +28,7 @@ Table of Contents
      - [Auto-Bridger](_Auto-Bridger)
      - [Ender Stick](_Ender%20Stick)
      - [Entity to Spawn Egg Converter](_Entity%20to%20Spawn%20Egg%20Converter)
+     - [Repair Torch](_Repair%20Torch)
 - Misc. Items
      - [Spawn Eggs](_Spawn%20Eggs)
         - [Iron Golem Spawn Egg](_Spawn%20Eggs#iron-golem-spawn-egg)

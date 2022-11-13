@@ -36,6 +36,11 @@ Table of Contents
         - [Illusioner Spawn Egg](_Spawn%20Eggs#illusioner-spawn-egg)
         - [Ender Dragon Spawn Egg](_Spawn%20Eggs#ender-dragon-spawn-egg)
     - [Items that really only exist to brew custom potion effects](_Brewing%20Items)
+        - [Upvote](_Brewing%20Items#upvote)
+        - [Infinity](_Brewing%20Items#infinity)
+        - [Hourglass](_Brewing%20Items#hourglass)
+        - [Non Fungible Token](_Brewing%20Items#non-fungible-token)
+        - [Omori with a gun] (_Brewing%20Items#omori-with-a-gun)
 - Blocks
      - [Land Mine](_Land%20Mine)
      - [Slime Trap](_Slime%20Trap)

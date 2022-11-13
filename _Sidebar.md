@@ -22,6 +22,7 @@ Table of Contents
 - Tools
      - [Fire Extinguisher](_Fire%20Extinguisher)
      - [Jerry Can](_Jerry%20Can)
+     - [Recall Potion](_Recall%20Potion)
 - Misc. Items
      - [Spawn Eggs](_Spawn%20Eggs)
 - Blocks

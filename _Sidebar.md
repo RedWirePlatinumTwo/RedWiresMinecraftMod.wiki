@@ -22,5 +22,7 @@ Table of Contents
 - Tools
      - [Fire Extinguisher](_Fire%20Extinguisher)
      - [Jerry Can](_Jerry%20Can)
+- Misc. Items
+     - [Spawn Eggs](_Spawn%20Eggs)
 - Blocks
      - [Land Mine](_Land%20Mine)

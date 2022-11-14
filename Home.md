@@ -15,7 +15,6 @@ Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues p
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)
 # Potions (and effects)
-- Fragility (effected entities take 50% more damage from all sources, brewable with a resistance potion and fermented spider eye. Brewable with a Resistance potion and fermented spider eye)
 - Item Duping (changes the stack count for the item you hold in your main hand + off-hand to 64 for each tick. Brewable with the infinity item)
 - Milk potion (made this purely to not have to remove effects from entities with the /effect command. Brewable with a bucket of milk)
 - Time Reversing (Increases all non-instant effect time on the player. I don't know why I made this!!!!!!!!!!!! Higher amplifier = greater time increase. Brewable with the Hourglass)

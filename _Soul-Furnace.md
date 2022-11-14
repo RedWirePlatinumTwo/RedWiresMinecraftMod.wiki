@@ -10,3 +10,4 @@
 - Max Stack Size: 64
 - Hardness: 3.5
 - Blast Resistance: 10
+- Luminance: 13

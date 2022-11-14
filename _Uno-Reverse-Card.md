@@ -6,7 +6,7 @@
 - When held in your main-hand or off-hand an an entity damages you, deals the same amount of damage to them and gives you the following effects for 60s:
 * [Resistance](https://minecraft.fandom.com/wiki/Regeneration) 255
 * [Saturation](https://minecraft.fandom.com/wiki/Saturation) 255
-*
-*
+* [Resistance](https://minecraft.fandom.com/wiki/Regeneration) 255
+* [Flying](_Flying)
 # Stats
 - Max Stack Size: 1

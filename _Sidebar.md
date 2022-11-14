@@ -57,3 +57,4 @@ Table of Contents
      - [Blue Portal Block](_Blue%20Portal%20Block)
      - [Orange Portal Block](_Orange%20Portal%20Block)
      - [Safe](_Safe)
+     - [Trash](_Trash)

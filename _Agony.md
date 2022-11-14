@@ -3,6 +3,6 @@
 # Obtaining
 - This effect can be obtained with [Omori with a gun](_Brewing-Items#omori-with-a-gun) and an Awkward Potion
 
-![time reversing recipe](https://user-images.githubusercontent.com/85127483/201574813-c5af9aed-f53e-45af-99b2-325f63b26935.png)
+![agony recipe](https://user-images.githubusercontent.com/85127483/201575701-3c4da82e-6bf4-47cf-8311-4d2a05ff8266.png)
 # Description
-- Increases the time of applied effects by `2 + effect amplifier`.
+- If you take damage, you'll constantly take that damage every 0.5s until the effect wears off or until you die. Also ignores armor.

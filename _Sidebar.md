@@ -46,9 +46,9 @@ Table of Contents
     - [Hourglass](_Brewing%20Items#hourglass)
     - [Non Fungible Token](_Brewing%20Items#non-fungible-token)
     - [Omori with a gun](_Brewing%20Items#omori-with-a-gun)
-   - [Entity to Spawn Egg Converter](_Entity%20to%20Spawn%20Egg%20Converter)
-   - [Entity Provoker](_Entity%20Provoker)
-   - [Entity Dragger](_Entity%20Dragger)
+  - [Entity to Spawn Egg Converter](_Entity%20to%20Spawn%20Egg%20Converter)
+  - [Entity Provoker](_Entity%20Provoker)
+  - [Entity Dragger](_Entity%20Dragger)
   - [Mod Item](_Mod%20Item)
   - [Slime Boots](_Slime%20Boots)
 - Blocks

@@ -70,4 +70,5 @@ Table of Contents
    - [Buff Immunity](_Buff%20Immunity)
    - [Fragility](_Fragility)
    - ["Milk" potion](_Milk)
+   - [Frozen](_Frozen)
 - [Vanilla changes and additions](_Vanilla%20Changes)

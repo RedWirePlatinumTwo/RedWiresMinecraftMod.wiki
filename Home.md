@@ -21,7 +21,6 @@ For info on items, see the Table of Contents.
 - Time Reversing Alt (Time Reversing, except it also increases its own time. Brewable with an Infinity item and a Time Reversing potion)
 - Amplifier Increaser (self-explanatory. Brewable with Upvote)
 - Death Countdown. self-explanatory.
-- Lethal Poison (Combo of Poison + Fragility, brewable with a Poison Potion and a wither rose)
 - Agony (any entity that takes damage will keep taking that damage until the effect wears off or they die, essentially poison/withering but without a damage cap, brewable with Omori With A Gun)
 - Uno Reverse (literally just the uno reverse card but in potion form except you can increase the amplifier to multiply the damage reflected)
 - Frozen (Forces entities to stay still and places ice relative to their width and height, suffocating the entity. Although this is primarily a negative effect, it does extinguish entities if they're burning.)

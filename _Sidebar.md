@@ -81,3 +81,10 @@ Table of Contents
 - [Vanilla changes and additions](_Vanilla-Changes)
 - Game rules
    - [keepPoints](_keepPoints)
+   - [doFunnyVineBoom](_doFunnyVineBoom)
+   - [doSlimeSpawning](_doSlimeSpawning)
+   - [respawnLastClickedBed](_respawnLastClickedBed)
+   - [insanityMode](_insanityMode)
+   - [imFuckingPissedMode](_imFuckingPissedMode)
+   - [relentlessFire](_relentlessFire)
+   - [nightmareMode](_nightmareMode)

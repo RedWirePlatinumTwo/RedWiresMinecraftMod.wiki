@@ -58,3 +58,4 @@ Table of Contents
    - [Orange Portal Block](_Orange%20Portal%20Block)
    - [Safe](_Safe)
    - [Trash](_Trash)
+   - [Soul Furnace](_Soul%20Furnace)

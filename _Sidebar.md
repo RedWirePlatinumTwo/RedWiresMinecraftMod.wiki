@@ -68,3 +68,4 @@ Table of Contents
    - [Debuff Immunity](_Debuff%20Immunity)
    - [Buff Immunity](_Buff%20Immunity)
    - [Fragility](_Fragility)
+[Vanilla changes and additions](_Vanilla%20Changes)

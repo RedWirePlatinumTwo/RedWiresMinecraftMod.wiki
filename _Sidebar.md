@@ -51,6 +51,8 @@ Table of Contents
   - [Entity Dragger](_Entity%20Dragger)
   - [Mod Item](_Mod%20Item)
   - [Slime Boots](_Slime%20Boots)
+  - [Sniper Bullet](_Sniper%20Bullet)
+  - [Shotgun Bullet](_Shotgun%20Bullet)
 - Blocks
    - [Land Mine](_Land%20Mine)
    - [Slime Trap](_Slime%20Trap)

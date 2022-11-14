@@ -65,3 +65,4 @@ Table of Contents
    - [Reforger](_Reforger)
 - Effects
    - [Flying](_Flying)
+   - [Debuff Immunity](_Debuff%20Immunity)

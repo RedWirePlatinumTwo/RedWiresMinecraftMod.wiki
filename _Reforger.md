@@ -5,7 +5,14 @@
 
 ![reforger recipe](https://user-images.githubusercontent.com/85127483/201559211-2919dd50-9756-4ae3-b9f4-f6bdc48a7268.png)
 # Mechanic
-- Lets you keep items in a secure storage unit by creating a password. This block can only be broken by accessing the storage and pressing the "Break Block" button.
+- Allows you to upgrade Armors, Horse Armors, and Tools up to Diamond-tier. It's similar to the [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table) BUT you need more than 1 item to upgrade items. The main use is to keep enchantments you may have on lower-tier items.
+- The upgrading formula is as follows:
+- Armor: Leather/Gold/Chainmail -> Iron -> Diamond
+- Tools Wooden -> Stone/Gold -> Iron -> Diamond
+- Horse Armor: Leather/Gold -> Iron -> Diamond
+- Stone-tier upgrade loot: [Cobblestones](https://minecraft.fandom.com/wiki/Cobblestone)
+- Iron-tier upgrade loot: [Iron Ingots](https://minecraft.fandom.com/wiki/Iron_Ingot)
+- Diamond-tier upgrade item: [Diamonds](https://minecraft.fandom.com/wiki/Diamond)
 - Additionally emits a redstone signal upon creating/entering the right password for 1.5s.
 # Stats
 - Max Stack Size: 64

@@ -6,3 +6,4 @@
 ![time reversing recipe](https://user-images.githubusercontent.com/85127483/201574813-c5af9aed-f53e-45af-99b2-325f63b26935.png)
 # Description
 - Increases the amplifier of all effects (that are effected by amplifiers) by the level of this effect.
+- This effect is instant.

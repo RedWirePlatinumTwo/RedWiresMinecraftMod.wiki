@@ -98,6 +98,11 @@ Table of Contents
    - [NFT effect](_NFT)
    - [Seizure effect](_Seizure)
    - [Cranking 90s](_Cranking-90s)
+   - [Feeding a dog a cookie makes it explode (cheats need to be enabled)](https://www.youtube.com/watch?v=LKuh6gYWE0s)
+- Commands
+  - [InfBridging](_InfBridging)
+  - [Clearitems](_Clearitems)
+  - [Weaponspam](_Weaponspam)
    - [Infblockplacing](_Infblockplacing)
    - [Back](_Back)
    - [Durability](_Durability)
@@ -112,10 +117,4 @@ Table of Contents
    - [Lightning](_Lightning)
    - [Mount](_Mount)
    - [Grounditem](_Grounditem)
-   - [Feeding a dog a cookie makes it explode (cheats need to be enabled)](https://www.youtube.com/watch?v=LKuh6gYWE0s)
-- Commands
-  - [InfBridging](_InfBridging)
-  - [Clearitems](_Clearitems)
-  - [Weaponspam](_Weaponspam)
-  - [test](what)
 - [Vanilla changes and additions](_Vanilla-Changes)

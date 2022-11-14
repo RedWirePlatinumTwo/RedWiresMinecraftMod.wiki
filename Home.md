@@ -23,15 +23,6 @@ For info on items, see the Table of Contents.
 - If weaponspam is set to true, freeze time will stack for withers.
 - Harvesting wheat with an item with the Fortune command will give you more wheat instead of just more seeds.
 - Armor Swapping. This works by right clicking with an armor item in your hand, and it'll swap out the current item you're wearing and equip the item in your hand.
-
-# Shitpost stuff
-- Uno Reverse Card (Like the thorns enchantment, but funni. Unobtainable in survival cause this would be way too OP. Gives you Regeneration, Saturation, Resistance and Slow Falling (unless a player is holding it, then they get Flying instead) and damages the enemy.)
-- shit. Don't think I need to elaborate on this any further
-- Laxatives (Using this on any entity will make it shit 64 shit blocks, except for chickens which shit eggs instead. Can be consumed for 1 hunger bar and damages you while shidding. if you end up dying then you get a funny death message)
-- NFT Potion + Effect (effected entities go into crippling debt and then fucking die)
-- Seizure potion (Makes an entity violently and randomly teleport to random locations for each tick. The higher the amplifier, the more random and violent the teleportation)
-- Cranking 90's Effect (effected entities do the same thing as a seizure potion except they go continuously upward and spawn oak planks below them. Brewable with a seizure potion and autobridger)
-- feeding a cookie to a dog causes it to fucking explode (Cheats need to be enabled)
 # InfBridging command
 - Toggles whether blocks should be consumed when you use the auto-bridger.
 # Clearitems command

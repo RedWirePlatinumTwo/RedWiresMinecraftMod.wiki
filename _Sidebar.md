@@ -67,3 +67,4 @@ Table of Contents
    - [Flying](_Flying)
    - [Debuff Immunity](_Debuff%20Immunity)
    - [Buff Immunity](_Buff%20Immunity)
+   - [Fraglity](_Fragility)

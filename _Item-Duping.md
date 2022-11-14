@@ -1,5 +1,5 @@
 # Effect icon
-![milk upscaled](https://user-images.githubusercontent.com/85127483/201571085-902ccf1e-8636-41c7-a63b-f5323bea86b9.png)
+![item duping upscaled](https://user-images.githubusercontent.com/85127483/201574074-85284bf8-c09d-4c79-ba6f-70cbbbb9a1ea.png)
 # Obtaining
 - This effect can be obtained with [Infinity](_Infinity) and an Awkward Potion
 

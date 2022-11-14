@@ -3,7 +3,7 @@
 # Obtaining
 - This block is obtainable with 8 [Stone](https://minecraft-archive.fandom.com/wiki/Stone) and 1 [Chest](https://minecraft-archive.fandom.com/wiki/Chest) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 
-![trash recipe](https://user-images.githubusercontent.com/85127483/201556022-d9617a02-885f-430f-93c0-fc5922d6a3f9.png)
+![trash recipe](https://user-images.githubusercontent.com/85127483/201558133-3f0a3fac-09c7-4dfc-8307-f0f34dd9e3c3.png)
 # Mechanic
 - Lets you clear out items you find to be cluttering your inventory.. or just items you don't find useful.
 # Stats

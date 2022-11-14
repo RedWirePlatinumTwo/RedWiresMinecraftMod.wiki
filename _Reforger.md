@@ -9,5 +9,5 @@
 - Additionally emits a redstone signal upon creating/entering the right password for 1.5s.
 # Stats
 - Max Stack Size: 64
-- Hardness: -1
+- Hardness: 1
 - Blast Resistance: 10

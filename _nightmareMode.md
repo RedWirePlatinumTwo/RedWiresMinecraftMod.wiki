@@ -1,5 +1,5 @@
 # Description
-- Makes Minecraft *even harder*, an idea my friend came up with. What this mode does:
+- Makes Minecraft harder but in a different way than [insanityMode](_insanityMode), an idea my friend came up with. What this mode does:
 * Gives you a death countdown that is 20 minutes long. Chests are scattered around the map that have the time-reversing potion that push the countdown back by 3 minutes.
 * Begin with 10 health points instead of 20. Increasing your max health is by equipping armor with a protection value over 10.
 * Creepers have an explosion force of 64 instead of 3.

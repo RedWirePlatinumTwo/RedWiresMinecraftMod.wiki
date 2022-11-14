@@ -53,6 +53,7 @@ Table of Contents
   - [Slime Boots](_Slime%20Boots)
   - [Sniper Bullet](_Sniper%20Bullet)
   - [Shotgun Bullet](_Shotgun%20Bullet)
+  - [Special Milk](_Special%20Milk)
 - Blocks
    - [Land Mine](_Land%20Mine)
    - [Slime Trap](_Slime%20Trap)

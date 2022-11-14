@@ -8,5 +8,5 @@
 - Allows you to immediately smelt items because, well.. I'm impatient. lmao. (specifically if trading with villagers and they want a bunch of stone or something)
 # Stats
 - Max Stack Size: 64
-- Hardness: -1
+- Hardness: 3.5
 - Blast Resistance: 10

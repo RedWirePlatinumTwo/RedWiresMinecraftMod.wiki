@@ -6,6 +6,7 @@
 ![safe recipe](https://user-images.githubusercontent.com/85127483/201555315-9caefa0e-820e-442d-b314-360b37428f5d.png)
 # Mechanic
 - Lets you keep items in a secure storage unit by creating a password. This block can only be broken by accessing the storage and pressing the "Break Block" button.
+- Additionally emits a redstone signal upon entering the right password.
 # Stats
 - Max Stack Size: 64
 - Hardness: -1

@@ -13,7 +13,6 @@
 - Stone-tier upgrade loot: [Cobblestones](https://minecraft.fandom.com/wiki/Cobblestone)
 - Iron-tier upgrade loot: [Iron Ingots](https://minecraft.fandom.com/wiki/Iron_Ingot)
 - Diamond-tier upgrade item: [Diamonds](https://minecraft.fandom.com/wiki/Diamond)
-- Additionally emits a redstone signal upon creating/entering the right password for 1.5s.
 # Stats
 - Max Stack Size: 64
 - Hardness: 1

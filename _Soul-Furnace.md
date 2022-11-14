@@ -5,7 +5,7 @@
 
 ![soul furnace recipe](https://user-images.githubusercontent.com/85127483/201557753-f2e1ebff-77c7-46a5-b327-30b2a7d18194.png)
 # Mechanic
-- Lets you clear out items you find to be cluttering your inventory.. or just items you don't find useful.
+- Allows you to immediately smelt items because, well.. I'm impatient. lmao. (specifically if trading with villagers and they want a bunch of stone or something)
 # Stats
 - Max Stack Size: 64
 - Hardness: -1

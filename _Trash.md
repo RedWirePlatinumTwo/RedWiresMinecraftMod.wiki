@@ -8,5 +8,5 @@
 - Lets you clear out items you find to be cluttering your inventory.. or just items you don't find useful.
 # Stats
 - Max Stack Size: 64
-- Hardness: -1
+- Hardness: 1.5
 - Blast Resistance: 10

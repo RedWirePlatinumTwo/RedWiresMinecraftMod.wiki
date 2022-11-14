@@ -60,3 +60,4 @@ Table of Contents
    - [Trash](_Trash)
    - [Soul Furnace](_Soul%20Furnace)
    - [Time Bomb](_Time%20Bomb)
+   - [Reforger](_Reforger)

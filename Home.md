@@ -15,7 +15,6 @@ Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues p
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)
 # Potions (and effects)
-- Item Duping (changes the stack count for the item you hold in your main hand + off-hand to 64 for each tick. Brewable with the infinity item)
 - Time Reversing (Increases all non-instant effect time on the player. I don't know why I made this!!!!!!!!!!!! Higher amplifier = greater time increase. Brewable with the Hourglass)
 - Time Reversing Alt (Time Reversing, except it also increases its own time. Brewable with an Infinity item and a Time Reversing potion)
 - Amplifier Increaser (self-explanatory. Brewable with Upvote)

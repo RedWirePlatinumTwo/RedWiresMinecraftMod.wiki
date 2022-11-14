@@ -3,16 +3,16 @@
 - This is purely an idea suggested by my friend, here's what this mode does:
 * Gives you [Death Countdown](_Death-Countdown) for 20 minutes. Chests are scattered around the map that have the [Death Delaying](_Death-Delaying) potion that push the countdown back by 3 minutes.
 * Begin with 10 health points instead of 20. Increasing your max health is by equipping armor and gaining armor values over 10.
-* Creepers have an explosion force of 64 instead of 3.
+* [Creepers](https://minecraft.fandom.com/wiki/Creeper) have an explosion force of 64 instead of 3.
 * Raw meat has a 90% chance to give you poison III for 50 seconds.
 * Cooked meat has a 5% chance to give you poison I for 20 seconds.
 * Being lit on fire gives you the fragility effect for 60 seconds.
-* Pillager commanders wield chainsaws.
+* [Raid captains](https://minecraft.fandom.com/wiki/Raid_Captain) wield chainsaws.
 * The /shop command cannot be used.
 * Taking drowning damage (or any damage while drowning) pushes you into the water, similar to early Minecraft versions.
 * Automatically changes a few other gamerules to the following:
 * universalAnger: true
 * forgiveDeadPlayers: false
-* Spiders can latch onto you, dealing constant damage like fire. However, it makes spiders able to be insta-killed.
-* Wardens deal no damage but have knockback 1000.
+* [Spiders](https://minecraft.fandom.com/wiki/Spider) can latch onto you, dealing constant damage like fire. However, it makes spiders able to be insta-killed.
+* [Wardens](https://minecraft.fandom.com/wiki/Warden) deal no damage but have knockback 1000.
 * Oh... and don't try drinking milk to get rid of the death countdown effect. That's only going to kill you faster.)

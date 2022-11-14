@@ -79,3 +79,5 @@ Table of Contents
    - [Agony](_Agony)
    - [Uno Reverse](_Uno-Reverse)
 - [Vanilla changes and additions](_Vanilla-Changes)
+- Game rules
+   - [keepPoints](_keepPoints)

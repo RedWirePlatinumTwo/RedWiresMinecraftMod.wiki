@@ -56,3 +56,4 @@ Table of Contents
      - [Slime Trap](_Slime%20Trap)
      - [Blue Portal Block](_Blue%20Portal%20Block)
      - [Orange Portal Block](_Orange%20Portal%20Block)
+     - [Safe](_Safe)

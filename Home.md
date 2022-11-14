@@ -14,14 +14,6 @@ Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues p
 #
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)
-# Potions (and effects)
-- Time Reversing (Increases all non-instant effect time on the player. I don't know why I made this!!!!!!!!!!!! Higher amplifier = greater time increase. Brewable with the Hourglass)
-- Time Reversing Alt (Time Reversing, except it also increases its own time. Brewable with an Infinity item and a Time Reversing potion)
-- Amplifier Increaser (self-explanatory. Brewable with Upvote)
-- Death Countdown. self-explanatory.
-- Agony (any entity that takes damage will keep taking that damage until the effect wears off or they die, essentially poison/withering but without a damage cap, brewable with Omori With A Gun)
-- Uno Reverse (literally just the uno reverse card but in potion form except you can increase the amplifier to multiply the damage reflected)
-
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)
 - keepPoints (If you die and keepPoints is enabled, you keep your balance and Points-Per-Minute. If disabled, both are reset to 0.)

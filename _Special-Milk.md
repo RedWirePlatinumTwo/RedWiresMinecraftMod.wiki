@@ -1,0 +1,8 @@
+# Item texture
+![milk upscaled](https://user-images.githubusercontent.com/85127483/201571731-935e337b-3bbd-4548-8862-5ed018986595.png)
+# Obtaining
+- This item is obtainable with 1 [Milk Bucket](https://minecraft.fandom.com/wiki/Milk_Bucket) and 1 [Mod Item](_Mod%20Item)
+# Mechanic
+- Acts just like a regular milk bucket, the only difference is that this can be used to brew the [Milk potion](_Milk)
+# Stats
+- Max Stack Size: 1

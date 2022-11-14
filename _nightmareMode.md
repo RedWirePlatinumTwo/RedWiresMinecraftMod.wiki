@@ -1,7 +1,7 @@
 # Description
 - Makes Minecraft harder but in a different way than [insanityMode](_insanityMode).
 - This is purely an idea suggested by my friend, here's what this mode does:
-* Gives you [Death Countdown](_Death-Countdown) for 20 minutes. Chests are scattered around the map that have the time-reversing potion that push the countdown back by 3 minutes.
+* Gives you [Death Countdown](_Death-Countdown) for 20 minutes. Chests are scattered around the map that have the [Death Delaying](_Death-Delaying) potion that push the countdown back by 3 minutes.
 * Begin with 10 health points instead of 20. Increasing your max health is by equipping armor with a protection value over 10.
 * Creepers have an explosion force of 64 instead of 3.
 * Raw meat has a 90% chance to give you poison III for 50 seconds.

@@ -72,4 +72,8 @@ Table of Contents
    - ["Milk" potion](_Milk)
    - [Frozen](_Frozen)
    - [Item Duping](_Item-Duping)
+   - [Time Reversing](_Time-Reversing)
+   - [Infinite Time](_Infinite-Time)
+   - [Agony](_Agony)
+   - [Uno Reverse](_Uno-Reverse)
 - [Vanilla changes and additions](_Vanilla-Changes)

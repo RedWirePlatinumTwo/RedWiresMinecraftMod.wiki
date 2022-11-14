@@ -5,4 +5,4 @@
 # Usage
 - Can be used to craft some items that you would normally would only be able to access with commands or in creative mode. For recipes, [click this](_craftSpecialItemsRecipes)
 # Stats
-- Max Stack Size: 1
+- Max Stack Size: 64

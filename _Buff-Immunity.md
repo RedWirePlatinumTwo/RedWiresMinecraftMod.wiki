@@ -3,6 +3,6 @@
 # Obtaining
 - This effect can be obtained with a [Debuff Immunity](_Debuff%20Immunity) potion and a [Fermented Spider Eye](https://minecraft.fandom.com/wiki/Fermented_Spider_Eye)
 
-![debuff immunity recipe](https://user-images.githubusercontent.com/85127483/201565031-aea90d66-6048-4ddc-8a3a-fd7f092478c8.png)
+![buff immunity recipe](https://user-images.githubusercontent.com/85127483/201565937-3b88b2d8-4516-41b5-b08b-5588206fcfa8.png)
 # Description
-- Removes most Debuffs from you (excluding [Bad Omen](https://minecraft.fandom.com/wiki/Bad_Omen)). Instant effect potions will still effect you, such as [Instant Damage](https://minecraft.fandom.com/wiki/Instant_Health).
+- Removes most Buffs from you (excluding [Hero of the village](https://minecraft.fandom.com/wiki/Hero_of_the_village)). Instant effect potions will still effect you, such as [Instant Health](https://minecraft.fandom.com/wiki/Instant_Health).

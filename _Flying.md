@@ -6,3 +6,4 @@
 ![flying recipe](https://user-images.githubusercontent.com/85127483/201564193-f72582b1-cd5d-4ff2-aff8-3fe7e2ed8898.png)
 # Description
 - Lets you fly, but in survival mode! Makes you stop flying once the effect expires (if not in creative mode).
+- Nullifies fall damage every tick.

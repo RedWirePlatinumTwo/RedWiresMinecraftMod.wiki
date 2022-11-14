@@ -66,3 +66,4 @@ Table of Contents
 - Effects
    - [Flying](_Flying)
    - [Debuff Immunity](_Debuff%20Immunity)
+   - [Buff Immunity](_Buff%20Immunity)

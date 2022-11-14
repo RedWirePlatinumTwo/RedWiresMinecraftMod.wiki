@@ -15,7 +15,6 @@ Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues p
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)
 # Misc. Items
-- Safe block (lets you input (or create) a password and emits a redstone signal if the password written matches the password saved on the safe. Also doubles as a storage unit.)
 - Soul Furnace (instantly be able to smelt items because im an impatient little shit)
 - Time Bomb (has an explosion power of 8, a minimum detonation time of 2 seconds and a maximum of 10 seconds)
 - Trash (clear out things taking up space in your inventory)

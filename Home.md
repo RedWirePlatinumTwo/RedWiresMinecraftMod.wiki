@@ -22,7 +22,6 @@ For info on items, see the Table of Contents.
 - Death Countdown. self-explanatory.
 - Agony (any entity that takes damage will keep taking that damage until the effect wears off or they die, essentially poison/withering but without a damage cap, brewable with Omori With A Gun)
 - Uno Reverse (literally just the uno reverse card but in potion form except you can increase the amplifier to multiply the damage reflected)
-- Frozen (Forces entities to stay still and places ice relative to their width and height, suffocating the entity. Although this is primarily a negative effect, it does extinguish entities if they're burning.)
 
 # Game rules
 - doFunnyVineBoom (plays the vine boom sound effect when damaged)

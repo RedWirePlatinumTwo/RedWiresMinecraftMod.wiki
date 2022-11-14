@@ -98,5 +98,5 @@ Table of Contents
    - [NFT effect](_NFT)
    - [Seizure effect](_Seizure)
    - [Cranking 90s](_Cranking-90s)
-   - [Feeding a dog a cookie makes it explode (cheats need to be enabled](https://www.youtube.com/watch?v=LKuh6gYWE0s)
+   - [Feeding a dog a cookie makes it explode (cheats need to be enabled)](https://www.youtube.com/watch?v=LKuh6gYWE0s)
 - [Vanilla changes and additions](_Vanilla-Changes)

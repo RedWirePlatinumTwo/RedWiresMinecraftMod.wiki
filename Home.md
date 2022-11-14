@@ -9,6 +9,8 @@
 - Nothing.. really. I guess you could call this a quality-of-life mod with a side of shitposting.
 # How was this mod made?
 - This mod was made entirely in [MCreator](https://mcreator.net/).. because I don't know anything about java coding LOL.
+# What if I encounter a bug/glitch/exploit?
+Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues please and ty.
 #
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)

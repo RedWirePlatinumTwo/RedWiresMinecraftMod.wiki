@@ -91,5 +91,5 @@ Table of Contents
    - [immunityNeutrality](_immunityNeutrality)
    - [Insta-Explosion Creepers](_Insta-Explosion-Creepers)
    - [Auto-Ignited Creepers](_Auto-Ignited-Creepers)
-   - [weakenCreepers](_weakenCreepers]
+   - [weakenCreepers](_weakenCreepers)
    - [craftSpecialItems](_craftSpecialItems)

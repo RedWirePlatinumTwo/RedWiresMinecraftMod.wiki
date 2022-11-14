@@ -92,4 +92,11 @@ Table of Contents
    - [Insta-Explosion Creepers](_Insta-Explosion-Creepers)
    - [Auto-Ignited Creepers](_Auto-Ignited-Creepers)
    - [craftSpecialItems](_craftSpecialItems)
+- Shitpost things
+   - [Uno Reverse Card](_Uno-Reverse-Card)
+   - [Shit](_Shit)
+   - [NFT effect](_NFT)
+   - [Seizure effect](_Seizure)
+   - [Cranking 90s](_Cranking-90s)
+   - [Feeding a dog a cookie makes it explode (cheats need to be enabled](https://www.youtube.com/watch?v=LKuh6gYWE0s)
 - [Vanilla changes and additions](_Vanilla-Changes)

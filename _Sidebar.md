@@ -49,6 +49,7 @@ Table of Contents
     - [Entity to Spawn Egg Converter](_Entity%20to%20Spawn%20Egg%20Converter)
     - [Entity Provoker](_Entity%20Provoker)
     - [Entity Dragger](_Entity%20Dragger)
+    - [Mod Item](_Mod%20Item)
 - Blocks
      - [Land Mine](_Land%20Mine)
      - [Slime Trap](_Slime%20Trap)

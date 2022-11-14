@@ -78,7 +78,6 @@ Table of Contents
    - [Amplifier Increaser](_Amplifier-Increaser)
    - [Agony](_Agony)
    - [Uno Reverse](_Uno-Reverse)
-- [Vanilla changes and additions](_Vanilla-Changes)
 - Game rules
    - [keepPoints](_keepPoints)
    - [doFunnyVineBoom](_doFunnyVineBoom)
@@ -93,3 +92,4 @@ Table of Contents
    - [Auto-Ignited Creepers](_Auto-Ignited-Creepers)
    - [weakenCreepers](_weakenCreepers)
    - [craftSpecialItems](_craftSpecialItems)
+- [Vanilla changes and additions](_Vanilla-Changes)

@@ -14,5 +14,6 @@
 4. [Beacons](https://minecraft.fandom.com/wiki/Beacon)
 5. [Glass](https://minecraft.fandom.com/wiki/Glass)
 6. [Scaffolding](https://minecraft.fandom.com/wiki/Scaffolding)
+- Can be used to brew [Cranking 90s](Cranking%2090s)
 # Stats
 - Max Stack Size: 1

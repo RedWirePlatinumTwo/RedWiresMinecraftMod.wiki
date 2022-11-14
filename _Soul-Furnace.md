@@ -3,7 +3,7 @@
 # Obtaining
 - This block is obtainable with 1 [Furnace](https://minecraft-archive.fandom.com/wiki/Furnace) and 1 [Soul Campfire](https://minecraft-archive.fandom.com/wiki/Campfire) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 
-![trash recipe](https://user-images.githubusercontent.com/85127483/201556022-d9617a02-885f-430f-93c0-fc5922d6a3f9.png)
+![soul furnace recipe](https://user-images.githubusercontent.com/85127483/201557753-f2e1ebff-77c7-46a5-b327-30b2a7d18194.png)
 # Mechanic
 - Lets you clear out items you find to be cluttering your inventory.. or just items you don't find useful.
 # Stats

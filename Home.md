@@ -14,8 +14,6 @@ Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues p
 #
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)
-# Misc. Items
-- Reforger (It's basically like the smithing table but it uses more than 1 item for upgrading. Lets you upgrade tools, armors and horse armors up to diamond, letting you keep enchantments and so you can make use of your wooden tools by upgrading them.)
 # Potions (and effects)
 - Flying (brewable with a shulker shell)
 - Levitation (brewable with a flying potion and fermented spider eye)

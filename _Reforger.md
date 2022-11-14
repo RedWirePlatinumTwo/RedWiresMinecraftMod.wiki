@@ -12,7 +12,16 @@
 - Horse Armor: Leather/Gold -> Iron -> Diamond
 - Stone-tier upgrade loot: [Cobblestones](https://minecraft.fandom.com/wiki/Cobblestone)
 - Iron-tier upgrade loot: [Iron Ingots](https://minecraft.fandom.com/wiki/Iron_Ingot)
-- Diamond-tier upgrade item: [Diamonds](https://minecraft.fandom.com/wiki/Diamond)
+- Diamond-tier upgrade loot: [Diamonds](https://minecraft.fandom.com/wiki/Diamond)
+
+- Amount of loot needed to upgrade:
+- Chestplate: 8
+- Leggings/Horse Armor: 7
+- Helmets: 5
+- Boots: 4
+- Pickaxes/Axes: 3
+- Swords/Hoes: 2
+- Shovels: 1
 # Stats
 - Max Stack Size: 64
 - Hardness: 1

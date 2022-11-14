@@ -8,5 +8,5 @@
 - Unfortunately, because the portal launch velocity relies on MCreator's "Entity falls" procedure, you can only get launched from portals in Survival mode and without things that nullify fall damage
 # Stats
 - Max Stack Size: 64
-- Hardness: 0.5
-- Blast Resistance: 0.5
+- Hardness: 1
+- Blast Resistance: 10

@@ -59,3 +59,4 @@ Table of Contents
    - [Safe](_Safe)
    - [Trash](_Trash)
    - [Soul Furnace](_Soul%20Furnace)
+   - [Time Bomb](_Time%20Bomb)

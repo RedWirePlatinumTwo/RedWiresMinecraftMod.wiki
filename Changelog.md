@@ -1,5 +1,5 @@
 # 4.1.2
-I'm revamping the wiki, and oh boy.. it's gonna take a while. I'll update this text when i'm done.
+I'm revamping the wiki, and oh boy.. it's gonna take a while. By the time I'm finished I'll release v4.2.0
 - Removed the little extra knockback from the Water Bow and Molotov.
 - Changed the crafting recipes for a couple mod items.
 - Removed all smelting value changes for vanilla items.

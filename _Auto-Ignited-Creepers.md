@@ -1,0 +1,2 @@
+# Description
+- If enabled, [Creepers](https://minecraft.fandom.com/wiki/Creeper) will exist just to explode... basically. Combined with [Insta Explosion Creepers](fuck), and [nightmareMode](_nightmareMode) the game becomes hell.

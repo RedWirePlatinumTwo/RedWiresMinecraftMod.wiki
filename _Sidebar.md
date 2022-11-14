@@ -71,4 +71,5 @@ Table of Contents
    - [Fragility](_Fragility)
    - ["Milk" potion](_Milk)
    - [Frozen](_Frozen)
+   - [Item Duping](_Item%20Duping)
 - [Vanilla changes and additions](_Vanilla%20Changes)

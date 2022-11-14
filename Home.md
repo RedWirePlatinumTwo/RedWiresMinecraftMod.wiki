@@ -15,7 +15,6 @@ Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues p
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)
 # Misc. Items
-- Slime Boots (Works like slime blocks, nullifying fall damage and making you bounce unless you crouch. Can be crafted with gamerule craftSpecialItems on. Will not bounce in creative mode or with the flying effect since they override the fall distance to 0, and..well.. the fall distance is important for this to work.)
 - Safe block (lets you input (or create) a password and emits a redstone signal if the password written matches the password saved on the safe. Also doubles as a storage unit.)
 - Soul Furnace (instantly be able to smelt items because im an impatient little shit)
 - Time Bomb (has an explosion power of 8, a minimum detonation time of 2 seconds and a maximum of 10 seconds)

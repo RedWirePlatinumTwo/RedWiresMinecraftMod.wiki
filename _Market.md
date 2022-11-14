@@ -1,12 +1,18 @@
 # Block image
 ![2022-11-13_12 46 25](https://user-images.githubusercontent.com/85127483/201580348-183bdb0d-a7e6-4d52-8d49-88416d3f5c47.png)
+# GUI Images
+![2022-10-29_15 40 06](https://user-images.githubusercontent.com/85127483/201581492-b74f1261-acab-4b71-b308-fd1bf4b8bcd1.png)
+![2022-10-29_15 40 09](https://user-images.githubusercontent.com/85127483/201581494-071873f2-3608-4157-b39b-3661ddfe1d8b.png)
+![2022-10-29_15 40 14](https://user-images.githubusercontent.com/85127483/201581497-69dbcacd-8110-4b52-89df-cbbf5dc22257.png)
+![2022-10-29_15 40 18](https://user-images.githubusercontent.com/85127483/201581498-a490baed-cbaf-4cce-8679-740593274692.png)
+![2022-10-29_15 40 21](https://user-images.githubusercontent.com/85127483/201581499-ea3392c0-22b6-491b-a4e5-3a2df97d8f01.png)
+![2022-10-29_15 40 24](https://user-images.githubusercontent.com/85127483/201581500-a460c4fc-9781-40c1-a1e6-661c835d0df2.png)
 # Obtaining
 - This block is obtainable with 3 [Planks (any)](https://minecraft-archive.fandom.com/wiki/Planks) and 2 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 
 ![market recipe](https://user-images.githubusercontent.com/85127483/201580498-09263198-0f99-4f60-bc50-78ad5c412be4.png)
 # Mechanic
 1. Buy/Sell listed items. Selling gives you 80% of the purchase price for balancing or something idk
-2. Increase your Points-Per-Minute (PPM) OR collect the points gained from said PPM.
 3. Buy Enchantments if you don't feel like aggressively RNG-ing with a villager until they offer that one book you want.
 4. Buy levels, because why not I guess.
 - Cheat menu options

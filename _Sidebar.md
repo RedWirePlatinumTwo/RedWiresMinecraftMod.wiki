@@ -50,6 +50,7 @@ Table of Contents
     - [Entity Provoker](_Entity%20Provoker)
     - [Entity Dragger](_Entity%20Dragger)
     - [Mod Item](_Mod%20Item)
+    - [Slime Boots](_Slime%20Boots)
 - Blocks
      - [Land Mine](_Land%20Mine)
      - [Slime Trap](_Slime%20Trap)

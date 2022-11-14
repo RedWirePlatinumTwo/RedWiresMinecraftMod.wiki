@@ -14,37 +14,6 @@ Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues p
 #
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)
-# Game rules
-- doFunnyVineBoom (plays the vine boom sound effect when damaged)
-- keepPoints (If you die and keepPoints is enabled, you keep your balance and Points-Per-Minute. If disabled, both are reset to 0.)
-- doSlimeSpawning (toggles whether slimes should spawn or not, Magma Cubes are also included.)
-- respawnLastClickedBed (respawns you to wherever you last right-clicked a bed, whether it's destroyed or not in the overworld.)
-- insanityMode (Gives you the fragility effect with an amplifier of 255 and is unremovable)
-- imFuckingPissedMode (the polar opposite of insanityMode where you can one-shot about every entity, for the sake of releasing your anger on block game.)
-- relentlessFire (magma blocks set you on fire + being on fire will spawn more fire on blocks unless you can extinguish yourself)
----
-- nightmareMode (Makes Minecraft *even harder*, an idea my friend came up with. What this mode does:
-- Gives you a death countdown that is 20 minutes long. Chests are scattered around the map that have the time-reversing potion that push the countdown back by 3 minutes.
-- Begin with 10 health points instead of 20. Increasing your max health is by equipping armor with a protection value over 10.
-- Creepers have an explosion force of 64 instead of 3.
-- Raw meat has a 90% chance to give you poison III for 50 seconds.
-- Cooked meat has a 5% chance to give you poison I for 20 seconds.
-- Being lit on fire gives you the fragility effect for 60 seconds.
-- Pillager commanders wield chainsaws.
-- The /shop command cannot be used.
-- Taking drowning damage (or any damage while drowning) pushes you into the water, similar to early Minecraft versions.
-- Automatically changes a few other gamerules to the following:
-- universalAnger: true
-- forgiveDeadPlayers: false
-- Spiders can latch onto you, dealing constant damage like fire. However, it makes spiders able to be insta-killed.
-- Wardens deal no damage but have knockback 1000.
-- Oh... and don't try drinking milk to get rid of the death countdown effect. That's only going to kill you faster.)
----
-- ImmunityNeutrality (toggles whether or not Buff Immunity and Debuff Immunity can co-exist as potion effects)
-- Insta-Explosion Creepers (sets their Fuse value to 0, making it so creepers immediately explode when close enough)
-- Auto-Ignited Creepers (sets the ignited value of creepers to true upon spawning, making creepers live only to explode right after. Deadly when combined with insta-explosion creepers)
-- craftSpecialItems (When enabled, lets you craft a bunch of items that are normally only accessible in creative mode (The craftable items in question are end portal frames, mob spawners, heads/skulls (crafting a player head automatically changes the head to your skin), Elytras, and the rest are all spawn eggs))
-
 # Other random mod details
 - Bonemeal is useable on sugarcanes.
 - Overwritten the magma block and cactus smelting recipes. Making green dye is done through the crafting table instead of the furnace.

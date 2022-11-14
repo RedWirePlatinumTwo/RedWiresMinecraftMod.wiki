@@ -2,6 +2,7 @@
 ![portal gun upscaled](https://user-images.githubusercontent.com/85127483/201553194-d3bd8eab-87b8-476c-b7d7-c01ee29aa8d3.png)
 # Obtaining
 - This item is obtainable with 3 [Iron Ingots](https://minecraft.fandom.com/wiki/Iron_Ingot), 2 [Strings](https://minecraft.fandom.com/wiki/String), 2 [Ender Sticks](_Ender%20Stick), and 1 [Obsidian](https://minecraft.fandom.com/wiki/Obsidian) through the [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
+
 ![portal gun recipe](https://user-images.githubusercontent.com/85127483/201553308-c815add6-e621-49be-b916-1bcd685f473d.png)
 # Mechanic
 - Shoots both [Blue Portal Blocks](_Blue%20Portal%20Block) and [Orange Portal Blocks](_Orange%20Portal%20Block) subsequently, letting the player hop through them.

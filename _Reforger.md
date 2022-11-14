@@ -7,12 +7,12 @@
 # Mechanic
 - Allows you to upgrade Armors, Horse Armors, and Tools up to Diamond-tier. It's similar to the [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table) BUT you need more than 1 item to upgrade items. The main use is to keep enchantments you may have on lower-tier items.
 - The upgrading formula is as follows:
-- Armor: Leather/Gold/Chainmail -> Iron -> Diamond
-- Tools Wooden -> Stone/Gold -> Iron -> Diamond
-- Horse Armor: Leather/Gold -> Iron -> Diamond
-- Stone-tier upgrade loot: [Cobblestones](https://minecraft.fandom.com/wiki/Cobblestone)
-- Iron-tier upgrade loot: [Iron Ingots](https://minecraft.fandom.com/wiki/Iron_Ingot)
-- Diamond-tier upgrade loot: [Diamonds](https://minecraft.fandom.com/wiki/Diamond)
+* Armor: Leather/Gold/Chainmail -> Iron -> Diamond
+* Tools Wooden -> Stone/Gold -> Iron -> Diamond
+* Horse Armor: Leather/Gold -> Iron -> Diamond
+* Stone-tier upgrade loot: [Cobblestones](https://minecraft.fandom.com/wiki/Cobblestone)
+* Iron-tier upgrade loot: [Iron Ingots](https://minecraft.fandom.com/wiki/Iron_Ingot)
+* Diamond-tier upgrade loot: [Diamonds](https://minecraft.fandom.com/wiki/Diamond)
 
 - Amount of loot needed to upgrade:
 - Chestplate: 8

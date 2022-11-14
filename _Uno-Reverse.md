@@ -5,4 +5,4 @@
 
 ![agony recipe](https://user-images.githubusercontent.com/85127483/201575701-3c4da82e-6bf4-47cf-8311-4d2a05ff8266.png)
 # Description
-- Has the same mechanic as holding an [Uno Reverse card](Uno-reverse-card), except amplifiers multiply damage that entities take if they damage you.
+- Has the same mechanic as holding an [Uno Reverse card](Uno-Reverse-Card), except amplifiers multiply damage that entities take if they damage you.

@@ -52,7 +52,7 @@ Table of Contents
     - [Mod Item](_Mod%20Item)
     - [Slime Boots](_Slime%20Boots)
 - Blocks
- - [Land Mine](_Land%20Mine)
+  - [Land Mine](_Land%20Mine)
      - [Slime Trap](_Slime%20Trap)
      - [Blue Portal Block](_Blue%20Portal%20Block)
      - [Orange Portal Block](_Orange%20Portal%20Block)

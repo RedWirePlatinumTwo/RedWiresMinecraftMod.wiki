@@ -15,13 +15,13 @@
 * Diamond-tier upgrade loot: [Diamonds](https://minecraft.fandom.com/wiki/Diamond)
 
 - Amount of loot needed to upgrade:
-- Chestplate: 8
-- Leggings/Horse Armor: 7
-- Helmets: 5
-- Boots: 4
-- Pickaxes/Axes: 3
-- Swords/Hoes: 2
-- Shovels: 1
+* Chestplate: 8
+* Leggings/Horse Armor: 7
+* Helmets: 5
+* Boots: 4
+* Pickaxes/Axes: 3
+* Swords/Hoes: 2
+* Shovels: 1
 # Stats
 - Max Stack Size: 64
 - Hardness: 1

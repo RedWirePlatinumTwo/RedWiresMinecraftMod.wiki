@@ -63,3 +63,5 @@ Table of Contents
    - [Soul Furnace](_Soul%20Furnace)
    - [Time Bomb](_Time%20Bomb)
    - [Reforger](_Reforger)
+- Effects
+   - [Flying](_Flying)

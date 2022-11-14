@@ -15,7 +15,6 @@ Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues p
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)
 # Potions (and effects)
-- Flying (brewable with a shulker shell)
 - Levitation (brewable with a flying potion and fermented spider eye)
 - Withering (Brewable with a wither rose)
 - Debuff Immunity (brewable with a Godly Apple)

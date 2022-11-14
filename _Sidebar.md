@@ -74,6 +74,8 @@ Table of Contents
    - [Item Duping](_Item-Duping)
    - [Time Reversing](_Time-Reversing)
    - [Infinite Time](_Infinite-Time)
+   - [Death Countdown](_Death-Countdown)
+   - [Amplifier Increaser](_Amplifier-Increaser)
    - [Agony](_Agony)
    - [Uno Reverse](_Uno-Reverse)
 - [Vanilla changes and additions](_Vanilla-Changes)

@@ -1,5 +1,8 @@
 # Block image
 ![2022-11-13_12 46 11](https://user-images.githubusercontent.com/85127483/201555258-cead5c73-557c-49f9-ab12-20b8061193b3.png)
+# GUI images
+![2022-11-15_13 20 15](https://user-images.githubusercontent.com/85127483/202028278-b91aa9da-ca07-4159-89e9-3b5c84ec91d2.png)
+![2022-11-15_13 20 23](https://user-images.githubusercontent.com/85127483/202028281-fef47a0d-46c3-4de3-89be-f16851bb0752.png)
 # Obtaining
 - This block is obtainable with 8 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) and 1 [Trapped Chest](https://minecraft-archive.fandom.com/wiki/Trapped_Chest) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 

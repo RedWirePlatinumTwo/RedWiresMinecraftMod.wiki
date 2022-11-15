@@ -6,3 +6,4 @@
 - damage `[amount]`- Damages an item by `[amount]`, will deal less damage if the item has [Unbreaking](https://minecraft.fandom.com/wiki/Unbreaking) + the enchantment levels.
 # Description
 - Effects the item that the given entities are holding in their main hand.
+- Requires cheats: yes

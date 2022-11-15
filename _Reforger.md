@@ -1,5 +1,7 @@
 # Block image
 ![2022-11-13_12 46 58](https://user-images.githubusercontent.com/85127483/201559163-7838a1d5-f9a5-4ba1-91e0-31c2c5a8dd65.png)
+# GUI Image
+![2022-11-15_13 20 40](https://user-images.githubusercontent.com/85127483/202028588-83f2a270-2c89-47d2-85c4-e46aa6736a99.png)
 # Obtaining
 - This block is obtainable with 4 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) and 1 [Crafting table](https://minecraft-archive.fandom.com/wiki/Crafting_Table)... with a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 

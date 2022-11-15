@@ -6,7 +6,12 @@ Revamped the wiki! Additionally I've made some much-needed changes with this whi
 - BUT the potion itself uses [Fragility](_Fragility) instead of the wither effect and poison simply makes no sense.
 - Added [Death pushback](_Death-pushback). This effect will be in chests for [nightmareMode](_nightmareMode) instead of [time reversing](_Time-Reversing) for balancing purposes.
 - Both [Time Reversing](_Time-Reversing) and [Infinite Time](_Infinite-Time) no longer reverse the [Death Countdown](_Death-Countdown) effect.
-- Removed the infbridging command. Instead, [infblockplacing](_infblockplacing) will effect both the [Auto-bridger](_Auto-bridger) and the [Block placing bow](_block-placing-bow)
+- Removed the infbridging command. Instead, [infblockplacing](_infblockplacing) will effect both the [Auto-bridger](_Auto-bridger) and the [Block placing bow](_block-placing-bow).
+- Added [special milk.](_Special-Milk)
+- [Raw Copper Blocks](https://minecraft.fandom.com/wiki/Block_of_Raw_Copper) can now be smelted through furnaces or blast furnaces.
+- the [cranking 90s](_cranking-90s) effect no longer deletes places blocks after 0.5s due to it sometimes causing the game to crash.
+- the [milk potion](_milk) now uses [special milk](_special-milk) instead of a regular milk bucket.
+- You can now brew the [Invincibility potion](_invincibility-potion) with a [mod item](_mod-item) and a [resistance potion.](_resistance)
 # 4.1.2
 I'm revamping the wiki, and oh boy.. it's gonna take a while. By the time I'm finished I'll release v4.2.0
 - Removed the little extra knockback from the Water Bow and Molotov.

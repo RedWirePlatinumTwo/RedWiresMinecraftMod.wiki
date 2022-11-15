@@ -21,6 +21,9 @@ Revamped the wiki! Additionally I've made some much-needed changes with this whi
 - Removed the "stronger resistance" potion.
 - The [block replacing stick](_block-replacing-stick) can no longer replace [safes](_safe), [trash](_trash), [market blocks](_market), [time bombs](_time-bomb), or [reforgers](_reforger)
 - Reduced the potion durations by 5s for [cranking 90s](_cranking-90s)
+- Removed Points-Per-Minute. It was a quick and easy thing for me to add for players to earn points, but I never really _liked_ it. It made this mod too afk-to-win.
+- Replaced the Points-Per-Minute section in the [market gui](_market) with a point multiplier manager.
+- You can now earn points from simply breaking blocks.
 # 4.1.2
 I'm revamping the wiki, and oh boy.. it's gonna take a while. By the time I'm finished I'll release v4.2.0
 - Removed the little extra knockback from the Water Bow and Molotov.

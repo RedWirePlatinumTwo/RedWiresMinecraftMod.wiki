@@ -11,5 +11,5 @@
 - This mod was made entirely in [MCreator](https://mcreator.net/).. because I don't know anything about java coding LOL.
 # What if I encounter a bug/glitch?
 Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues please and ty.
-#
+***
 For info on items, see the Table of Contents.

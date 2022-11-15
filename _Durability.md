@@ -1,4 +1,4 @@
-# Required parameters
+# Required Parameters
 - `[entity]` - the specified entities to be effected by this command.
 # Parameters
 - reset - Resets the damage points on the item.

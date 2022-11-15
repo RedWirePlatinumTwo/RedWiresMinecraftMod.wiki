@@ -3,8 +3,10 @@ Revamped the wiki! Additionally I've made some much-needed changes with this whi
 - Removed the following mod potions: Haste, Mining Fatigue, Hunger, Nausea, Glowing, Blindness, Absorption, Dolphins Grace, Luck and Unluck. A majority of these potions were quite frankly useless and some were just hard to figure out how to balance.
 - Removed the "Lethal Poison" potion, after realizing that:
 - having a potion that uses a [wither rose](https://minecraft-archive.fandom.com/wiki/Wither_Rose) and a poison potion as a recipe
-- BUT the potion itself uses [Fragility](_Fragility) instead of the wither effect and poison
-simply makes no sense.
+- BUT the potion itself uses [Fragility](_Fragility) instead of the wither effect and poison simply makes no sense.
+- Added [Death pushback](_Death-pushback). This effect will be in chests for [nightmareMode](_nightmareMode) instead of [time reversing](_Time-Reversing) for balancing purposes.
+- Both [Time Reversing](_Time-Reversing) and [Infinite Time](_Infinite-Time) no longer reverse the [Death Countdown](_Death-Countdown) effect.
+- Removed the infbridging command. Instead, [infblockplacing](_infblockplacing) will effect both the [Auto-bridger](_Auto-bridger) and the [Block placing bow](_block-placing-bow)
 # 4.1.2
 I'm revamping the wiki, and oh boy.. it's gonna take a while. By the time I'm finished I'll release v4.2.0
 - Removed the little extra knockback from the Water Bow and Molotov.

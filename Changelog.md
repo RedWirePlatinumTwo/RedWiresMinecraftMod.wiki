@@ -13,7 +13,7 @@ Revamped the wiki! Additionally I've made some much-needed changes with this whi
 - the [milk potion](_milk) now uses [special milk](_special-milk) instead of a regular milk bucket.
 - You can now brew the [Invincibility potion](_invincibility-potion) with a [mod item](_mod-item) and a [resistance potion.](_resistance)
 - The [market block](_market) now uses any planks for its crafting recipe instead of just oak planks
-- Changed the crafting recipe for the [land mine](_land-mine) and [slime trap](_slime-trap)
+- Changed the crafting recipes for the [land mine](_land-mine) and [slime trap](_slime-trap)
 - Reduced the Slowness II duration from stepping on a [slime trap](_slime-trap) from 20s -> 5s.
 - Floating projectiles should be more accurate.
 - Increased floating projectile lifespan from 5s -> 6s.

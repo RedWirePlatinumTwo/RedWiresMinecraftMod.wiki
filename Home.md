@@ -23,25 +23,6 @@ For info on items, see the Table of Contents.
 - If weaponspam is set to true, freeze time will stack for withers.
 - Harvesting wheat with an item with the Fortune command will give you more wheat instead of just more seeds.
 - Armor Swapping. This works by right clicking with an armor item in your hand, and it'll swap out the current item you're wearing and equip the item in your hand.
-# InfBridging command
-- Toggles whether blocks should be consumed when you use the auto-bridger.
-# Clearitems command
-- Literally just '/kill @e[type=item]' but shortened.
-# Weaponspam command
-- Lets you choose whether to keep the cooldowns for modded bows + guns off or on.
-# Infblockplacing command
-- Toggles whether blocks should be consumed when you shoot the block placing bow.
-# Back command
-- Teleports you back to your last death spot. Apparently this was a thing in early Minecraft versions, so I simply added it back.
-# Durability command
-Similar to the /enchantment command, this is based on the whatever entities are holding in their main hand.
-- durability `[entity]` set `[amount]` - Sets the item durability to the given amount
-- durability `[entity]` damage `[amount]` - damages the item by the given amount.
-- durability `[entity]` reset - makes the item good as new.
-# Fling command
-- Flings specified entities.
-# Cmdrepeat command
-- Lets you repeat a command a given amount of times, max 1,000.
 # Sethealth command
 - Lets you set the health of specified entities. Minimum health limit is 1.
 # Despawn command

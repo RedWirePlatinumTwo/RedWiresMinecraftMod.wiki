@@ -1,3 +1,11 @@
+# 4.2.0
+Revamped the wiki! Additionally I've made some much-needed changes with this while working on everything.
+- Removed the following mod potions: Haste, Mining Fatigue, Hunger, Nausea, Glowing, Blindness, Absorption, Dolphins Grace, Luck and Unluck. A majority of these potions were quite frankly useless and some were just hard to figure out how to balance.
+- Removed the "Lethal Poison" potion, after realizing that:
+- having a potion that uses a [wither rose](https://minecraft-archive.fandom.com/wiki/Wither_Rose) and a poison potion as a recipe
+- BUT the potion itself uses [Fragility](_Fragility) instead of the wither effect and poison
+
+simply makes no sense.
 # 4.1.2
 I'm revamping the wiki, and oh boy.. it's gonna take a while. By the time I'm finished I'll release v4.2.0
 - Removed the little extra knockback from the Water Bow and Molotov.

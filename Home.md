@@ -14,12 +14,3 @@ Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues p
 #
 For info on items, see the Table of Contents.
 (also this wiki is currently under re-construction)
-# Other random mod details
-- Bonemeal is useable on sugarcanes.
-- Overwritten the magma block and cactus smelting recipes. Making green dye is done through the crafting table instead of the furnace.
-- Regeneration potions can be made into Poison potions with a fermented spider eye.
-- Killing entities gives you points based on their max health x10, except for the wither which gives 9,000,000 points and the ender dragon giving 27,000,000.
-- Crying obsidian can be smelted or blasted into regular obsidian
-- If weaponspam is set to true, freeze time will stack for withers.
-- Harvesting wheat with an item with the Fortune command will give you more wheat instead of just more seeds.
-- Armor Swapping. This works by right clicking with an armor item in your hand, and it'll swap out the current item you're wearing and equip the item in your hand.

@@ -4,3 +4,4 @@
 - `[ignorearmor]` - Whether or not the damage taken should ignore armor points or not.
 # Description
 - Deals `[dmg]` to the given `[entity]`(s).
+- Requires cheats: yes

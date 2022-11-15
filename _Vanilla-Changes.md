@@ -5,4 +5,4 @@
 - Killing entities gives you points based on their max health x10, except for the [wither](https://minecraft.fandom.com/wiki/Wither) which gives 9,000,000 points and the [ender dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) giving 27,000,000.
 - If [weaponspam](_weaponspam) is set to true, freeze time will stack for withers.
 - Harvesting [wheat](https://minecraft.fandom.com/wiki/Wheat) with an item with the [Fortune](https://minecraft.fandom.com/wiki/Fortune) command will give you more wheat instead of just more seeds.
-- Armor Swapping. This works by right clicking with an armor item in your hand, and it'll swap out the current item you're wearing and equip the item in your hand.
+- Made [Armor](https://minecraft.fandom.com/wiki/Armor) Swapping a thing, which works by right clicking with an armor item in your hand, and it'll swap out the current item you're wearing and equip the item in your hand. Some non-armor things can also be swapped, such as [Elytras](https://minecraft.fandom.com/wiki/Elytra), Carved [Pumpkins](https://minecraft.fandom.com/wiki/Pumpkin), and [Heads](https://minecraft.fandom.com/wiki/Head)

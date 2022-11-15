@@ -17,12 +17,14 @@
 ![market recipe](https://user-images.githubusercontent.com/85127483/201580498-09263198-0f99-4f60-bc50-78ad5c412be4.png)
 # Mechanic
 1. Buy/Sell listed items. Selling gives you 80% of the purchase price for balancing or something idk
+2. Manage the amount of points earned when killing entities + breaking blocks
 3. Buy Enchantments if you don't feel like aggressively RNG-ing with a villager until they offer that one book you want.
 4. Buy levels, because why not I guess.
 - Cheat menu options
 1. Set your balance to whatever number you want.
-2. Set your Points-Per-Minute to whatever number you want.
-3. Press the funni gacha button
+2. Set your block price (points earned from mining blocks) to whatever number you want. (except for 0 because it'll reset to 5)
+3. Set your entity price (points earned from killing entities) to whateve number you want. (except for 0 because it'll reset to 10)
+4. Press the funni gacha button
 
 Items and their corresponding prices:
 - Netherite Ingot - 3,000,000

@@ -8,6 +8,9 @@
 ![enchantment buy gui](https://user-images.githubusercontent.com/85127483/202040980-cc86f915-7a8e-4ca4-8934-d3c1fe462ea9.png)
 ![donation gui](https://user-images.githubusercontent.com/85127483/202040978-e7712351-a2e5-4606-a046-30b3ff41ce38.png)
 ![market cheat gui](https://user-images.githubusercontent.com/85127483/202040979-3becf4bc-5287-4d2a-9d13-37bd39441310.png)
+- You will only see this if [nightmareMode](_nightmareMode) is enabled:
+
+![market nightmaremode](https://user-images.githubusercontent.com/85127483/202041357-dd1b846f-c143-4904-92f4-9d17f4e8fd5e.png)
 # Obtaining
 - This block is obtainable with 3 [Planks (any)](https://minecraft-archive.fandom.com/wiki/Planks) and 2 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 

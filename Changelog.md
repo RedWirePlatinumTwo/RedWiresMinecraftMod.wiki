@@ -17,7 +17,7 @@ Revamped the wiki! Additionally I've made some much-needed changes with this whi
 - Reduced the Slowness II duration from stepping on a [slime trap](_slime-trap) from 20s -> 5s.
 - Floating projectiles should be more accurate.
 - Increased floating projectile lifespan from 5s -> 6s.
-- Reduced the Resistance II duration from consuming a [godly apple] from 5 minutes -> 2 minutes.
+- Reduced the Resistance II duration from consuming a [godly apple](_godly-apple) from 5 minutes -> 2 minutes.
 - Removed the "stronger resistance" potion.
 - The [block replacing stick](_block-replacing-stick) can no longer replace [safes](_safe), [trash](_trash), [market blocks](_market), [time bombs](_time-bomb), or [reforgers](_reforger)
 - Reduced the potion durations by 5s for [cranking 90s](_cranking-90s)

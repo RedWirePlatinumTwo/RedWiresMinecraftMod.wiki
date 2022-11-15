@@ -29,6 +29,10 @@
 ![trident](https://user-images.githubusercontent.com/85127483/202022736-00987190-3c0d-4185-9d80-dcf31f27d872.png)
 ![vine](https://user-images.githubusercontent.com/85127483/202022739-add6f2b3-5bc4-40c6-9e5c-8e296f970202.png)
 ![web](https://user-images.githubusercontent.com/85127483/202022742-6aad0b01-2130-42c3-8140-eba7407b2f39.png)
+![flint](https://user-images.githubusercontent.com/85127483/202023055-19654014-1e1b-4eb2-823e-746c515acbe3.png)
+![green dye](https://user-images.githubusercontent.com/85127483/202023058-9da62507-c617-448c-94af-06134fcd94c4.png)
+![green dye 2](https://user-images.githubusercontent.com/85127483/202023059-154174a7-531b-4872-a467-4b1a94db0849.png)
+![raw copper smelt](https://user-images.githubusercontent.com/85127483/202023060-af75c9d1-3d4c-43f6-9436-c670f96c7ba3.png)
 # Misc. Additions
 - [Bonemeal](https://minecraft.fandom.com/wiki/Bone_Meal) is useable on [sugarcanes](https://minecraft.fandom.com/wiki/Sugar_Cane) and can be used to grow it up to 20 blocks high.
 - Overwritten the [magma block](https://minecraft.fandom.com/wiki/Magma_Block) and [cactus](https://minecraft.fandom.com/wiki/Cactus) smelting recipes. Making [green dye](https://minecraft.fandom.com/wiki/Green_Dye) is done through the [crafting table](https://minecraft.fandom.com/wiki/Crafting_Table) instead.

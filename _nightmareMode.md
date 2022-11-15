@@ -2,7 +2,7 @@
 - Makes Minecraft harder but in a different way than [insanityMode](_insanityMode).
 - This is purely an idea suggested by my friend, here's what this mode does:
 ***
-* Gives you [Death Countdown](_Death-Countdown) for 20 minutes. Chests are scattered around the map that have the [Death Pushback](_Death-Pushback) potion that push the countdown back by 3 minutes.
+* Gives you [Death Countdown](_Death-Countdown) for 20 minutes. Chests are scattered around the map that have the [Death Pushback](_Death-Pushback) potion that instantly increases the countdown by 3 minutes.
 * Begin with 10 health points instead of 20. Increasing your max health is by equipping armor and gaining armor values over 10.
 * [Creepers](https://minecraft.fandom.com/wiki/Creeper) have an explosion force of 64 instead of 3.
 * Raw meat has a 90% chance to give you poison III for 50 seconds.

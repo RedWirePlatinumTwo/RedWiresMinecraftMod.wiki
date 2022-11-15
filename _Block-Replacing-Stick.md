@@ -23,6 +23,9 @@
 14. [Cake](https://minecraft.fandom.com/wiki/Cake) (to prevent infinite hunger bar regaining from one cake)
 15. [Safes](_Safe)
 16. [Reforgers](_Reforger)
+17. [Trash](_trash)
+18. [Market Blocks](_market)
+19. [Time Bombs](_time-bomb)
 # Stats
 - Max Stack Size: 1
 - Durability: 384

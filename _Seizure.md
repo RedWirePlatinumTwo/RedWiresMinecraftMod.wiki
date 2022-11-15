@@ -1,8 +1,8 @@
 # Effect icon
-![cranking 90s upscaled](https://user-images.githubusercontent.com/85127483/201584806-95033782-7ce1-4fdf-bda7-bdcf689a1ebc.png)
+![seizure icon upscaled](https://user-images.githubusercontent.com/85127483/202026615-2c175203-850b-4b42-9811-6ce8a494b5d9.png)
 # Obtaining
-- This effect can be obtained with an [Auto Bridger](_Auto-Bridger) and an Awkward Potion
+- This effect can be obtained with an [Mod Item](_Mod-Item) and an Awkward Potion
 
-![cranking 90s recipe](https://user-images.githubusercontent.com/85127483/201584887-a20e673e-755e-4fbb-b585-f28dbd02fb6f.png)
+![seizure recipe](https://user-images.githubusercontent.com/85127483/202026867-460173fd-6bc6-450f-b8dc-74b0be9c8cd2.png)
 # Description
-- Places down an Oak Plank below an entity, increases their y position by 1, and randomly increases or decreases their x and z values by 1 for each tick.
+- Makes the effected entity teleport randomly for each tick. The higher the amplifier = more intense teleportation.

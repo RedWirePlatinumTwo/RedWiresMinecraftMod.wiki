@@ -3,11 +3,11 @@
 # GUI Images
 ![market menu gui](https://user-images.githubusercontent.com/85127483/202040986-016a9b0a-8cc5-4b2e-8b42-1527ffcd6521.png)
 ![shop gui](https://user-images.githubusercontent.com/85127483/202040988-1267d67b-ba87-4942-86ff-030eba4a7cd2.png)
-![multiplier gui](https://user-images.githubusercontent.com/85127483/202040977-e549010d-a518-41ad-a54b-dd3f6b854cda.png)
+![multiplier gui](https://user-images.githubusercontent.com/85127483/202048620-5f579e3e-4d0b-4047-b461-38faea069841.png)
 ![level gui](https://user-images.githubusercontent.com/85127483/202041698-b394e53f-8626-46e6-a8c8-c6531c9a2b65.png)
 ![enchantment buy gui](https://user-images.githubusercontent.com/85127483/202040980-cc86f915-7a8e-4ca4-8934-d3c1fe462ea9.png)
 ![donation gui](https://user-images.githubusercontent.com/85127483/202040978-e7712351-a2e5-4606-a046-30b3ff41ce38.png)
-![market cheat gui](https://user-images.githubusercontent.com/85127483/202040979-3becf4bc-5287-4d2a-9d13-37bd39441310.png)
+![market cheat gui](https://user-images.githubusercontent.com/85127483/202048637-a07bae35-18cc-46d4-96cb-6b034d711cec.png)
 - You will only see this if [nightmareMode](_nightmareMode) is enabled:
 
 ![market nightmaremode](https://user-images.githubusercontent.com/85127483/202041357-dd1b846f-c143-4904-92f4-9d17f4e8fd5e.png)

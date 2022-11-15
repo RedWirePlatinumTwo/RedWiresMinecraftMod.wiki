@@ -3,3 +3,4 @@
 - `[tomount]` - The entity that will be ridden.
 # Description
 - Makes the `[mounted]` entity ride `[tomount]`.
+- Requires cheats: yes

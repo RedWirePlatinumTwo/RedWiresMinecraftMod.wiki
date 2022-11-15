@@ -1,8 +1,8 @@
 # Required parameters
-- [entity] - the specified entities to be effected by this command.
+- `[entity]` - the specified entities to be effected by this command.
 # Optional parameters
 - reset - Resets the damage points on the item.
-- set [amount] - Sets an items durability to [amount].
-- damage [amount]- Damages an item by [amount], will deal less damage if the item has [Unbreaking](https://minecraft.fandom.com/wiki/Unbreaking) + the enchantment levels.
+- set `[amount]` - Sets an items durability to `[amount]`.
+- damage `[amount]`- Damages an item by `[amount]`, will deal less damage if the item has [Unbreaking](https://minecraft.fandom.com/wiki/Unbreaking) + the enchantment levels.
 # Description
 - Effects the item that the given entities are holding in their main hand.

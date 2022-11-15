@@ -8,3 +8,4 @@
 - Damage: 99
 - Durability: inf
 - Cooldown: 0.5s
+- Item description: "About Time."

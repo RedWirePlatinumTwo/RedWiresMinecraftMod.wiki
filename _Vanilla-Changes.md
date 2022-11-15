@@ -1,3 +1,4 @@
+# List of Recipes
 # Misc. Additions
 - [Bonemeal](https://minecraft.fandom.com/wiki/Bone_Meal) is useable on [sugarcanes](https://minecraft.fandom.com/wiki/Sugar_Cane) and can be used to grow it up to 20 blocks high.
 - Overwritten the [magma block](https://minecraft.fandom.com/wiki/Magma_Block) and [cactus](https://minecraft.fandom.com/wiki/Cactus) smelting recipes. Making [green dye](https://minecraft.fandom.com/wiki/Green_Dye) is done through the [crafting table](https://minecraft.fandom.com/wiki/Crafting_Table) instead.

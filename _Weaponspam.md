@@ -1,3 +1,5 @@
+# Required Parameters
+- none
 # Parameters
 - none - Sends a chat with what weaponspam is currently set as.
 - [boolean] - false turns weaponspam off, true turns it on

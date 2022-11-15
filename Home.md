@@ -13,4 +13,3 @@
 Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues please and ty.
 #
 For info on items, see the Table of Contents.
-(also this wiki is currently under re-construction)

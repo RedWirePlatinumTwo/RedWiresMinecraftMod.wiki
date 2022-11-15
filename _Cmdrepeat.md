@@ -3,3 +3,4 @@
 - `[cmdmessage]` - The command.. but in message form.
 # Description
 - Executes `[cmdmessage]` `[timestorepeat]` times.
+- Requires cheats: yes

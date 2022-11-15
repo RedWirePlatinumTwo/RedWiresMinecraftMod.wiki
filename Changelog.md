@@ -18,7 +18,7 @@ Revamped the wiki! Additionally I've made some much-needed changes with this whi
 - Floating projectiles should be more accurate.
 - Reduced the Resistance II duration from consuming a [godly apple] from 5 minutes -> 2 minutes.
 - Removed the "stronger resistance" potion.
-- The block replacing stick can no longer replace [safes](_safe), [trash](_trash), [market blocks](_market), [time bombs](_time-bomb), or [reforgers](_reforger)
+- The [block replacing stick](_block-replacing-stick) can no longer replace [safes](_safe), [trash](_trash), [market blocks](_market), [time bombs](_time-bomb), or [reforgers](_reforger)
 # 4.1.2
 I'm revamping the wiki, and oh boy.. it's gonna take a while. By the time I'm finished I'll release v4.2.0
 - Removed the little extra knockback from the Water Bow and Molotov.

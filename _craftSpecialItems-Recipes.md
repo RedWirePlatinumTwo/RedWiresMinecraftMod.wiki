@@ -1,6 +1,6 @@
 # Recipes with the Mod Item
 - The recipe results for the zombie head and player heads are mixed up because mcreator accidentally put the zombie head item as the player head and vice versa
-- Also the blue tag for the wolf spawn egg represents the `forge:meat` tag
+- Also the blue tag for the wolf spawn egg represents the `forge:meat` tag, letting you use any meat item
 
 ![blaze spawn egg](https://user-images.githubusercontent.com/85127483/202025810-e3231347-91f0-4d9c-8f7a-bbb45f21e14e.png)
 ![cave spider spawn egg](https://user-images.githubusercontent.com/85127483/202025814-2ce5cf79-0754-4ab5-8c66-10926e8e6b7c.png)

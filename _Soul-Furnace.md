@@ -1,5 +1,7 @@
 # Block image
 ![2022-11-13_12 46 50](https://user-images.githubusercontent.com/85127483/201557654-d71d03ee-89b1-4e12-8cc9-61a6c6bac801.png)
+# GUI Image
+![2022-11-15_13 20 49](https://user-images.githubusercontent.com/85127483/202028436-48606134-3760-4e83-8d9c-3c6765d5d194.png)
 # Obtaining
 - This block is obtainable with 1 [Furnace](https://minecraft-archive.fandom.com/wiki/Furnace) and 1 [Soul Campfire](https://minecraft-archive.fandom.com/wiki/Campfire) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 

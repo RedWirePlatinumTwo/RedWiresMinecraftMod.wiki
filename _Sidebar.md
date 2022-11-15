@@ -100,7 +100,6 @@ Table of Contents
    - [Cranking 90s](_Cranking-90s)
    - [Feeding a dog a cookie makes it explode (cheats need to be enabled)](https://www.youtube.com/watch?v=LKuh6gYWE0s)
 - Commands
-  - [InfBridging](_InfBridging)
   - [Clearitems](_Clearitems)
   - [Weaponspam](_Weaponspam)
    - [Infblockplacing](_Infblockplacing)

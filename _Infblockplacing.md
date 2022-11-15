@@ -1,3 +1,5 @@
+# Required Parameters
+- none
 # Parameters
 - none - sends a chat with what Infblockplacing is currently set as.
 - `[boolean]` - false turns infblockplacing off, true turns it on

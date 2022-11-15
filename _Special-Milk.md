@@ -8,3 +8,4 @@
 - Acts just like a regular milk bucket, the only difference is that this can be used to brew the [Milk potion](_Milk)
 # Stats
 - Max Stack Size: 1
+- Item description: "its not cum i swear"

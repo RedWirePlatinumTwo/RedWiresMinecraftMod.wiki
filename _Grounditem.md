@@ -7,3 +7,4 @@
 - `[candespawn]` - Whether or not this item will be able to despawn after a while.
 # Description
 - Creates `[item]` as a ground item at `[pos]`.
+- Requires cheats: yes

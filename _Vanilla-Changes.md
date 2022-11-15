@@ -1,5 +1,5 @@
 # Misc. Additions
-- Bonemeal is useable on sugarcanes.
+- [Bonemeal](https://minecraft.fandom.com/wiki/Bone_Meal) is useable on [sugarcanes](https://minecraft.fandom.com/wiki/Sugar_Cane) and can be used to grow it up to 20 blocks high.
 - Overwritten the magma block and cactus smelting recipes. Making green dye is done through the crafting table instead of the furnace.
 - Regeneration potions can be made into Poison potions with a fermented spider eye.
 - Killing entities gives you points based on their max health x10, except for the wither which gives 9,000,000 points and the ender dragon giving 27,000,000.

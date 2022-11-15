@@ -80,6 +80,9 @@ Table of Contents
    - [Amplifier Increaser](_Amplifier-Increaser)
    - [Agony](_Agony)
    - [Uno Reverse](_Uno-Reverse)
+   - Vanilla Effects that I turned into potions
+     - [Levitation](_Levitation)
+     - [Resistance](_Resistance)
 - Game rules
    - [keepPoints](_keepPoints)
    - [doFunnyVineBoom](_doFunnyVineBoom)

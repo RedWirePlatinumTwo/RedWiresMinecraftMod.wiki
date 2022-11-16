@@ -44,7 +44,7 @@ Revamped the wiki! Additionally I've made some much-needed changes with this whi
 - gamerule [doSlimeSpawning](_doSlimeSpawning) no longer effects magma cubes.
 - The [Agony](_Agony) effect purposely ignores armor on damage.
 - Removed a majority of chat feedbacks that appear from buttons on the [Market](_Market).
-- Removed certain OP items I jokingly added to the [Market](_Market) for an absurd amount of points simply because I don't find it funny anymore.
+- Removed all OP items I jokingly added to the [Market](_Market) for an absurd amount of points simply because I don't find it funny anymore.
 # 4.1.2
 I'm revamping the wiki, and oh boy.. it's gonna take a while. By the time I'm finished I'll release v4.2.0
 - Removed the little extra knockback from the Water Bow and Molotov.

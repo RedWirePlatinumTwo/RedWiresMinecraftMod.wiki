@@ -5,4 +5,4 @@
 
 ![time reversing recipe](https://user-images.githubusercontent.com/85127483/201574813-c5af9aed-f53e-45af-99b2-325f63b26935.png)
 # Description
-- Increases the time of applied effects by `2 + effect amplifier` (except for the [Death Countdown effect).](_Death-Countdown)
+- Increases the time of applied effects by `2 + effect amplifier` (except for the [Death Countdown](_Death-Countdown) effect).

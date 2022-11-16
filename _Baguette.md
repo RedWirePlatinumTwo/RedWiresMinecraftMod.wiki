@@ -6,7 +6,7 @@
 ![baguette recipe](https://user-images.githubusercontent.com/85127483/201545718-1d5cfc05-be4d-4d8e-9911-c352777301eb.png)
 # Stats
 - Hunger bar regain: 10
-- Saturation: 0.6
+- Saturation: 0.5
 - Always consumable: no
 - Max stack size: 64
 # Fun fact

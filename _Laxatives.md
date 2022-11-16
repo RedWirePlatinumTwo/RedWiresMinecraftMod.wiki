@@ -1,4 +1,4 @@
-# Effect icon
+# Item texture
 ![laxatives upscaled](https://user-images.githubusercontent.com/85127483/202119597-33ba66ff-28e8-4962-9001-e9d5a6a1ae26.png)
 # Obtaining
 - This item can be obtained with an 3 [Glass Blocks](https://minecraft.fandom.com/wiki/Glass) and 1 [Rotten Flesh](https://minecraft.fandom.com/wiki/Rotten_Flesh) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)

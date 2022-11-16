@@ -14,7 +14,7 @@
 - Decreased saturation of all food items by 0.1
 - [Laxatives](_Laxatives) no longer restores hunger bars nor does it give any saturation.
 # 4.2.0
-Revamped the wiki! Additionally I've made some much-needed changes with this while working on everything.
+Revamped the wiki! Additionally I've made some much-needed changes with this while working on everything. Also haha funny weed number.
 - Removed the following mod potions: Haste, Mining Fatigue, Hunger, Nausea, Glowing, Blindness, Absorption, Dolphins Grace, Luck and Unluck. A majority of these potions were quite frankly useless and some were just hard to figure out how to balance.
 - Removed the "Lethal Poison" potion, after realizing that:
 - having a potion that uses a [wither rose](https://minecraft-archive.fandom.com/wiki/Wither_Rose) and a poison potion as a recipe

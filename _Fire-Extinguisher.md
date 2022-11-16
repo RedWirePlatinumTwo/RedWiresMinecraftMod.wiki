@@ -7,7 +7,7 @@
 # Mechanic
 - Does not use anything for bullets.
 - Extinguishes fire in a 5x5x5 area.
-- Like Ghast Fireballs, the projectiles float but have a max lifespan of 5 seconds.
+- Like Ghast Fireballs, the projectiles float but have a max lifespan of 6 seconds.
 # Stats
 - Projectile damage: 0
 - Durability: 328

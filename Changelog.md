@@ -1,5 +1,5 @@
 # 4.2.3
-- Combined a bunch of MCreator global procedures that _might_ increase performance.. or do nothing, who knows.
+- Combined a bunch of MCreator global procedures that _might_ increase performance.. or change nothing, who knows.
 # 4.2.2
 - Your balance will now properly show when you have the point multiplier GUI opened.
 - Fixed bug where you'll repeatedly take damage even if you didn't have the [Agony](_Agony) effect.

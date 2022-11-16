@@ -4,6 +4,6 @@
 - This item can be obtained by cooking an [Egg](https://minecraft.fandom.com/wiki/Egg) with either a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Blast Furnace](https://minecraft.fandom.com/wiki/Blast_Furnace), or [Campfire](https://minecraft.fandom.com/wiki/Campfire)
 # Stats
 - Hunger bar regain: 5
-- Saturation: 0.35
+- Saturation: 0.25
 - Always consumable: no
 - Max stack size: 64

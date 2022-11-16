@@ -14,6 +14,6 @@
 - Can be used to brew [Debuff Immunity](_Debuff%20Immunity)
 # Stats
 - Hunger bar regain: 4
-- Saturation: 1.2
+- Saturation: 1.1
 - Always consumable: yes
 - Max stack size: 64

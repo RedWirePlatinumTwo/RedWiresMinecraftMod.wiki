@@ -64,7 +64,7 @@ Items and their corresponding prices:
 - Dark Oak Log - 30
 # Misc
 - Killing entities gives you points based on their max health x10, except for the [wither](https://minecraft.fandom.com/wiki/Wither) which gives 9,000,000 points and the [ender dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) giving 27,000,000.
-- Mining blocks gives you 5 points, which can be increased through the point multiplier manager.
+- Mining blocks gives you 5 points (except for blocks with a hardness value of 0), which can be increased through the point multiplier manager.
 # Stats
 - Max Stack Size: 64
 - Hardness: 1.5

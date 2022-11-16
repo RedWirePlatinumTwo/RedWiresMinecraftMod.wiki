@@ -5,6 +5,6 @@
 - Obtaining [Green Dye](https://minecraft.fandom.com/wiki/Green_Dye) is instead done through the [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table)
 # Stats
 - Hunger bar regain: 5
-- Saturation: 0.35
+- Saturation: 0.25
 - Always consumable: no
 - Max stack size: 64

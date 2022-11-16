@@ -8,6 +8,6 @@
 - This item can be fed to [Wolves](https://minecraft.fandom.com/wiki/Wolf)
 # Stats
 - Hunger bar regain: 13
-- Saturation: 0.75
+- Saturation: 0.65
 - Always consumable: no
 - Max stack size: 64

@@ -100,6 +100,7 @@ Table of Contents
 - Shitpost things
    - [Uno Reverse Card](_Uno-Reverse-Card)
    - [Shit](_Shit)
+   - [Laxatives](_Laxatives)
    - [NFT effect](_NFT)
    - [Seizure effect](_Seizure)
    - [Cranking 90s](_Cranking-90s)

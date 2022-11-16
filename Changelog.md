@@ -1,3 +1,6 @@
+# 4.2.2
+- Your balance will now properly show when you have the point multiplier GUI opened.
+- Fixed bug where you'll repeatedly take damage even if you didn't have the [Agony](_Agony) effect.
 # 4.2.1
 - The [special milk](_special-milk) item now properly leaves a bucket after being consumed.. because I forgot to do that.
 - Decreased saturation of all food items by 0.1
@@ -31,6 +34,7 @@ Revamped the wiki! Additionally I've made some much-needed changes with this whi
 - The [auto-bridger](_auto-bridger) can no longer bridge over [safes](_safe) and [trash blocks](_trash)
 - removed the weakenCreepers gamerule.
 - gamerule [doSlimeSpawning](_doSlimeSpawning) no longer effects magma cubes.
+- The [Agony](_Agony) effect purposely ignores armor on damage.
 # 4.1.2
 I'm revamping the wiki, and oh boy.. it's gonna take a while. By the time I'm finished I'll release v4.2.0
 - Removed the little extra knockback from the Water Bow and Molotov.

@@ -7,6 +7,7 @@
 # Mechanic
 - Shoots both [Blue Portal Blocks](_Blue%20Portal%20Block) and [Orange Portal Blocks](_Orange%20Portal%20Block) subsequently, letting the player hop through them.
 - Nullifies fall damage on teleportation.
+- When getting launched from a portal, you will not take fall damage until after you land.
 - Like Ghast Fireballs, the projectiles float but have a max lifespan of 6 seconds.
 # Stats
 - Cooldown: 0.5s

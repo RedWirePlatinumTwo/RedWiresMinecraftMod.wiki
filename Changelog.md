@@ -26,6 +26,7 @@ Revamped the wiki! Additionally I've made some much-needed changes with this whi
 - You can now earn points from simply breaking blocks.
 - The [auto-bridger](_auto-bridger) can no longer bridge over [safes](_safe) and [trash blocks](_trash)
 - removed the weakenCreepers gamerule.
+- gamerule [doSlimeSpawning](_doSlimeSpawning) no longer effects magma cubes.
 # 4.1.2
 I'm revamping the wiki, and oh boy.. it's gonna take a while. By the time I'm finished I'll release v4.2.0
 - Removed the little extra knockback from the Water Bow and Molotov.

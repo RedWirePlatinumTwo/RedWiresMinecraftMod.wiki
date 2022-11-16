@@ -13,7 +13,7 @@ Revamped the wiki! Additionally I've made some much-needed changes with this whi
 - Removed the infbridging command. Instead, [infblockplacing](_infblockplacing) will effect both the [Auto-bridger](_Auto-bridger) and the [Block placing bow](_block-placing-bow).
 - Added [special milk.](_Special-Milk)
 - [Raw Copper Blocks](https://minecraft.fandom.com/wiki/Block_of_Raw_Copper) can now be smelted through furnaces or blast furnaces.
-- the [cranking 90s](_cranking-90s) effect no longer deletes places blocks after 0.5s due to it sometimes causing the game to crash.
+- the [cranking 90s](_cranking-90s) effect no longer deletes placed blocks after 0.5s due to it sometimes causing the game to crash.
 - the [milk potion](_milk) now uses [special milk](_special-milk) instead of a regular milk bucket.
 - You can now brew the [Invincibility potion](_invincibility-potion) with a [mod item](_mod-item) and a [resistance potion.](_resistance)
 - The [market block](_market) now uses any planks for its crafting recipe instead of just oak planks

@@ -1,5 +1,5 @@
 # 4.2.5
-- Instead of nerfing the [Soul Furnace](_Soul-Furnace), I instead made it you can only get it with the [mod item](_Mod-item)
+- Instead of nerfing the [Soul Furnace](_Soul-Furnace), I instead made it you can only get it with the [mod item](_Mod-item).
 # 4.2.4
 - Fixed things from 4.2.4 where certain events wouldn't occur.. woops.
 - You can no longer earn points from blocks if the block has a hardness value of 0.

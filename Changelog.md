@@ -3,7 +3,7 @@
 - Fixed an issue where you would get fall damage resistance from portal blocks if you hardly/didn't get launched.
 # 4.2.4
 - Fixed things from 4.2.4 where certain events wouldn't occur.. woops.
-- You can no longer earn points from blocks if the block has a hardness value of 0 (such as [Grass](https://minecraft.fandom.com/wiki/Grass).
+- You can no longer earn points from blocks if the block has a hardness value of 0 (such as [Grass](https://minecraft.fandom.com/wiki/Grass)).
 # 4.2.3
 - Combined a bunch of MCreator global procedures that _might_ increase performance.. or change nothing, who knows.
 # 4.2.2

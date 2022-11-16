@@ -1,3 +1,6 @@
+# 4.2.4
+- Fixed things from 4.2.4 where certain events wouldn't occur.. woops.
+- You can no longer earn points from blocks if the block has a hardness value of 0.
 # 4.2.3
 - Combined a bunch of MCreator global procedures that _might_ increase performance.. or change nothing, who knows.
 # 4.2.2

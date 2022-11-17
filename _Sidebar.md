@@ -51,9 +51,10 @@ Table of Contents
   - [Entity Dragger](_Entity-Dragger)
   - [Mod Item](_Mod-Item)
   - [Slime Boots](_Slime-Boots)
-  - [Sniper Bullet](_Sniper-Bullet)
-  - [Snowflake](_Snowflake)
-  - [Shotgun Bullet](_Shotgun-Bullet)
+  - Bullet Items
+     - [Sniper Bullet](_Sniper-Bullet)
+     - [Snowflake](_Snowflake)
+     - [Shotgun Bullet](_Shotgun-Bullet)
   - [Special Milk](_Special-Milk)
 - Blocks
    - [Land Mine](_Land-Mine)

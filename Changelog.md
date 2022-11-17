@@ -1,3 +1,8 @@
+# 4.2.6
+- Fixed issue where the points gained from killing an entity would give points based on YOUR max health instead of the killed entity.
+- [Iron Golems](https://minecraft.fandom.com/wiki/Iron_Golem) and [Snow Golems](https://minecraft.fandom.com/wiki/Snow_Golem) no longer give points as they can be built and would make getting points _too_ easy. (especially with iron golems and their 100 health)
+- Slightly changed one of the texts from the [Market's](_Market) point multiplier GUI just to clarify what the points for entities mean.
+- Increased the multiplier price after increasing points earned from blocks/entities from 2.25 -> 2.5.
 # 4.2.5
 - Instead of nerfing the [Soul Furnace](_Soul-Furnace), I instead made it you can only get it with the [mod item](_Mod-item).
 - Fixed an issue where you would get fall damage resistance from portal blocks if you hardly/didn't get launched.

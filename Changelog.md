@@ -1,3 +1,6 @@
+# 4.2.8
+- The [Entity to Spawn Egg Converter](_Entity-to-Spawn-Egg-Converter), [Entity Dragger](_Entity-Dragger) and [Entity Provoker](_Entity-Provoker) no longer effect players.
+- Changed how the [Auto-Bridger](_Auto-Bridger) works. Instead of focusing on what it CAN'T bridge over, it instead focuses on what it CAN bridge over.
 # 4.2.7
 - Improved the [Entity to Spawn Egg Converter](_Entity-to-Spawn-Egg-Converter), so named entities will no longer not work with spawn egg conversion. For some reason, you still can't convert the [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) into an egg. Oh well.. guess she's just built different.
 - You can now bridge with [shit](_shit) without the block count being drained. Dunno why you would, but now you can.

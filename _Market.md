@@ -27,7 +27,7 @@
 - Cheat menu options
 1. Set your balance to whatever number you want.
 2. Set your block price (points earned from mining blocks) to whatever number you want. (except for 0 because it'll reset to 5)
-3. Set your entity price (points earned from killing entities) to whateve number you want. (except for 0 because it'll reset to 10)
+3. Set your entity price (points earned from killing entities) to whatever number you want. (except for 0 because it'll reset to 10)
 4. Press the funni gacha button
 
 Items and their corresponding prices:

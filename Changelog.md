@@ -1,5 +1,5 @@
 # 4.2.9
-- [Special milk](_Special-Milk) is no longer chunky. (aka this makes a drinking sound instead of eating sound)
+- [Special milk](_Special-Milk) is no longer chunky. (aka this makes drinking sounds instead of eating sounds)
 - If you used a [Bandage](_Bandage) or [MedKit](_Med-Kit) and you didn't restore any health, you will get the item back instead of wasting it.
 # 4.2.8
 - The [Entity to Spawn Egg Converter](_Entity-to-Spawn-Egg-Converter), [Entity Dragger](_Entity-Dragger) and [Entity Provoker](_Entity-Provoker) items no longer effect players.

@@ -7,7 +7,7 @@
 * [Creepers](https://minecraft.fandom.com/wiki/Creeper) have an explosion force of 64 instead of 3.
 * Raw meat has a 90% chance to give you poison III for 50 seconds.
 * Cooked meat has a 5% chance to give you poison I for 20 seconds.
-* Being lit on fire gives you the fragility effect for 60 seconds.
+* Being lit on fire gives you the [Fragility](_Fragility) effect for 60 seconds.
 * [Raid captains](https://minecraft.fandom.com/wiki/Raid_Captain) wield chainsaws.
 * The /shop command cannot be used.
 * Taking drowning damage (or any damage while drowning) pushes you into the water, similar to early Minecraft versions.

@@ -16,6 +16,7 @@
 5. Warped Roots
 6. Nether Sprouts
 7. Crimson Roots
+8. Crimson Funguses.
 - Can be used to brew [Cranking 90s](Cranking%2090s)
 # Stats
 - Max Stack Size: 1

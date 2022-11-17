@@ -1,5 +1,5 @@
 # 4.2.7
-- Improved the [Entity to Spawn Egg Converter](_Entity-to-Spawn-Egg-Convervter), so named entities will no longer not work with spawn egg conversion. For some reason, you still can't convert the [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) into an egg. Oh well.. guess she's just built different.
+- Improved the [Entity to Spawn Egg Converter](_Entity-to-Spawn-Egg-Converter), so named entities will no longer not work with spawn egg conversion. For some reason, you still can't convert the [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) into an egg. Oh well.. guess she's just built different.
 - You can now bridge with [shit](_shit) without the block count being drained. Dunno why you would, but now you can.
 # 4.2.6
 - Fixed issue where the points gained from killing an entity would give points based on YOUR max health instead of the killed entity.

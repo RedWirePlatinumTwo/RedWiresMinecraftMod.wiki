@@ -16,4 +16,4 @@
 2. forgiveDeadPlayers: false
 * [Spiders](https://minecraft.fandom.com/wiki/Spider) can latch onto you, dealing constant damage like fire. However, it makes spiders able to be insta-killed.
 * [Wardens](https://minecraft.fandom.com/wiki/Warden) deal no damage but have knockback 1000.
-* Oh... and don't try drinking milk to get rid of the death countdown effect. That's only going to kill you faster.)
+* Oh... and don't try drinking milk to get rid of the death countdown effect. That's only going to kill you faster.

@@ -8,13 +8,14 @@
 
 # Mechanic
 - When held in your main-hand, will automatically place a block below you based on the block in your off-hand.
-- The following blocks aren't considered "solid" but can be used to bridge if you wish to:
-1. [Ice (all forms)](https://minecraft.fandom.com/wiki/Ice)
-2. [Slime blocks](https://minecraft.fandom.com/wiki/Slime_Block)
-3. [Honey blocks](https://minecraft.fandom.com/wiki/Honey_Block)
-4. [Beacons](https://minecraft.fandom.com/wiki/Beacon)
-5. [Glass](https://minecraft.fandom.com/wiki/Glass)
-6. [Scaffolding](https://minecraft.fandom.com/wiki/Scaffolding)
+- The following are blocks that you can bridge over:
+1. Empty/Air blocks
+2. Water
+3. Lava
+4. Grass / Ferns / Seagrass (+ their 2-block tall versions)
+5. Warped Roots
+6. Nether Sprouts
+7. Crimson Roots
 - Can be used to brew [Cranking 90s](Cranking%2090s)
 # Stats
 - Max Stack Size: 1

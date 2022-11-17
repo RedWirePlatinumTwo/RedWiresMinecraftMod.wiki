@@ -52,6 +52,7 @@ Table of Contents
   - [Mod Item](_Mod-Item)
   - [Slime Boots](_Slime-Boots)
   - [Sniper Bullet](_Sniper-Bullet)
+  - [Snowflake](_Snowflake)
   - [Shotgun Bullet](_Shotgun-Bullet)
   - [Special Milk](_Special-Milk)
 - Blocks

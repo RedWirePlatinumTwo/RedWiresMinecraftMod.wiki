@@ -9,7 +9,7 @@
 * Cooked meat has a 5% chance to give you poison I for 20 seconds.
 * Being lit on fire gives you the [Fragility](_Fragility) effect for 60 seconds.
 * [Raid captains](https://minecraft.fandom.com/wiki/Raid_Captain) wield [Chainsaws](_Chainsaw).
-* The /shop command cannot be used.
+* The [market block](_Market) cannot be used.
 * Taking drowning damage (or any damage while drowning) pushes you into the water, similar to early Minecraft versions.
 * Automatically changes a few other gamerules to the following:
 * universalAnger: true

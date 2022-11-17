@@ -18,7 +18,7 @@
 # Mechanic
 - Point earning (aside from selling items):
 1. Killing entities (besides [Iron Golems](https://minecraft.fandom.com/wiki/Iron_Golem) and [Snow Golems](https://minecraft.fandom.com/wiki/Snow_Golem)) gives you points based on their max health except for the [wither](https://minecraft.fandom.com/wiki/Wither) which gives 9,000,000 points and the [ender dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) giving 27,000,000.
-2. Mining blocks gives you points (except for blocks with a hardness value of 0).
+2. Mining blocks (except for blocks with a hardness value of 0).
 - Regular menu options
 1. Buy/Sell listed items. Selling gives you 80% of the purchase price for balancing or something idk
 2. Manage the amount of points earned when killing entities + breaking blocks. Increasing the multiplier doubles the amount of points earned from blocks/entities BUT multiplies the price by 2.5

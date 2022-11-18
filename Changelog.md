@@ -1,3 +1,7 @@
+# 4.2.10
+- You will not get extra [bandages](_bandage) or [medkits]_med-kit) if you're on creative mode.
+- The [bandages](_bandage), [medkits]_med-kit), [recall potions](_recall-potion) and [special milk](_special-milk) will (most of the time) stop the eat/burp sounds from playing after consuming it.
+- Added sounds for [bandages](_bandage) and [medkits]_med-kit).
 # 4.2.9
 - [Special milk](_Special-Milk) is no longer chunky. (aka this makes drinking sounds instead of eating sounds)
 - If you used a [Bandage](_Bandage) or [MedKit](_Med-Kit) and you didn't restore any health, you will get the item back instead of wasting it.

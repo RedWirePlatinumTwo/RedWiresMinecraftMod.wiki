@@ -126,3 +126,4 @@ Table of Contents
    - [Mount](_Mount)
    - [Grounditem](_Grounditem)
 - [Vanilla changes and additions](_Vanilla-Changes)
+- [Sound Effects](_Sound-Effects)

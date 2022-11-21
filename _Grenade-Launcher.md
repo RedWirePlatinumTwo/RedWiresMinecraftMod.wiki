@@ -5,10 +5,11 @@
 
 ![grenade launcher recipe](https://user-images.githubusercontent.com/85127483/201545525-9d71a1d0-dcfe-4538-b529-4d9bc5eb78af.png)
 # Mechanic
-- Shoots a Grenade, exploding instantly upon impact.
+- Shoots a [Grenade](_Grenade) but with a shorter fuse time.
 # Stats
 - Projectile damage: 0 (The explosion is the main source of damage)
 - Durability: 128
 - Cooldown: 1.1s
+- Fuse time: 2s
 # Fun fact
 - This used to be a TNT Bow, up until the Grenade was added. Eventually, I got rid of it and revamped it to this.

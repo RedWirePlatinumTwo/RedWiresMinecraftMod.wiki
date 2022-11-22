@@ -1,3 +1,5 @@
+# 4.2.12
+- The [Grenade Launcher](_Grenade-Launcher) *properly* makes an explosion after 2 seconds instead of 3.
 # 4.2.11
 - Added a Grenade model + Entity.
 - Removed the Grenade particle.

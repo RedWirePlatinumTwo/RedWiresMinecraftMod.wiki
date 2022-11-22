@@ -1,3 +1,5 @@
+# 4.2.13
+- The Grenade Entity no longer plays hurt/death sounds.
 # 4.2.12
 - The [Grenade Launcher](_Grenade-Launcher) *properly* makes an explosion after 2 seconds (if it touches the ground) instead of 3.
 # 4.2.11

@@ -1,9 +1,9 @@
 # 4.2.13
-- The Grenade Entity no longer plays hurt/death sounds.
+- The [Grenade Entity](_Grenade-Entity) no longer plays hurt/death sounds.
 # 4.2.12
 - The [Grenade Launcher](_Grenade-Launcher) *properly* makes an explosion after 2 seconds (if it touches the ground) instead of 3.
 # 4.2.11
-- Added a Grenade model + Entity.
+- Added a Grenade model + [Entity](_Grenade-Entity).
 - Removed the Grenade particle.
 - Increased [Grenade](_Grenade) fuse time from 2s -> 3s.
 - The [Grenade](_Grenade) will now fuse as soon as its thrown instead of whenever it touches the ground.

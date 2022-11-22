@@ -125,4 +125,6 @@ Table of Contents
    - [Lightning](_Lightning)
    - [Mount](_Mount)
    - [Grounditem](_Grounditem)
+- Entities
+   - [Grenade Entity](_Grenade-Entity)
 - [Vanilla changes and additions](_Vanilla-Changes)

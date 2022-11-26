@@ -10,6 +10,7 @@
 - Increased [Grenade](_Grenade) fuse time from 2s -> 3s.
 - The [Grenade](_Grenade) will now fuse as soon as its thrown instead of whenever it touches the ground.
 - The [Grenade Launcher](_Grenade-Launcher) now works similarly to the [Grenade](_Grenade), but with a fuse time of 2s.
+- Decreased the [Shotguns](_Shotgun) max shoot range from ~30 blocks -> ~20 blocks.
 # 4.2.10
 - You will not get extra [bandages](_bandage) or [medkits](_med-kit) if you're on creative mode.
 - The [bandages](_bandage), [medkits](_med-kit), [recall potions](_recall-potion) and [special milk](_special-milk) will (most of the time) stop the eat/burp sounds from playing after consuming it.

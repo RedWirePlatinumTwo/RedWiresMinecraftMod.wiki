@@ -7,6 +7,6 @@
 # Mechanic
 - Uses [Shotgun Bullets](_Shotgun%20Bullet) and deals damage based on range.
 # Stats
-- Projectile damage: 1 (farthest), 10 (closest)
+- Projectile damage: 1 (~20 blocks or farther), 10 (~2 blocks close)
 - Durability: 360
 - Cooldown: 0.7s

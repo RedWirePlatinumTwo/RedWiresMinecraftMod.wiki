@@ -1,3 +1,5 @@
+# 4.2.14
+- The [Market's](_Market) multiplier price modifier will now round itself to the nearest multiple of 5.. just because I felt like it.
 # 4.2.13
 - The [Grenade Entity](_Grenade-Entity) no longer plays hurt/death sounds.
 # 4.2.12

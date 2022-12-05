@@ -1,3 +1,7 @@
+# 4.2.15
+- The Block mine price and Entity kill price will reset itself to their default values is gamerule [keepPoints](_keepPoints) is off.
+- Changed [keepPoints](_keepPoints) display name from "Keep points after death" to "Keep points (and stats) after death"
+- The [Market's](_Market) multiplier price modifier will now round itself to the nearest multiple of 10 instead of 5... just because I felt like it.. again.
 # 4.2.14
 - The [Market's](_Market) multiplier price modifier will now round itself to the nearest multiple of 5.. just because I felt like it.
 # 4.2.13

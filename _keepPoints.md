@@ -1,2 +1,2 @@
 # Description
-- If enabled, your point status will stay the same instead of resetting to 0 on death.
+- If disabled, your points will reset to 0, your block mining price will reset to 5, and entity killing price will reset to 10 on death.

@@ -21,7 +21,7 @@
 2. Mining blocks (except for blocks with a hardness value of 0).
 - Regular menu options
 1. Buy/Sell listed items. Selling gives you 80% of the purchase price for balancing or something idk
-2. Manage the amount of points earned when killing entities + breaking blocks. Increasing the multiplier doubles the amount of points earned from blocks/entities BUT multiplies the price by 2.5
+2. Manage the amount of points earned when killing entities + breaking blocks. Increasing the multiplier doubles the amount of points earned from blocks/entities BUT multiplies the price by 2.5 (and additionally rounds itself to the nearest multiple of 10, just because odd numbers bad)
 3. Buy Enchantments if you don't feel like aggressively RNG-ing with a villager until they offer that one book you want.
 4. Buy levels, because why not I guess.
 - Cheat menu options

@@ -1,7 +1,7 @@
 # 4.2.16
 - Added a confirmation GUI when using the [back command](_back).
 - Made the message that appears if using /back but you haven't died slightly more threatening.
-- 'autoconfirm' is now a parameter in [back](_back). When enabled, you immediately teleport to your death spot without the confirmation.
+- 'autoconfirm' is now an optional parameter in [back](_back). When enabled, you immediately teleport to your death spot without the confirmation.
 # 4.2.15
 - The Block mine price and Entity kill price will reset itself to their default values is gamerule [keepPoints](_keepPoints) is off.
 - Changed [keepPoints](_keepPoints) display name from "Keep points after death" to "Keep points (and stats) after death"

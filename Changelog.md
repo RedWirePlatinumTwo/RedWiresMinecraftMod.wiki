@@ -4,7 +4,7 @@ Uhh.. it's been a minute, aha.
 - Killing an entity with the [Entity Dragger](_Entity-Dragger) will no longer make you unable to drag other entities.
 - Re-designed the [Grenade Launcher](_Grenade-Launcher) so it is no longer a heavily scaled-down recolored image.
 - Improved the [Sniper](_Sniper) design.
-- Slightly changed the [Shotgun](_Shotgun] design.
+- Slightly changed the [Shotgun](_Shotgun) design.
 - The [Grenade Entity](_Grenade-Entity) will no longer disobey the laws of gravity.
 - [Grenade Entities](_Grenade-Entity) explode on death and no longer despawn after 4 seconds.
 - Added a [Four Leaf Clover](_Four-Leaf-Clover).

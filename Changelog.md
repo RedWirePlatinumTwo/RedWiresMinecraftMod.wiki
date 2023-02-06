@@ -585,7 +585,7 @@ There was a bug where if you specifically only had 1 block and tried launching i
 # 3.2.14
 - Made Lava/Water/Block Placing bows place blocks again instead of replacing them as long as the block above wherever the arrow lands is not solid.
 - Renamed "Block Replacing Bow" back to "Block Placing Bow".
-- Changed the registry of block_replacing_bow back to block_replacing_bow.
+- Changed the registry of block_replacing_bow back to block_placing_bow.
 - Re-removed dirt from the shop.
 - Increased price of log blocks from 20 -> 30 points.
 - To balance the effectiveness of being able to smelt items instantly with the /autosmelt command, adding fuel has been cut in half. (Ex: coals would add 8 fuel, now it would add 4 instead.)

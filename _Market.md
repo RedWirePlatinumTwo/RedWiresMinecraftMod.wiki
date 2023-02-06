@@ -29,8 +29,8 @@
     2. Set your block price (points earned from mining blocks) to whatever number you want. (except for 0 because it'll reset to 5)
     3. Set your entity price (points earned from killing entities) to whatever number you want. (except for 0 because it'll reset to 10)
     4. Press the funni gacha button
-- The [Luck](https://minecraft.fandom.com/wiki/Luck) effect decreases all item prices by 10%.
-- The [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect increases all item prices by 15%.
+- The [Luck](https://minecraft.fandom.com/wiki/Luck) effect decreases all item prices by 10% per effect level.
+- The [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect increases all item prices by 15% per effect level.
 
 # Items and their corresponding prices
 - Netherite Ingot - 3,000,000

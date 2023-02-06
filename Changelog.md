@@ -8,7 +8,7 @@ Uhh.. it's been a minute, aha.
 - The [Grenade Entity](_Grenade-Entity) will no longer disobey the laws of gravity.
 - [Grenade Entities](_Grenade-Entity) explode on death and no longer despawn after 4 seconds.
 - Added a [Four Leaf Clover](_Four-Leaf-Clover).
-- Re-Added Luck and Unluck potions.
+- Re-Added [Luck](_Luck) and [Unluck](_Unluck) potions.
 - The [Luck](https://minecraft.fandom.com/wiki/Luck) effect will provide a 10% discount for all shop items per effect level, and the [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect will increase all item prices by 15% per effect level.
 - Removed [TNT](https://minecraft.fandom.com/wiki/TNT) from the [Market](_Market).
 - Added placeholder text for the entity kill price textbox in the [Market's](_Market) cheat menu.

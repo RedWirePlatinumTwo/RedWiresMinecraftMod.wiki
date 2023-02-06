@@ -1,7 +1,7 @@
 # Item texture
 ![four leaf clover upscaled](https://user-images.githubusercontent.com/85127483/216895645-f0d96acc-d4b0-4d79-97b2-c437e77c4e4d.png)
-# Plant/block texture
-
+# Plant texture
+![four leaf clover image](https://user-images.githubusercontent.com/85127483/216895979-acf77d8f-5af4-4bf1-8d10-9ef436106137.png)
 # Obtaining
 - [Tall grass and ferns (including the double variants)](https://minecraft.fandom.com/wiki/Grass) have a 0.3% chance to drop this item, the chances do _not_ increase through enchantments such as [Fortune](https://minecraft.fandom.com/wiki/Fortune).
 # Mechanic

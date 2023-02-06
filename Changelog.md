@@ -9,7 +9,7 @@ Uhh.. it's been a minute, aha.
 - [Grenade Entities](_Grenade-Entity) explode on death and no longer despawn after 4 seconds.
 - Added a [Four Leaf Clover](_Four-Leaf-Clover).
 - Re-Added the [Luck](_Luck) and [Unluck](_Unluck) potions.
-- The [Luck](https://minecraft.fandom.com/wiki/Luck) effect will provide a 10% discount for all shop items per effect level, and the [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect will increase all item prices by 15% per effect level. [Hero of the village](https://minecraft.fandom.com/wiki/Hero_of_the_Village) will also add a 10% discount (effect level not included).
+- The [Luck](https://minecraft.fandom.com/wiki/Luck) effect will provide a 10% discount for all [shop items](_Market#items-and-their-corresponding-prices) per effect level, and the [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect will increase all [item prices](_Market#items-and-their-corresponding-prices) by 15% per effect level. [Hero of the village](https://minecraft.fandom.com/wiki/Hero_of_the_Village) will also add a 10% discount (effect level not included).
 - Removed [TNT](https://minecraft.fandom.com/wiki/TNT) from the [Market](_Market).
 - Added placeholder text for the entity kill price textbox in the [Market's](_Market) cheat menu.
 - Added a [setforgedata](_setforgedata) command.

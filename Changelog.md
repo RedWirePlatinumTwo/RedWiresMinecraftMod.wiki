@@ -60,7 +60,7 @@ Uhh.. it's been a minute, aha.
 - Fixed some things from 4.2.3 where certain events wouldn't occur.. woops.
 - You can no longer earn points from blocks if the block has a hardness value of 0 (such as [Grass](https://minecraft.fandom.com/wiki/Grass)).
 # 4.2.3
-- Combined a bunch of MCreator global procedures that _might_ increase performance.. or change nothing, who knows.
+- Combined a bunch of MCreator global procedures to save like ~100kb of file size cause why not.
 # 4.2.2
 - Your balance will now properly show when you have the point multiplier GUI opened.
 - Fixed bug where you'll repeatedly take damage even if you didn't have the [Agony](_Agony) effect.

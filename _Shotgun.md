@@ -1,5 +1,5 @@
 # Item texture
-![shotgun upscaled](https://user-images.githubusercontent.com/85127483/201494888-cc0e13e8-336c-49bb-9172-4e937e56cd1d.png)
+![shotgun upscaled](https://user-images.githubusercontent.com/85127483/216893983-0f41fdd4-87b4-474d-b862-c78ec70b3d57.png)
 # Obtaining
 - This weapon is obtainable with 2 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot), 4 [Planks (any)](https://minecraft.fandom.com/wiki/Planks), and 1 [Lever](https://minecraft-archive.fandom.com/wiki/Lever) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 

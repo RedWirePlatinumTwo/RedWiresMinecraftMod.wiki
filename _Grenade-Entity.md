@@ -4,5 +4,5 @@
 - Spawns if a [Grenade](_Grenade) touches the ground, either from throwing the item or launching it with a [Grenade Launcher](_Grenade-Launcher)
 - Despawns itself after 4 seconds if it hasn't already despawned from an explosion.
 # Stats
-- Health: 99
+- Health: 1
 - Damage Immunity: everything (besides commands)

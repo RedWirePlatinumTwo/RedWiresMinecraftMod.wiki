@@ -1,6 +1,6 @@
 # 4.3.0
 Uhh.. it's been a minute, aha.
-- Players can no longer drag multiple entities at once with the [Entity Dragger](_Entity-Dragger)
+- Players can no longer drag multiple entities at once with the [Entity Dragger](_Entity-Dragger).
 - Killing an entity with the [Entity Dragger](_Entity-Dragger) will no longer make you unable to drag other entities.
 - Re-designed the [Grenade Launcher](_Grenade-Launcher) so it is no longer a heavily scaled-down recolored image.
 - Improved the [Sniper](_Sniper) design.

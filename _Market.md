@@ -31,6 +31,7 @@
     4. Press the funni gacha button
 - The [Luck](https://minecraft.fandom.com/wiki/Luck) effect decreases all item prices by 10% per effect level.
 - The [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect increases all item prices by 15% per effect level.
+- [Hero of the village](https://minecraft.fandom.com/wiki/Hero_of_the_Village) will also add a 10% discount (effect level not included).
 
 # Items and their corresponding prices
 - Netherite Ingot - 3,000,000

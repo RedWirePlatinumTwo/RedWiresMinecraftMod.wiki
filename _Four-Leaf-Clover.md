@@ -6,5 +6,6 @@
 - [Tall grass and ferns (including the double variants)](https://minecraft.fandom.com/wiki/Grass) have a 0.3% chance to drop this item, the chances do _not_ increase through enchantments such as [Fortune](https://minecraft.fandom.com/wiki/Fortune).
 # Mechanic
 - Used to brew the [Luck](_Luck) potion.
+- Can_not_ be bridged over with an [Auto-Bridger](_Auto-Bridger).
 # Stats
 - Max Stack Size: 1

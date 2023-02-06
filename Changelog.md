@@ -4,6 +4,7 @@ Uhh.. it's been a minute, aha.
 - Killing an entity with the [Entity Dragger](_Entity-Dragger) will no longer make you unable to drag other entities.
 - Re-designed the [Grenade Launcher](_Grenade-Launcher) so it is no longer a heavily scaled-down recolored image.
 - Improved the [Sniper](_Sniper) design.
+- Slightly changed the [Shotgun](_Shotgun] design.
 - The [Grenade Entity](_Grenade-Entity) will no longer disobey the laws of gravity.
 - [Grenade Entities](_Grenade-Entity) explode on death and no longer despawn after 4 seconds.
 - Added a [Four Leaf Clover](_Four-Leaf-Clover).
@@ -12,6 +13,7 @@ Uhh.. it's been a minute, aha.
 - Removed [TNT](https://minecraft.fandom.com/wiki/TNT) from the [Market](_Market).
 - Added placeholder text for the entity kill price textbox in the [Market's](_Market) cheat menu.
 - Added a [setforgedata](_setforgedata) command.
+- Thick and Mundane potions can be re-brewed into Awkward potions with [Nether Wart](https://minecraft.fandom.com/wiki/Nether_Wart)
 # 4.2.16
 - Added a confirmation GUI when using the [back command](_back).
 - Made the message that appears if using /back but you haven't died slightly more threatening.

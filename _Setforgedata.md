@@ -1,5 +1,5 @@
 # Required Parameters
-- `[entity]` - The entity to be effected by this command.
+- `[entity]` - The entity(s) to be effected by this command.
 - `[nbtname]` - The NBT name within ForgeData.
 - `[boolval]` `[numval]` `[stringval]` - the type of value you want to change.
 # Description

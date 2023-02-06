@@ -3,6 +3,6 @@
 # Obtaining
 - This item is only obtainable through creative mode or with commands.
 # Mechanic
-- When right-clicked on an entity, makes it float to where your cursor (approximately) is. Right clicking it again stops the floating.
+- When right-clicked on an entity, makes it float to where your cursor (approximately) is. Right clicking it again stops the floating. Only one entity can be dragged at once.
 # Stats
 - Max Stack Size: 1

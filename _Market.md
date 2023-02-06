@@ -17,18 +17,18 @@
 ![market recipe](https://user-images.githubusercontent.com/85127483/201580498-09263198-0f99-4f60-bc50-78ad5c412be4.png)
 # Mechanic
 - Point earning (aside from selling items):
-1. Killing entities (besides [Iron Golems](https://minecraft.fandom.com/wiki/Iron_Golem) and [Snow Golems](https://minecraft.fandom.com/wiki/Snow_Golem)) gives you points based on their max health except for the [wither](https://minecraft.fandom.com/wiki/Wither) which gives 9,000,000 points and the [ender dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) giving 27,000,000.
-2. Mining blocks (except for blocks with a hardness value of 0).
+    1. Killing entities (besides [Iron Golems](https://minecraft.fandom.com/wiki/Iron_Golem) and [Snow Golems](https://minecraft.fandom.com/wiki/Snow_Golem)) gives you points based on their max health except for the [wither](https://minecraft.fandom.com/wiki/Wither) which gives 9,000,000 points and the [ender dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) giving 27,000,000.
+    2. Mining blocks (except for blocks with a hardness value of 0).
 - Regular menu options
-1. Buy/Sell listed items. Selling gives you 80% of the purchase price for balancing or something idk
-2. Manage the amount of points earned when killing entities + breaking blocks. Increasing the multiplier doubles the amount of points earned from blocks/entities BUT multiplies the price by 2.5 (and additionally rounds itself to the nearest multiple of 10, just because odd numbers bad)
-3. Buy Enchantments if you don't feel like aggressively RNG-ing with a villager until they offer that one book you want.
-4. Buy levels, because why not I guess.
+    1. Buy/Sell listed items. Selling gives you 80% of the purchase price for balancing or something idk
+    2. Manage the amount of points earned when killing entities + breaking blocks. Increasing the multiplier doubles the amount of points earned from blocks/entities BUT multiplies the price by 2.5 (and additionally rounds itself to the nearest multiple of 10, just because odd numbers bad)
+    3. Buy Enchantments if you don't feel like aggressively RNG-ing with a villager until they offer that one book you want.
+    4. Buy levels, because why not I guess.
 - Cheat menu options
-1. Set your balance to whatever number you want.
-2. Set your block price (points earned from mining blocks) to whatever number you want. (except for 0 because it'll reset to 5)
-3. Set your entity price (points earned from killing entities) to whatever number you want. (except for 0 because it'll reset to 10)
-4. Press the funni gacha button
+    1. Set your balance to whatever number you want.
+    2. Set your block price (points earned from mining blocks) to whatever number you want. (except for 0 because it'll reset to 5)
+    3. Set your entity price (points earned from killing entities) to whatever number you want. (except for 0 because it'll reset to 10)
+    4. Press the funni gacha button
 
 # Items and their corresponding prices
 - Netherite Ingot - 3,000,000

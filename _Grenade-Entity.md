@@ -5,4 +5,4 @@
 - Despawns itself after 4 seconds if it hasn't already despawned from an explosion.
 # Stats
 - Health: 99
-- Damage Immunity: everything (except for suffocation)
+- Damage Immunity: everything (besides commands)

@@ -11,7 +11,7 @@ Uhh.. it's been a minute, aha.
 - The [Luck](https://minecraft.fandom.com/wiki/Luck) effect will provide a 10% discount for all shop items per effect level, and the [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect will increase all item prices by 15% per effect level.
 - Removed [TNT](https://minecraft.fandom.com/wiki/TNT) from the [Market](_Market).
 - Added placeholder text for the entity kill price textbox in the [Market's](_Market) cheat menu.
-- 
+- Added a [setforgedata](_setforgedata) command.
 # 4.2.16
 - Added a confirmation GUI when using the [back command](_back).
 - Made the message that appears if using /back but you haven't died slightly more threatening.

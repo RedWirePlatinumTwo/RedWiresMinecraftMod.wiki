@@ -30,7 +30,7 @@
 3. Set your entity price (points earned from killing entities) to whatever number you want. (except for 0 because it'll reset to 10)
 4. Press the funni gacha button
 
-- Items and their corresponding prices:
+# Items and their corresponding prices:
 - Netherite Ingot - 3,000,000
 - Netherite Block - 27,000,000
 - Diamond - 10,000

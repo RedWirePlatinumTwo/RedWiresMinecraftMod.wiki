@@ -3,7 +3,7 @@
 # Obtaining
 - This weapon is obtainable by combining a [Bow](https://minecraft.fandom.com/wiki/Bow) and [Grenade](_Grenade) together with a [Smithing table](https://minecraft.fandom.com/wiki/Smithing_Table)
 
-![grenade launcher recipe](https://user-images.githubusercontent.com/85127483/201545525-9d71a1d0-dcfe-4538-b529-4d9bc5eb78af.png)
+![grenade launcher recipe](https://user-images.githubusercontent.com/85127483/216897217-22ea6474-232a-4704-b01c-02b2028fda0c.png)
 # Mechanic
 - Shoots a [Grenade](_Grenade) but with a shorter fuse time.
 # Stats

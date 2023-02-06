@@ -13,7 +13,7 @@ Uhh.. it's been a minute, aha.
 - Removed [TNT](https://minecraft.fandom.com/wiki/TNT) from the [Market](_Market).
 - Added placeholder text for the entity kill price textbox in the [Market's](_Market) cheat menu.
 - Added a [setforgedata](_setforgedata) command.
-- Thick and Mundane potions can be re-brewed into Awkward potions with [Nether Wart](https://minecraft.fandom.com/wiki/Nether_Wart)
+- Thick and Mundane potions can be re-brewed into Awkward potions with a [Nether Wart](https://minecraft.fandom.com/wiki/Nether_Wart).
 - The [Repair torch](_Repair-Torch) no longer can repair [Med-Mists](_Med-Mist).
 # 4.2.16
 - Added a confirmation GUI when using the [back command](_back).

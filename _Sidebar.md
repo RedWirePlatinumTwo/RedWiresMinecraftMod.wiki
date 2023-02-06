@@ -56,6 +56,7 @@ Table of Contents
      - [Snowflake](_Snowflake)
      - [Shotgun Bullet](_Shotgun-Bullet)
   - [Special Milk](_Special-Milk)
+  - [Four Leaf Clover](_Four-Leaf-Clover)
 - Blocks
    - [Land Mine](_Land-Mine)
    - [Slime Trap](_Slime-Trap)
@@ -86,6 +87,8 @@ Table of Contents
      - [Levitation](_Levitation)
      - [Resistance](_Resistance)
      - [Invincibility](_Invincibility)
+     - [Luck](_Luck)
+     - [Unluck](_Unluck)
 - Game rules
    - [keepPoints](_keepPoints)
    - [doFunnyVineBoom](_doFunnyVineBoom)
@@ -125,6 +128,7 @@ Table of Contents
    - [Lightning](_Lightning)
    - [Mount](_Mount)
    - [Grounditem](_Grounditem)
+   - [Setforgedata](_Setforgedata)
 - Entities
    - [Grenade Entity](_Grenade-Entity)
 - [Vanilla changes and additions](_Vanilla-Changes)

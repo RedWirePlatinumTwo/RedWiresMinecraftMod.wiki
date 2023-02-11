@@ -1,3 +1,5 @@
+# 4.3.1
+- Added a death message string for `death.attack.fragility.player`.
 # 4.3.0
 Uhh.. it's been a minute, aha.
 - Players can no longer drag multiple entities at once with the [Entity Dragger](_Entity-Dragger).

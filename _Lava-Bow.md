@@ -10,3 +10,5 @@
 - Projectile damage: 2
 - Durability: 384
 - Cooldown: 1.1s
+# Change History
+- [test](Changelog#431)

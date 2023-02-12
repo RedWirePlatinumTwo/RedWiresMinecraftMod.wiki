@@ -11,3 +11,14 @@
 - Projectile damage: 4
 - Durability: 384
 - Cooldown: 1.1s
+# Change History
+- [1.8.8](Changelog#188): Slightly changed item texture.
+- [2.6.0](Changelog#260): The [Infinity](https://minecraft.fandom.com/wiki/Infinity) enchantment applies to this item.. sort of.
+- [2.14.0](Changelog#2140): Removed the slight extra knockback on projectile hit.
+- [3.0.1](Changelog#301): Restored item after accidentally removing it.. somehow.
+- [3.1.8](Changelog#318): Replaces blocks instead of placing water next to blocks (reverted in [3.2.14](Changelog#3214)).
+- [3.3.8](Changelog#338): Uses [Water buckets](https://minecraft.fandom.com/wiki/Water_Bucket) instead of Water arrows (a removed mod item).
+- [3.3.9](Changelog#339): Fixed projectile texture being invisible.
+- [3.9.6](Changelog#396): Decreased damage from 8 -> 2.
+- [3.9.7](Changelog#397): [Blazes](https://minecraft.fandom.com/wiki/Blaze) deal 8 damage instead of 2.
+- [3.9.9](Changelog#399): [Blazes](https://minecraft.fandom.com/wiki/Blaze) properly deal more damage if they have the [Fragility](_Fragility) effect applied.

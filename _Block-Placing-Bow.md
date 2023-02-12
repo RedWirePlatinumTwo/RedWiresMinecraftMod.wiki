@@ -19,4 +19,4 @@
 - [2.14.0](Changelog#2140): Removed the slight extra knockback on projectile hit.
 - [3.1.4](Changelog#314): Decreased damage from 16 -> 11.
 - [3.1.7](Changelog#317): Decreased damage from 11 -> 8.
-- [3.2.15](Changelog#3215): Fixed bug where shooting a single block would not place it and consume the item, in exchange for the item being
+- [3.2.15](Changelog#3215): Fixed bug where shooting a single block would not place it and consume the item, in exchange for the item constantly being on cooldown until the projectile lands.

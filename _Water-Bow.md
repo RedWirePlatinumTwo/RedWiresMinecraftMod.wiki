@@ -22,3 +22,5 @@
 - [3.9.6](Changelog#396): Decreased damage from 8 -> 2.
 - [3.9.7](Changelog#397): [Blazes](https://minecraft.fandom.com/wiki/Blaze) deal 8 damage instead of 2.
 - [3.9.9](Changelog#399): [Blazes](https://minecraft.fandom.com/wiki/Blaze) properly deal more damage if they have the [Fragility](_Fragility) effect applied.
+- [4.1.0](Changelog#410): Increased damage from 2 -> 4.
+- [4.1.2](Changelog#412): Removed the slight extra knockback on projectile hit.. again.

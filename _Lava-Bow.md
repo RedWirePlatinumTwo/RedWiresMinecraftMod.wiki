@@ -15,5 +15,5 @@
 - [3.1.4](Changelog#314): Decreased damage from 16 -> 11.
 - [3.1.7](Changelog#317): Decreased damage from 11 -> 8.
 - [3.1.8](Changelog#318): Replaces blocks instead of placing lava next to blocks (reverted in [3.2.14](Changelog#3214)).
-- [3.3.8](Changelog#338): Uses [Lava buckets](https://minecraft.fandom.com/wiki/Lava_Bucket) instead of Lava arrows (removed).
+- [3.3.8](Changelog#338): Uses [Lava buckets](https://minecraft.fandom.com/wiki/Lava_Bucket) instead of Lava arrows (a removed mod item).
 - [3.9.6](Changelog#396): Decreased damage from 8 -> 2.

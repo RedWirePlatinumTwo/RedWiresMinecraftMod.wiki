@@ -371,7 +371,7 @@ Unironically I feel like laxatives are too good cause you can get a ton of block
 Balance change time!
 - Decreased Grenade Launcher projectile damage from 8 -> 0. (main source of damage is explosions anyway)
 - Decreased Grenade projectile damage from 4 -> 0. (again, main source of damage is explosions)
-- Decreased Molotov projectile damage from 4 -> 2.
+- Decreased Molotov projectile damage from 4 -> 3.
 - Decreased Water Bow projectile damage from 8 -> 2.
 - Decreased Lava Bow projectile damage from 8 -> 2.
 - Decreased Block Placing Bow projectile damage from 8 -> 2.

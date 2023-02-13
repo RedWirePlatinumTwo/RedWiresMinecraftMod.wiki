@@ -8,3 +8,8 @@
 - Damage: 100,000
 - Durability: inf
 - Cooldown: none
+# Change History
+- [2.17.0](Changelog#2170): Introduced item.
+- [2.17.1](Changelog#2171): Chainsaws are now enchanted with [Curse of Vanishing](https://minecraft.fandom.com/wiki/Curse_of_Vanishing) to [Pillager commanders](https://minecraft.fandom.com/wiki/Raid_captain) that wield it.
+- [3.9.0](Changelog#390): Added a "death" message.
+- [3.9.0](Changelog#3912): Removed the "death" message.

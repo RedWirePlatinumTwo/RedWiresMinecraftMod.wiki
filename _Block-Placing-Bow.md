@@ -20,3 +20,4 @@
 - [3.1.4](Changelog#314): Decreased damage from 16 -> 11.
 - [3.1.7](Changelog#317): Decreased damage from 11 -> 8.
 - [3.2.15](Changelog#3215): Fixed bug where shooting a single block would not place it and consume the item, in exchange for the item constantly being on cooldown until the projectile lands.
+- [3.9.6](Changelog#396): Decreased damage from 8 -> 2.

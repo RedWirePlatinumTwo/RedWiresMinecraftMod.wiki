@@ -13,7 +13,10 @@
 - Durability: 328
 - Cooldown: none.
 # Change History
+- [2.14.0](Changelog#2140): Introduced item.
+- [2.15.0](Changelog#2150): Increased fire extinguish area from 3x3x3 -> 5x5x5.
 - [3.6.0](Changelog#360): Projectiles can now extinguish players if hit. 
 - [3.6.3](Changelog#363): Projectiles now float and have a max lifespan of 5 seconds.
+- [3.19.0](Changelog#3190): Added a fire extinguisher texture model, removing the Fire Extinguisher Bullet item.
 - [4.2.0](Changelog#420): Slightly improved accurate of floating projectiles.
 - [4.2.0](Changelog#420): Increased floating projectile lifespan from 5s -> 6s.

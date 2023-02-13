@@ -14,4 +14,4 @@
 # Change History
 - [2.4.0](Changelog#240): Introduced item.
 - [2.4.1](Changelog#341): Picking up [Steak](https://minecraft.fandom.com/wiki/Steak) will unlock the crafting recipe for this instead of just [Bread](https://minecraft.fandom.com/wiki/Bread).
-- [2.6.4](Changelog#264): Decreased saturation value from 0.7 -> 0.5.
+- [2.6.4](Changelog#264): Decreased saturation from 0.7 -> 0.5.

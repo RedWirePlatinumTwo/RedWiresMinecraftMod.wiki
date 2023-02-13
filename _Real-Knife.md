@@ -20,4 +20,4 @@
 - [3.6.0](Changelog#360): Slightly changed the item again.
 - [3.9.0](Changelog#390): Added a "death" message.
 - [3.9.12](Changelog#3912): Removed the "death" message.
-- [3.13.8](Changelog#338): Used the /play command as a temporary work-around for having the slash sfx play multiple times at once.
+- [3.13.8](Changelog#338): Used the /play command as a temporary work-around for having the slash sfx play multiple times at once.. until MCreator fixes it.

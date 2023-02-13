@@ -21,3 +21,8 @@
 - [3.1.9](Changelog#319): Item is now affected by the [weaponspam](_weaponspam) command.
 - [3.2.6](Changelog#326): Increased explosion power from 3 -> 4.
 - [3.2.6](Changelog#326): Decreased grenade crafting recipe quantity from 4 -> 2.
+- [3.9.6](Changelog#396): Decreased projectile damage from 4 -> 0.
+- [3.19.3](Changelog#3193): Increased fuse time from 1.5s -> 2s.
+- [4.2.11](Changelog#4211): Replaced the grenade particle with a [grenade entity](_grenade-entity).
+- [4.2.11](Changelog#4211): Increased fuse time from 2s -> 3s.
+- [4.2.11](Changelog#4211): Item will now start fusing as soon as it's thrown instead of when it touches the ground.

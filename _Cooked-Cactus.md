@@ -8,3 +8,5 @@
 - Saturation: 0.25
 - Always consumable: no
 - Max stack size: 64
+# Change History
+- [2.6.4](Changelog#264): Decreased saturation from 0.6 -> 0.35.

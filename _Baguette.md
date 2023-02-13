@@ -12,4 +12,4 @@
 # Fun fact
 - This is semi-inspired from Phoenix SC's [Big Brain Minecraft II video](https://www.youtube.com/watch?v=UHuAXvxFnv0)
 # Change History
-- - [2.6.4](Changelog#264): Decreased saturation from 1.1 -> 0.6.
+- [2.6.4](Changelog#264): Decreased saturation from 1.1 -> 0.6.

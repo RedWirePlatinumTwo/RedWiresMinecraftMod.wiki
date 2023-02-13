@@ -12,3 +12,12 @@
 - Max Stack Size: 16
 - Cooldown: 1s
 - Fuse time: 3s
+# Changelog
+- [3.0.0](Changelog#300): Introduced item.
+- [3.0.2](Changelog#302): Fixed issue where grenades that hit entities deal an explosion with a power of 4 instead of 2.
+- [3.1.0](Changelog#310): Increased explosion power from 2 -> 3.
+- [3.1.0](Changelog#310): Added a grenade particle on entity/block hit.
+- [3.1.0](Changelog#310): Item now explodes after 1.5s after landing instead of exploding instantly.
+- [3.1.9](Changelog#319): Item is now affected by the [weaponspam](_weaponspam) command.
+- [3.2.6](Changelog#326): Increased explosion power from 3 -> 4.
+- [3.2.6](Changelog#326): Decreased grenade crafting recipe quantity from 4 -> 2.

@@ -13,3 +13,13 @@
 - Fuse time: 2s
 # Fun fact
 - This used to be a TNT Bow, up until the Grenade was added. Eventually, I got rid of it and revamped it to this.
+# Change History
+- [3.3.5](Changelog#335): Replaced TNT Bow (removed mod item) and introduced the Grenade Launcher.
+- [3.3.9](Changelog#339): Applied a brown-ish tint to the item texture due to it blending in with the inventory GUI.
+- [3.3.9](Changelog#339): Gave the item similar stats to the [Lava bow](_Lava-Bow).
+- [3.6.2](Changelog#362): Increased cooldown from 1.1s -> 1.5s.
+- [3.9.6](Changelog#396): Decreased grenade projectile hit damage from 8 -> 0.
+- [3.10.4](Changelog#3104): Increased item durability from 100 -> 128.
+- [4.2.11](Changelog#4211): [Grenades](_grenade) launched from this item will explode a second sooner than throwing a [grenade](_grenade).
+- [4.2.12](Changelog#4212): Fixed issue where [Grenades](_Grenade) that touches the ground will explode within 3 seconds instead of 2.
+- [4.3.0](Changelog#430): Re-designed the item texture.

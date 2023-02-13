@@ -6,6 +6,6 @@
 - Can be placed down with a [Jerry can](_Jerry-can) and lit on fire, spreading both diagonally and to other oil blocks a block higher/lower than it.
 # Stats
 - Max Stack Size: 64
-- Explosion Power: 0
+- Explosion Power: 0.5
 - Hardness: 0.5
 - Blast Resistance: 0.5

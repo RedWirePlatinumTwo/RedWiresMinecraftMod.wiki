@@ -23,3 +23,11 @@
 - [2.4.5](Changelog#245): Item will nullify fall damage when consumed mid-air.
 - [2.6.2](Changelog#262): Decreased both slime drop chances and [Looting](https://minecraft.fandom.com/wiki/Looting) level buffs *again* from 3.5% -> 2%.
 - [2.16.0](Changelog#2160): Increased only the slime drop chances from 2% -> 4%.
+- [2.17.3](Changelog#2173): Only the smallest [Slimes](https://minecraft.fandom.com/wiki/Slime) and [Magma Cubes](https://minecraft.fandom.com/wiki/Magma_Cube) will drop this item.
+- [2.17.3](Changelog#2173): Increased slime drop chances from 4% -> 6%
+- [2.17.3](Changelog#2173): Increased [Looting](https://minecraft.fandom.com/wiki/Looting) level buffs from 2% -> 3%.
+- [3.6.0](Changelog#360): Item is now craftable.
+- [3.6.0](Changelog#360): [Slimes](https://minecraft.fandom.com/wiki/Slime) and [Magma Cubes](https://minecraft.fandom.com/wiki/Magma_Cube) will no longer drop this item.
+- [3.9.11](Changelog#3911): Decreased max stack size from 64 -> 1.
+- [3.10.6](Changelog#3106): Item now glows.
+- [4.2.10](Changelog#4210): Item will (most of the time) stop the burp sound from playing after consuming it.

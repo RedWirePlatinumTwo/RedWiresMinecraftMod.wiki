@@ -11,3 +11,5 @@
 - Consume time: 1.5s
 # Fun fact
 - This is a reference to the [Bandages in fortnite](https://fortnite-archive.fandom.com/wiki/Bandage)
+# Change History
+- [3.0.0](Changelog#300): Introduced item.

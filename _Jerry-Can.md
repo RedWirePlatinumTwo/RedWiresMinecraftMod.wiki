@@ -13,4 +13,4 @@
 - [3.2.0](Changelog#320): Introduced item.
 - [3.2.1](Changelog#321): Attempted to improve [Oil](_Oil) placement.. ironically making it worse.
 - [3.2.3](Changelog#323): Reverted the change in 3.2.1.
-- [3.11.2](Changelog#3112): Slightly improved the [Oil](_Oil) placement.
+- [3.11.2](Changelog#3112): Slightly improved [Oil](_Oil) placement.

@@ -11,3 +11,13 @@
 - Projectile damage: 4
 - Durability: 384
 - Cooldown: 3s
+# Change History
+- [2.12.0](Changelog#2120): Introduced item.
+- [3.1.7](Changelog#317): Decreased damage from 7 -> 5.
+- [3.3.9](Changelog#339): Removed item
+- [3.4.0](Changelog#340): **_Revival:tm:_**
+- [3.4.0](Changelog#340): Item now applies the [Frozen](_Frozen) effect to a hit entity and traps them in ice rather than imprisoning it in ice.
+- [3.5.1](Changelog#351): Decreased damage from 5 -> 4.
+- [3.6.0](Changelog#360): Fixed annoying bug where hitting yourself with a freeze bow will cause you to be *basically* permanently frozen.
+- [3.6.0](Changelog#360): Properly applied a cooldown to the item.
+- [3.6.0](Changelog#360): Changed projectile texture to a [Snowflake](_Snowflake).

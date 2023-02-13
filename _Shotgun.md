@@ -10,3 +10,8 @@
 - Projectile damage: 1 (~20 blocks or farther), 10 (~2 blocks close)
 - Durability: 360
 - Cooldown: 0.7s
+# Change History
+- [3.1.0](Changelog#310): Introduced item.
+- [3.1.4](Changelog#314): Decreased minimal entity damage from 7 -> 1.
+- [3.2.7](Changelog#327): Slightly increased shotgun damage.
+- [3.9.9](Changelog#399): Item properly deals extra damage if the hit entity has the [Fragility](_Fragility) effect.

@@ -16,9 +16,10 @@
 - [2.6.0](Changelog#260): The [Infinity](https://minecraft.fandom.com/wiki/Infinity) enchantment applies to this item.. sort of.
 - [2.14.0](Changelog#2140): Removed the slight extra knockback on projectile hit.
 - [3.0.1](Changelog#301): Restored item after accidentally removing it.. somehow.
-- [3.1.0](Changelog#310): Replaces blocks instead of placing water next to blocks (reverted in [3.2.14](Changelog#3214)).
+- [3.1.0](Changelog#310): Replaces blocks instead of placing water next to blocks.
 - [3.1.4](Changelog#314): Decreased damage from 16 -> 11.
 - [3.1.7](Changelog#317): Decreased damage from 11 -> 8.
+- [3.2.14](Changelog#3214): Created a work-around to placing blocks next to other blocks, reverting 3.1.0.
 - [3.3.8](Changelog#338): Uses [Water buckets](https://minecraft.fandom.com/wiki/Water_Bucket) instead of Water arrows (a removed mod item).
 - [3.3.9](Changelog#339): Fixed projectile texture being invisible.
 - [3.9.6](Changelog#396): Decreased damage from 8 -> 2.

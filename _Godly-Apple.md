@@ -24,5 +24,7 @@
 - [2.13.6](Changelog#2136): Renamed item to "Godly Apple"
 - [2.13.6](Changelog#2136): Replaced the [Apple](https://minecraft.fandom.com/wiki/Apple) in the crafting recipe to an [Enchanted Golden Apple](https://minecraft.fandom.com/wiki/Enchanted_Golden_Apple).
 - [2.13.6](Changelog#2136): Changed item rarity from Common -> Epic.
+- [2.14.0](Changelog#2140): Changed the item texture to a diamond-like apple.
+- [2.14.0](Changelog#2140): Changed recipe to 1 [Enchanted Golden Apple](https://minecraft.fandom.com/wiki/Enchanted_Golden_Apple) and 8 [Diamond Blocks](https://minecraft.fandom.com/wiki/Block_of_Diamond) instead of 1 [Enchanted Golden Apple](https://minecraft.fandom.com/wiki/Enchanted_Golden_Apple), 4 [Emerald Blocks](https://minecraft.fandom.com/wiki/Block_of_Emerald) and 4 [Diamond Blocks](https://minecraft.fandom.com/wiki/Block_of_Diamond).
 - [2.18.0](Changelog#2180): Item can be eaten again, giving the same effects of an [Enchanted Golden Apple](https://minecraft.fandom.com/wiki/Enchanted_Golden_Apple) but with a +1 amplifier to most effects.
 - [4.2.0](Changelog#420): Decreased [Resistance](https://minecraft.fandom.com/wiki/Resistance) II effect time after consuming this item from 5 minutes -> 2 minutes.

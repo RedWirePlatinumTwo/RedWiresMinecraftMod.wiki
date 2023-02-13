@@ -10,3 +10,10 @@
 # Stats
 - Projectile damage: 3
 - Max Stack Size: 16
+# Change History
+- [2.4.0](Changelog#240): Introduced item.
+- [2.6.3](Changelog#263): Increased chance of fire spawning on top of a block on item throw from 80% -> 100%.
+- [2.6.3](Changelog#263): Decreased Molotov stack size from 64 -> 16.
+- [2.12.0](Changelog#2120): Changed burn area from 6x4x6 -> 5x5x5.
+- [3.9.6](Changelog#396): Decreased projectile damage from 4 -> 3.
+- [4.1.2](Changelog#412): Removed the slight knockback.

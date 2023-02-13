@@ -23,3 +23,4 @@
 - [3.12.0](Changelog#3120): Increased durability from 200 -> 800.
 - [3.12.0](Changelog#3120): Increased tool repair amount from 8 -> 20.
 - [3.12.0](Changelog#3120): Increased self-damage from 4 -> 10
+- [4.3.0](Changelog#430): Item can no longer be used to repair [Med-Mists](_Med-Mist).

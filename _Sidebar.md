@@ -68,6 +68,7 @@ Table of Contents
    - [Soul Furnace](_Soul-Furnace)
    - [Time Bomb](_Time-Bomb)
    - [Reforger](_Reforger)
+   - [Oil](_Oil)
 - Effects
    - [Flying](_Flying)
    - [Debuff Immunity](_Debuff-Immunity)

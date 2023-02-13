@@ -17,8 +17,10 @@
 - [2.6.0](Changelog#260): Item can only be used if the item in the last slot of your hotbar is a valid block.. a second time! probably because of [v2.1.0](Changelog#210).
 - [2.6.0](Changelog#260): Item immediately removes the block to place from your inventory when shot instead of when the block lands.
 - [2.14.0](Changelog#2140): Removed the slight extra knockback on projectile hit.
+- [3.1.0](Changelog#310): Replaces blocks instead of placing a given block next to other blocks.
 - [3.1.4](Changelog#314): Decreased damage from 16 -> 11.
 - [3.1.7](Changelog#317): Decreased damage from 11 -> 8.
+- [3.2.14](Changelog#3214): Created a work-around to placing blocks next to other blocks, reverting 3.1.0.
 - [3.2.15](Changelog#3215): Fixed bug where shooting a single block would not place it and consume the item, in exchange for the item constantly being on cooldown until the projectile lands.
 - [3.9.6](Changelog#396): Decreased damage from 8 -> 2.
 - [3.10.2](Changelog#3102): Block to place is now based on your off-hand instead of the last slot of your hotbar.

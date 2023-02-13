@@ -17,3 +17,12 @@
 - Saturation: 1.1
 - Always consumable: yes
 - Max stack size: 64
+# Change History
+- [1.13.0](Changelog#1130): Introduced item.
+- [1.14.0](Changelog#1140): Item is no longer edible.
+- [2.8.0](Changelog#280): Added an alternate crafting recipe.
+- [2.13.6](Changelog#2136): Renamed item to "Godly Apple"
+- [2.13.6](Changelog#2136): Replaced the [Apple](https://minecraft.fandom.com/wiki/Apple) in the crafting recipe to an [Enchanted Golden Apple](https://minecraft.fandom.com/wiki/Enchanted_Golden_Apple).
+- [2.13.6](Changelog#2136): Changed item rarity from Common -> Epic.
+- [2.18.0](Changelog#2180): Item can be eaten again, giving the same effects of an [Enchanted Golden Apple](https://minecraft.fandom.com/wiki/Enchanted_Golden_Apple) but with a +1 amplifier to most effects.
+- [4.2.0](Changelog#420): Decreased [Resistance](https://minecraft.fandom.com/wiki/Resistance) II effect time after consuming this item from 5 minutes -> 2 minutes.

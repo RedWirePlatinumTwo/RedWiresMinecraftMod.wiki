@@ -10,3 +10,7 @@
 - Projectile damage: 10
 - Durability: 360
 - Cooldown: 2s
+# Change History
+- [3.0.0](Changelog#300): Introduced item.
+- [3.1.4](Changelog#314): Fixed a _MAJOR_ miscalculation that I was making when calculating ranged weapon damage, decreasing projectile damage from 160 -> 20.
+- [3.1.9](Changelog#319): Item is now affected by the [weaponspam](_weaponspam) command.

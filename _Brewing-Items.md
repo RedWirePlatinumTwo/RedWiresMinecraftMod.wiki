@@ -1,12 +1,12 @@
 # Upvote
 ![upvote upscaled](https://user-images.githubusercontent.com/85127483/201546718-8ba28b60-7213-4dc3-a4d7-97b36cb0d34e.png)
-- Used to brew [Amplifier Increaser](_Amplifier%20Increaser)
+- Used to brew [Amplifier Increaser](_Amplifier-Increaser)
 # Infinity
 ![infinity upscaled](https://user-images.githubusercontent.com/85127483/201546774-322b10b8-dcb3-4953-a23e-b75ea81760c2.png)
-- Used to brew [Item Duping](_Item%20Duping)
+- Used to brew [Item Duping](_Item%-Duping)
 # Hourglass
 ![hourglass upscaled](https://user-images.githubusercontent.com/85127483/201546818-3944ecea-ebbb-4f67-9624-4c86ea8ab8f2.png)
-- Used to brew [Infinite Time/Time Reversing Alt](_Infinite%20Time)
+- Used to brew [Time Reversing](_Time-Reversing)
 # Non Fungible Token
 ![nft upscaled](https://user-images.githubusercontent.com/85127483/201547088-91302819-6e1b-476f-8ba4-561dc6bd3825.png)
 - Used to brew [NFT](_NFT)

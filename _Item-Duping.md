@@ -11,4 +11,4 @@
 - [2.13.1](Changelog#2131): The effect now dupes the item in your off-hand.
 - [2.13.2](Changelog#2132): Fixed icon now showing when applied.
 - [2.15.0](Changelog#2150): Updated icon to make infinity symbol symmetrical.
-- [3.3.3](Changelog#333): This effect is affected by [Time Reversing](_Time-Reversing) and [Infinite Time)(_Infinite-Time).
+- [3.3.3](Changelog#333): This effect is affected by [Time Reversing](_Time-Reversing) and [Infinite Time](_Infinite-Time).

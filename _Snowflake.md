@@ -8,3 +8,6 @@
 - Used as bullets for the [Freeze Bow](_Freeze-Bow)
 # Stats
 - Max Stack Size: 64
+# Change History
+- [3.6.0](Changelog#360): Introduced item.. sort of.
+- [3.13.11](Changelog#31311): Item is now craftable.

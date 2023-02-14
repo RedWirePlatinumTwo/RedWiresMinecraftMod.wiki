@@ -14,8 +14,8 @@
 - Can break blocks: no
 # Change History
 - [2.12.0](Changelog#2120): Introduced item.
-- [2.12.1](Changelog#2121): Item now increases your reach distance to 32 when held instead of using a method to (attempt) to get the correct area to teleport to.
-- [2.12.2](Changelog#2122): Item will now nullify fall damage on teleportation.
+- [2.12.1](Changelog#2121): The item now increases your reach distance to 32 when held instead of using a method to (attempt) to get the correct area to teleport to.
+- [2.12.2](Changelog#2122): The item will now nullify fall damage on teleportation.
 - [2.12.3](Changelog#2123): Added a 0.5s cooldown.
 - [2.12.3](Changelog#2123): Increased Durability from 50 -> 100.
 - [2.12.4](Changelog#2124): Fixed exploit where dropping the item doesn't reset your reach distance back to 5.
@@ -24,8 +24,8 @@
 - [3.5.0](Changelog#350): Reverted 2.13.7.
 - [3.5.0](Changelog#350): Decreased durability from 100 -> 50.
 - [3.5.0](Changelog#350): Increased cooldown from 0.5s -> 1s.
-- [3.5.0](Changelog#350): Item can no longer break blocks.
-- [3.5.0](Changelog#350): Item now can only be used in your main-hand.
+- [3.5.0](Changelog#350): The item can no longer break blocks.
+- [3.5.0](Changelog#350): The item now can only be used in your main-hand.
 - [3.6.0](Changelog#360): *Actually* increased cooldown instead of just the cooldown display.
 - [3.8.0](Changelog#380): ...somehow I disabled the cooldown entirely.
 - [3.9.12](Changelog#3912): Changed death message if you died while using this item.

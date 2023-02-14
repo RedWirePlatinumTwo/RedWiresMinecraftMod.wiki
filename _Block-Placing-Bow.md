@@ -12,10 +12,10 @@
 - Durability: 384
 - Cooldown: 0.5s
 # Change History
-- [1.4.1](Changelog#141): Item can only be used if the item in the last slot of your hotbar is a valid block.
+- [1.4.1](Changelog#141): The item can only be used if the item in the last slot of your hotbar is a valid block.
 - [1.4.2](Changelog#142): Gave the item a grass-block like texture instead of a direct clone of the original bow.
-- [2.6.0](Changelog#260): Item can only be used if the item in the last slot of your hotbar is a valid block.. a second time! probably because of [v2.1.0](Changelog#210).
-- [2.6.0](Changelog#260): Item immediately removes the block to place from your inventory when shot instead of when the block lands.
+- [2.6.0](Changelog#260): The item can only be used if the item in the last slot of your hotbar is a valid block.. a second time! probably because of [v2.1.0](Changelog#210).
+- [2.6.0](Changelog#260): The item immediately removes the block to place from your inventory when shot instead of when the block lands.
 - [2.14.0](Changelog#2140): Removed the slight extra knockback on projectile hit.
 - [3.1.0](Changelog#310): Replaces blocks instead of placing a given block next to other blocks.
 - [3.1.4](Changelog#314): Decreased damage from 16 -> 11.

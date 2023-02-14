@@ -15,6 +15,6 @@
 - Blast Resistance: 0
 # Change History
 - [3.18.0](Changelog#3180): Introduced block.
-- [3.19.2](Changelog(#3192): Increased explosion power from 6 -> 8.
-- [3.19.2](Changelog(#3192): Added more [Gun Powder](https://minecraft-archive.fandom.com/wiki/Gun_Powder) to the crafting recipe. 
+- [3.19.2](Changelog#3192): Increased explosion power from 6 -> 8.
+- [3.19.2](Changelog#3192): Added more [Gun Powder](https://minecraft-archive.fandom.com/wiki/Gun_Powder) to the crafting recipe. 
 - [3.19.3](Changelog#3193): Increased minimum fuse time from 1s -> 2s.

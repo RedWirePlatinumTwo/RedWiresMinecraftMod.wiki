@@ -14,7 +14,7 @@
 - [3.1.0](Changelog#310): Introduced item.
 - [3.1.4](Changelog#314): Decreased minimal entity damage from 7 -> 1.
 - [3.2.7](Changelog#327): Slightly increased shotgun damage.
-- [3.9.9](Changelog#399): Item properly deals extra damage if the hit entity has the [Fragility](_Fragility) effect.
+- [3.9.9](Changelog#399): The item properly deals extra damage if the hit entity has the [Fragility](_Fragility) effect.
 - [3.9.12](Changelog#3912): Added a death message when killed by this item.
 - [3.10.0](Changelog#3100): Edited the death message.
 - [3.15.0](Changelog#3150): Ranged damage from this item deals 4% less damage with each armor point you have.

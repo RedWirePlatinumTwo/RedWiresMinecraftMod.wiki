@@ -13,3 +13,13 @@
 - This is a reference to the [Bandages in fortnite](https://fortnite-archive.fandom.com/wiki/Bandage)
 # Change History
 - [3.0.0](Changelog#300): Introduced item.
+- [3.1.3](Changelog#313): Increased monster drop chances from 15% -> 20%.
+- [3.1.3](Changelog#313): Increased [Looting](https://minecraft.fandom.com/wiki/Looting) level buffs from 10% -> 20%.
+- [3.1.5](Changelog#315): Any entity has a chance to drop this item instead of just monsters.
+- [3.1.6](Changelog#316): More than 1 of this item can be dropped based on [Looting](https://minecraft.fandom.com/wiki/Looting) level.
+- [3.1.7](Changelog#317): Entities can no longer drop this item as it is now craftable.
+- [3.6.4](Changelog#364): Item heals up to 3/4 of your health instead of up to 15 health points.
+- [3.11.0](Changelog#3110): Decreased consume time from 2.5s -> 1.5s.
+- [4.2.9](Changelog#429): If this item was used and no health was restored, you get 1 of this item back.
+- [4.2.10](Changelog#4210): 4.2.9 no longer applies when in creative mode.
+- [4.2.10](Changelog#4210): Using this item will (most of the time) stop the burp sound from playing after usage.

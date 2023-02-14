@@ -24,3 +24,7 @@
 - [2.3.2](Changelog#232): Fixed accidentally putting bone-meal in a crafting recipe for this item instead of white dye.
 - [2.12.0](Changelog#2120): Item can now be used to create [Cranking 90s](_Cranking-90s).
 - [3.10.2](Changelog#3102): Block to place is now based on your off-hand instead of the last slot of your hotbar.
+- [3.10.6](Changelog#3106): Added a couple blocks that cannot be bridged over with this item.
+- [3.19.0](Changelog#3190): Item can no longer replace portal blocks, [Slime Traps](_Slime-Trap), and [Land Mines](_Land-Mines).
+- [4.2.0](Changelog#420): Item can no longer bridge over [Safes](_Safe) and [Trash blocks](_Trash)
+- [4.2.8](Changelog#428): Item now focuses on what it specifically _can_ bridge over instead of what it can't.

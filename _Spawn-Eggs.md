@@ -1,7 +1,5 @@
 # Iron Golem Spawn Egg
 ![iron golem spawn egg upscaled](https://user-images.githubusercontent.com/85127483/201540673-d3420539-ff39-49d7-ad28-37d91079adb8.png)
-- Test
-AAAAAAAA
 # Wither Spawn Egg
 ![wither spawn egg upscaled](https://user-images.githubusercontent.com/85127483/201540713-eeb2f57b-360f-42a7-b316-f8a56e7170a3.png)
 # Snow Golem Spawn Egg

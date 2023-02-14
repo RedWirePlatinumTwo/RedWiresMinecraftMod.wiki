@@ -30,4 +30,4 @@
 - [3.6.0](Changelog#360): [Slimes](https://minecraft.fandom.com/wiki/Slime) and [Magma Cubes](https://minecraft.fandom.com/wiki/Magma_Cube) will no longer drop this item.
 - [3.9.11](Changelog#3911): Decreased max stack size from 64 -> 1.
 - [3.10.6](Changelog#3106): Item now glows.
-- [4.2.10](Changelog#4210): Item will (most of the time) stop the burp sound from playing after consuming it.
+- [4.2.10](Changelog#4210): Item will (most of the time) stop the burp sound from playing after usage.

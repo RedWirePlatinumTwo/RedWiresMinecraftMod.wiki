@@ -88,4 +88,6 @@
 - [4.2.6](Changelog#426): Slightly changed the text in one of the block's GUIs for clarification.
 - [4.2.14](Changelog#4214): The multiplier price modifier now rounds itself to the nearest multiple of 5.
 - [4.2.15](Changelog#4215): Increased multiplier price modifier round number from 5 -> 10.
-- [4.3.0](Changelog#430): 
+- [4.3.0](Changelog#430): Removed TNT from the shop list. 
+- [4.3.0](Changelog#430): Added a placeholder text for the entity kill price textbox in the cheat menu.
+- [4.3.0](Changelog#430): Luck, Unluck, and Hero of the Village now effect the shop prices.

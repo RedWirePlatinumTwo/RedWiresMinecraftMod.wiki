@@ -8,7 +8,12 @@
 ![trash recipe](https://user-images.githubusercontent.com/85127483/201558133-3f0a3fac-09c7-4dfc-8307-f0f34dd9e3c3.png)
 # Mechanic
 - Lets you clear out items you find to be cluttering your inventory.. or just items you don't find useful.
+- Can be broken faster with [Pickaxes](https://minecraft.fandom.com/wiki/Pickaxe).
 # Stats
 - Max Stack Size: 64
 - Hardness: 1.5
 - Blast Resistance: 10
+# Change History
+- [3.16.0](Changelog#3160): Introduced block.
+- [3.16.1](Changelog#3161): block can now be broken faster with [Pickaxes](https://minecraft.fandom.com/wiki/Pickaxe).
+- [3.19.0]Changelog#3190): Significantly improved block appearance.

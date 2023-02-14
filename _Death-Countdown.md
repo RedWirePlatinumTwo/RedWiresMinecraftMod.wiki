@@ -4,3 +4,6 @@
 - This effect can not be obtained in potion form. It is used in [nightmareMode](_nightmareMode).
 # Description
 - When this effect expires, you die. Simple as that.
+# Change History
+- [2.17.0](Changelog#2170): Introduced effect. 
+- [2.17.5](Changelog#2175): When the effect expires, it will now remove any items/effects that can make players resist death (such as [Totem of Undying](https://minecraft.fandom.com/wiki/Totem_of_Undying) and [Resistance](https://minecraft.fandom.com/wiki/Resistance)).

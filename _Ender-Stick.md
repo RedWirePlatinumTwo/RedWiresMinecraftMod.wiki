@@ -12,7 +12,7 @@
 - Durability: 50
 - Cooldown: 1s
 - Can break blocks: no
-# Changelog
+# Change History
 - [2.12.0](Changelog#2120): Introduced item.
 - [2.12.1](Changelog#2121): Item now increases your reach distance to 32 when held instead of using a method to (attempt) to get the correct area to teleport to.
 - [2.12.2](Changelog#2122): Item will now nullify fall damage on teleportation.

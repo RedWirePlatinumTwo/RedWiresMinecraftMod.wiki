@@ -4,3 +4,5 @@
 - This effect can only be obtained through chests scattered around the world if [nightmareMode](_nightmareMode) is enabled.
 # Description
 - Instantly increases the time of the [Death Countdown](_Death-Countdown) effect by 3 minutes.
+# Change History
+- [4.2.0](Changelog#420): Introduced effect, replacing the [Time Reversing](_Time-Reversing) potions previously used to reverse the [Death Countdown](_Death-Countdown) effect.

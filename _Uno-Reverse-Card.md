@@ -16,6 +16,8 @@
 - [2.4.8](Changelog#248): Decreased all given amplifiers of effects after being attacked by 1.
 - [2.17.4](Changelog#2174): The effects given after an attack are now all at the highest levels.
 - [3.3.0](Changelog#330): Added item to the [Market](_Market) for 2,147,483,647 points.
+- [3.9.6](Changelog#396): Increased item price from 2,147,483,647 -> 9,223,372,036,854,775,807 points.
 - [3.9.12](Changelog#3912): Added a death message for this effect.
-- [3.9.13](Changelog#3913): Fixed game crashing when this effect is applied or holding an [Uno Reverse Card](_Uno-Reverse-Card) because I'm stupi
-- [3.15.0](Changelog#3150): Effect damage deals 4% less damage per each armor point.
+- [3.9.13](Changelog#3913): Fixed game crashing when holding this item or having the [Uno Reverse](_Uno-Reverse) effect applied because I'm stupi
+- [3.15.0](Changelog#3150): Holding this item deals 4% less damage to attacking entities per each armor point.
+- [4.2.0](Changelog#420): Removed item from the [Market](_Market).

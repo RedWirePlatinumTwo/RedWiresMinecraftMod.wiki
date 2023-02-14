@@ -19,7 +19,7 @@
 - Max stack size: 64
 # Change History
 - [1.13.0](Changelog#1130): Introduced item.
-- [1.14.0](Changelog#1140): Item is no longer edible.
+- [1.14.0](Changelog#1140): The item is no longer edible.
 - [2.8.0](Changelog#280): Added an alternate crafting recipe.
 - [2.13.6](Changelog#2136): Renamed item to "Godly Apple"
 - [2.13.6](Changelog#2136): Replaced the [Apple](https://minecraft.fandom.com/wiki/Apple) in the crafting recipe to an [Enchanted Golden Apple](https://minecraft.fandom.com/wiki/Enchanted_Golden_Apple).

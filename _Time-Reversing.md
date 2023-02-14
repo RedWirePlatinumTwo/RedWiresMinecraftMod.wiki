@@ -10,3 +10,7 @@
 - [2.15.0](Changelog#2150): Introduced effect.
 - [2.15.1](Changelog#2151): The effect no longer increases its own time.
 - [2.16.0](Changelog#2160): This effect can now be brewed with an [Hourglass](_Brewing-Items#Hourglass)
+- [2.16.3](Changelog#2163): Changed effect icon to the [Hourglass icon](_Brewing-Items#Hourglass).
+- [3.3.3](Changelog#333): This effect now also reverses the time of [Item Duping](_Item-Duping), [Agony](_Agony) and [Uno Reverse](_Uno-Reverse).
+- [3.4.0](Changelog#340): This effect increases the [Frozen](_Frozen) effect time.
+- [4.2.0](Changelog#420): This effect no longer reverses the time of [Death Countdown](_Death-Countdown).

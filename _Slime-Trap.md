@@ -17,6 +17,6 @@
 - [3.11.0](Changelog#3110): Changed block to show the front part as an item.
 - [3.11.2](Changelog#3112): Improved block hitbox.
 - [3.13.6](Changelog#3136): Fixed block from potentially naturally spawning in the world.
-- [3.16.1](Changelog#3161): block can now be broken faster with [Pickaxes](https://minecraft.fandom.com/wiki/Pickaxe).
+- [3.16.1](Changelog#3161): The block can now be broken faster with [Pickaxes](https://minecraft.fandom.com/wiki/Pickaxe).
 - [4.2.0](Changelog#420): Changed crafting recipe for the block.
 - [4.2.0](Changelog#420): Decreased [Slowness](https://minecraft.fandom.com/wiki/Slowness) II duration after stepping on the block from 20s -> 5s.

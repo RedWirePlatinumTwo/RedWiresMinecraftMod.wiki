@@ -8,3 +8,8 @@
 - Used as bullets for the [Sniper](_Sniper)
 # Stats
 - Max Stack Size: 64
+# Change History
+- [3.0.0](Changelog#300): Introduced item.
+- [3.18.0](Changelog#3180): The crafting recipe for this item now includes gunpowder in the middle.
+- [3.19.0](Changelog#3190): Added a model for the item.
+- [3.19.0](Changelog#3190): Made the "bullet" part of the sniper bullet a pixel longer.

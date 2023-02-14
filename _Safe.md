@@ -28,4 +28,4 @@
 - [3.18.1](Changelog#3181): The submit button in the block GUI no longer needs to be pressed twice to access the storage.
 - [3.18.1](Changelog#3181): Changed the block password GUI.
 - [3.18.4](Changelog#3184): Changed block to only be destroyed by accessing the storage and clicking the "break block" button.
-- [3.19.0
+- [3.19.0](Changelog#3190): Slightly improved the block appearance. 

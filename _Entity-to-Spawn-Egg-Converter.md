@@ -12,8 +12,8 @@
 # Change History
 - [2.13.0](Changelog#2130): Introduced item.
 - [3.3.0](Changelog#330): Added item to the [Market](_Market) for 2,147,483,647 points.
-- [3.8.4](Changelog#384): Item will only attempt to convert living entities into spawn eggs.
+- [3.8.4](Changelog#384): The item will only attempt to convert living entities into spawn eggs.
 - [3.9.6](Changelog#396): Increased item price from 2,147,483,647 -> 9,223,372,036,854,775,807 points.
 - [4.2.0](Changelog#420): Removed item from the [Market](_Market).
 - [4.2.7](Changelog#427): Improved the spawn egg conversion method.
-- [4.2.8](Changelog#428): Item no longer affects players.
+- [4.2.8](Changelog#428): The item no longer affects players.

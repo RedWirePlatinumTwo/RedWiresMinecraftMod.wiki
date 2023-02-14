@@ -9,7 +9,7 @@
 - Max stack size: 64
 # Change History
 - [1.0.3](Changelog#103): Modified the item texture to make it symmetrical.
-- [1.8.6](Changelog#186): Item texture is now *completely* symmetrical.
+- [1.8.6](Changelog#186): The item texture is now *completely* symmetrical.
 - [1.11.0](Changelog#1110): Changed registry name to `cooked_egg`.
 - [2.6.4](Changelog#264): Decreased saturation from 0.6 -> 0.35.
 - [3.10.4](Changelog#3.10.4): Changed the registry name... again??

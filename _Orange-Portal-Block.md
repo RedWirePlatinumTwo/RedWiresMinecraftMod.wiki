@@ -18,5 +18,5 @@
 - [3.12.0](Changelog#3120): Players can only teleport in portals they placed down.
 - [3.12.1](Changelog#3121): Fixed inconsistency with player launching on teleportation, *but* launching only works if the player isn't in creative mode.
 - [3.13.4](Changelog#3134): Improved block launch velocity.
-- [3.19.0](Changelog#3190): Block now uses a flat block model instead of a pressure plate model. 
+- [3.19.0](Changelog#3190): The block now uses a flat block model instead of a pressure plate model. 
 - [4.2.5](Changelog#425): Fixed issue where players would be granted temporarily fall damage immunity if they hardly got launched or didn't get launched at all.

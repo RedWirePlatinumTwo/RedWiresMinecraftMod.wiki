@@ -6,3 +6,8 @@
 ![agony recipe](https://user-images.githubusercontent.com/85127483/201575701-3c4da82e-6bf4-47cf-8311-4d2a05ff8266.png)
 # Description
 - If you take damage, you'll constantly take that damage every 0.5s until the effect wears off or until you die. Also ignores armor.
+# Change History
+- [3.2.2](Changelog#322): Introduced effect. 
+- [3.3.3](Changelog#333): This effect is affected by [Time Reversing](_Time-Reversing) and [Infinite Time](_Infinite-Time).
+- [3.9.12](Changelog#3912): Added a death message for this effect.
+- [3.10.0](Changelog#3100): This effect can now be brewed with [Omori with a gun](_Brewing-Items#Omori-with-a-gun)

@@ -13,4 +13,4 @@
 - [2.15.2](Changelog#2152): Having the [Time Reversing](_Time-Reversing) effect and this effect applied simultaneously previously made it impossible to stop flying. The "automatically flying when mid-air" thing was disabled as a work-around.
 - [2.15.3](Changelog#2153): Fixed issue again with [Time Reversing](_Time-Reversing) and this effect being applied, re-enabling the "automatically flying when mid-air" feature.
 - [3.0.0](Changelog#300): Nullified fall damage for all entities instead of just the player when applied.
-- [3.5.0](Changelog#350): This effect will *only* not attempt to make you fly mid-air if you have the [Time Reversing](_Time-Reversing) or [Infinite Time](_Infinite Time) effect applied.
+- [3.5.0](Changelog#350): This effect will *only* not attempt to make you fly mid-air if you have the [Time Reversing](_Time-Reversing) or [Infinite Time](_Infinite-Time) effect applied.

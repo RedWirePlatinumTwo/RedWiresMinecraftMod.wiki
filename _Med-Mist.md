@@ -21,3 +21,4 @@
 - [3.1.5](Changelog#315): Any entity has a chance to drop this item instead of just monsters.
 - [3.1.7](Changelog#317): Entities can no longer drop this item as it is now craftable.
 - [3.2.9](Changelog#329): Changed the crafting recipe for the item.
+- [4.2.10](Changelog#4210): Item will (most of the time) stop the burp sound from playing after usage.

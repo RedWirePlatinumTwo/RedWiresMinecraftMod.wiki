@@ -16,6 +16,6 @@
 - [1.5.0](Changelog#150): Introduced item.
 - [1.6.0](Changelog#160): Slightly increased the sand spawn height.
 - [2.6.0](Changelog#260): The [Infinity](https://minecraft.fandom.com/wiki/Infinity) enchantment applies to this item.. sort of.
-- [3.4.1](Changelog#341): Item will only replace air blocks with sand.
+- [3.4.1](Changelog#341): The item will only replace air blocks with sand.
 - [3.4.1](Changelog#341): Changed projectile texture to a sand block.
 - [3.9.7](Changelog#397): Reverted "sand only replacing air blocks" change.

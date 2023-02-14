@@ -9,3 +9,9 @@
 - Unfortunately, because the "bounce" part relies on MCreator's "Entity falls" procedure, you can only bounce with Slime Boots in Survival mode and without things that nullify fall damage
 # Stats
 - Max Stack Size: 1
+# Change History
+- [3.12.0](Changelog#3120): Introduced item.
+- [3.12.1](Changelog#3121): When equipped, the item can bounce when launched from portals, at the cost of only being able to bounce in survival mode.
+- [3.13.0](Changelog#3130): Crouching when bouncing simply stops the bouncing and doesn't make you deal fall damage.
+- [3.13.4](Changelog#3134): Improved bouncing with item equipped and reverting the change in 3.13.0
+- [3.13.8](Changelog#3138): Fixed slime sound sometimes playing more than once.

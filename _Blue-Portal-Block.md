@@ -9,3 +9,13 @@
 - Max Stack Size: 64
 - Hardness: 1
 - Blast Resistance: 10
+# Change History
+- [3.11.0](Changelog#3110): Introduced block.
+- [3.11.1](Changelog#3111): Fixed bug where placing down this block where the same block previously had been makes it destroy itself.
+- [3.11.2](Changelog#3112): Improved block cooldown after being teleported.
+- [3.11.2](Changelog#3112): Players can now get launched from this block on teleportation.
+- [3.12.0](Changelog#3120): Players can only teleport in portals they placed down.
+- [3.12.1](Changelog#3121): Fixed inconsistency with player launching on teleportation, *but* launching only works if the player isn't in creative mode.
+- [3.13.4](Changelog#3134): Improved block launch velocity.
+- [3.19.0](Changelog#3190): Block now uses a flat block model instead of a pressure plate model. 
+- [4.2.5](Changelog#425): Fixed issue where players would be granted temporarily fall damage immunity if they hardly got launched or didn't get launched at all.

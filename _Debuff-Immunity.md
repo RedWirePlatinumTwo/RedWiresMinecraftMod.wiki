@@ -11,3 +11,4 @@
 - [1.13.0](Changelog#1130): Introduced effect.
 - [2.8.0](Changelog#280): This effect now removes the [Seizure](_Seizure) effect.
 - [2.11.0](Changelog#2110): The effect no longer removes [Bad Omen](https://minecraft.fandom.com/wiki/Bad_Omen).
+- [2.16.0](Changelog#2160): Changed potion color to represent the [Godly Apple](_Godly-Apple).

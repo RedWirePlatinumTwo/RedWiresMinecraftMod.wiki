@@ -10,3 +10,9 @@
 * [Flying](_Flying)
 # Stats
 - Max Stack Size: 1
+# Change History
+- [1.7.10](Changelog#11710): This item now works in your off-hand.
+- [2.4.0](Changelog#240): Non-players holding this item will also get the item effects.
+- [3.9.12](Changelog#3912): Added a death message for this effect.
+- [3.9.13](Changelog#3913): Fixed game crashing when this effect is applied or holding an [Uno Reverse Card](_Uno-Reverse-Card) because I'm stupi
+- [3.15.0](Changelog#3150): Effect damage deals 4% less damage per each armor point.

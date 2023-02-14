@@ -16,4 +16,4 @@
 # Change History
 - [3.16.0](Changelog#3160): Introduced block.
 - [3.16.1](Changelog#3161): block can now be broken faster with [Pickaxes](https://minecraft.fandom.com/wiki/Pickaxe).
-- [3.19.0]Changelog#3190): Significantly improved block appearance.
+- [3.19.0](Changelog#3190): Significantly improved block appearance.

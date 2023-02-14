@@ -43,3 +43,4 @@
 - [3.8.4](Changelog#384): Added several other blocks that the item cannot replace.
 - [3.10.3](Changelog#3103): Item can no longer break blocks
 - [3.10.3](Changelog#3103): Replacing blocks with this item now works by left-clicking on it instead of right-clicking.
+- [4.2.0](Changelog#420): Added [safes](_safe), [trash](_trash), [market blocks](_market), [time bombs](_time-bomb), and [reforgers](_reforger) to the list of blocks that cannot be replaced by this item.

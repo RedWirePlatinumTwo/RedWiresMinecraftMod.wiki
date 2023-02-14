@@ -72,3 +72,20 @@
 - Max Stack Size: 64
 - Hardness: 1.5
 - Blast Resistance: 10
+# Change History
+- [3.17.0](Changelog#3170): Introduced block, replacing the `/shop` command.
+- [3.18.0](Changelog#3180): The block's ShopItem NBT value will reset to 0 if below 0 or above the maximum amount of shop items - 1.
+- [3.18.0](Changelog#3180): Changed a majority of textboxes to labels in the blocks GUIs.
+- [3.18.2](Changelog#3182): Fixed bug where [Smooth Stone](https://minecraft.fandom.com/wiki/Smooth_Stone) doesn't show up in the shop list and shows [Cobblestone](https://minecraft.fandom.com/wiki/Cobblestone) a second time.
+- [3.18.2](Changelog#3182): The block will now save the last shop item you looked at instead of having to click the arrows to get back to that specific item. 
+- [4.1.0](Changelog#410): Removed [Blaze Powder](https://minecraft.fandom.com/wiki/Blaze_Powder) from the shop list.
+- [4.1.1](Changelog#411): Flipped the top block texture upside down.
+- [4.1.1](Changelog#411): The block can now rotate to face you upon being placed.
+- [4.2.0](Changelog#420): The crafting recipe for the block uses any planks instead of oak planks.
+- [4.2.0](Changelog#420): Removed all OP items that I jokingly added to the shop list.
+- [4.2.0](Changelog#420): Removed the Points-Per-Minute system.
+- [4.2.0](Changelog#420): Removed a majority of chat feedbacks that appear when clicking on a button when it was still the `/shop` command.
+- [4.2.6](Changelog#426): Slightly changed the text in one of the block's GUIs for clarification.
+- [4.2.14](Changelog#4214): The multiplier price modifier now rounds itself to the nearest multiple of 5.
+- [4.2.15](Changelog#4215): Increased multiplier price modifier round number from 5 -> 10.
+- [4.3.0](Changelog#430): 

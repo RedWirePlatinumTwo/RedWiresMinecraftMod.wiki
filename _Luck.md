@@ -5,4 +5,4 @@
 # Change History
 - [1.14.0](Changelog#1140): Introduced potion.
 - [4.2.0](Changelog#420): Removed potion.
-- [4.3.0](Changelog#430: Re-added potion.
+- [4.3.0](Changelog#430): Re-added potion.

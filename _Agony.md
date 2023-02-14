@@ -10,4 +10,7 @@
 - [3.2.2](Changelog#322): Introduced effect. 
 - [3.3.3](Changelog#333): This effect is affected by [Time Reversing](_Time-Reversing) and [Infinite Time](_Infinite-Time).
 - [3.9.12](Changelog#3912): Added a death message for this effect.
-- [3.10.0](Changelog#3100): This effect can now be brewed with [Omori with a gun](_Brewing-Items#Omori-with-a-gun)
+- [3.10.0](Changelog#3100): This effect can now be brewed with [Omori with a gun](_Brewing-Items#Omori-with-a-gun).
+- [3.15.0](Changelog#3150): This effect deals less damage based on armor.
+- [4.2.0](Changelog#420): Reverted 3.15.0 because funni.
+- [4.2.2](Changelog#422): Fixed bug where the effect would do its thing even *without* having the effect applied.

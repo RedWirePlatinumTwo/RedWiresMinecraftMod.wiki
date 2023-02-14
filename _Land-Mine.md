@@ -17,5 +17,5 @@
 - [3.1.10](Changelog#3110-1): Explosions will cause other land mines nearby to explode with a 0.25s delay instead of instantly due to the game easily being able to crash.
 - [3.11.0](Changelog#3110): Changed block to show the front part as an item.
 - [3.11.2](Changelog#3112): Improved block hitbox.
-- [3.16.1](Changelog#3161): block can now be broken faster with [Pickaxes](https://minecraft.fandom.com/wiki/Pickaxe).
+- [3.16.1](Changelog#3161): The block can now be broken faster with [Pickaxes](https://minecraft.fandom.com/wiki/Pickaxe).
 - [4.2.0](Changelog#420): Changed crafting recipe for the block.

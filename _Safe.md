@@ -4,7 +4,7 @@
 ![code gui](https://user-images.githubusercontent.com/85127483/202040695-f9a0d694-f3a7-4e35-b44e-558509e35a9c.png)
 ![safe storage gui](https://user-images.githubusercontent.com/85127483/202040601-4154665b-8133-46ec-ae14-f67faba3fb31.png)
 # Obtaining
-- This block is obtainable with 8 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) and 1 [Trapped Chest](https://minecraft-archive.fandom.com/wiki/Trapped_Chest) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
+- This block is obtainable with 8 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) and 1 [Trapped Chest](https://minecraft.fandom.com/wiki/Trapped_Chest) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 
 ![safe recipe](https://user-images.githubusercontent.com/85127483/201558168-b5d2fc45-f6a9-432d-b1d2-dfcc54651e94.png)
 # Mechanic
@@ -14,3 +14,12 @@
 - Max Stack Size: 64
 - Hardness: -1
 - Blast Resistance: 10
+# Change History
+- [3.14.0](Changelog#3140): Introduced block.
+- [3.15.0](Changelog#3150): Block can now be used to store items instead of just to power redstone.
+- [3.15.0](Changelog#3150): Block cannot be broken unless powered.
+- [3.15.0](Changelog#3150): Changed block sound from Stone to Metal.
+- [3.15.1](Changelog#3151): Slightly changed the position of dropped blocks.
+- [3.16.0](Changelog#3160): Passwords entered in this block will save when destroyed.
+- [3.16.1](Changelog#3161): Brightened block texture.
+- [3.16.3](Changelog#3153): Changed [Iron Key](_Iron-Key) in the crafting recipe for this block with a [Trapped Chest](https://minecraft.fandom.com/wiki/Trapped_Chest).

@@ -13,6 +13,6 @@
 # Change History
 - [3.0.0](Changelog#300): Introduced item.
 - [3.1.4](Changelog#314): Fixed a _MAJOR_ miscalculation that I was making when calculating ranged weapon damage, decreasing damage from 160 -> 20.
-- [3.1.9](Changelog#319): Item is now affected by the [weaponspam](_weaponspam) command.
+- [3.1.9](Changelog#319): The item is now affected by the [weaponspam](_weaponspam) command.
 - [3.18.3](Changelog#3183): Decreased damage from 20 -> 10.
 - [4.3.0](Changelog#430): Improved item texture.

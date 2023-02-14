@@ -8,3 +8,6 @@
 - Removes most Debuffs from you (excluding [Bad Omen](https://minecraft.fandom.com/wiki/Bad_Omen)). Instant effect potions will still effect you, such as [Instant Damage](https://minecraft.fandom.com/wiki/Instant_Damage).
 - If [immunityNeutrality](_immunityNeutrality) is disabled, it can cancel out [Buff Immunity](_Buff%20Immunity) if this effect is applied beforehand.
 # Change History
+- [1.13.0](Changelog#1130): Introduced effect.
+- [2.8.0](Changelog#280): This effect now removes the [Seizure](_Seizure) effect.
+- [2.11.0](Changelog#2110): The effect no longer removes [Bad Omen](minecraft.fandom.com/wiki/Bad_Omen).

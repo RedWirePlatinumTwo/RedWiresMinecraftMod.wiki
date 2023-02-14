@@ -6,3 +6,5 @@
 - Can be used to craft some items that you would normally would only be able to access with commands or in creative mode. For recipes, [click this](_craftSpecialItems%20Recipes)
 # Stats
 - Max Stack Size: 64
+# Change History
+- [3.9.0](Changelog#390): Introduced item.

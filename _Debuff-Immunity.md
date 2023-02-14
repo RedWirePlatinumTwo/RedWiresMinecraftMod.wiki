@@ -10,4 +10,4 @@
 # Change History
 - [1.13.0](Changelog#1130): Introduced effect.
 - [2.8.0](Changelog#280): This effect now removes the [Seizure](_Seizure) effect.
-- [2.11.0](Changelog#2110): The effect no longer removes [Bad Omen](https://minecraft.fandom.com/wiki/Bad_Omen).
+- [2.11.0](Changelog#2110): The effect no longer removes [Bad Omen](minecraft.fandom.com/wiki/Bad_Omen).

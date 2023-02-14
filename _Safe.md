@@ -16,8 +16,8 @@
 - Blast Resistance: 10
 # Change History
 - [3.14.0](Changelog#3140): Introduced block.
-- [3.15.0](Changelog#3150): Block can now be used to store items instead of just to power redstone.
-- [3.15.0](Changelog#3150): Block cannot be broken unless powered.
+- [3.15.0](Changelog#3150): The block can now be used to store items instead of just to power redstone.
+- [3.15.0](Changelog#3150): The block cannot be broken unless powered.
 - [3.15.0](Changelog#3150): Changed block sound from Stone to Metal.
 - [3.15.1](Changelog#3151): Slightly changed the position of dropped blocks.
 - [3.16.0](Changelog#3160): Passwords entered in this block will save when destroyed.

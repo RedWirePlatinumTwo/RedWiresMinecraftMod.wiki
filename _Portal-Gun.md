@@ -18,4 +18,4 @@
 - [3.11.0](Changelog#3110): Introduced item.
 - [3.11.2](Changelog#3112): Slightly improved portal placing.
 - [3.12.0](Changelog#3120): Decreased cooldown from 1s -> 0.5s.
-- [3.12.0](Changelog#3120): Item projectiles now float.
+- [3.12.0](Changelog#3120): The item projectiles now float.

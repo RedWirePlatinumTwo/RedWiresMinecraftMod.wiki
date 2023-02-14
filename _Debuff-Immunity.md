@@ -7,3 +7,4 @@
 # Description
 - Removes most Debuffs from you (excluding [Bad Omen](https://minecraft.fandom.com/wiki/Bad_Omen)). Instant effect potions will still effect you, such as [Instant Damage](https://minecraft.fandom.com/wiki/Instant_Damage).
 - If [immunityNeutrality](_immunityNeutrality) is disabled, it can cancel out [Buff Immunity](_Buff%20Immunity) if this effect is applied beforehand.
+# Change History

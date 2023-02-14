@@ -9,3 +9,5 @@
 - Can _not_ be bridged over with an [Auto-Bridger](_Auto-Bridger).
 # Stats
 - Max Stack Size: 1
+# Change History
+- [4.3.0](Changelog#430): Introduced item.

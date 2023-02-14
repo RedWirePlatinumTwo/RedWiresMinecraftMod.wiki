@@ -25,6 +25,7 @@
 - [3.5.0](Changelog#350): Decreased durability from 100 -> 50.
 - [3.5.0](Changelog#350): Increased cooldown from 0.5s -> 1s.
 - [3.5.0](Changelog#350): Item can no longer break blocks.
+- [3.5.0](Changelog#350): Item now can only be used in your main-hand.
 - [3.6.0](Changelog#360): *Actually* increased cooldown instead of just the cooldown display.
 - [3.8.0](Changelog#380): ...somehow I disabled the cooldown entirely.
 - [3.9.12](Changelog#3912): Changed death message if you died while using this item.

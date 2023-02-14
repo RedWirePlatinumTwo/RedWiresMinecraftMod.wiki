@@ -10,5 +10,5 @@
 - Max Stack Size: 1
 # Changelog
 - [3.8.0](Changelog#380): Introduced item.
-- [3.9.8](Changelog#398): Item can now also be used to open Iron [Trapdoors](https://minecraft.fandom.com/wiki/Trapdoor).
+- [3.9.8](Changelog#398): The item can now also be used to open Iron [Trapdoors](https://minecraft.fandom.com/wiki/Trapdoor).
 - [3.13.8](Changelog#3138): Fixed Iron Door/Iron Trapdoor sounds playing more than once.

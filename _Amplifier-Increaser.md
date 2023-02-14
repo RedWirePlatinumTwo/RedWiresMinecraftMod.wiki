@@ -7,3 +7,6 @@
 # Description
 - Increases the amplifier of all effects (that are effected by amplifiers) by the level of this effect.
 - This effect is instant.
+# Change History
+- [2.16.0](Changelog#2160): Introduced effect. 
+- [3.3.3](Changelog#333): This effect now applies to [Uno Reverse](_Uno-Reverse).

@@ -15,6 +15,8 @@
 - [3.0.0](Changelog#300): Introduced item.
 - [3.1.7](Changelog#317): The crafting recipe for this item uses more [Bandages](_Bandage) and less [Iron Ingots](https://minecraft.fandom.com/wiki/iron_ingot).
 - [3.6.3](Changelog#363): Item now fully restores health instead of just setting your health to 20.
+- [3.11.0](Changelog#3110): Decreased consume time from 10s -> 5s.
 - [4.2.9](Changelog#429): If this item was used and no health was restored, you get 1 of this item back.
 - [4.2.10](Changelog#4210): 4.2.9 no longer applies when in creative mode.
 - [4.2.10](Changelog#4210): Using this item will (most of the time) stop the burp sound from playing after usage.
+- [4.2.10](Changelog#4210): Added sounds while using this item.

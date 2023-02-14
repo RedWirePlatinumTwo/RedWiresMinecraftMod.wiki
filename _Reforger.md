@@ -28,3 +28,7 @@
 - Max Stack Size: 64
 - Hardness: 1
 - Blast Resistance: 10
+# Change History
+- [4.1.0](Changelog#410): Introduced block.
+- [4.1.1](Changelog#411): Flipped the top block texture upside down.
+- [4.1.1](Changelog#411): Changed one of the block side textures.

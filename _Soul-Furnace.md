@@ -13,3 +13,13 @@
 - Hardness: 3.5
 - Blast Resistance: 10
 - Luminance: 13
+# Change History
+- [3.18.0](Changelog#3180): Introduced block, replacing the `/autosmelt` command.
+- [3.18.1](Changelog#3181): Fixed block not properly counting items when smelting.
+- [3.18.1](Changelog#3181): Added a fuel label. 
+- [3.18.5](Changelog#3185): The block now exclusively uses [Coal](https://minecraft.fandom.com/wiki/Coal), [Charcoal](https://minecraft.fandom.com/wiki/Charcoal), and [Coal](https://minecraft.fandom.com/wiki/Coal) as fuel.
+- [3.19.0](Changelog#3190): Due to complications with the fuel system, I just removed it entirely. So no fuel, only smelting.
+- [3.19.1](Changelog#3191): The block now properly drops itself.
+- [4.0.2](Changelog#402): Fixed some smelting issues.
+- [4.1.0](Changelog#410): Changed block GUI appearance.
+- [4.2.5](Changelog#425): Added [Mod Item](_Mod-Item) to the block crafting recipe.

@@ -29,3 +29,17 @@
 # Stats
 - Max Stack Size: 1
 - Durability: 384
+# Change History
+- [1.3.0](Changelog#130): Introduced item.
+- [1.4.0](Changelog#140): Using this item will give you the block that was replaced.
+- [1.4.0](Changelog#140): Added a crafting recipe.
+- [1.4.1](Changelog#141): Item can only be used if the item in the last slot of your hotbar is a valid block.
+- [1.4.1](Changelog#141): Decreased durability from inf -> 384.
+- [1.4.2](Changelog#142): Item can no longer be used on [Beds](https://minecraft.fandom.com/wiki/Bed) or [Doors](https://minecraft.fandom.com/wiki/Doors).
+- [1.7.0](Changelog#170): Item cannot be used if the block to replace and the block in the last slot of your hotbar are the same block.
+- [2.6.2](Changelog#262): Item can no longer replace bedrock.
+- [3.1.8](Changelog#318): I decided to revert the change in 2.6.2 and 1.4.1 because... god knows why
+- [3.5.1](Changelog#351): Reverted the reversion in 3.1.8.
+- [3.8.4](Changelog#384): Added several other blocks that the item cannot replace.
+- [3.10.3](Changelog#3103): Item can no longer break blocks
+- [3.10.3](Changelog#3103): Replacing blocks with this item now works by left-clicking on it instead of right-clicking.

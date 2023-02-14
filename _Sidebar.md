@@ -78,7 +78,6 @@ Table of Contents
    - [Frozen](_Frozen)
    - [Item Duping](_Item-Duping)
    - [Time Reversing](_Time-Reversing)
-   - [Infinite Time](_Infinite-Time)
    - [Death Countdown](_Death-Countdown)
    - [Death Pushback](_Death-Pushback)
    - [Amplifier Increaser](_Amplifier-Increaser)

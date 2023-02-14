@@ -3,7 +3,7 @@
 # Obtaining
 - This effect can be obtained with an [Uno Reverse card](_Uno-Reverse-Card) and an Awkward Potion
 
-![agony recipe](https://user-images.githubusercontent.com/85127483/201575701-3c4da82e-6bf4-47cf-8311-4d2a05ff8266.png)
+![uno reverse potion recipe](https://user-images.githubusercontent.com/85127483/218876809-267f5688-8322-4409-81c1-2e836ce16f19.png)
 # Description
 - Has the same mechanic as holding an [Uno Reverse card](Uno-Reverse-Card), except amplifiers multiply damage that entities take if they damage you.
 # Change History

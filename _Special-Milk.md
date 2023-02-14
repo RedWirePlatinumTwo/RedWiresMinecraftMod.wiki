@@ -9,3 +9,8 @@
 # Stats
 - Max Stack Size: 1
 - Item description: "its not cum i swear"
+# Change History
+- [4.2.0](Changelog#420): Introduced item.
+- [4.2.1](Changelog#421): Consuming this item properly leaves a bucket.
+- [4.2.9](Changelog#429): Changed consume sounds from eating to drinking. 
+- [4.2.10](Changelog#4210): Item will (most of the time) stop the burp sound from playing after usage.

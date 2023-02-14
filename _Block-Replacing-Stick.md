@@ -41,6 +41,7 @@
 - [3.1.8](Changelog#318): I decided to revert the change in 2.6.2 and 1.4.1 because... god knows why
 - [3.5.1](Changelog#351): Reverted the reversion in 3.1.8.
 - [3.8.4](Changelog#384): Added several other blocks that the item cannot replace.
+- [3.10.2](Changelog#3102): Block to replace is now based on your off-hand instead of the last slot of your hotbar.
 - [3.10.3](Changelog#3103): Item can no longer break blocks
 - [3.10.3](Changelog#3103): Replacing blocks with this item now works by left-clicking on it instead of right-clicking.
 - [4.2.0](Changelog#420): Added [safes](_safe), [trash](_trash), [market blocks](_market), [time bombs](_time-bomb), and [reforgers](_reforger) to the list of blocks that cannot be replaced by this item.

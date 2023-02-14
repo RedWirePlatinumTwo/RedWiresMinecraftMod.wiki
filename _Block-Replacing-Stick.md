@@ -7,7 +7,7 @@
 # Mechanic
 - Replaces most blocks with the block in your off-hand by left-clicking on it.
 - The following are the blocks that will NOT be replaced by this item:
-1. [End portal frames](https://minecraft.fandom.com/wiki/End_Portal_Frame) (and the [portal blocks](https://minecraft.fandom.com/wiki/End_Portal_(block)))
+    1. [End portal frames](https://minecraft.fandom.com/wiki/End_Portal_Frame) (and the [portal blocks](https://minecraft.fandom.com/wiki/End_Portal_(block)))
 2. [Nether portal blocks](https://minecraft.fandom.com/wiki/Nether_Portal_(block))
 3. [Pistons](https://minecraft.fandom.com/wiki/Piston)
 4. [Mob Spawners](https://minecraft.fandom.com/wiki/Spawner)

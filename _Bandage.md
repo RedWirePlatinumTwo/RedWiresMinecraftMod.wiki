@@ -23,3 +23,4 @@
 - [4.2.9](Changelog#429): If this item was used and no health was restored, you get 1 of this item back.
 - [4.2.10](Changelog#4210): 4.2.9 no longer applies when in creative mode.
 - [4.2.10](Changelog#4210): Using this item will (most of the time) stop the burp sound from playing after usage.
+- [4.2.10](Changelog#4210): Added sounds while using this item.

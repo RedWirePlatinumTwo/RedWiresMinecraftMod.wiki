@@ -1,2 +1,6 @@
 # Description
 - If disabled, your points will reset to 0, your block mining price will reset to 5, and entity killing price will reset to 10 on death.
+# Change History
+- [2.4.9](Changelog#249): Replaced keepCoins with keepPoints.
+- [3.18.2](Changelog#3182): Dying will also reset PointsToCollect (a deprecated variable) to 0.
+- [4.2.15](Changelog#4215): Dying will additionally reset the block mining and entity killing prices back to their default values.

@@ -28,4 +28,4 @@
 - [3.6.0](Changelog#360): *Actually* increased cooldown instead of just the cooldown display.
 - [3.8.0](Changelog#380): ...somehow I disabled the cooldown entirely.
 - [3.9.12](Changelog#3912): Changed death message if you died while using this item.
-- [3.13.8](Changelog#3138]: Fixed teleportation SFX sometimes playing more than once at a time.
+- [3.13.8](Changelog#3138): Fixed teleportation SFX sometimes playing more than once at a time.

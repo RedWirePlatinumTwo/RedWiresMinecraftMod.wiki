@@ -14,3 +14,4 @@
 - [3.3.3](Changelog#333): This effect now removes the [Agony](_Agony) effect.
 - [3.4.0](Changelog#340): This effect now removes the [Frozen](_Frozen) effect.
 - [4.3.2](Changelog#432): The effect is now instant instead of timed.
+- [4.3.2](Changelog#432): Reverted 2.11.0.

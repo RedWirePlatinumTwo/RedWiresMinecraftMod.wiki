@@ -21,3 +21,4 @@
 - [3.9.13](Changelog#3913): Fixed game crashing when holding this item or having the [Uno Reverse](_Uno-Reverse) effect applied because I'm stupi
 - [3.15.0](Changelog#3150): Holding this item deals 4% less damage to attacking entities per each armor point.
 - [4.2.0](Changelog#420): Removed item from the [Market](_Market).
+- [4.3.2](Changelog#432): Armor reduction is based on the attacked entity's armor instead of your own.

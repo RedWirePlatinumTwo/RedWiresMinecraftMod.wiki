@@ -22,3 +22,4 @@
 - [3.3.6](Changelog#336): Fixed the effect showing the wrong message on death.
 - [3.3.7](Changelog#337): *Actually* fixed it.
 - [3.9.4](Changelog#394): Added a death message for this effect.
+- [3.9.12](Changelog#3912): Modified the death message.

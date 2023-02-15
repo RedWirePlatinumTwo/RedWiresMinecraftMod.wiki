@@ -31,3 +31,4 @@
 - [3.15.0](Changelog#3150): This item deals slightly less damage based on armor.
 - [3.19.2](Changelog#3192): Players can no longer stack laxative damage onto other players.
 - [4.2.1](Changelog#421): Removed the slight saturation that this item gave.
+- [4.3.2](Changelog#432): Reverted 3.15.0.

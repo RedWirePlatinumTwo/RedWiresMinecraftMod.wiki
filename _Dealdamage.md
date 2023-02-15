@@ -5,3 +5,6 @@
 # Description
 - Deals `[dmg]` to the given `[entity]`(s).
 - Requires cheats: yes
+# Change History
+- [3.10.0](Changelog#3100): Introduced command.
+- [3.15.0](Changelog#3150): Added the `ignorearmor` parameter.

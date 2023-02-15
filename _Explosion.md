@@ -4,3 +4,5 @@
 # Description
 - Creates an explosion at `[pos]` with an explosion power of `[explosionpower]`.
 - Requires cheats: yes
+# Change History
+- [3.13.0](Changelog#3130): Introduced command.

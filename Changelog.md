@@ -26,6 +26,7 @@ Uhh.. it's been a minute, aha.
 - Added a [setforgedata](_setforgedata) command.
 - Thick and Mundane potions can be re-brewed into Awkward potions with a [Nether Wart](https://minecraft.fandom.com/wiki/Nether_Wart).
 - The [Repair torch](_Repair-Torch) no longer can repair [Med-Mists](_Med-Mist).
+- Decreased max health of [Grenade Entity](_Grenade-Entity) from 99 -> 1.
 # 4.2.16
 - Added a confirmation GUI when using the [back command](_back).
 - Made the message that appears if using /back but you haven't died slightly more threatening.

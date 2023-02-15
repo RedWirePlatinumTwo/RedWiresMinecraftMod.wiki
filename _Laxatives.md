@@ -18,7 +18,11 @@
 - [2.4.8](Changelog#248): The item can be used on any entity.
 - [2.4.8](Changelog#248): Players can now consume this item.
 - [2.5.0](Changelog#250): The item is now craftable.
+- [2.5.0](Changelog#250): This item cannot be used on Withers or Ender Dragons because they are immune to effects.
+- [2.6.4](Changelog#264): Fixed some dumb bug to do with this item.
+- [2.16.0](Changelog#2160): Decreased crafing recipe quantity from 3 -> 1.
 - [3.6.0](Changelog#360): Withers can now be given this item.
 - [3.9.0](Changelog#390): Decreased chicken egg drops from 64 -> 16.
 - [3.9.11](Changelog#3911): This item can now damage u while u fard.
 - [3.9.11](Changelog#3911): Decreased stack count from 64 -> 1.
+- [3.9.12](Changelog#3912): 

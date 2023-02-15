@@ -4,3 +4,6 @@
 # Description
 - Changes the `[plrs]` canbuild value to `[bool]`.
 - Requires cheats: yes
+# Change History
+- [3.12.0](Changelog#3120): Introduced command.
+- [3.13.0](Changelog#3130): Fixed feedback message.

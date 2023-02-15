@@ -19,4 +19,6 @@
 - [2.4.8](Changelog#248): Players can now consume this item.
 - [2.5.0](Changelog#250): The item is now craftable.
 - [3.6.0](Changelog#360): Withers can now be given this item.
-- 
+- [3.9.0](Changelog#390): Decreased chicken egg drops from 64 -> 16.
+- [3.9.11](Changelog#3911): This item can now damage u while u fard.
+- [3.9.11](Changelog#3911): Decreased stack count from 64 -> 1.

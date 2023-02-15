@@ -7,3 +7,6 @@
 # Description
 - Effects the item that the given entities are holding in their main hand.
 - Requires cheats: yes
+# Change History
+- [3.3.0](Changelog#330): (Re)introduced command.
+- [3.13.0](Changelog#3130): The command now requires you specify what `entity` to affect.

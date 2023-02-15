@@ -14,3 +14,4 @@
 - [3.3.3](Changelog#333): This effect now also reverses the time of [Item Duping](_Item-Duping), [Agony](_Agony) and [Uno Reverse](_Uno-Reverse).
 - [3.4.0](Changelog#340): This effect increases the [Frozen](_Frozen) effect time.
 - [4.2.0](Changelog#420): This effect no longer reverses the time of [Death Countdown](_Death-Countdown).
+- [4.3.2](Changelog#432): Reverted 2.15.1 and 4.2.0.

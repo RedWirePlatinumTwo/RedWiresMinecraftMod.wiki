@@ -11,3 +11,4 @@
 - [2.11.0](Changelog#2110): Introduced effect.
 - [2.13.2](Changelog#2132): This effect now removes the [Item Duping](_Item-Duping) effect.
 - [3.3.3](Changelog#333): This effect now removes the [Uno Reverse](_Uno-Reverse) effect.
+- [4.3.2](Changelog#432): The effect is now instant instead of timed.

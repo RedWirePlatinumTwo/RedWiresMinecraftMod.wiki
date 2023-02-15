@@ -48,3 +48,4 @@
 ![zombie horse spawn egg](https://user-images.githubusercontent.com/85127483/202025899-57ee337f-3446-457f-8a49-6d3ae78690b2.png)
 ![zombie spawn egg](https://user-images.githubusercontent.com/85127483/202025901-66367dc5-224e-41c4-95af-7328097c4bce.png)
 ![zombie villager spawn egg](https://user-images.githubusercontent.com/85127483/202025902-b8fab3ae-e31d-460a-9256-1c88ed67da01.png)
+![soul furnace recipe](https://user-images.githubusercontent.com/85127483/218895001-f9715766-0751-4818-ac2a-15d0a7edc037.png)

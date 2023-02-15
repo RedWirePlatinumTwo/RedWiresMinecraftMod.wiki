@@ -10,3 +10,7 @@
 * [Regeneration](https://minecraft.fandom.com/wiki/Regeneration) 255
 * [Resistance](https://minecraft.fandom.com/wiki/Regeneration) 255
 - Because why not release your anger on block game.
+# Change History
+- [2.7.0](Changelog#270): Introduced gamerule.
+- [2.15.1](Changelog#2151): The effects obtained from this gamerule re-apply when you respawn.
+- [2.15.1](Changelog#2151): You will additionally get the [Time Reversing](_Time-Reversing) effect.

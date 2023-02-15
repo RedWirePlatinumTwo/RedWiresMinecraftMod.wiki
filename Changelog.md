@@ -4,7 +4,7 @@
 - Removed the immunityNeutrality gamerule.
 - Removed the Infinite Time effect.
 - [Time Reversing](_Time-Reversing) can once again reverse itself and [Death Countdown](_Death-Countdown).
-- Fixed issue where Uno Reverse Card + Uno Reverse effect armor damage reduction was based on *your* armor points instead of the attacking entity.
+- Fixed issue where the [Uno Reverse Card](_Uno-Reverse-Card) + [Uno Reverse](_Uno-Reverse) effect armor damage reduction was based on *your* armor points instead of the attacking entity.
 # 4.3.1
 - Added a death message string for `death.attack.fragility.player`.
 # 4.3.0

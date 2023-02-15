@@ -9,3 +9,12 @@
 - Max Stack Size: 64
 - Hardness: 0.5
 - Blast Resistance: 0.5
+# Change History
+- [1.12.0](Changelog#1120): Introduced block.
+- [2.4.10](Changelog#2410): Decreased Hardness and Blast Resistance of this block from 10 (default MCreator value) -> 0.5.
+- [3.10.5](Changelog#3105): Replaced all block SFX with fard with extra reverb.
+- [3.13.6](Changelog#3136): This block should no longer naturally generate in worlds.
+- [3.14.0](Changelog#3140): Changed block texture.
+- [3.16.1](Changelog#3161): This block can be broken faster with [Shovels](https://minecraft.fandom.com/wiki/Shovels)
+- [3.16.2](Changelog#3162): Changed the block SFX again.
+- [3.19.0](Changelog#3190): Added a model for the block.

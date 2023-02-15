@@ -5,3 +5,5 @@
 # Description
 - Changes the ForgeData `[nbtname]` within `[entity]` to `[boolval]`, `[numval]` or `[stringval]`.
 - Requires cheats: yes
+# Change History
+- [4.3.0](Changelog#430): Introduced command.

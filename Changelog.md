@@ -1,6 +1,6 @@
 # 4.3.2
 - [Laxatives](_Laxatives) will ignore armor on damage.
-- [Debuff Immunity](_Debuff Immunity) and [Buff-Immunity](_Buff-Immunity) effects are now instant instead of timed.
+- [Debuff Immunity](_Debuff-Immunity) and [Buff Immunity](_Buff-Immunity) effects are now instant instead of timed.
 - Removed the immunityNeutrality gamerule.
 - Removed the Infinite Time effect.
 - [Time Reversing](_Time-Reversing) can once again reverse itself and [Death Countdown](_Death-Countdown).

@@ -3,6 +3,8 @@
 - [Debuff Immunity](_Debuff-Immunity) and [Buff Immunity](_Buff-Immunity) effects are now instant instead of timed.
 - Removed the immunityNeutrality gamerule.
 - Removed the Infinite Time effect.
+- [Debuff Immunity](_Debuff-Immunity) can remove the [Bad Omen](https://minecraft.fandom.com/wiki/Bad_Omen) effect again.
+- [Buff Immunity](_Buff-Immunity) can remove the [Hero of the Village](ttps://minecraft.fandom.com/wiki/Hero_of_the_Village) effect again.
 - [Time Reversing](_Time-Reversing) can once again reverse itself and [Death Countdown](_Death-Countdown).
 - Fixed issue where the [Uno Reverse Card](_Uno-Reverse-Card) + [Uno Reverse](_Uno-Reverse) effect armor damage reduction was based on *your* armor points instead of the attacking entity.
 # 4.3.1

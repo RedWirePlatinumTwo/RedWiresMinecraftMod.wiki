@@ -1,3 +1,10 @@
+# 4.3.2
+- [Laxatives](_Laxatives) will ignore armor on damage.
+- [Debuff Immunity](_Debuff-Immunity) and [Buff-Immunity](_Buff-Immunity) effects are now instant instead of timed.
+- Removed the immunityNeutrality rule.
+- Removed the Infinite Time effect.
+- [Time Reversing](_Time-Reversing) can once again reverse itself and [Death Countdown](_Death-Countdown).
+- Fixed issue where Uno Reverse Card + Uno Reverse effect armor damage reduction was based on *your* armor points instead of the attacking entity.
 # 4.3.1
 - Added a death message string for `death.attack.fragility.player`.
 # 4.3.0

@@ -5,7 +5,7 @@
 
 ![buff immunity recipe](https://user-images.githubusercontent.com/85127483/201565937-3b88b2d8-4516-41b5-b08b-5588206fcfa8.png)
 # Description
-- Removes most Buffs from you (excluding [Hero of the village](https://minecraft.fandom.com/wiki/Hero_of_the_village)). Instant effect potions will still effect you, such as [Instant Health](https://minecraft.fandom.com/wiki/Instant_Health).
+- Removes all Buffs from you. Instant effect potions will still affect you, such as [Instant Health](https://minecraft.fandom.com/wiki/Instant_Health).
 # Change History 
 - [2.11.0](Changelog#2110): Introduced effect.
 - [2.13.2](Changelog#2132): This effect now removes the [Item Duping](_Item-Duping) effect.

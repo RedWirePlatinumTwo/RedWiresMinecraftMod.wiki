@@ -1,7 +1,7 @@
 # Effect icon
 ![buff immunity icon](https://user-images.githubusercontent.com/85127483/201565731-61c674fe-ef19-41e0-b997-76c0fb10f2db.png)
 # Obtaining
-- This effect can be obtained with a [Debuff Immunity](_Debuff%20Immunity) potion and a [Fermented Spider Eye](https://minecraft.fandom.com/wiki/Fermented_Spider_Eye).
+- This effect can be obtained with a [Debuff Immunity](_Debuff%20Immunity) potion and a [Fermented Spider Eye](https://minecraft.fandom.com/wiki/Fermented_Spider_Eye)
 
 ![buff immunity recipe](https://user-images.githubusercontent.com/85127483/201565937-3b88b2d8-4516-41b5-b08b-5588206fcfa8.png)
 # Description

@@ -98,7 +98,6 @@ Table of Contents
    - [imFuckingPissedMode](_imFuckingPissedMode)
    - [relentlessFire](_relentlessFire)
    - [nightmareMode](_nightmareMode)
-   - [immunityNeutrality](_immunityNeutrality)
    - [Insta-Explosion Creepers](_Insta-Explosion-Creepers)
    - [Auto-Ignited Creepers](_Auto-Ignited-Creepers)
    - [craftSpecialItems](_craftSpecialItems)

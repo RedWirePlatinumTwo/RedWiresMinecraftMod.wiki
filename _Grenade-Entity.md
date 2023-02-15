@@ -8,5 +8,5 @@
 # Change History
 - [4.2.11](Changelog#4211): Introduced entity.
 - [4.2.13](Changelog#4213): Removed hurt/death sounds from the entity.
-- [4.3.0](Changelog#430): The entity will no longer float, no longer despawns after 4 seconds and explodes on death.
+- [4.3.0](Changelog#430): The entity will no longer float, no longer despawns after 4 seconds, and explodes on death.
 - [4.3.0](Changelog#430): Decreased max health from 99 -> 1.

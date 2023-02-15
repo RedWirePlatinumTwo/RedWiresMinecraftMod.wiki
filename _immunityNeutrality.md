@@ -1,2 +1,0 @@
-# Description
-- If disabled, [Debuff Immunity](_Debuff-Immunity) can cancel out [Buff Immunity](_Buff-Immunity) and vice versa. If enabled, both effects can co-exist, cancelling out both good and bad effects.

@@ -49,3 +49,4 @@
 ![zombie spawn egg](https://user-images.githubusercontent.com/85127483/202025901-66367dc5-224e-41c4-95af-7328097c4bce.png)
 ![zombie villager spawn egg](https://user-images.githubusercontent.com/85127483/202025902-b8fab3ae-e31d-460a-9256-1c88ed67da01.png)
 ![soul furnace recipe](https://user-images.githubusercontent.com/85127483/218895001-f9715766-0751-4818-ac2a-15d0a7edc037.png)
+![invincibility recipe](https://user-images.githubusercontent.com/85127483/218895063-de3381ab-9b79-443a-856e-807005ef6a85.png)

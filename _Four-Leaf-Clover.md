@@ -11,4 +11,4 @@
 - Max Stack Size: 1
 # Change History
 - [4.3.0](Changelog#430): Introduced item.
-- [4.3.3](Changelog#433): [Fortune](https://minecraft.fandom.com/wiki/Fortune) can now increases the chances of obtaining this item.
+- [4.3.3](Changelog#433): [Fortune](https://minecraft.fandom.com/wiki/Fortune) can now increase the chances of obtaining this item.

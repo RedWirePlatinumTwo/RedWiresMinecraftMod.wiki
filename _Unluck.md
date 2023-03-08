@@ -6,3 +6,5 @@
 - [1.14.0](Changelog#1140): Introduced potion.
 - [4.2.0](Changelog#420): Removed potion.
 - [4.3.0](Changelog#430): Re-added potion.
+- [4.3.3](Changelog#433): Increased regular potion variant time from 45s -> 2m30s.
+- [4.3.3](Changelog#433): Increased strong potion variant time from 22s -> 1m15s.

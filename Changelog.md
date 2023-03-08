@@ -1,3 +1,7 @@
+# 4.3.4
+- Instead of affecting all [Market](_Market) items, [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_Of_The_Village) affects specifically Emeralds and Emerald blocks.
+- Increased [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_Of_The_Village) discount from 10% -> 50%.
+- Having the [Bad Omen](https://minecraft.fandom.com/wiki/Bad_Omen) effect applied increases the prices of Emeralds and Emerald blocks by 60%.
 # 4.3.3
 - Removed a Luck potion after noticing that there is already an existing vanilla Luck potion. 
 - Removed the longer variations of Luck and Unluck potions.

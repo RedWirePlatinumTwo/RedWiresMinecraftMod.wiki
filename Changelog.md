@@ -1,6 +1,6 @@
 # 4.3.3
 - Removed a Luck potion after noticing that there is already an existing vanilla Luck potion. 
-- Removed the longer variation of Luck and Unluck potions.
+- Removed the longer variations of Luck and Unluck potions.
 - If the item in your main hand has the [Fortune](https://minecraft.fandom.com/wiki/Fortune) enchantment, it will increase obtaining the [Four Leaf Clover](_Four-Leaf-Clover) by another 0.3% with a total of 1.2% with Fortune III.
 - Decreased [Godly Apple](_Godly-Apple) max stack size from 64 -> 1.
 - Increased strong Luck potion time from 1m30s -> 2m30s.

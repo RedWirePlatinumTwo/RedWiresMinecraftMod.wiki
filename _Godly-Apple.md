@@ -16,7 +16,7 @@
 - Hunger bar regain: 4
 - Saturation: 1.1
 - Always consumable: yes
-- Max stack size: 64
+- Max stack size: 1
 # Change History
 - [1.13.0](Changelog#1130): Introduced item.
 - [1.14.0](Changelog#1140): The item is no longer edible.
@@ -28,3 +28,4 @@
 - [2.14.0](Changelog#2140): Changed recipe to 1 [Enchanted Golden Apple](https://minecraft.fandom.com/wiki/Enchanted_Golden_Apple) and 8 [Diamond Blocks](https://minecraft.fandom.com/wiki/Block_of_Diamond) instead of 1 [Enchanted Golden Apple](https://minecraft.fandom.com/wiki/Enchanted_Golden_Apple), 4 [Emerald Blocks](https://minecraft.fandom.com/wiki/Block_of_Emerald) and 4 [Diamond Blocks](https://minecraft.fandom.com/wiki/Block_of_Diamond).
 - [2.18.0](Changelog#2180): Item can be eaten again, giving the same effects of an [Enchanted Golden Apple](https://minecraft.fandom.com/wiki/Enchanted_Golden_Apple) but with a +1 amplifier to most effects.
 - [4.2.0](Changelog#420): Decreased [Resistance](https://minecraft.fandom.com/wiki/Resistance) II effect time after consuming this item from 5 minutes -> 2 minutes.
+- [4.3.3](Changelog#433): Decreased max stack size from 64 -> 1.

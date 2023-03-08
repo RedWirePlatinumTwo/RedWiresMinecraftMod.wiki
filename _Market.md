@@ -92,3 +92,5 @@
 - [4.3.0](Changelog#430): Removed TNT from the shop list. 
 - [4.3.0](Changelog#430): Added a placeholder text for the entity kill price textbox in the cheat menu.
 - [4.3.0](Changelog#430): Luck, Unluck, and Hero of the Village now effect the shop prices.
+- [4.3.4](Changelog#434): the Hero of the Village effect now only changes Emerald and Emerald block prices, reducing it by 50%.
+- [4.3.4](Changelog#434): Bad Omen increases Emerald and Emerald block prices by 60%.

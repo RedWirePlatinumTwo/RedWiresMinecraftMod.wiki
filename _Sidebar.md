@@ -89,6 +89,7 @@ Table of Contents
      - [Invincibility](_Invincibility)
      - [Luck](_Luck)
      - [Unluck](_Unluck)
+   - [Golden Apple Purifying](_Golden-Apple-Purifying)
 - Game rules
    - [keepPoints](_keepPoints)
    - [doFunnyVineBoom](_doFunnyVineBoom)

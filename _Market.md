@@ -96,3 +96,5 @@
 - [4.3.4](Changelog#434): Bad Omen increases Emerald and Emerald block prices by 60%.
 - [4.4.0](Changelog#440): Improved the look of a majority of GUIs by changing textboxes to labels *again* but for good this time.
 - [4.4.0](Changelog#440): The multiplier price value can now be edited in the cheat menu.
+- [4.4.1](Changelog#441): Added a sell price label in the shop GUI.
+- [4.4.1](Changelog#441): Fixed the multiplier value changer in the cheat menu from changing your block mine price instead.

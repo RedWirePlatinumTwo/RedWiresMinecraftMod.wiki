@@ -1,8 +1,8 @@
 # Required Parameters
-- `[mounted]` - The entity that sits on top of the ridden entity.
+- `[rider]` - The entity that sits on top of the ridden entity.
 - `[tomount]` - The entity that will be ridden.
 # Description
-- Makes the `[mounted]` entity ride `[tomount]`.
+- Makes the `[rider]` entity ride `[tomount]`.
 - Requires cheats: yes
 # Change History
 - [3.13.0](Changelog#3130): Introduced command.

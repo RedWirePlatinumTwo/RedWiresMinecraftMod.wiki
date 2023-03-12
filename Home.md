@@ -1,5 +1,5 @@
 # How do I install this mod?
-1. Download Minecraft v1.19.2 - 43.1.47 on https://files.minecraftforge.net/net/minecraftforge/forge/ (If you don't have it, click on this link, which will directly download the installer https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.1.47/forge-1.19.2-43.1.47-installer.jar)
+1. Download Minecraft v1.19.2 - 43.2.0 on https://files.minecraftforge.net/net/minecraftforge/forge/ (If you don't have it, click on this link, which will directly download the installer https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.2.0/forge-1.19.2-43.2.0-installer.jar)
 2. Run the installer jar file with java. If you don't have it, you can install java from here https://www.java.com/en/download/
 3. Go to the Java Edition install directory (C:\Users\username\AppData\Roaming\\.minecraft) and find a folder named "mods" (or make one)
 4. Copy (or cut) and Paste RedWiresMod.jar into that folder

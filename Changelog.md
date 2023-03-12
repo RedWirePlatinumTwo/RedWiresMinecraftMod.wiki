@@ -1,5 +1,5 @@
 # 4.4.0
-- Updated mod version from `1.19.2 - 43.1.47` to `1.19.2 - 43.2.0`. It's not *exactly* an upgrade so I'm not considering this v5.0 lmao
+- Updated mod version from `1.19.2 - 43.1.47` to `1.19.2 - 43.2.0`. It's not *exactly* a version upgrade so I'm not considering this v5.0 lmao
 - The [Trash](_Trash) and [Safe](_Safe) block GUI buttons now have to be double-clicked to prevent button mis-clicks from potentially occurring.
 - Changed a majority of textboxes to labels for value displayers within the [Markets](_Market) GUIs, for ***good*** this time.
 - [Market](_Market) cash-related values will be highlighted green and have a dollar sign in front of the text. If the values are higher than 1,000, then commas will be placed accordingly. (ex: the netherite ingot item price will show as `$3,000,000` instead of `3000000`)

@@ -1,7 +1,7 @@
 # Block image
 ![2022-11-13_12 46 20](https://user-images.githubusercontent.com/85127483/201555926-5efdd811-57ab-4288-93e1-110ed1dd5313.png)
 # GUI Image
-![trash gui](https://user-images.githubusercontent.com/85127483/202040554-932958d3-717d-4ff4-b1de-8876a6d3f3a6.png)
+![trash gui](https://user-images.githubusercontent.com/85127483/224524686-712e8759-e786-49fd-9baa-6e117a1fa587.png)
 # Obtaining
 - This block is obtainable with 8 [Stone](https://minecraft-archive.fandom.com/wiki/Stone) and 1 [Chest](https://minecraft-archive.fandom.com/wiki/Chest) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 

@@ -5,6 +5,7 @@
 - [Market](_Market) cash-related values will be highlighted green and have a dollar sign in front of the text. If the values are higher than 1,000, then commas will be placed accordingly. (ex: the netherite ingot item price will show as `$3,000,000` instead of `3000000`)
 - You can now edit the multiplier price within the [Markets](_Market) cheat menu.
 - Added an [unmount](_unmount) command.
+- Changed the `mounted` variable in the [mount](_mount) command to `rider`.
 - Added a [target](_target) command, similar to the [Entity Provoker](_Entity-Provoker) except it requires more effort.
 # 4.3.4
 - Instead of affecting all [Market](_Market) items, [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_Of_The_Village) affects specifically Emeralds and Emerald blocks.

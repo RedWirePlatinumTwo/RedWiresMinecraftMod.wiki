@@ -7,3 +7,4 @@
 # Change History
 - [3.12.0](Changelog#3120): Introduced command.
 - [3.13.0](Changelog#3130): Fixed feedback message.
+- [4.4.2](Changelog#442): Apparently I never actually made it so you have to have cheats enabled to use this.. woops.

@@ -17,3 +17,4 @@
 - [3.16.0](Changelog#3160): Introduced block.
 - [3.16.1](Changelog#3161): The block can now be broken faster with [Pickaxes](https://minecraft.fandom.com/wiki/Pickaxe).
 - [3.19.0](Changelog#3190): Significantly improved block appearance.
+- [4.4.0](Changelog#440): The "Clear Trash" button how has to be double-clicked just to prevent accidentally clearing items by accident.

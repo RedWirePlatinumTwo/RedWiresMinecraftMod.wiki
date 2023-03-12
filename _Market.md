@@ -2,7 +2,7 @@
 ![2022-11-13_12 46 25](https://user-images.githubusercontent.com/85127483/201580348-183bdb0d-a7e6-4d52-8d49-88416d3f5c47.png)
 # GUI Images
 ![market menu gui](https://user-images.githubusercontent.com/85127483/202040986-016a9b0a-8cc5-4b2e-8b42-1527ffcd6521.png)
-![shop gui](https://user-images.githubusercontent.com/85127483/224524493-805a68f6-e09a-4d60-b5f8-f40f650f3414.png)
+![shop gui](https://user-images.githubusercontent.com/85127483/224532990-76ab24a9-1268-47ee-aa61-30004e099d7b.png)
 ![multiplier gui](https://user-images.githubusercontent.com/85127483/224524507-ae2fa625-570a-44b5-a25d-90b6a6b4a19f.png)
 ![level gui](https://user-images.githubusercontent.com/85127483/224524510-095a4745-881a-4f49-8822-a45ffa136bcb.png)
 ![enchantment buy gui](https://user-images.githubusercontent.com/85127483/224524513-0af7f97d-b41a-4938-968a-e358c5aa676d.png)

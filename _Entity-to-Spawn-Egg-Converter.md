@@ -17,3 +17,4 @@
 - [4.2.0](Changelog#420): Removed item from the [Market](_Market).
 - [4.2.7](Changelog#427): Improved the spawn egg conversion method.
 - [4.2.8](Changelog#428): The item no longer affects players.
+- [4.4.0](Changelog#440): Using this item on a [grenade entity](_Grenade-entity) will give a [grenade](_grenade) instead of a spawn egg.

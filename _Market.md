@@ -6,7 +6,7 @@
 ![multiplier gui](https://user-images.githubusercontent.com/85127483/224524507-ae2fa625-570a-44b5-a25d-90b6a6b4a19f.png)
 ![level gui](https://user-images.githubusercontent.com/85127483/224524510-095a4745-881a-4f49-8822-a45ffa136bcb.png)
 ![enchantment buy gui](https://user-images.githubusercontent.com/85127483/224524513-0af7f97d-b41a-4938-968a-e358c5aa676d.png)
-![donation gui](https://user-images.githubusercontent.com/85127483/224524519-25587dcf-5aa7-4d83-a335-51a8fb0221ff.png)
+![donation gui](https://user-images.githubusercontent.com/85127483/224524554-33060189-b2b2-43ca-9859-88eac84e9223.png)
 ![market cheat gui](https://user-images.githubusercontent.com/85127483/224524526-1d074aaf-9e83-4b6c-bc69-c7cfdc49d20c.png)
 - You will only see this if [nightmareMode](_nightmareMode) is enabled:
 

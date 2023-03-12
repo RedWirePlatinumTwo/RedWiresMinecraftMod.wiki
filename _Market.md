@@ -94,3 +94,5 @@
 - [4.3.0](Changelog#430): Luck, Unluck, and Hero of the Village now effect the shop prices.
 - [4.3.4](Changelog#434): the Hero of the Village effect now only changes Emerald and Emerald block prices, reducing it by 50%.
 - [4.3.4](Changelog#434): Bad Omen increases Emerald and Emerald block prices by 60%.
+- [4.4.0](Changelog#440): Improved the look of a majority of GUIs by changing textboxes to labels *again* but for good this time.
+- [4.4.0](Changelog#440): The multiplier price value can now be edited in the cheat menu.

@@ -2,12 +2,12 @@
 ![2022-11-13_12 46 25](https://user-images.githubusercontent.com/85127483/201580348-183bdb0d-a7e6-4d52-8d49-88416d3f5c47.png)
 # GUI Images
 ![market menu gui](https://user-images.githubusercontent.com/85127483/202040986-016a9b0a-8cc5-4b2e-8b42-1527ffcd6521.png)
-![shop gui](https://user-images.githubusercontent.com/85127483/202040988-1267d67b-ba87-4942-86ff-030eba4a7cd2.png)
-![multiplier gui](https://user-images.githubusercontent.com/85127483/202326770-45174304-132b-4744-80e2-2e45d4b248e5.png)
-![level gui](https://user-images.githubusercontent.com/85127483/202041698-b394e53f-8626-46e6-a8c8-c6531c9a2b65.png)
-![enchantment buy gui](https://user-images.githubusercontent.com/85127483/202040980-cc86f915-7a8e-4ca4-8934-d3c1fe462ea9.png)
-![donation gui](https://user-images.githubusercontent.com/85127483/202040978-e7712351-a2e5-4606-a046-30b3ff41ce38.png)
-![market cheat gui](https://user-images.githubusercontent.com/85127483/202048637-a07bae35-18cc-46d4-96cb-6b034d711cec.png)
+![shop gui](https://user-images.githubusercontent.com/85127483/224524493-805a68f6-e09a-4d60-b5f8-f40f650f3414.png)
+![multiplier gui](https://user-images.githubusercontent.com/85127483/224524507-ae2fa625-570a-44b5-a25d-90b6a6b4a19f.png)
+![level gui](https://user-images.githubusercontent.com/85127483/224524510-095a4745-881a-4f49-8822-a45ffa136bcb.png)
+![enchantment buy gui](https://user-images.githubusercontent.com/85127483/224524513-0af7f97d-b41a-4938-968a-e358c5aa676d.png)
+![donation gui](https://user-images.githubusercontent.com/85127483/224524519-25587dcf-5aa7-4d83-a335-51a8fb0221ff.png)
+![market cheat gui](https://user-images.githubusercontent.com/85127483/224524526-1d074aaf-9e83-4b6c-bc69-c7cfdc49d20c.png)
 - You will only see this if [nightmareMode](_nightmareMode) is enabled:
 
 ![market nightmaremode](https://user-images.githubusercontent.com/85127483/202041357-dd1b846f-c143-4904-92f4-9d17f4e8fd5e.png)

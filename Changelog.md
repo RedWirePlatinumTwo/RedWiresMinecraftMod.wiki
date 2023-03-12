@@ -4,6 +4,7 @@
 - Changed a majority of textboxes to labels for value displayers within the [Markets](_Market) GUIs, for ***good*** this time.
 - [Market](_Market) cash-related values will be highlighted green and have a dollar sign in front of the text. If the values are higher than 1,000, then commas will be placed accordingly. (ex: the netherite ingot item price will show as `$3,000,000` instead of `3000000`)
 - You can now edit the multiplier price within the [Markets](_Market) cheat menu.
+- Attempting to convert a [Grenade Entity](_Grenade-Entity) into a spawn egg with the [Entity to spawn egg converter](_entity-to-spawn-egg-converter) will give the player a [grenade](_grenade) instead.
 - Added an [unmount](_unmount) command.
 - Changed the `mounted` variable name in the [mount](_mount) command to `rider`.
 - Added a [target](_target) command, similar to the [Entity Provoker](_Entity-Provoker) except it requires more effort.

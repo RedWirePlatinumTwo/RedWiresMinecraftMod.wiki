@@ -98,3 +98,5 @@
 - [4.4.0](Changelog#440): The multiplier price value can now be edited in the cheat menu.
 - [4.4.1](Changelog#441): Added a sell price label in the shop GUI.
 - [4.4.1](Changelog#441): Fixed the multiplier value changer in the cheat menu from changing your block mine price instead.
+- [4.4.3](Changelog#443): Fixed most display number labels from messing up with a negative balance.
+- [4.4.3](Changelog#443): The cheat menu number changers now round the numbers.

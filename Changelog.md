@@ -3,6 +3,7 @@
 - The [Trash](_Trash) and [Safe](_Safe) block GUI buttons now have to be double-clicked to prevent button mis-clicks from potentially occurring.
 - Changed a majority of textboxes to labels for value displayers within the [Markets](_Market) GUIs, for ***good*** this time.
 - [Market](_Market) cash-related values will be highlighted green and have a dollar sign in front of the text. If the values are higher than 1,000, then commas will be placed accordingly. (ex: the netherite ingot item price will show as `$3,000,000` instead of `3000000`)
+- You can now edit the multiplier price within the [Markets](_Market) cheat menu.
 - Added an [unmount](_unmount) command.
 - Added a [target](_target) command, similar to the [Entity Provoker](_Entity-Provoker) except it requires more effort.
 # 4.3.4

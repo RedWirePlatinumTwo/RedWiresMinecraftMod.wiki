@@ -1,3 +1,5 @@
+# 4.4.2
+- [canbuild](_canbuild), [unmount](_unmount), and [target](_target) now require cheats to be enabled.
 # 4.4.1
 - Added a sell price label in the [Market](_Market) shop GUI.
 - Fixed incorrect comma placement for negative balances.

@@ -1,3 +1,6 @@
+# 4.4.1
+- Added a sell price label in the [Market](_Market) shop GUI.
+- Fixed incorrect comma placement for negative balances.
 # 4.4.0
 - Updated mod version from `1.19.2 - 43.1.47` to `1.19.2 - 43.2.0`. It's not *exactly* a version upgrade so I'm not considering this v5.0 lmao
 - The [Trash](_Trash) and [Safe](_Safe) block GUI buttons now have to be double-clicked to prevent button mis-clicks from potentially occurring.

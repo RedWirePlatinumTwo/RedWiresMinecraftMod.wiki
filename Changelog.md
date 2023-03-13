@@ -1,5 +1,5 @@
 # 4.4.3
-- Fixed certain values within the [Market](_Market) GUIs messing up when your balance is negative.
+- Fixed certain labels within the [Market](_Market) GUIs displaying incorrectly when your balance is negative.
 - The value editors for the [Market](_Market) cheat menu now round the numbers.
 # 4.4.2
 - [canbuild](_canbuild), [unmount](_unmount), and [target](_target) now require cheats to be enabled.

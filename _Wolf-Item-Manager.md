@@ -12,3 +12,5 @@
 - [2.3.3](Changelog#233): Updated the armor/weapon removal of a [Wolf](https://minecraft.fandom.com/wiki/Wolf).
 - [2.3.10](Changelog#2310): Removed the Clarinet item and made the crafting recipe for this item even more confusing.
 - [3.10.0](Changelog#3100): Removed the crafting recipe, making it instead purchasable through the [Market](_Market) for 7,500 points.
+# Fun fact
+- sands undertal

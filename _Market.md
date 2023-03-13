@@ -25,10 +25,11 @@
     3. Buy Enchantments if you don't feel like aggressively RNG-ing with a villager until they offer that one book you want.
     4. Buy levels, because why not I guess.
 - Cheat menu options:
-    1. Set your balance to whatever number you want.
-    2. Set your block price (points earned from mining blocks) to whatever number you want. (except for 0 because it'll reset to 5)
-    3. Set your entity price (points earned from killing entities) to whatever number you want. (except for 0 because it'll reset to 10)
-    4. Press the funni gacha button
+    1. Change your balance to whatever number you want.
+    2. Change your block price (points earned from mining blocks) to whatever number you want. (except for 0 because it'll reset to 5)
+    3. Change your entity price (points earned from killing entities) to whatever number you want. (except for 0 because it'll reset to 10)
+    4. Change your multiplier price (points needed to double block and entity kill price) to whatever number you want.
+    5. Press the funni gacha button
 - The [Luck](https://minecraft.fandom.com/wiki/Luck) effect decreases all item prices by 10% per effect level.
 - The [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect increases all item prices by 15% per effect level.
 - [Hero of the village](https://minecraft.fandom.com/wiki/Hero_of_the_Village) adds a 50% discount for Emeralds and Emerald blocks.

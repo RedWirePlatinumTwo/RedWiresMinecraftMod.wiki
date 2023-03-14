@@ -1,4 +1,5 @@
 # 4.4.4
+Haha, four.
 - The sell price of a [Market](_Market) item no longer changes from discounts or price increases.
 - Removed the `Bad Omen` + `Hero of the Village` emerald + emerald block price changing gimmick because.. well..
   1. Having hero of the village applied would make selling emeralds/emerald blocks give more points than buying.

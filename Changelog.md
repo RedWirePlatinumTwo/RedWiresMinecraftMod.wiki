@@ -1,3 +1,8 @@
+# 4.4.4
+- The sell price of a [Market](_Market) item no longer changes based on Luck or Unluck.
+- Removed the Bad Omen + Hero of the Village emerald block discount because.. well..
+  1. Having hero of the village applied would make selling emeralds/emerald blocks give more points than buying.
+  2. I personally feel like it would be dumb leaving the Bad Omen price increase by itself.
 # 4.4.3
 - Fixed certain labels within the [Market](_Market) GUIs displaying incorrectly when your balance is negative.
 - The value editors for the [Market](_Market) cheat menu now round the numbers.

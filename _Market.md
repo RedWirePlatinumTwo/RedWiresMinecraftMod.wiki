@@ -32,8 +32,6 @@
     5. Press the funni gacha button
 - The [Luck](https://minecraft.fandom.com/wiki/Luck) effect decreases all item prices by 10% per effect level.
 - The [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect increases all item prices by 15% per effect level.
-- [Hero of the village](https://minecraft.fandom.com/wiki/Hero_of_the_Village) adds a 50% discount for Emeralds and Emerald blocks.
-- [Bad Omen](https://minecraft.fandom.com/wiki/Bad_Omen) increases Emerald and Emerald block prices by 60%.
 
 # Items and their corresponding prices
 - Netherite Ingot - 3,000,000
@@ -101,3 +99,5 @@
 - [4.4.1](Changelog#441): Fixed the multiplier value changer in the cheat menu from changing your block mine price instead.
 - [4.4.3](Changelog#443): Fixed most display number labels from messing up with a negative balance.
 - [4.4.3](Changelog#443): The cheat menu number changers now round the numbers.
+- [4.4.4](Changelog#444): The sell price of an item no longer changes based on discounts and/or price increases.
+- [4.4.4](Changelog#444): Undid the Bad Omen + Hero of the Village thingy for 4.3.4.

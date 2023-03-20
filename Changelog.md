@@ -1,5 +1,5 @@
 # 4.4.6
-- Fixed [cmdrepeat](_cmdrepeat) repeating a command exactly 1 less times than its supposed to.. for some reason.
+- Fixed [cmdrepeat](_cmdrepeat) repeating commands exactly 1 less times than its supposed to.. for some reason.
 - Added an `[entity]` parameter to [cmdrepeat](_cmdrepeat) because commands starting with `execute at`, `execute as` etc. don't want to work.
 # 4.4.5
 - The [cmdrepeat](_cmdrepeat) command now has a 1-tick wait time between each command repeated.

@@ -1,6 +1,6 @@
 # 4.4.5
 - The [cmdrepeat](_cmdrepeat) command now has a 1-tick wait time between each command repeated.
-- Increased cmdrepeat max repeat from 1,000 -> 1,200.
+- Increased cmdrepeat max use from 1,000 -> 1,200.
 # 4.4.4
 Haha, four.
 - The sell price of a [Market](_Market) item no longer changes from discounts or price increases.

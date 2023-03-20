@@ -1,5 +1,6 @@
 # 4.4.8
-- Changed the [target](_target) command
+- Changed the `[targeter]` param name to `[targeters]` for the [target](_target) command.
+- You can now make multiple entities set their attack targets to a single entity.
 # 4.4.7
 - Improved [cmdrepeat](_cmdrepeat) again so repeating commands that effect multiple entities will effect all entities at once instead of one entity at a time.
 - Repeating commands for a certain entity will stop executing when the entity dies.

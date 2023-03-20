@@ -3,7 +3,7 @@
 - `[timestorepeat]` - The amount of times to repeat the command. Maximum 1,000.
 - `[cmdmessage]` - The command.. but in message form.
 # Description
-- Executes `[cmdmessage]` `[timestorepeat]` times with a 1-tick wait time in the name of `[entity`. For the sake of not potentially crashing your game, you cannot use cmdrepeat within a cmdrepeat.
+- Executes `[cmdmessage]` `[timestorepeat]` times with a 1-tick wait delay in the name of `[entity]`. For the sake of not potentially crashing your game, you cannot use cmdrepeat within a cmdrepeat.
 - Requires cheats: yes
 # Change History
 - [3.8.0](Changelog#380): Introduced command.

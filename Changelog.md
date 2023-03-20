@@ -1,3 +1,6 @@
+# 4.4.7
+- Improved [cmdrepeat](_cmdrepeat) again so repeating commands that effect multiple entities will effect all entities at once instead of one entity at a time.
+- Repeating commands for a certain entity will stop executing when the entity dies.
 # 4.4.6
 - Fixed [cmdrepeat](_cmdrepeat) repeating commands exactly 1 less times than its supposed to.. for some reason.
 - Added an `[entity]` parameter to [cmdrepeat](_cmdrepeat) because commands starting with `execute at`, `execute as` etc. don't want to work.

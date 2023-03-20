@@ -1,4 +1,5 @@
 # Required Parameters
+- `[entity]` - The entity(s) that the command will be executed under.
 - `[timestorepeat]` - The amount of times to repeat the command. Maximum 1,000.
 - `[cmdmessage]` - The command.. but in message form.
 # Description
@@ -10,3 +11,5 @@
 - [3.8.3](Changelog#383): The command will not execute if it uses the same command.
 - [4.4.5](Changelog#445): This command will now wait 1 tick between each command repeat instead of repeating the same command all at once.
 - [4.4.5](Changelog#445): Increased max command use from 1,000 -> 1,200.
+- [4.4.6](Changelog#446): Fixed command repeater thing being dumb.
+- [4.4.6](Changelog#446): Added an `[entity]` command because commands with `execute as` or `execute at` or anything of that sort will not work.

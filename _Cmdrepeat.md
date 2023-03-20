@@ -13,3 +13,5 @@
 - [4.4.5](Changelog#445): Increased max command use from 1,000 -> 1,200.
 - [4.4.6](Changelog#446): Fixed command repeater thing being dumb.
 - [4.4.6](Changelog#446): Added an `[entity]` command because commands with `execute as` or `execute at` or anything of that sort will not work.
+- [4.4.7](Changelog#447): Repeating commands effecting multiple entities no longer effect one entity at a time.
+- [4.4.7](Changelog#447): A command repeating for a specific entity will stop if the entity dies.

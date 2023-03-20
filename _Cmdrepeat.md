@@ -8,3 +8,5 @@
 - [3.8.0](Changelog#380): Introduced command.
 - [3.8.3](Changelog#383): Reduced max command use times from 50,000 -> 1,000.
 - [3.8.3](Changelog#383): The command will not execute if it uses the same command.
+- [4.4.5](Changelog#445): This command will now wait 1 tick between each command repeat instead of repeating the same command all at once.
+- [4.4.5](Changelog#445): Increased max command use from 1,000 -> 1,200.

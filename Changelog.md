@@ -1,6 +1,6 @@
 # 4.4.6
 - Fixed [cmdrepeat](_cmdrepeat) repeating a command exactly 1 less times than its supposed to.. for some reason.
-- Added an `[entity]` parameter to [cmdrepeat](_cmdrepeat) because commands such as `execute as @e` don't want to work.
+- Added an `[entity]` parameter to [cmdrepeat](_cmdrepeat) because commands starting with `execute at`, `execute as` etc. don't want to work.
 # 4.4.5
 - The [cmdrepeat](_cmdrepeat) command now has a 1-tick wait time between each command repeated.
 - Increased cmdrepeat max use from 1,000 -> 1,200.

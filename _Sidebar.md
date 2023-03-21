@@ -64,7 +64,7 @@ Table of Contents
    - [Orange Portal Block](_Orange-Portal-Block)
    - [Safe](_Safe)
    - [Trash](_Trash)
-   - [Market](_Market)
+   - [Market Block](_Market-Block)
    - [Soul Furnace](_Soul-Furnace)
    - [Time Bomb](_Time-Bomb)
    - [Reforger](_Reforger)

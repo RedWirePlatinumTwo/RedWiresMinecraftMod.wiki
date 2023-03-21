@@ -8,4 +8,5 @@
 - Requires cheats: yes
 # Change History
 - [3.10.0](Changelog#3100): Introduced command.
-- [3.15.0](Changelog#3150): Added the `ignorearmor` parameter.
+- [3.15.0](Changelog#3150): Added the `[ignorearmor]` parameter.
+- [4.5.0](Changelog#450): `[ignorearmor]` is now optional instead of required, being true by default.

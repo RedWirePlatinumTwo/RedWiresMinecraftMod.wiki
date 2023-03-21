@@ -3,7 +3,7 @@
 # Obtaining
 - This effect can be obtained with an [Auto Bridger](_Auto-Bridger) and a [Seizure](_Seizure) Potion
 
-![cranking 90s recipe](https://user-images.githubusercontent.com/85127483/201584887-a20e673e-755e-4fbb-b585-f28dbd02fb6f.png)
+![cranking 90s recipe](https://user-images.githubusercontent.com/85127483/226511326-13af268f-3b45-44f0-b22a-f7621fcb590c.png)
 # Description
 - Places down an Oak Plank below an entity, increases their y position by 1, and randomly increases or decreases their x and z values by 1 for each tick.
 # Change History
@@ -16,3 +16,4 @@
 - [3.13.7](Changelog#3137): Replaced the vine boom sound with a build spam sound.
 - [4.2.0](Changelog#420): Reverted 2.16.3 due to the game sometime crashing.
 - [4.2.0](Changelog#420): Reduced potion durations by 5s.
+- [4.5.0](Changelog#450): Changed brewing recipe to Auto-Bridger and Seizure potion.

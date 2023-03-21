@@ -1,7 +1,7 @@
 # Required Parameters
 - `[cmds]` - The list of commands to execute.
 # Description
-- Allows you to execute a list of commands in order, using `/` to seperate each command. For example: `/multicommand "summon wolf/effect give @e[type=wolf] glowing"` will spawn a [Wolf](https://minecraft.fandom.com/wiki/Wolf) and then give all wolves the [Glowing](https://minecraft.fandom.com/wiki/Glowing) effect.
+- Allows you to execute a list of commands in order, using `/` to seperate each command. For example: `/multicommand "summon wolf/effect give @e[type=wolf] glowing"` will spawn a [Wolf](https://minecraft.fandom.com/wiki/Wolf) and then give all wolves the [Glowing](https://minecraft.fandom.com/wiki/Glowing) effect. If you try to use more than one [cmdrepeat](_cmdrepeat) with this command, it will only execute the first cmdrepeat command and skip over the others.
 - Requires cheats: yes
 # Changelog
 - [4.5.0](Changelog#450): Introduced command.

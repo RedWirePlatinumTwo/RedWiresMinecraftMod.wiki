@@ -30,3 +30,4 @@
 - [3.18.4](Changelog#3184): Changed block to only be destroyed by accessing the storage and clicking the "break block" button.
 - [3.19.0](Changelog#3190): Slightly improved the block appearance. 
 - [4.4.0](Changelog#440): The "Break Block" button how has to be double-clicked in order to prevent accidentally breaking the safe via mis-click.
+- [4.5.2](Changelog#452): You can no longer insert items into this block with a hopper.

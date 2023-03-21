@@ -11,11 +11,9 @@
 * [Raid captains](https://minecraft.fandom.com/wiki/Raid_Captain) wield [Chainsaws](_Chainsaw).
 * The [market block](_Market) cannot be used.
 * Taking drowning damage (or any damage while drowning) pushes you into the water, similar to early Minecraft versions.
-* Automatically changes a few other gamerules to the following:
-1. universalAnger: true
-2. forgiveDeadPlayers: false
 * [Spiders](https://minecraft.fandom.com/wiki/Spider) can latch onto you, dealing constant damage like fire. However, it makes spiders able to be insta-killed.
 * [Wardens](https://minecraft.fandom.com/wiki/Warden) deal no damage but have knockback 1000.
+* The [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) has a 10% to knock you off the map on attack.
 * Oh... and don't try drinking milk to get rid of the death countdown effect. That's only going to kill you faster.
 # Change History
 - [2.17.0](Changelog#2170): Introduced gamerule.

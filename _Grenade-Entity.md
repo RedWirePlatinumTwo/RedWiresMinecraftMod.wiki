@@ -10,3 +10,5 @@
 - [4.2.13](Changelog#4213): Removed hurt/death sounds from the entity.
 - [4.3.0](Changelog#430): The entity will no longer float, no longer despawns after 4 seconds, and explodes on death.
 - [4.3.0](Changelog#430): Decreased max health from 99 -> 1.
+- [4.5.1](Changelog#451): Increased max health from 1 -> 5.
+- [4.5.1](Changelog#451): This entity is no longer immune to fire, lightning, player attacks, arrows, falling anvils, explosions, and [Tridents](https://minecraft.fandom.com/wiki/Trident).

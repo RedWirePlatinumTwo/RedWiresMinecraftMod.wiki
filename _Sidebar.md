@@ -129,8 +129,9 @@ Table of Contents
    - [Mount](_Mount)
    - [Grounditem](_Grounditem)
    - [Setforgedata](_Setforgedata)
-   - [unmount](_unmount)
-   - [target](_target)
+   - [Unmount](_unmount)
+   - [Target](_target)
+   - [Multicommand](_multicommand)
 - Entities
    - [Grenade Entity](_Grenade-Entity)
 - [Vanilla changes and additions](_Vanilla-Changes)

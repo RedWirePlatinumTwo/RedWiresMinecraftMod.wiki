@@ -37,31 +37,31 @@ The main change about the above 2 patch notes is that you will have to use quote
 - Increased cmdrepeat max use from 1,000 -> 1,200.
 # 4.4.4
 Haha, four.
-- The sell price of a [Market](_Market-Block) item no longer changes from discounts or price increases.
+- The sell price of a [Market Block](_Market-Block) item no longer changes from discounts or price increases.
 - Removed the `Bad Omen` + `Hero of the Village` emerald + emerald block price changing gimmick because.. well..
   1. Having hero of the village applied would make selling emeralds/emerald blocks give more points than buying.
   2. I personally feel like it would be dumb leaving the Bad Omen price increase by itself.
 # 4.4.3
-- Fixed certain labels within the [Market](_Market-Block) GUIs displaying incorrectly when your balance is negative.
-- The value editors for the [Market](_Market-Block) cheat menu now round the numbers.
+- Fixed certain labels within the [Market Block](_Market-Block) GUIs displaying incorrectly when your balance is negative.
+- The value editors for the [Market Block](_Market-Block) cheat menu now round the numbers.
 # 4.4.2
 - [canbuild](_canbuild), [unmount](_unmount), and [target](_target) now require cheats to be enabled.
 # 4.4.1
-- Added a sell price label in the [Market](_Market-Block) shop GUI.
+- Added a sell price label in the [Market Block](_Market-Block) shop GUI.
 - Fixed incorrect comma placement for negative balances.
-- Accidentally made the multiplier value changer in the [Market](_Market-Block) cheat menu change your block mine price, so uhh thats resolved.
+- Accidentally made the multiplier value changer in the [Market Block](_Market-Block) cheat menu change your block mine price, so uhh thats resolved.
 # 4.4.0
 - Updated mod version from `1.19.2 - 43.1.47` to `1.19.2 - 43.2.0`. It's not *exactly* a version upgrade so I'm not considering this v5.0 lmao
 - The [Trash](_Trash) and [Safe](_Safe) block GUI buttons now have to be double-clicked to prevent button mis-clicks from potentially occurring.
 - Changed a majority of textboxes to labels for value displayers within the [Markets](_Market-Block) GUIs, for ***good*** this time.
-- [Market](_Market-Block) cash-related values will be highlighted green and have a dollar sign in front of the text. If the values are higher than 1,000, then commas will be placed accordingly. (ex: the netherite ingot item price will show as `$3,000,000` instead of `3000000`)
+- [Market Block](_Market-Block) cash-related values will be highlighted green and have a dollar sign in front of the text. If the values are higher than 1,000, then commas will be placed accordingly. (ex: the netherite ingot item price will show as `$3,000,000` instead of `3000000`)
 - You can now edit the multiplier price within the [Markets](_Market-Block) cheat menu.
 - Attempting to convert a [Grenade Entity](_Grenade-Entity) into a spawn egg with the [Entity to spawn egg converter](_entity-to-spawn-egg-converter) will give the player a [grenade](_grenade) instead.
 - Added an [unmount](_unmount) command.
 - Changed the `mounted` variable name in the [mount](_mount) command to `rider`.
 - Added a [target](_target) command, similar to the [Entity Provoker](_Entity-Provoker) except it requires more effort.
 # 4.3.4
-- Instead of affecting all [Market](_Market-Block) items, [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_Of_The_Village) affects specifically Emeralds and Emerald blocks.
+- Instead of affecting all [Market Block](_Market-Block) items, [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_Of_The_Village) affects specifically Emeralds and Emerald blocks.
 - Increased [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_Of_The_Village) discount from 10% -> 50%.
 - Having the [Bad Omen](https://minecraft.fandom.com/wiki/Bad_Omen) effect applied increases the prices of Emeralds and Emerald blocks by 60%.
 # 4.3.3
@@ -97,7 +97,7 @@ Uhh.. it's been a minute, aha.
 - Added a [Four Leaf Clover](_Four-Leaf-Clover).
 - Re-Added the [Luck](_Luck) and [Unluck](_Unluck) potions.
 - The [Luck](https://minecraft.fandom.com/wiki/Luck) effect will provide a 10% discount for all [market items](_Market#items-and-their-corresponding-prices) per effect level, and the [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect will increase all [market items](_Market#items-and-their-corresponding-prices) by 15% per effect level. [Hero of the village](https://minecraft.fandom.com/wiki/Hero_of_the_Village) will also add a 10% discount (effect level not included).
-- Removed [TNT](https://minecraft.fandom.com/wiki/TNT) from the [Market](_Market-Block).
+- Removed [TNT](https://minecraft.fandom.com/wiki/TNT) from the [Market Block](_Market-Block).
 - Added placeholder text for the entity kill price textbox in the [Market's](_Market-Block) cheat menu.
 - Added a [setforgedata](_setforgedata) command.
 - Thick and Mundane potions can be re-brewed into Awkward potions with a [Nether Wart](https://minecraft.fandom.com/wiki/Nether_Wart).
@@ -187,8 +187,8 @@ Revamped the wiki! Additionally I've made some much-needed changes with this whi
 - removed the weakenCreepers gamerule.
 - gamerule [doSlimeSpawning](_doSlimeSpawning) no longer effects magma cubes.
 - The [Agony](_Agony) effect purposely ignores armor on damage.
-- Removed a majority of chat feedbacks that appear from buttons on the [Market](_Market-Block).
-- Removed all OP items I jokingly added to the [Market](_Market-Block) for an absurd amount of points simply because I don't find it funny anymore.
+- Removed a majority of chat feedbacks that appear from buttons on the [Market Block](_Market-Block).
+- Removed all OP items I jokingly added to the [Market Block](_Market-Block) for an absurd amount of points simply because I don't find it funny anymore.
 # 4.1.2
 I'm revamping the wiki, and oh boy.. it's gonna take a while. By the time I'm finished I'll release v4.2.0
 - Removed the little extra knockback from the Water Bow and Molotov.

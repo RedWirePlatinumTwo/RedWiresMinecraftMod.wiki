@@ -8,7 +8,7 @@
 - Max Stack Size: 1
 # Change History
 - [3.6.0](Changelog#330): Introduced item.
-- [4.2.0](Changelog#420): Removed item from the [Market](_Market).
+- [4.2.0](Changelog#420): Removed item from the [Market Block](_Market-Block).
 - [4.2.8](Changelog#428): The item no longer affects players.
 - [4.3.0](Changelog#430): Players can no longer drag multiple entities at once.
 - [4.3.0](Changelog#430): Fixed bug where killing an entity with the item will make players unable to drag another entity.

@@ -1,3 +1,7 @@
+# 4.5.1
+- You can now kill entities with the [sethealth](_sethealth) command.
+- Added a `[delaytime]` parameter to [cmdrepeat](_cmdrepeat).
+- Added a 'NoBuild' variable so players that are unallowed to build will not be able to bypass it by rejoining the world.
 # 4.5.0
 Found out why certain commands weren't working in cmdrepeat, woopie!!
 - Removed the `[entity]` parameter for [cmdrepeat](_cmdrepeat).

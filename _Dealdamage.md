@@ -2,9 +2,9 @@
 - `[entity]` - The entities to be effected by this command.
 - `[dmg]` - The damage to be dealt to the entities.
 # Parameters
-- `[ignorearmor]` - Whether or not the damage taken should ignore armor points or not.
+- `[ignorearmor]` - Whether or not the damage taken should ignore armor points or not. True by default.
 # Description
-- Deals `[dmg]` to `[entity]`. If `[ignorearmor]` is not specified, it will be true by default.
+- Deals `[dmg]` to `[entity]`.
 - Requires cheats: yes
 # Change History
 - [3.10.0](Changelog#3100): Introduced command.

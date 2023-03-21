@@ -4,6 +4,8 @@
 - Removed the whole "using a cmdrepeat within a cmdrepeat" limit. You may now use multiple cmdrepeats within cmdrepeats at your own risk.
 - Added a 'NoBuild' variable so players that are unallowed to build via [canbuild](_canbuild) will not be able to bypass it by rejoining the world.
 - Removed the cmdrepeat limit with [multicommand](_multicommand).
+- Increased [Grenade Entity](_Grenade-Entity) max health from 1 -> 5.
+- The [Grenade Entity](_Grenade-Entity) is no longer immune to fire, lightning, player attacks, arrows, falling anvils, explosions, and [Tridents](https://minecraft.fandom.com/wiki/Trident).
 # 4.5.0
 Found out why certain commands weren't working in cmdrepeat, woopie!!
 - Removed the `[entity]` parameter for [cmdrepeat](_cmdrepeat).

@@ -15,3 +15,4 @@
 - [4.4.7](Changelog#447): Repeating commands effecting multiple entities no longer effect one entity at a time.
 - [4.4.7](Changelog#447): A command repeating for a specific entity will stop if the entity dies.
 - [4.5.0](Changelog#450): Removed the `[entity]` parameter.
+- [4.5.0](Changelog#450): The command message now has to be in quotes to work.

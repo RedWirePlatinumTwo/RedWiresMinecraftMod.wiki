@@ -37,31 +37,31 @@ The main change about the above 2 patch notes is that you will have to use quote
 - Increased cmdrepeat max use from 1,000 -> 1,200.
 # 4.4.4
 Haha, four.
-- The sell price of a [Market](_Market) item no longer changes from discounts or price increases.
+- The sell price of a [Market](_Market-Block) item no longer changes from discounts or price increases.
 - Removed the `Bad Omen` + `Hero of the Village` emerald + emerald block price changing gimmick because.. well..
   1. Having hero of the village applied would make selling emeralds/emerald blocks give more points than buying.
   2. I personally feel like it would be dumb leaving the Bad Omen price increase by itself.
 # 4.4.3
-- Fixed certain labels within the [Market](_Market) GUIs displaying incorrectly when your balance is negative.
-- The value editors for the [Market](_Market) cheat menu now round the numbers.
+- Fixed certain labels within the [Market](_Market-Block) GUIs displaying incorrectly when your balance is negative.
+- The value editors for the [Market](_Market-Block) cheat menu now round the numbers.
 # 4.4.2
 - [canbuild](_canbuild), [unmount](_unmount), and [target](_target) now require cheats to be enabled.
 # 4.4.1
-- Added a sell price label in the [Market](_Market) shop GUI.
+- Added a sell price label in the [Market](_Market-Block) shop GUI.
 - Fixed incorrect comma placement for negative balances.
-- Accidentally made the multiplier value changer in the [Market](_Market) cheat menu change your block mine price, so uhh thats resolved.
+- Accidentally made the multiplier value changer in the [Market](_Market-Block) cheat menu change your block mine price, so uhh thats resolved.
 # 4.4.0
 - Updated mod version from `1.19.2 - 43.1.47` to `1.19.2 - 43.2.0`. It's not *exactly* a version upgrade so I'm not considering this v5.0 lmao
 - The [Trash](_Trash) and [Safe](_Safe) block GUI buttons now have to be double-clicked to prevent button mis-clicks from potentially occurring.
-- Changed a majority of textboxes to labels for value displayers within the [Markets](_Market) GUIs, for ***good*** this time.
-- [Market](_Market) cash-related values will be highlighted green and have a dollar sign in front of the text. If the values are higher than 1,000, then commas will be placed accordingly. (ex: the netherite ingot item price will show as `$3,000,000` instead of `3000000`)
-- You can now edit the multiplier price within the [Markets](_Market) cheat menu.
+- Changed a majority of textboxes to labels for value displayers within the [Markets](_Market-Block) GUIs, for ***good*** this time.
+- [Market](_Market-Block) cash-related values will be highlighted green and have a dollar sign in front of the text. If the values are higher than 1,000, then commas will be placed accordingly. (ex: the netherite ingot item price will show as `$3,000,000` instead of `3000000`)
+- You can now edit the multiplier price within the [Markets](_Market-Block) cheat menu.
 - Attempting to convert a [Grenade Entity](_Grenade-Entity) into a spawn egg with the [Entity to spawn egg converter](_entity-to-spawn-egg-converter) will give the player a [grenade](_grenade) instead.
 - Added an [unmount](_unmount) command.
 - Changed the `mounted` variable name in the [mount](_mount) command to `rider`.
 - Added a [target](_target) command, similar to the [Entity Provoker](_Entity-Provoker) except it requires more effort.
 # 4.3.4
-- Instead of affecting all [Market](_Market) items, [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_Of_The_Village) affects specifically Emeralds and Emerald blocks.
+- Instead of affecting all [Market](_Market-Block) items, [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_Of_The_Village) affects specifically Emeralds and Emerald blocks.
 - Increased [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_Of_The_Village) discount from 10% -> 50%.
 - Having the [Bad Omen](https://minecraft.fandom.com/wiki/Bad_Omen) effect applied increases the prices of Emeralds and Emerald blocks by 60%.
 # 4.3.3
@@ -97,8 +97,8 @@ Uhh.. it's been a minute, aha.
 - Added a [Four Leaf Clover](_Four-Leaf-Clover).
 - Re-Added the [Luck](_Luck) and [Unluck](_Unluck) potions.
 - The [Luck](https://minecraft.fandom.com/wiki/Luck) effect will provide a 10% discount for all [market items](_Market#items-and-their-corresponding-prices) per effect level, and the [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect will increase all [market items](_Market#items-and-their-corresponding-prices) by 15% per effect level. [Hero of the village](https://minecraft.fandom.com/wiki/Hero_of_the_Village) will also add a 10% discount (effect level not included).
-- Removed [TNT](https://minecraft.fandom.com/wiki/TNT) from the [Market](_Market).
-- Added placeholder text for the entity kill price textbox in the [Market's](_Market) cheat menu.
+- Removed [TNT](https://minecraft.fandom.com/wiki/TNT) from the [Market](_Market-Block).
+- Added placeholder text for the entity kill price textbox in the [Market's](_Market-Block) cheat menu.
 - Added a [setforgedata](_setforgedata) command.
 - Thick and Mundane potions can be re-brewed into Awkward potions with a [Nether Wart](https://minecraft.fandom.com/wiki/Nether_Wart).
 - The [Repair torch](_Repair-Torch) no longer can repair [Med-Mists](_Med-Mist).
@@ -110,9 +110,9 @@ Uhh.. it's been a minute, aha.
 # 4.2.15
 - The Block mine price and Entity kill price will reset itself to their default values is gamerule [keepPoints](_keepPoints) is off.
 - Changed [keepPoints](_keepPoints) display name from "Keep points after death" to "Keep points (and stats) after death"
-- The [Market's](_Market) multiplier price modifier will now round itself to the nearest multiple of 10 instead of 5... just because I felt like it.. again.
+- The [Market's](_Market-Block) multiplier price modifier will now round itself to the nearest multiple of 10 instead of 5... just because I felt like it.. again.
 # 4.2.14
-- The [Market's](_Market) multiplier price modifier will now round itself to the nearest multiple of 5.. just because I felt like it.
+- The [Market's](_Market-Block) multiplier price modifier will now round itself to the nearest multiple of 5.. just because I felt like it.
 # 4.2.13
 - The [Grenade Entity](_Grenade-Entity) no longer plays hurt/death sounds.
 # 4.2.12
@@ -140,7 +140,7 @@ Uhh.. it's been a minute, aha.
 # 4.2.6
 - Fixed issue where the points gained from killing an entity would give points based on YOUR max health instead of the killed entity.
 - [Iron Golems](https://minecraft.fandom.com/wiki/Iron_Golem) and [Snow Golems](https://minecraft.fandom.com/wiki/Snow_Golem) no longer give points as they can be built and would make getting points _too_ easy. (especially with iron golems and their 100 health)
-- Slightly changed one of the texts from the [Market's](_Market) point multiplier GUI just to clarify what the points for entities mean.
+- Slightly changed one of the texts from the [Market's](_Market-Block) point multiplier GUI just to clarify what the points for entities mean.
 - Increased the multiplier price after increasing points earned from blocks/entities from 2.25 -> 2.5.
 # 4.2.5
 - Instead of nerfing the [Soul Furnace](_Soul-Furnace) block itself, I instead made it you can only get it with the [mod item](_Mod-item).
@@ -171,24 +171,24 @@ Revamped the wiki! Additionally I've made some much-needed changes with this whi
 - the [cranking 90s](_cranking-90s) effect no longer deletes placed blocks after 0.5s due to it sometimes causing the game to crash.
 - the [milk potion](_milk) now uses [special milk](_special-milk) instead of a regular milk bucket.
 - You can now brew the [Invincibility potion](_invincibility-potion) with a [mod item](_mod-item) and a [resistance potion.](_resistance)
-- The [market block](_market) now uses any planks for its crafting recipe instead of just using oak planks
+- The [market block](_Market-Block) now uses any planks for its crafting recipe instead of just using oak planks
 - Changed the crafting recipes for the [land mine](_land-mine) and [slime trap](_slime-trap)
 - Reduced the Slowness II duration from stepping on a [slime trap](_slime-trap) from 20s -> 5s.
 - Floating projectiles should be more accurate.
 - Increased floating projectile lifespan from 5s -> 6s.
 - Reduced the Resistance II duration from consuming a [godly apple](_godly-apple) from 5 minutes -> 2 minutes.
 - Removed the "stronger resistance" potion.
-- The [block replacing stick](_block-replacing-stick) can no longer replace [safes](_safe), [trash](_trash), [market blocks](_market), [time bombs](_time-bomb), or [reforgers](_reforger)
+- The [block replacing stick](_block-replacing-stick) can no longer replace [safes](_safe), [trash](_trash), [market blocks](_Market-Block), [time bombs](_time-bomb), or [reforgers](_reforger)
 - Reduced the potion durations by 5s for [cranking 90s](_cranking-90s)
 - Removed Points-Per-Minute. It was a quick and easy thing for me to add for players to earn points, but I never really _liked_ it. It made this mod too afk-to-win.
-- Replaced the Points-Per-Minute section in the [market gui](_market) with a point multiplier manager.
+- Replaced the Points-Per-Minute section in the [market gui](_Market-Block) with a point multiplier manager.
 - You can now earn points from simply breaking blocks.
 - The [auto-bridger](_auto-bridger) can no longer bridge over [safes](_safe) and [trash blocks](_trash)
 - removed the weakenCreepers gamerule.
 - gamerule [doSlimeSpawning](_doSlimeSpawning) no longer effects magma cubes.
 - The [Agony](_Agony) effect purposely ignores armor on damage.
-- Removed a majority of chat feedbacks that appear from buttons on the [Market](_Market).
-- Removed all OP items I jokingly added to the [Market](_Market) for an absurd amount of points simply because I don't find it funny anymore.
+- Removed a majority of chat feedbacks that appear from buttons on the [Market](_Market-Block).
+- Removed all OP items I jokingly added to the [Market](_Market-Block) for an absurd amount of points simply because I don't find it funny anymore.
 # 4.1.2
 I'm revamping the wiki, and oh boy.. it's gonna take a while. By the time I'm finished I'll release v4.2.0
 - Removed the little extra knockback from the Water Bow and Molotov.

@@ -1,6 +1,9 @@
 # 4.5.0
 Found out why certain commands weren't working in cmdrepeat, woopie!!
 - Removed the `[entity]` parameter for [cmdrepeat](_cmdrepeat).
+- Changed [cmdrepeat](_cmdrepeat) `[cmdmessage]` parameter type from `message` to `string`.
+- Changed [setforgedata](_setforgedata) `[stringval]` parameter type from `message` to `string`.
+The main change about the above 2 patch notes is that you will have to use quotes for strings with multiple words. For example, `/cmdrepeat 1 summon zombie` will now be `/cmdrepeat 1 "summon zombie"`.
 - The `[ignorearmor]` parameter for [dealdamage](_dealdamage) is now optional instead of required, it will be `true` by default.
 - The [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) once again has a 10% chance to fling you off the map if [nightmareMode](_nightmareMode) is enabled.
 - [nightmareMode](_nightmareMode) no longer auto-changes universalAnger and forgiveDeadPlayers to true because I misunderstood how universalAnger works.

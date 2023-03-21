@@ -101,3 +101,4 @@
 - [4.4.3](Changelog#443): The cheat menu number changers now round the numbers.
 - [4.4.4](Changelog#444): The sell price of an item no longer changes based on discounts and/or price increases.
 - [4.4.4](Changelog#444): Undid the Bad Omen + Hero of the Village thingy for 4.3.4.
+- [4.5.2](Changelog#452): Fixed exploit where you could get items for free with a hopper.

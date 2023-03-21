@@ -4,7 +4,9 @@ Found out why certain commands weren't working in cmdrepeat, woopie!!
 - The `[ignorearmor]` parameter for [dealdamage](_dealdamage) is now optional instead of required, it will be `true` by default.
 - The [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) once again has a 10% chance to fling you off the map if [nightmareMode](_nightmareMode) is enabled.
 - [nightmareMode](_nightmareMode) no longer auto-changes universalAnger and forgiveDeadPlayers to true because I misunderstood how universalAnger works.
--
+- Fixed bug where having the [Flying](_Flying) effect enabled, leaving, and rejoining the world will make you unable to fly.
+- Changed the recipe for [Cranking 90s](_Cranking-90s).
+- Added [multicommand](_multicommand).
 # 4.4.8
 - Changed the `[targeter]` param name to `[targeters]` for the [target](_target) command.
 - You can now make multiple entities set their attack targets to a single entity.

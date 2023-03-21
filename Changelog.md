@@ -1,3 +1,7 @@
+# 4.5.2
+If I had a nickel for every time I had a shop exploit in my mod, I'd have two nickels. Which isn't a lot, but it's weird that it happened twice.
+- You can no longer place a hopper under a [Market Block](_Market-Block) to get shop items for free.
+- You can no longer use a hopper to put items into a [Safe](_Safe).
 # 4.5.1
 - You can now kill entities with the [sethealth](_sethealth) command.
 - Added a `[delaytime]` parameter to [cmdrepeat](_cmdrepeat).

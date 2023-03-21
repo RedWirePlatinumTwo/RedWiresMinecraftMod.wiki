@@ -1,6 +1,8 @@
 # Required Parameters
 - `[timestorepeat]` - The amount of times to repeat the command. Maximum 1,000.
 - `[cmdmessage]` - The command to repeat.
+# Parameters
+- `[delaytime]` - whether or not the command to be repeated should have a 1-tick delay between each repitition. true by default.
 # Description
 - Executes `[cmdmessage]` `[timestorepeat]` times with a 1-tick wait delay. For the sake of not potentially crashing your game, you cannot use cmdrepeat within a cmdrepeat.
 - Requires cheats: yes

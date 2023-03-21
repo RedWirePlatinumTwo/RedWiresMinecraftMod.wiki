@@ -4,7 +4,7 @@
 # Parameters
 - `[ignorearmor]` - Whether or not the damage taken should ignore armor points or not.
 # Description
-- Deals `[dmg]` to the given `[entity]`(s).
+- Deals `[dmg]` to  `[entity]`. If `[ignorearmor]` is not specified, it will be true by default.
 - Requires cheats: yes
 # Change History
 - [3.10.0](Changelog#3100): Introduced command.

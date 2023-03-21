@@ -4,7 +4,7 @@
 # Parameters
 - `[delaytime]` - whether or not the command to be repeated should have a 1-tick delay between each repitition. true by default.
 # Description
-- Executes `[cmdmessage]` `[timestorepeat]` times with a 1-tick wait delay. For the sake of not potentially crashing your game, you cannot use cmdrepeat within a cmdrepeat.
+- Executes `[cmdmessage]` `[timestorepeat]` times with a 1-tick wait delay.
 - Requires cheats: yes
 # Change History
 - [3.8.0](Changelog#380): Introduced command.
@@ -19,3 +19,4 @@
 - [4.5.0](Changelog#450): Removed the `[entity]` parameter.
 - [4.5.0](Changelog#450): The command message now has to be in quotes to work.
 - [4.5.1](Changelog#451): Added the `[delaytime]` parameter.
+- [4.5.1](Changelog#451): Removed the whole "using a cmdrepeat within a cmdrepeat" limit. You may now use multiple cmdrepeats within cmdrepeats at your own risk.

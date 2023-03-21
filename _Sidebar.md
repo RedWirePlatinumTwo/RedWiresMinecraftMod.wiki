@@ -123,7 +123,7 @@ Table of Contents
    - [Dealdamage](_Dealdamage)
    - [Sethunger](_Sethunger)
    - [Canbuild](_Canbuild)
-   - [getmoditem](_getmoditem)
+   - [Getmoditem](_getmoditem)
    - [Explosion](_Explosion)
    - [Lightning](_Lightning)
    - [Mount](_Mount)

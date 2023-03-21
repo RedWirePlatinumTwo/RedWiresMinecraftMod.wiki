@@ -7,4 +7,4 @@
 - Requires cheats: yes
 # Change History
 - [4.3.0](Changelog#430): Introduced command.
-- [4.5.0](Changelog#450): If changing a forgedata string value to something with multiple words, it will now have to be in quotes.
+- [4.5.0](Changelog#450): If changing a forgedata string value to something with multiple words, it will now have to be in quotes. Ex `/setforgedata @s StringValue "testing testing 123"`

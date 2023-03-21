@@ -24,6 +24,7 @@
 - [3.9.12](Changelog#3912): Added a death message when dying from a Spider latching onto a player.
 - [3.9.13](Changelog#3913): Fixed bug where getting killed by a latched spider would cause the game to crash.
 - [3.10.0](Changelog#3100): Spiders no longer re-latch onto players when they respawn.
+- [3.13.1](Changelog#3131): The [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) will no longer have a 10% chance to knock you off the map due to indirect attacks (dragons breath mainly) being able to fling you.
 - [4.0.0](Changelog#400): [Wardens](https://minecraft.fandom.com/wiki/Warden) will now have 0 attack damage but 1000 attack knockback.
 - [4.5.0](Changelog#450): This gamerule will no longer change other gamerules on world load.
 - [4.5.0](Changelog#450): The [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) once again has a 10% chance to knock you off the map on attack.

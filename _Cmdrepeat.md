@@ -1,9 +1,8 @@
 # Required Parameters
-- `[entity]` - The entity(s) that the command will be executed under.
 - `[timestorepeat]` - The amount of times to repeat the command. Maximum 1,000.
-- `[cmdmessage]` - The command.. but in message form.
+- `[cmdmessage]` - The command to repeat.
 # Description
-- Executes `[cmdmessage]` `[timestorepeat]` times with a 1-tick wait delay in the name of `[entity]`. For the sake of not potentially crashing your game, you cannot use cmdrepeat within a cmdrepeat.
+- Executes `[cmdmessage]` `[timestorepeat]` times with a 1-tick wait delay. For the sake of not potentially crashing your game, you cannot use cmdrepeat within a cmdrepeat.
 - Requires cheats: yes
 # Change History
 - [3.8.0](Changelog#380): Introduced command.
@@ -15,3 +14,4 @@
 - [4.4.6](Changelog#446): Added an `[entity]` command because commands with `execute as` or `execute at` or anything of that sort will not work.
 - [4.4.7](Changelog#447): Repeating commands effecting multiple entities no longer effect one entity at a time.
 - [4.4.7](Changelog#447): A command repeating for a specific entity will stop if the entity dies.
+- [4.5.0](Changelog#450): Removed the `[entity]` parameter.

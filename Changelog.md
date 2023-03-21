@@ -16,7 +16,7 @@ The main change about the above 2 patch notes is that you will have to use quote
 - [nightmareMode](_nightmareMode) no longer auto-changes universalAnger and forgiveDeadPlayers to true because I misunderstood how universalAnger works.
 - Fixed bug where having the [Flying](_Flying) effect enabled, leaving, and rejoining the world will make you unable to fly.
 - Changed the recipe for [Cranking 90s](_Cranking-90s).
-- Added [multicommand](_multicommand).
+- Added [multicommand](_multicommand), allowing you to executing multiple commands at once.
 # 4.4.8
 - Changed the `[targeter]` param name to `[targeters]` for the [target](_target) command.
 - You can now make multiple entities set their attack targets to a single entity.

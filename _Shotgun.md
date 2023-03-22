@@ -7,7 +7,7 @@
 # Mechanic
 - Uses [Shotgun Bullets](_Shotgun%20Bullet) and deals damage based on range.
 # Stats
-- Projectile damage: 1 (~20 blocks or farther), 10 (~2 blocks close)
+- Projectile damage: max 10, minimum 1 (15 blocks or father)
 - Durability: 360
 - Cooldown: 0.7s
 # Change History
@@ -20,4 +20,5 @@
 - [3.15.0](Changelog#3150): Ranged damage from this item deals 4% less damage with each armor point you have.
 - [4.2.11](Changelog#4211): Decreased shotgun max range from ~30 blocks -> ~20 blocks.
 - [4.3.0](Changelog#430): Slightly changed item texture.
-- [4.5.3](Changelog#453): Slightly improved this item.
+- [4.5.3](Changelog#453): Slightly improved item damage.
+- [4.5.3](Changelog#453): Decreased shotgun max range from ~20 blocks -> 15 blocks.

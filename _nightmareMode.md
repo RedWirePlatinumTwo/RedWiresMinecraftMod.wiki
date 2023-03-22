@@ -29,4 +29,4 @@
 - [4.0.0](Changelog#400): [Wardens](https://minecraft.fandom.com/wiki/Warden) will now have 0 attack damage but 1000 attack knockback.
 - [4.5.0](Changelog#450): This gamerule will no longer change other gamerules on world load.
 - [4.5.0](Changelog#450): The [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) once again has a 10% chance to knock you off the map on attack.
-- [4.5.2](Changelog#453): All hostile monsters will now constantly pursue the closest player regardless of distance when this gamerule is enabled.
+- [4.5.3](Changelog#453): All hostile monsters will now constantly pursue the closest player regardless of distance when this gamerule is enabled.

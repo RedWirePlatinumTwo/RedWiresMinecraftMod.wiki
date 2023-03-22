@@ -15,6 +15,7 @@
 * [Wardens](https://minecraft.fandom.com/wiki/Warden) deal no damage but have knockback 1000.
 * The [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) has a 10% to knock you off the map on attack.
 * All hostile monsters will constantly pursue the closest player regardless of distance.
+* [Zombies](https://minecraft.fandom.com/wiki/Zombie) will have a 20% chance to not take damage.
 * Oh... and don't try drinking milk to get rid of the death countdown effect. That's only going to kill you faster.
 # Change History
 - [2.17.0](Changelog#2170): Introduced gamerule.
@@ -29,4 +30,5 @@
 - [4.0.0](Changelog#400): [Wardens](https://minecraft.fandom.com/wiki/Warden) will now have 0 attack damage but 1000 attack knockback.
 - [4.5.0](Changelog#450): This gamerule will no longer change other gamerules on world load.
 - [4.5.0](Changelog#450): The [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) once again has a 10% chance to knock you off the map on attack.
-- [4.5.3](Changelog#453): All hostile monsters will now constantly pursue the closest player regardless of distance when this gamerule is enabled.
+- [4.5.3](Changelog#453): All hostile monsters will now constantly pursue the closest player regardless of distance.
+- [4.5.3](Changelog#453): [Zombies](https://minecraft.fandom.com/wiki/Zombie) will have a 20% chance to not take damage.

@@ -1,4 +1,4 @@
-# 4.5.2
+# 4.5.3
 - The first iteration for [cmdrepeat](_cmdrepeat) will no longer be slightly delayed.
 - All hostile monsters will now constantly pursue the closest player regardless of distance if [nightmareMode](_nightmareMode) is enabled.
 - Slightly improved the [shotgun](_shotgun) item.

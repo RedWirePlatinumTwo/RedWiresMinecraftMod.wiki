@@ -5,7 +5,7 @@
 
 ![enderstick recipe](https://user-images.githubusercontent.com/85127483/201546198-d2ef1920-93fb-45f7-bdcf-2617a3b23f06.png)
 # Mechanic
-- When in your main-hand, increases your reach distance to 32, letting you teleport to any block within that distance by right-clicking on it.
+- When in your main-hand, increases your reach distance to 32.5, letting you teleport to any block within that distance by right-clicking on it.
 - Nullifies fall damage on teleportation but deals 4 damage.
 # Stats
 - Max Stack Size: 1
@@ -30,3 +30,5 @@
 - [3.8.0](Changelog#380): ...somehow I disabled the cooldown entirely.
 - [3.9.12](Changelog#3912): Changed death message if you died while using this item.
 - [3.13.8](Changelog#3138): Fixed teleportation SFX sometimes playing more than once at a time.
+- [4.5.3](Changelog#453): Decreased reach distance on item unequip from 5 -> 4.5 (aka regular reach distance).
+- [4.5.3](Changelog#453): Increased reach distance on item equip from 32 -> 32.5.

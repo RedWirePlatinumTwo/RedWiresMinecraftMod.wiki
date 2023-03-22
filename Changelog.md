@@ -5,6 +5,7 @@
 - Decreased [Shotgun](_shotgun) max distance for bonus damage from ~20 -> 15.
 - The [Ender Stick](_Ender-stick) will now reset your reach distance to 4.5 instead of 5.
 - Increased [Ender Stick](_Ender-stick) reach distance when equipped from 32 -> 32.5.
+- [Zombies](https://minecraft.fandom.com/wiki/Zombie) will have a 20% chance to not take damage if [nightmareMode](_nightmareMode) is enabled.
 # 4.5.2
 If I had a nickel for every time I had a shop exploit in my mod, I'd have two nickels. Which isn't a lot, but it's weird that it happened twice.
 - You can no longer place a hopper under a [Market Block](_Market-Block) to get shop items for free.

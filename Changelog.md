@@ -1,7 +1,10 @@
 # 4.5.3
 - The first iteration for [cmdrepeat](_cmdrepeat) will no longer be slightly delayed.
 - All hostile monsters will now constantly pursue the closest player regardless of distance if [nightmareMode](_nightmareMode) is enabled.
-- Slightly improved the [shotgun](_shotgun) item.
+- Slightly improved the [Shotgun](_shotgun) item damage.
+- Decreased [Shotgun](_shotgun) max distance for bonus damage from ~20 -> 15.
+- The [Ender Stick](_Ender-stick) will now reset your reach distance to 4.5 instead of 5.
+- Increased [Ender Stick](_Ender-stick) reach distance when equipped from 32 -> 32.5.
 # 4.5.2
 If I had a nickel for every time I had a shop exploit in my mod, I'd have two nickels. Which isn't a lot, but it's weird that it happened twice.
 - You can no longer place a hopper under a [Market Block](_Market-Block) to get shop items for free.

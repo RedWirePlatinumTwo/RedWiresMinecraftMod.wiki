@@ -1,4 +1,8 @@
 # 4.5.2
+- The first iteration for [cmdrepeat](_cmdrepeat) will no longer be slightly delayed.
+- All hostile monsters will now constantly pursue the closest player regardless of distance if [nightmareMode](_nightmareMode) is enabled.
+- Slightly improved the [shotgun](_shotgun) item.
+# 4.5.2
 If I had a nickel for every time I had a shop exploit in my mod, I'd have two nickels. Which isn't a lot, but it's weird that it happened twice.
 - You can no longer place a hopper under a [Market Block](_Market-Block) to get shop items for free.
 - You can no longer use a hopper to put items into a [Safe](_Safe).

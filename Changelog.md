@@ -2,7 +2,7 @@
 - The first iteration for [cmdrepeat](_cmdrepeat) will no longer be slightly delayed. (Also figured out why commands were repeating 1 less times than normal)
 - All hostile monsters will now constantly pursue the closest player regardless of distance if [nightmareMode](_nightmareMode) is enabled.
 - [Zombies](https://minecraft.fandom.com/wiki/Zombie) will have a 20% chance to not take damage if [nightmareMode](_nightmareMode) is enabled.
-- Slightly improved the [Shotgun](_shotgun) item damage.
+- Slightly improved [Shotgun](_shotgun) damage.
 - Decreased [Shotgun](_shotgun) max distance for bonus damage from ~20 -> 15.
 - The [Ender Stick](_Ender-stick) will now reset your reach distance to 4.5 instead of 5.
 - Increased [Ender Stick](_Ender-stick) reach distance when equipped from 32 -> 32.5.

@@ -20,4 +20,4 @@
 - [4.5.0](Changelog#450): The command message now has to be in quotes to work.
 - [4.5.1](Changelog#451): Added the `[delaytime]` parameter.
 - [4.5.1](Changelog#451): Removed the whole "using a cmdrepeat within a cmdrepeat" limit. You may now use multiple cmdrepeats within cmdrepeats at your own risk.
-- [4.5.2](Changelog#452): The first command repeated is no longer slightly delayed.
+- [4.5.3](Changelog#453): The first command repeated is no longer slightly delayed.

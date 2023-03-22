@@ -20,3 +20,4 @@
 - [3.15.0](Changelog#3150): Ranged damage from this item deals 4% less damage with each armor point you have.
 - [4.2.11](Changelog#4211): Decreased shotgun max range from ~30 blocks -> ~20 blocks.
 - [4.3.0](Changelog#430): Slightly changed item texture.
+- [4.5.3](Changelog#453): Slightly improved this item.

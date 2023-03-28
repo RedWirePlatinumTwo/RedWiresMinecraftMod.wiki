@@ -4,8 +4,8 @@
 # Obtaining
 - This weapon is obtainable with 3 [Stone](https://minecraft-archive.fandom.com/wiki/Stone), 1 [Paper](https://minecraft.fandom.com/wiki/Paper), 1 [Blue Dye](https://minecraft-archive.fandom.com/wiki/Blue_Dye), 1 [White Dye](https://minecraft-archive.fandom.com/wiki/White_Dye), and, 1 [Wooden Pickaxe](https://minecraft-archive.fandom.com/wiki/Pickaxe) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 
-![autobridger recipe alt](https://user-images.githubusercontent.com/85127483/201545862-f35f5625-104b-4fa3-a634-6bb9c859b21d.png)
-![autobridger recipe](https://user-images.githubusercontent.com/85127483/201545863-b697f9ac-ada6-4ba8-8bed-140da0d76b66.png)
+![autobridger recipe alt](https://user-images.githubusercontent.com/85127483/228096636-54672152-9b98-4662-95b7-6c388b0fc36d.png)
+![autobridger recipe](https://user-images.githubusercontent.com/85127483/228096638-b59418bc-fb33-4f43-abe6-66024fbdd327.png)
 
 # Mechanic
 - When held in your main-hand, will automatically place a block below you based on the block in your off-hand.

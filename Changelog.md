@@ -1,3 +1,7 @@
+# 4.5.4
+- Fixed game crashing when loading up a world with [nightmareMode](_nightmareMode) on.
+- The [Auto-Bridger](_Auto-Bridger) can now be swapped to an Auto-stairer, letting you be able to create stairs downwards with blocks.
+- Slightly changed [Auto-Bridger](_Auto-Bridger) item texture.
 # 4.5.3
 - The first iteration for [cmdrepeat](_cmdrepeat) will no longer be slightly delayed. (Also figured out why commands were repeating 1 less times than normal)
 - All hostile monsters will now constantly pursue the closest player regardless of distance if [nightmareMode](_nightmareMode) is enabled.

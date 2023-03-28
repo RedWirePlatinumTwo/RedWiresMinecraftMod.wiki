@@ -1,5 +1,6 @@
 # Item texture
-![blueprint upscaled](https://user-images.githubusercontent.com/85127483/201542691-6c17ebe1-fadf-45b7-adb7-7a6bab89e0a2.png)
+![blueprint upscaled](https://user-images.githubusercontent.com/85127483/228096283-bc5d80b6-d0d8-4581-9cd7-5550ebf0096d.png)
+![stair blueprint upscaled](https://user-images.githubusercontent.com/85127483/228096286-0c7b8ff7-c107-4245-a293-88bbb0e8d28f.png)
 # Obtaining
 - This weapon is obtainable with 3 [Stone](https://minecraft-archive.fandom.com/wiki/Stone), 1 [Paper](https://minecraft.fandom.com/wiki/Paper), 1 [Blue Dye](https://minecraft-archive.fandom.com/wiki/Blue_Dye), 1 [White Dye](https://minecraft-archive.fandom.com/wiki/White_Dye), and, 1 [Wooden Pickaxe](https://minecraft-archive.fandom.com/wiki/Pickaxe) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 
@@ -8,6 +9,7 @@
 
 # Mechanic
 - When held in your main-hand, will automatically place a block below you based on the block in your off-hand.
+- This can be swapped to a stair-version where the item will place the block in your off-hand 2 blocks below you.
 - The following are blocks that you can bridge over:
 1. Empty/Air blocks
 2. Water

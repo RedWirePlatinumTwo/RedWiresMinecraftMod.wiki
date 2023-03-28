@@ -31,4 +31,5 @@
 - [4.5.0](Changelog#450): This gamerule will no longer change other gamerules on world load.
 - [4.5.0](Changelog#450): The [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) once again has a 10% chance to knock you off the map on attack.
 - [4.5.3](Changelog#453): All hostile monsters will now constantly pursue the closest player regardless of distance.
+- [4.5.4](Changelog#454): Fixed game crashing when loading a world with this gamerule on.
 - [4.5.3](Changelog#453): [Zombies](https://minecraft.fandom.com/wiki/Zombie) will have a 20% chance to not take damage.

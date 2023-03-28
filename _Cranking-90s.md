@@ -3,7 +3,7 @@
 # Obtaining
 - This effect can be obtained with an [Auto Bridger](_Auto-Bridger) and a [Seizure](_Seizure) Potion
 
-![cranking 90s recipe](https://user-images.githubusercontent.com/85127483/226511326-13af268f-3b45-44f0-b22a-f7621fcb590c.png)
+![cranking 90s recipe](https://user-images.githubusercontent.com/85127483/228096713-08ea19ab-5faf-4251-a612-8d6000c5543f.png)
 # Description
 - Places down an Oak Plank below an entity, increases their y position by 1, and randomly increases or decreases their x and z values by 1 for each tick.
 # Change History

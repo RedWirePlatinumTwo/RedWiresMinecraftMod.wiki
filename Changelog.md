@@ -1,5 +1,5 @@
 # 4.5.4
-I was really hoping that the "all hostile entities target player" thing wouldn't crash the game like it did with spider latching aaaaand it did. Also figured out that preventing it was really easy too. Now I feel omega dumb.
+I was really hoping that the "all hostile entities target player" thing wouldn't crash the game like it did with [spider latching](Changelog#3913) aaaaand it did. Also figured out that preventing it was really easy too. Now I feel omega dumb.
 - Fixed game crashing when loading up a world with [nightmareMode](_nightmareMode) on.
 - The [Auto-Bridger](_Auto-Bridger) can now be swapped to an Auto-stairer, letting you be able to create stairs downwards with blocks.
 - Slightly changed [Auto-Bridger](_Auto-Bridger) item texture.

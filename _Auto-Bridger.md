@@ -9,8 +9,8 @@
 
 # Mechanic
 - When held in your main-hand, will automatically place a block below you based on the block in your off-hand.
-- This can be swapped to a stair-version where the item will place the block in your off-hand 2 blocks below you.
-- The following are blocks that you can bridge over:
+- This can be swapped to a stair version by right-clicking with the item in your hand. Instead of bridging, the item will place the block in your off-hand 2 blocks below you.
+- The following are blocks that you can bridge/stair over:
 1. Empty/Air blocks
 2. Water
 3. Lava
@@ -32,3 +32,5 @@
 - [3.19.0](Changelog#3190): The item can no longer replace portal blocks, [Slime Traps](_Slime-Trap), and [Land Mines](_Land-Mines).
 - [4.2.0](Changelog#420): The item can no longer bridge over [Safes](_Safe) and [Trash blocks](_Trash)
 - [4.2.8](Changelog#428): Reworked item, focusing on what it specifically _CAN_ bridge over instead of what it can't.
+- [4.5.4](Changelog#454): Changed item texture.
+- [4.5.4](Changelog#454): This item can now be swapped to an auto-stairer by right-clicking with it in your hand.

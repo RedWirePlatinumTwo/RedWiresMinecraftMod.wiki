@@ -1,3 +1,7 @@
+# 4.5.5
+The reforger feels a little dumb if you're not upgrading an iron-tier or lower item *without* any enchantments, so I decided to buff it a little.
+- Decreased items needed to upgrade another item with the [Reforger](_Reforger) by 1.
+- Changed the [Auto-Stairer](_Auto-Bridger) creative category to Tools.
 # 4.5.4
 I was really hoping that the "all hostile entities target player" thing wouldn't crash the game like it did with [spider latching](Changelog#3913) aaaaand it did. Also figured out that preventing it was really easy too. Now I feel omega dumb.
 - Fixed game crashing when loading up a world with [nightmareMode](_nightmareMode) on.

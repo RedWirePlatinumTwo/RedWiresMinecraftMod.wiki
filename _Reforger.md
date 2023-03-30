@@ -22,8 +22,7 @@
 * Helmets: 4
 * Boots: 3
 * Pickaxes/Axes: 2
-* Swords/Hoes: 1
-* Shovels: 1
+* Swords/Hoes/Shovels: 1
 # Stats
 - Max Stack Size: 64
 - Hardness: 1

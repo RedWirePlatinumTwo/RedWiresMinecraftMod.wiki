@@ -1,7 +1,7 @@
 # Block image
 ![2022-11-13_12 46 50](https://user-images.githubusercontent.com/85127483/201557654-d71d03ee-89b1-4e12-8cc9-61a6c6bac801.png)
 # GUI Image
-![soul furnace gui](https://user-images.githubusercontent.com/85127483/202041212-e7b6af54-a265-4938-a598-e35cce5ccc2e.png)
+![soul furnace gui](https://user-images.githubusercontent.com/85127483/229034703-049bc159-c426-4f54-bfa1-d98e48953729.png)
 # Obtaining
 - This block is obtainable with 1 [Furnace](https://minecraft-archive.fandom.com/wiki/Furnace) 1 [Soul Campfire](https://minecraft-archive.fandom.com/wiki/Campfire), and 1 [Mod Item](_Mod-Item) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 

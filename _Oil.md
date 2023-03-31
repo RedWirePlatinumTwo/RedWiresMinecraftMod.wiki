@@ -15,4 +15,4 @@
 - [3.10.5](Changelog#3105): Improved oil fire spread, letting it spread diagonally and to blocks 1 block higher/lower.
 - [3.19.0](Changelog#3190): The block now uses a flat block model instead of a pressure plate model. 
 - [4.0.1](Changelog#401): Fixed the block having a block border around it, and the block being invisible.
-- [4.5.6](Changelog#456): Fixed block fire-spreading causing the game to crash on world rejoin (although you can rejoin a 2nd time).
+- [4.5.6](Changelog#456): Fixed block fire-spreading causing the game to crash on world rejoin (although you *could* rejoin a 2nd time).

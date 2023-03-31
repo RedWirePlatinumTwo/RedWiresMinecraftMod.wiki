@@ -102,3 +102,4 @@
 - [4.4.4](Changelog#444): The sell price of an item no longer changes based on discounts and/or price increases.
 - [4.4.4](Changelog#444): Undid the Bad Omen + Hero of the Village thingy for 4.3.4.
 - [4.5.2](Changelog#452): Fixed exploit where you could get items for free with a hopper.
+- [4.5.6](Changelog#456): The "ShopItem" value is now a player variable as well as an NBT tag so it can sync to multiple [Market Blocks](_Market-Block).

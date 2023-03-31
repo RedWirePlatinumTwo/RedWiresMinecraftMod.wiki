@@ -4,7 +4,7 @@ I've avoided using the "block tick update" thing for too long now, and it's made
 - Re-worked the [Reforger](_Reforger) so that the "upgrade" button is no longer needed. Some text labels have also been added to clarify what item goes into what slot.
 - The [Reforger](_Reforger) will no longer naturally spawn in worlds because I apparently... forgot to do that.
 - The "ShopItem" value is now a player variable instead of an NBT tag.
-- The [Time Bomb](_Time-Bomb) will no longer (probably) freeze world loading at 100% mid-detonation.
+- The [Time Bomb](_Time-Bomb) will no longer freeze world loading at 100% mid-detonation.
 - Fixed [Oil](_Oil) fire-spreading causing the game to crash on world rejoin.
 # 4.5.5
 The reforger feels a little dumb if you're not upgrading an iron-tier or lower item *without* any enchantments, so I decided to buff it a little.

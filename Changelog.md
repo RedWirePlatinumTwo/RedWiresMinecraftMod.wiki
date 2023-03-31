@@ -1,3 +1,10 @@
+# 4.5.6
+I've avoided using the "block tick update" thing for too long now, and it's made some things SO much easier.
+- Re-worked the [Soul Furnace](_Soul-Furnace) so now it will smelt all items x3 as fast instead of instantly. You also no longer need a [Mod Item](_Mod-Item) to craft it.
+- Re-worked the [Reforger](_Reforger) so that the "upgrade" button is no longer needed. Some text labels have also been added to clarify what item goes into what slot.
+- The "ShopItem" value is now a player variable instead of an NBT tag.
+- The [Time Bomb](_Time-Bomb) will no longer (probably) freeze world loading at 100%.
+- Fixed [Oil](_Oil) fire-spreading causing the game to crash on world rejoin.
 # 4.5.5
 The reforger feels a little dumb if you're not upgrading an iron-tier or lower item *without* any enchantments, so I decided to buff it a little.
 - Decreased items needed to upgrade another item with the [Reforger](_Reforger) by 1.

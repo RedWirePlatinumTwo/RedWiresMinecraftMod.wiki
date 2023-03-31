@@ -5,7 +5,7 @@
 # Obtaining
 - This block is obtainable with 1 [Furnace](https://minecraft-archive.fandom.com/wiki/Furnace) and 1 [Soul Campfire](https://minecraft-archive.fandom.com/wiki/Campfire) anywhere through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 
-![soul furnace recipe](https://user-images.githubusercontent.com/85127483/202119359-dc04767e-c736-4ab3-a18b-b1c2a5d951f2.png)
+![soul furnace recipe](https://user-images.githubusercontent.com/85127483/229035214-14350bab-99e1-4623-9443-3621c13af935.png)
 # Mechanic
 - Like a [Furnace](https://minecraft.fandom.com/wiki/Furnace), you can smelt any item in this but 3 times as fast.
 # Stats

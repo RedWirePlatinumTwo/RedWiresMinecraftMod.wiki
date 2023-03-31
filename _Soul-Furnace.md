@@ -3,11 +3,11 @@
 # GUI Image
 ![soul furnace gui](https://user-images.githubusercontent.com/85127483/229034703-049bc159-c426-4f54-bfa1-d98e48953729.png)
 # Obtaining
-- This block is obtainable with 1 [Furnace](https://minecraft-archive.fandom.com/wiki/Furnace) 1 [Soul Campfire](https://minecraft-archive.fandom.com/wiki/Campfire), and 1 [Mod Item](_Mod-Item) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
+- This block is obtainable with 1 [Furnace](https://minecraft-archive.fandom.com/wiki/Furnace) and 1 [Soul Campfire](https://minecraft-archive.fandom.com/wiki/Campfire) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 
 ![soul furnace recipe](https://user-images.githubusercontent.com/85127483/202119359-dc04767e-c736-4ab3-a18b-b1c2a5d951f2.png)
 # Mechanic
-- Allows you to immediately smelt items because, well.. I'm impatient. lmao. (specifically if trading with villagers and they want a bunch of stone or something)
+- Like a [Furnace](https://minecraft.fandom.com/wiki/Furnace), you can smelt any item in this but 3 times as fast.
 # Stats
 - Max Stack Size: 64
 - Hardness: 3.5

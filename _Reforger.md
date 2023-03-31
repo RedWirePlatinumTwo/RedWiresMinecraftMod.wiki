@@ -1,7 +1,7 @@
 # Block image
 ![2022-11-13_12 46 58](https://user-images.githubusercontent.com/85127483/201559163-7838a1d5-f9a5-4ba1-91e0-31c2c5a8dd65.png)
 # GUI Image
-![reforger gui](https://user-images.githubusercontent.com/85127483/202041440-34ac00aa-ee55-4f98-b234-388f4cef2bd9.png)
+![reforger gui](https://user-images.githubusercontent.com/85127483/229034787-262c1ac5-f5ed-4a55-bdb8-7e26301ba87b.png)
 # Obtaining
 - This block is obtainable with 4 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) and 1 [Crafting table](https://minecraft-archive.fandom.com/wiki/Crafting_Table)... with a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 

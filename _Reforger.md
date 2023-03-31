@@ -32,3 +32,4 @@
 - [4.1.1](Changelog#411): Flipped the top block texture upside down.
 - [4.1.1](Changelog#411): Changed one of the block side textures.
 - [4.5.5](Changelog#455): Decreased items needed to upgrade any item by 1.
+- [4.5.6](Changelog#456): Re-worked block so that the "Upgrade" button is no longer needed.

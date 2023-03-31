@@ -3,7 +3,7 @@ I've avoided using the "block tick update" thing for too long now, and it's made
 - Re-worked the [Soul Furnace](_Soul-Furnace) so now it will smelt all items x3 as fast instead of instantly. You also no longer need a [Mod Item](_Mod-Item) to craft it.
 - Re-worked the [Reforger](_Reforger) so that the "upgrade" button is no longer needed. Some text labels have also been added to clarify what item goes into what slot.
 - The [Reforger](_Reforger) will no longer naturally spawn in worlds because I apparently... forgot to do that.
-- The "ShopItem" value is now a player variable instead of an NBT tag.
+- The "ShopItem" value is now a player variable as well as an NBT tag so it can sync to multiple [Market Blocks](_Market-Block).
 - The [Time Bomb](_Time-Bomb) will no longer freeze world loading at 100% mid-detonation.
 - Fixed [Oil](_Oil) fire-spreading causing the game to crash on world rejoin.
 # 4.5.5

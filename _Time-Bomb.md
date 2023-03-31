@@ -18,4 +18,4 @@
 - [3.19.2](Changelog#3192): Increased explosion power from 6 -> 8.
 - [3.19.2](Changelog#3192): Added more [Gun Powder](https://minecraft-archive.fandom.com/wiki/Gun_Powder) to the crafting recipe. 
 - [3.19.3](Changelog#3193): Increased minimum fuse time from 1s -> 2s.
-- [4.5.6](Changelog#456): Fixed block from (*probably*) making the game freeze on 100% loading on mid-detonation.
+- [4.5.6](Changelog#456): Fixed block from (*probably*) making the game freeze on 100% loading if rejoining the world after detonating a block.

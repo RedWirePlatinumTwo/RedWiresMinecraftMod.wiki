@@ -24,4 +24,4 @@
 - [4.1.0](Changelog#410): Changed block GUI appearance.
 - [4.2.5](Changelog#425): Added [Mod Item](_Mod-Item) to the block crafting recipe.
 - [4.5.6](Changelog#456): Re-worked block. Now, this will smelt all items 3 times as fast instead of instantly. The [Mod Item](_Mod-Item) is no longer needed to craft this.
-- [4.5.7](Changelog#457): Improved block even more.
+- [4.5.7](Changelog#457): Improved block to make it more furnace-accurate.

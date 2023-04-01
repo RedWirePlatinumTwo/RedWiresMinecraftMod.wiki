@@ -1,5 +1,5 @@
 # 4.5.7
-- After realizing I basically don't need "ShopItem" to be a [Market Block](_Market-Block) NBT tag, this value is now *purely* a player variable.
+- After realizing I basically don't need "ShopItem" to be a [Market Block](_Market-Block) NBT tag anymore, this value is now *purely* a player variable.
 - Improved the [Soul Furnace](_Soul-Furnace) to make it more furnace-accurate.
 # 4.5.6
 I've avoided using the "block tick update" thing for too long now, and it's made some things SO much easier.

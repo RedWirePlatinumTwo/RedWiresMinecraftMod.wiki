@@ -1,3 +1,6 @@
+# 4.5.8
+- Executing specific commands will once again run additional commands. (ex: setting [doSlimeSpawning](_doSlimeSpawning) to false will once again kill all slimes)
+- You can now craft a Warden Spawn Egg with a [Mod Item](_Mod-Item).
 # 4.5.7
 - After realizing I basically don't need "ShopItem" to be a [Market Block](_Market-Block) NBT tag anymore, this value is now *purely* a player variable.
 - Improved the [Soul Furnace](_Soul-Furnace) to make it more furnace-accurate.

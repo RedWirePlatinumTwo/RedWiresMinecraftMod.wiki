@@ -1,7 +1,7 @@
 # Block image
 ![2022-11-13_12 46 50](https://user-images.githubusercontent.com/85127483/201557654-d71d03ee-89b1-4e12-8cc9-61a6c6bac801.png)
 # GUI Image
-![soul furnace gui](https://user-images.githubusercontent.com/85127483/229034703-049bc159-c426-4f54-bfa1-d98e48953729.png)
+![soul furnace gui](https://user-images.githubusercontent.com/85127483/229257503-475f96fe-59fe-47f1-88d8-d1b53d8811a5.png)
 # Obtaining
 - This block is obtainable with 1 [Furnace](https://minecraft-archive.fandom.com/wiki/Furnace) and 1 [Soul Campfire](https://minecraft-archive.fandom.com/wiki/Campfire) anywhere through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 
@@ -24,3 +24,4 @@
 - [4.1.0](Changelog#410): Changed block GUI appearance.
 - [4.2.5](Changelog#425): Added [Mod Item](_Mod-Item) to the block crafting recipe.
 - [4.5.6](Changelog#456): Re-worked block. Now, this will smelt all items 3 times as fast instead of instantly. The [Mod Item](_Mod-Item) is no longer needed to craft this.
+- [4.5.7](Changelog#457): Improved block even more.

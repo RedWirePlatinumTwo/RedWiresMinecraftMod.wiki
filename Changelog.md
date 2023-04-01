@@ -1,3 +1,6 @@
+# 4.5.7
+- After realizing I basically don't need "ShopItem" to be a block NBT tag, this value is now *purely* a player variable.
+- Improved the [Soul Furnace](_Soul-Furnace) to make it more furnace-like.
 # 4.5.6
 I've avoided using the "block tick update" thing for too long now, and it's made some things SO much easier.
 - Re-worked the [Soul Furnace](_Soul-Furnace) so now it will smelt all items x3 as fast instead of instantly. You also no longer need a [Mod Item](_Mod-Item) to craft it.

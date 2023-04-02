@@ -16,3 +16,4 @@
 - [3.13.4](Changelog#3134): Improved bouncing with item equipped and reverting the change in 3.13.0
 - [3.13.8](Changelog#3138): Fixed slime sound sometimes playing more than once.
 - [4.5.9](Changelog#459): You can once again bounce with this item equipped in creative mode.
+- [4.5.10](Changelog#4510): Fixed slime sound not playing on bounce + made the sound quieter.

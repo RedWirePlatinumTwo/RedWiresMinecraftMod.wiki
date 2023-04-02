@@ -15,3 +15,4 @@
 - [3.13.0](Changelog#3130): Crouching when bouncing simply stops the bouncing and doesn't make you deal fall damage.
 - [3.13.4](Changelog#3134): Improved bouncing with item equipped and reverting the change in 3.13.0
 - [3.13.8](Changelog#3138): Fixed slime sound sometimes playing more than once.
+- [4.5.9](Changelog#459): You can once again bounce with this item equipped in creative mode.

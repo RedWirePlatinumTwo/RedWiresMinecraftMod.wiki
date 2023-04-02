@@ -19,3 +19,4 @@
 - [3.19.0](Changelog#3190): The block now uses a flat block model instead of a pressure plate model. 
 - [4.2.5](Changelog#425): Fixed issue where players would be granted temporarily fall damage immunity if they hardly got launched or didn't get launched at all.
 - [4.5.9](Changelog#459): Removed portal launching.
+- [4.5.10](Changelog#4510): Revived portal launching AND you can get launched from portals in creative mode and/or with effects that disable fall damage.

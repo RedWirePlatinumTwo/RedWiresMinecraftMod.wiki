@@ -3,8 +3,7 @@
 # Obtaining
 - This block is unobtainable, but can be placed with the [Portal Gun](_Portal%20Gun)
 # Mechanic
-- If a player steps on this and there is an [Orange Portal Block](_Orange%20Portal%20Block) placed down, the player will get teleported to it
-- Unfortunately, because the portal launch velocity relies on MCreator's "Entity falls" procedure, you can only get launched from portals in Survival mode and without things that nullify fall damage
+- If a player steps on this and there is an [Orange Portal Block](_Orange-Portal-Block) placed down, the player will get teleported to it.
 # Stats
 - Max Stack Size: 64
 - Hardness: 1

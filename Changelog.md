@@ -1,3 +1,6 @@
+# 4.5.9
+- You can now bounce with [Slime Boots](_Slime-Boots) in creative or with other effects that disable fall damage.
+- Portal blocks will no longer launch you on teleportation due to some issues.
 # 4.5.8
 No this isn't an April Fools update, MCreator kinda fucked up the "Command Executed" event so I had to update it
 - Executing specific commands will once again run additional commands. (ex: setting [doSlimeSpawning](_doSlimeSpawning) to false will once again kill all slimes)

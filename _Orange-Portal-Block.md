@@ -20,3 +20,4 @@
 - [3.13.4](Changelog#3134): Improved block launch velocity.
 - [3.19.0](Changelog#3190): The block now uses a flat block model instead of a pressure plate model. 
 - [4.2.5](Changelog#425): Fixed issue where players would be granted temporarily fall damage immunity if they hardly got launched or didn't get launched at all.
+- [4.5.9](Changelog#459): Removed portal launching.

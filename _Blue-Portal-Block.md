@@ -1,7 +1,7 @@
 # Block image
 ![2022-11-13_12 46 07](https://user-images.githubusercontent.com/85127483/201552520-9dc98b4a-d2b2-4fed-b323-28c5e060c965.png)
 # Obtaining
-- This block is unobtainable, but can be placed with the [Portal Gun](_Portal%20Gun)
+- This block is unobtainable, but can be placed with the [Portal Gun](_Portal-Gun).
 # Mechanic
 - If a player steps on this and there is an [Orange Portal Block](_Orange-Portal-Block) placed down, the player will get teleported to it.
 # Stats

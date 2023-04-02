@@ -3,7 +3,7 @@
 # Obtaining
 - This block is unobtainable, but can be placed with the [Portal Gun](_Portal-Gun).
 # Mechanic
-- If a player steps on this and there is an [Orange Portal Block](_Orange-Portal-Block) placed down, the player will get teleported to it.
+- If a player steps on this and there is an [Orange Portal Block](_Orange-Portal-Block) placed down, the player will get teleported to it. The player will also get "launched" on teleportation based on fall speed.
 # Stats
 - Max Stack Size: 64
 - Hardness: 1

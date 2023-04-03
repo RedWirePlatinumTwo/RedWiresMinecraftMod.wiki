@@ -1,6 +1,6 @@
 # 4.5.10
 Me removing the portal launch thing was totally an april fools joke... totally.
-- Revived portal launching, letting you additionally get launched in creative or with other fall-damage disabling effects.
+- Revived portal launching, letting you additionally get launched in creative and/or with other fall-damage disabling effects.
 - Fixed [Slime Boots](_Slime-Boots) slime sfx not playing on bounce (and made the sound quieter).
 # 4.5.9
 - You can now bounce with [Slime Boots](_Slime-Boots) in creative and/or with other effects that disable fall damage.

@@ -4,7 +4,7 @@
 # Obtaining
 - This block is unobtainable, but can be placed with the [Portal Gun](_Portal-Gun).
 # Mechanic
-- If a player steps on this and there is an [Blue Portal Block](_Blue-Portal-Block) placed down, the player will get teleported to it. The player will also get "launched" on teleportation based on fall speed.
+- If a player steps on this and there is an [Blue Portal Block](_Blue-Portal-Block) placed down, the player will get teleported to it. The player will also get "launched" on teleportation based on fall speed, granting temporary immunity to fall damage until landing.
 # Stats
 - Max Stack Size: 64
 - Hardness: 1

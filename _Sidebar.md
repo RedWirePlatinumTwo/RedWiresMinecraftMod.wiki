@@ -2,7 +2,7 @@ Table of Contents
 - Weapons
   - [Lava Bow](_Lava-Bow)
   - [Water Bow](_Water-Bow)
-  - [Block Placing Bow](_Block-Placing-Bow)
+  - [Block Placer](_Block-Placer)
   - [Sandgrave Bow](_Sandgrave-Bow)
   - [Grenade Launcher](_Grenade-Launcher)
   - [Real Knife](_Real-Knife)

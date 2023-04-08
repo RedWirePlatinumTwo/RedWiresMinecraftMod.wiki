@@ -7,6 +7,7 @@
 # Description
 - Lets you fly, but in survival mode! Makes you stop flying once the effect expires (if not in creative mode).
 - Nullifies fall damage every tick.
+- Entities with this effect can fly towards an entity that they are targeting. Fly speed is affected by [Swiftness](https://minecraft.fandom.com/wiki/Swiftness) and [Slowness](https://minecraft.fandom.com/wiki/Slowness).
 # Change History
 - [1.13.0](Changelog#1130): Changed registry name from `flying_effect` to `flying`.
 - [1.13.0](Changelog#1130): Changed potion recipe from Any Potion + [Shulker Box](https://minecraft.fandom.com/wiki/Shulker_Box) to Awkward Potion + [Shulker Box](https://minecraft.fandom.com/wiki/Shulker_Box).
@@ -15,3 +16,4 @@
 - [3.0.0](Changelog#300): Nullified fall damage for all entities instead of just the player when applied.
 - [3.5.0](Changelog#350): This effect will *only* not attempt to make you fly mid-air if you have the [Time Reversing](_Time-Reversing) or [Infinite Time](_Infinite-Time) effect applied.
 - [4.5.0](Changelog#450): Fixed bug where having this effect applied and leaving+rejoining a world will make players unable to fly.
+- [4.6.0](Changelog#460): Entities with the [Flying](_Flying) effect can now fly towards an entity that they are targeting. Fly speed is affected by [Swiftness](https://minecraft.fandom.com/wiki/Swiftness) and [Slowness](https://minecraft.fandom.com/wiki/Slowness).

@@ -7,6 +7,7 @@
 - Opens up a confirmation GUI and -if pressed Yes-  teleports you back to the dimension and location of wherever you died. If autoconfirm is enabled, you can skip the confirmation GUI and teleport back to your death spot immediately.
 # Confirmation GUI
 - This will only show if `autoconfirm` is on.
+
 ![backgui](https://user-images.githubusercontent.com/85127483/230699016-b5a08631-db3c-4763-9760-25b600608313.png)
 - Requires cheats: no
 # Change History

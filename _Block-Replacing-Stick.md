@@ -48,5 +48,5 @@
 - [3.10.3](Changelog#3103): The item can no longer break blocks
 - [3.10.3](Changelog#3103): Replacing blocks with this item now works by left-clicking on it instead of right-clicking.
 - [4.2.0](Changelog#420): Added [safes](_safe), [trash](_trash), [market blocks](_market), [time bombs](_time-bomb), and [reforgers](_reforger) to the list of blocks that cannot be replaced by this item.
-- [4.6.0](Changelog#460): Reverted 3.10.3 due to a crash that would sometimes occur when using this item in creative mode.
+- [4.6.0](Changelog#460): This item once again works by right-clicking instead of left-clicking due to a crash that would sometimes occur when using this item in creative mode.
 - [4.6.0](Changelog#460): This item can no longer replace any chests.

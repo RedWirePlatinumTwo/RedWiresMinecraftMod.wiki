@@ -16,3 +16,4 @@
 - [4.2.16](Changelog#4216): Added a confirmation GUI.
 - [4.2.16](Changelog#4216): Made the message that appears if you haven't died slightly more threatening.
 - [4.2.16](Changelog#4216): Added the `autoconfirm` optional parameter.
+- [4.6.0](Changelog#460): The confirmation GUI for this command now shows the dimension you died at.

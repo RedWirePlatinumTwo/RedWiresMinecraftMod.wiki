@@ -24,7 +24,7 @@ Table of Contents
   - [Jerry Can](_Jerry-Can)
   - [Recall Potion](_Recall-Potion)
   - [Wolf Item Manager](_Wolf-Item-Manager)
-  - [Block Replacing Stick](_Block-Replacing-Stick)
+  - [Block Swapper](_Block-Swapper)
   - [Auto-Bridger](_Auto-Bridger)
   - [Ender Stick](_Ender-Stick)
   - [Repair Torch](_Repair-Torch)

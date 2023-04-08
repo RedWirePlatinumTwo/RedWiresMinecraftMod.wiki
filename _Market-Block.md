@@ -102,3 +102,4 @@
 - [4.5.2](Changelog#452): Fixed exploit where you could get items for free with a hopper.
 - [4.5.6](Changelog#456): The "ShopItem" value is now a player variable as well as an NBT tag so it can sync to multiple [Market Blocks](_Market-Block).
 - [4.5.7](Changelog#457): The "ShopItem" value is now *only* a player variable.
+- [4.6.1](Changelog#461): Removed Netherite block and Netherite ingot from the shop.

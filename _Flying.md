@@ -16,4 +16,4 @@
 - [3.0.0](Changelog#300): Nullified fall damage for all entities instead of just the player when applied.
 - [3.5.0](Changelog#350): This effect will *only* not attempt to make you fly mid-air if you have the [Time Reversing](_Time-Reversing) or [Infinite Time](_Infinite-Time) effect applied.
 - [4.5.0](Changelog#450): Fixed bug where having this effect applied and leaving+rejoining a world will make players unable to fly.
-- [4.6.0](Changelog#460): Entities with the [Flying](_Flying) effect can now fly towards an entity that they are targeting. Fly speed is affected by [Swiftness](https://minecraft.fandom.com/wiki/Swiftness) and [Slowness](https://minecraft.fandom.com/wiki/Slowness).
+- [4.6.0](Changelog#460): Entities with this effect can now fly towards an entity that they are targeting. Fly speed is affected by [Swiftness](https://minecraft.fandom.com/wiki/Swiftness) and [Slowness](https://minecraft.fandom.com/wiki/Slowness).

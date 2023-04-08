@@ -2,7 +2,7 @@
 - The [Block Replacing Stick](_Block-Replacing-Stick) has been reverted to replace blocks by right-clicking due to a crash that could randomly occur when replacing blocks in creative mode. Blocks that are supposed to be "normally" placed when holding the [Block Replacing Stick](_Block-Replacing-Stick) in your hand will immediately destroy the block.
 - Entities with the [Flying](_Flying) effect can now fly towards an entity that they are targeting. Fly speed is affected by [Swiftness](https://minecraft.fandom.com/wiki/Swiftness) and [Slowness](https://minecraft.fandom.com/wiki/Slowness).
 - All Chest types can no longer be replaced with the [Block Replacing Stick](_Block-Replacing-Stick).
-- The confirmation GUI for the [back](_back) command will now show the dimension you died at.
+- The confirmation GUI for the [back](_back) command will now show the dimension you died at. (If you died with this mod on pre-4.6.0 then the dimension string will show as something like "ResourceKey[blahblahblah]" but will update if you die in this update)
 - Added a [coord](_coord) command. This command allows you to save, remove, get, and teleport to custom coordinates. Unfortunately due to MCreator's (current) limitations, the coordinate data is saved as NBT data, which will reset on death.
 # 4.5.10
 Me removing the portal launch thing was totally an april fools joke... totally.

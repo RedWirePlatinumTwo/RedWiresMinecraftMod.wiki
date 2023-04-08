@@ -1,3 +1,7 @@
+# 4.6.0
+- The [Block Replacing Stick](_Block-Replacing-Stick) has been reverted to replace blocks by right-clicking due to a crash that could randomly occur when replacing blocks in creative mode. Blocks that are supposed to be "normally" placed when holding the [Block Replacing Stick](_Block-Replacing-Stick) in your hand will immediately destroy the block.
+- Entities with the [Flying](_Flying) effect can now fly towards an entity that they are targeting. Fly speed is affected by [Swiftness](https://minecraft.fandom.com/wiki/Swiftness) and [Slowness](https://minecraft.fandom.com/wiki/Slowness).
+- 
 # 4.5.10
 Me removing the portal launch thing was totally an april fools joke... totally.
 - Revived portal launching, letting you additionally get launched in creative and/or with other fall-damage disabling effects.

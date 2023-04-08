@@ -1,6 +1,6 @@
 # 4.6.1
-- Renamed "Block swapper" to "Block Swapper".
-- Renamed "Block placer" to "Block Placer".
+- Renamed "Block Replacing Stick" to "Block Swapper".
+- Renamed "Block Placing Bow" to "Block Placer".
 - Certain sub-commands will no longer occur if cheats are not enabled. (ex: using "/gamerule doSlimeSpawning false" with cheats off killing all slimes anyway)
 - Removed Netherite Ingot and Netherite Block from the [Market-Block](_Market-Block).
 # 4.6.0

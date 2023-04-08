@@ -34,8 +34,6 @@
 - The [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect increases all item prices by 15% per effect level.
 
 # Items and their corresponding prices
-- Netherite Ingot - 3,000,000
-- Netherite Block - 27,000,000
 - Diamond - 10,000
 - Diamond Block - 90,000
 - Gold Ingot - 5,000

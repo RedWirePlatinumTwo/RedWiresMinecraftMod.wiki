@@ -1,12 +1,12 @@
 # 4.6.1
-- Renamed "Block Replacing Stick" to "Block Swapper".
-- Renamed "Block Placing Bow" to "Block Placer".
+- Renamed "Block swapper" to "Block Swapper".
+- Renamed "Block placer" to "Block Placer".
 - Certain sub-commands will no longer occur if cheats are not enabled. (ex: using "/gamerule doSlimeSpawning false" with cheats off killing all slimes anyway)
 - Removed Netherite Ingot and Netherite Block from the [Market-Block](_Market-Block).
 # 4.6.0
-- The [Block Replacing Stick](_Block-Replacing-Stick) has been reverted to replace blocks by right-clicking due to a crash that could randomly occur when replacing blocks in creative mode. Blocks that are supposed to be "normally" placed when holding the [Block Replacing Stick](_Block-Replacing-Stick) in your hand will immediately destroy the block.
+- The [Block swapper](_Block-Swapper) has been reverted to replace blocks by right-clicking due to a crash that could randomly occur when replacing blocks in creative mode. Blocks that are supposed to be "normally" placed when holding the [Block swapper](_Block-Swapper) in your hand will immediately destroy the block.
 - Entities with the [Flying](_Flying) effect can now fly towards an entity that they are targeting. Fly speed is affected by [Swiftness](https://minecraft.fandom.com/wiki/Swiftness) and [Slowness](https://minecraft.fandom.com/wiki/Slowness).
-- All Chest types can no longer be replaced with the [Block Replacing Stick](_Block-Replacing-Stick).
+- All Chest types can no longer be replaced with the [Block swapper](_Block-Swapper).
 - The confirmation GUI for the [back](_back) command will now show the dimension you died at. (If you died with this mod on pre-4.6.0 then the dimension string will show as something like "ResourceKey[blahblahblah]" but will update if you die in this update)
 - Added a [coord](_coord) command. This command allows you to save, remove, get, and teleport to custom coordinates. Unfortunately due to MCreator's (current) limitations, the coordinate data is saved as NBT data, which will reset on death.
 # 4.5.10
@@ -215,7 +215,7 @@ Revamped the wiki! Additionally I've made some much-needed changes with this whi
 - BUT the potion itself uses [Fragility](_Fragility) instead of the wither effect and poison simply makes no sense.
 - Added [Death pushback](_Death-pushback). This effect will be in chests for [nightmareMode](_nightmareMode) instead of [time reversing](_Time-Reversing) for balancing purposes.
 - Both [Time Reversing](_Time-Reversing) and [Infinite Time](_Infinite-Time) no longer reverse the [Death Countdown](_Death-Countdown) effect.
-- Removed the infbridging command. Instead, [infblockplacing](_infblockplacing) will effect both the [Auto-bridger](_Auto-bridger) and the [Block placing bow](_block-placing-bow).
+- Removed the infbridging command. Instead, [infblockplacing](_infblockplacing) will effect both the [Auto-bridger](_Auto-bridger) and the [Block placer](_Block-Placer).
 - Added [special milk.](_Special-Milk)
 - [Raw Copper Blocks](https://minecraft.fandom.com/wiki/Block_of_Raw_Copper) can now be smelted through furnaces or blast furnaces.
 - the [cranking 90s](_cranking-90s) effect no longer deletes placed blocks after 0.5s due to it sometimes causing the game to crash.
@@ -228,7 +228,7 @@ Revamped the wiki! Additionally I've made some much-needed changes with this whi
 - Increased floating projectile lifespan from 5s -> 6s.
 - Reduced the Resistance II duration from consuming a [godly apple](_godly-apple) from 5 minutes -> 2 minutes.
 - Removed the "stronger resistance" potion.
-- The [block replacing stick](_block-replacing-stick) can no longer replace [safes](_safe), [trash](_trash), [market blocks](_Market-Block), [time bombs](_time-bomb), or [reforgers](_reforger)
+- The [Block swapper](_Block-Swapper) can no longer replace [safes](_safe), [trash](_trash), [market blocks](_Market-Block), [time bombs](_time-bomb), or [reforgers](_reforger)
 - Reduced the potion durations by 5s for [cranking 90s](_cranking-90s)
 - Removed Points-Per-Minute. It was a quick and easy thing for me to add for players to earn points, but I never really _liked_ it. It made this mod too afk-to-win.
 - Replaced the Points-Per-Minute section in the [market gui](_Market-Block) with a point multiplier manager.
@@ -445,10 +445,10 @@ The autosmelt usefuel thing makes more sense now lmao
 - Increased Grenade Launcher durability from 100 -> 128.
 # 3.10.3
 - Moved the Auto Bridger to the Mod Items category.
-- The Block Replacing Stick can no longer break blocks.
-- Instead of right-clicking on a block with a Block Replacing Stick in your hand, you left-click on it. It works *slightly differently* in creative due to every item (except swords) instantly breaking blocks.
+- The Block swapper can no longer break blocks.
+- Instead of right-clicking on a block with a Block swapper in your hand, you left-click on it. It works *slightly differently* in creative due to every item (except swords) instantly breaking blocks.
 # 3.10.2
-- (To make things simpler..) Instead of the `Block Placing Bow`, `Block Replacing Stick`, and `Auto-Bridger` using the last block placed on your hotbar (slot 8 of your inventory), the following items will now rely on the block you have in your off-hand. This, however, no longer allows you to use the Auto-Bridger in your off-hand.
+- (To make things simpler..) Instead of the `Block placer`, `Block swapper`, and `Auto-Bridger` using the last block placed on your hotbar (slot 8 of your inventory), the following items will now rely on the block you have in your off-hand. This, however, no longer allows you to use the Auto-Bridger in your off-hand.
 # 3.10.1
 - The repair torch now repairs tools by 8 duration points, but damages itself for 4 duration points.
 # 3.10.0
@@ -510,7 +510,7 @@ Balance change time!
 - Decreased Molotov projectile damage from 4 -> 3.
 - Decreased Water Bow projectile damage from 8 -> 2.
 - Decreased Lava Bow projectile damage from 8 -> 2.
-- Decreased Block Placing Bow projectile damage from 8 -> 2.
+- Decreased Block placer projectile damage from 8 -> 2.
 - Turns out that my update from 2.7.4 where entities used to not bounce when hit with the fragility effect applied + enchantments do nothing on death to entities was a bug. So instead of decreasing your health by the base damage number, it simply deals extra damage like how it used to. This helps a *LOT* (ex: skeleton arrows deal 4 damage. when wearing a full set of netherite armor, you only recieve ~0.5 damage. with fragility, arrows would decrease your health by 8 points instead of ~1 point. thankfully, that is no longer a problem.) 
 
 tl;dr: Fragility used to be really OP, now isn't. still makes u take extra damage lmao
@@ -562,11 +562,11 @@ If killed by the Chainsaw, the message will say:
 
 "Stupid cunt was decapitated by [killer]'s chainsaw."
 # 3.8.5
-- Decreased Block Placing Bow cooldown from 1.1s -> 0.5s in compensation for the whole "cooldown-lock" thing when a projectile is flying.
+- Decreased Block placer cooldown from 1.1s -> 0.5s in compensation for the whole "cooldown-lock" thing when a projectile is flying.
 # 3.8.4
 - The Entity Provoker and Entity to Spawn Egg converter will only activate if the entity is a living entity (ex: NOT item frames, armor stands, etc)
 - Converted all mod tags to forge tags.
-- Like Bedrock, Doors, and Beds, the Block Replacing stick can additionally no longer replace the following:
+- Like Bedrock, Doors, and Beds, the Block swapper can additionally no longer replace the following:
 * End portal frames (and the portal block things)
 * Nether portal blocks
 * Pistons
@@ -654,8 +654,8 @@ It's come to my concern that chests with the Time Reversing potion spawn a block
 - Set Time Chest structure offset to 0 1 0.
 - Decreased Time Chest spawn probability (per 1,000,000 chunks) from 100,000 -> 10,000.
 # 3.5.1
-- The Block Replacing Stick can no longer replace bedrock.. again.
-- Decreased Block Replacing Stick duration from inf -> 384.
+- The Block swapper can no longer replace bedrock.. again.
+- Decreased Block swapper duration from inf -> 384.
 - *slightly* Decreased Freeze Bow damage from 5 -> 4 damage points per projectile.
 - Decreased Flamethrower Damage from 4 -> 2 damage points per projectile.
 # 3.5.0
@@ -671,7 +671,7 @@ It's come to my concern that chests with the Time Reversing potion spawn a block
 # 3.4.1
 - The Sandgrave bow will only replace air blocks with sand.
 - Changed Sandgrave projectile texture to a sand block.
-- Changed Block Placing Bow projectile texture to a grass block.
+- Changed Block placer projectile texture to a grass block.
 - The Frozen effect will do nothing if Debuff Immunity is applied instead of freezing you for 0.05 seconds (1 tick).
 # 3.4.0
 - Remastered the Ice bow, now named "Freeze bow", better than before!
@@ -721,10 +721,10 @@ Haha, three.
 - Added an Entity Provoker. Upon right-clicking any entity with it, it will automatically rotate itself to a certain position and shoot an arrow that deals 0 damage. This is to get any entity that gets hit from the arrow to attack it (ex: you can make an iron golem kill a pig)
 - Added Uno Reverse Card, Entity Provoker, and Entity to Spawn Egg Converter to the shop for 2,147,483,647 points.
 # 3.2.15
-There was a bug where if you specifically only had 1 block and tried launching it with the block placing bow, it simply wouldn't be placed and you lose the block. That has been fixed BUT the Block Placing Bow will be "locked" on cooldown mode until the arrow lands (to prevent block duping).
+There was a bug where if you specifically only had 1 block and tried launching it with the Block placer, it simply wouldn't be placed and you lose the block. That has been fixed BUT the Block placer will be "locked" on cooldown mode until the arrow lands (to prevent block duping).
 # 3.2.14
-- Made Lava/Water/Block Placing bows place blocks again instead of replacing them as long as the block above wherever the arrow lands is not solid.
-- Renamed "Block Replacing Bow" back to "Block Placing Bow".
+- Made Lava/Water/Block placers place blocks again instead of replacing them as long as the block above wherever the arrow lands is not solid.
+- Renamed "Block Replacing Bow" back to "Block placer".
 - Changed the registry of block_replacing_bow back to block_placing_bow.
 - Re-removed dirt from the shop.
 - Increased price of log blocks from 20 -> 30 points.
@@ -778,16 +778,16 @@ On second thought.. it felt kinda dumb to make grenades not as powerful as TNT d
 - Added a Jerry Can, has a durability of 128.
 - Added Oil, can be lit on fire with flint and steel or a fire charge and ignites other nearby oil blocks.
 # 3.1.10
-- Because the Block Placing Bow replaces blocks instead of placing next to blocks ~~totally something I did and not against my own will whatsoever~~, the bow has been renamed to "Block Replacing Bow".
-- Changed registry id of the Block Placing Bow to "block_replacing_bow".
+- Because the Block placer replaces blocks instead of placing next to blocks ~~totally something I did and not against my own will whatsoever~~, the bow has been renamed to "Block Replacing Bow".
+- Changed registry id of the Block placer to "block_replacing_bow".
 - Land Mines destroyed by explosions will also create an explosion with a 0.25 second delay.
 # 3.1.9
 - Renamed '/bowspam' to '/weaponspam'
 - Snipers and Grenades are now affected if weaponspam is set to true.
 # 3.1.8
-- Because Water/Lava/Block Placing bows now replace blocks instead of replacing next to wherever the arrows land, you now get the replaced block back if you have available space for it.
-- The Block Replacing Stick can now replace bedrock again because why not.
-- The Block Replacing Stick has an unlimited durability.
+- Because Water/Lava/Block placers now replace blocks instead of replacing next to wherever the arrows land, you now get the replaced block back if you have available space for it.
+- The Block swapper can now replace bedrock again because why not.
+- The Block swapper has an unlimited durability.
 # 3.1.7
 - Decreased chances for entities to drop bandages + medmists to 0%... because you can craft them now xddddd
 - Water/Lava/Block Placing/TNT bows Projectile Damage decreased from 3.348 -> 2.5. (11 to 8 damage points)
@@ -969,7 +969,7 @@ I did say that updating your mod won't reset your points. However, that is a lie
 - Updated Item Duping icon to make the infinity symbol symmetrical.
 - Increased Fire Extinguisher extinguish area from 3x3x3 -> 5x5x5.
 # 2.14.0
-- Decreased knockback for TNT bow, Water Bow, and Block Placing Bow from 1 -> 0.
+- Decreased knockback for TNT bow, Water Bow, and Block placer from 1 -> 0.
 - Updated Godly Apple texture.
 - Changed Godly Apple recipe to an enchanted golden apple and 8 diamond blocks instead of an enchanted golden apple, 4 diamond blocks and 4 emerald blocks.
 - Added Fire Extinguisher. Deals no damage to entities but does knock them backward as if they were hit.
@@ -1135,7 +1135,7 @@ Item smelt duration modifying part 2, electric boogaloo.
 # 2.6.2
 - Decreased Recall Potion dropping chance from 7% -> 2% and decreased the looting level increase from 3.5% -. 2% (4% for Looting I, 6% for II, and 8% for III)
 - Increased the max stack count of the Recall Potion from 16 -> 64
-- The block replacing stick can no longer replace bedrock.
+- The Block swapper can no longer replace bedrock.
 - Increased autosmelting price from 100 points per item to 250.
 # 2.6.1
 - Removed the unlock_poisonous_potato advancement for it yet again being something only used for attempting to give you brewing recipes, which does nothing.
@@ -1143,10 +1143,10 @@ Item smelt duration modifying part 2, electric boogaloo.
 # 2.6.0
 - Removed a couple advancements where the pure purpose was to attempt giving you brewing recipes after realizing those advancements basically do nothing.
 - The infinity enchantment now applies to: Lava Bow, TNT Bow, Water Bow and Sandgrave bow.
-- Added command '/infblockplacing', enabling whether or not the Block Placing Bow should consume blocks once shot.
-- The Block Placing Bow now can only be shot if the last slot of your hotbar is a valid block... again. (I might have accidentally removed this on 2.1.0)
+- Added command '/infblockplacing', enabling whether or not the Block placer should consume blocks once shot.
+- The Block placer now can only be shot if the last slot of your hotbar is a valid block... again. (I might have accidentally removed this on 2.1.0)
 - Changed text from /bowspam where it would say bow spamming is still on (even though it's not) if you put '/bowspam false'.
-- The block placing bow should immediately remove a given block from your inventory as soon as you shoot the bow, instead of waiting for the arrow to land.
+- The Block placer should immediately remove a given block from your inventory as soon as you shoot the bow, instead of waiting for the arrow to land.
 # 2.5.0
 - Made laxatives obtainable in survival via a crafting recipe. Not that it serves much use unless you want to farm cooked eggs.
 - Right clicking on withers or ender dragons will not decrease your laxative count since neither entities can be given effects.
@@ -1412,7 +1412,7 @@ The following items are now craftable:
 # 1.7.1
 - The Recall Potion now works in any dimension. If you are in a different dimension, using the recall potion brings you to the surface and teleports you to your spawn point, or the world spawn point if you did not set one.
 # 1.7.0
-- The Block Replacing Stick cannot be used if the replacement block and the block on slot 8 of your inventory are the same thing.
+- The Block swapper cannot be used if the replacement block and the block on slot 8 of your inventory are the same thing.
 - The Wolf Item Manager now only works with tamed wolves.
 - Added a mod message when you join worlds.
 - Added a Recall Potion. Only works in the surface, drinking it in any other dimension makes it do nothing. Unobtainable in survival. Using this on mobs probably just sends them to position 0,0,0.
@@ -1429,7 +1429,7 @@ The following items are now craftable:
 - Renamed Ungodly Body to Ungodly Chestplate.
 - Increased Armor stat of Ungodly Helmet + Boots to 166, and Chestplate + Leggings to 167.
 # 1.5.0
-- The Block Placing Bow no longer requires arrows to shoot, just a valid placement block.
+- The Block placer no longer requires arrows to shoot, just a valid placement block.
 - Added /coin cpm get and /coin cpm set. Like /coin set, you need to have cheats enabled to use /coin cpm set.
 - Added Sandgrave Bow. Totally not a reference to anything. Unobtainable in Survival.
 - Added AirWalking effect + potion. Unobtainable in Survival.
@@ -1441,23 +1441,23 @@ The following items are now craftable:
 - Adjusted the chat result for buying and selling items. Instead of the result being "You have bought 1 1 iron_ingot for 100 coins", it will be "You have bought 1 Iron Ingot for 100 coins". As another small edition, the item name will be plural as long as the amount of what you bought/sold isn't equal to 1.
 - The Real Knife does have unlimited durability.. but I forgot which version I changed that on, so I'm writing this now.
 # 1.4.2
-- Because of duping + block placing issues, the Block Replacing Stick can no longer be used on doors and beds.
-- The Block Replacing Stick has a grass-like texture, like the Block Placing Bow.
+- Because of duping + block placing issues, the Block swapper can no longer be used on doors and beds.
+- The Block swapper has a grass-like texture, like the Block placer.
 # 1.4.1
-- Both the Block Replacing Stick and Block Placing Bow can only be used if the item in the last slot of your Hotbar is a valid (re)placement block.
-- The Block Replacing Stick has a durability of 384, just like bows.
+- Both the Block swapper and Block placer can only be used if the item in the last slot of your Hotbar is a valid (re)placement block.
+- The Block swapper has a durability of 384, just like bows.
 # 1.4.0
 - Added a Wolf Item Manager. To craft it, smith a bone and a Clarinet together. ..yeah it doesn't make a lot of sense but hey my friend said I should do it so.. eh.
 - Added function redwiresmod:clearweaponandarmor. This is mainly for the Wolf Item Manager to clear the inventory of a wolf.
 - Added Clarinet, the crafting recipe will be shown on the wiki.
-- The Block Replacing Stick gives you the block you replaced.
-- Added a crafting recipe for the Block Replacing Stick, which is smithing a stick and a Target (the block) together.
+- The Block swapper gives you the block you replaced.
+- Added a crafting recipe for the Block swapper, which is smithing a stick and a Target (the block) together.
 - Added lava_bucket and water_bucket for purchasing via the coin command for 300 coins.
 - Added redstone for purchasing via the coin command for 200 coins, redstone_block block for 1,800 coins.
 # 1.3.0
 - Fixed buying a diamond_block giving you a boat... for some reason.
 - Added all other log types (except for the ones in the nether) for buying.
-- Added a Block Replacing Stick, currently uncraftable in survival.
+- Added a Block swapper, currently uncraftable in survival.
 
 # 1.2.0
 - Changed "wood" as an itemid to "oak_log" when purchasing stuff via the coin command.

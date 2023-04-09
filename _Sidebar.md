@@ -6,7 +6,6 @@ Table of Contents
   - [Sandgrave Bow](_Sandgrave-Bow)
   - [Grenade Launcher](_Grenade-Launcher)
   - [Real Knife](_Real-Knife)
-  - [Molotov](_Molotov)
   - [Flame Thrower](_Flame-Thrower)
   - [Chainsaw](_Chainsaw)
   - [Grenade](_Grenade)

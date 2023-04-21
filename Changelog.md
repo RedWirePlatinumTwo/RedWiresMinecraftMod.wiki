@@ -8,6 +8,7 @@ I've procrastinated on this one quite a bit ngl. I had a few other things plan b
 - Added [Universal Hatred](_Universal-Hatred). When applied to an entity, all neutral + hostile entities will immediately target it.
 - Added a shitpost [Horny](_Horny) effect. When applied to two or more animals that can breed, it'll create babies endlessly until the effect ends.
 - Re-worked the Coord command into being a part of a Map. Right-clicking on a map will now let you save positions (and teleport to them if cheats are enabled). The positions will be saved onto the item instead of onto you, so the positions will no longer reset on death.
+- Slightly changed the [NFT](_NFT) effect dialogue to have it be more accurate to player messages just because.
 # 4.6.1
 - Renamed "Block Replacing Stick" to "Block Swapper".
 - Renamed "Block Placing Bow" to "Block Placer".

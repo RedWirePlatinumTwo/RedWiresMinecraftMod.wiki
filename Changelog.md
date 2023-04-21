@@ -3,6 +3,7 @@ I've procrastinated on this one quite a bit ngl. I had a few other things plan b
 - Reverted change with the [Safe](_Safe) where you could no longer insert items with a Hopper because it made the block completely unusable.. my bad.
 - The [Death Countdown](_Death-Countdown) sets your health to 0 instead of dealing damage on expiration. This removes the custom death message,  however.
 - Re-worked the [Portal Gun](_Portal-Gun), allowing all entities to be teleported through the portals. Any portals placed before this update however will no longer work. Portal launching has also been removed (again) because there's STILL an inconsistency with launching that irritates me.
+- Instead of trying to "improve" the portal cooldown thing, it is once again a flat 2s instead of 0.25s with an additional block check to see if you're standing on a portal or not.
 - Slightly improved entity "flying" with the [Flying](_Flying) effect.
 - The arrows for the [Market Block](_Market-Block) shop GUI will now appear and disappear depending on what item you scrolled to. Invisible buttons will still play the button click sfx but that's MCreators fault.
 - Added [Universal Hatred](_Universal-Hatred). When applied to an entity, all neutral + hostile entities will immediately target it.

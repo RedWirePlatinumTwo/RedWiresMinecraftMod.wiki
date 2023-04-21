@@ -3,7 +3,7 @@
 # Obtaining
 - This item is only obtainable through creative mode or with commands.
 # Mechanic
-- When right-clicked on an entity, makes it float to where your cursor (approximately) is. Right clicking it again stops the floating. Only one entity can be dragged at once.
+- When right-clicked on an entity, makes it float to where your cursor (approximately) is. Right clicking it again stops the floating. Entities will also stop floating if you switch to a different item.
 # Stats
 - Max Stack Size: 1
 # Change History
@@ -12,3 +12,5 @@
 - [4.2.8](Changelog#428): The item no longer affects players.
 - [4.3.0](Changelog#430): Players can no longer drag multiple entities at once.
 - [4.3.0](Changelog#430): Fixed bug where killing an entity with the item will make players unable to drag another entity.
+- [4.7.0](Changelog#470): Reverted 4.3.0.
+- [4.7.0](Changelog#470): Entities being dragged because of this item will stop being dragged if a player no longer has this item in their main hand.

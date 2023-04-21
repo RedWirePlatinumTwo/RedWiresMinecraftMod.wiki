@@ -1,5 +1,5 @@
 # 4.7.0
-I've procrastinated on this one quite a bit ngl. I had a few other things plan but theres some things in this version that I felt like I NEEDED to change.
+I've procrastinated on this one quite a bit ngl. I had a few other things planned but theres some things in this version that I felt like I NEEDED to change.
 - Reverted change with the [Safe](_Safe) where you could no longer insert items with a Hopper because it made the block completely unusable.. my bad.
 - The [Death Countdown](_Death-Countdown) sets your health to 0 instead of dealing damage on expiration. This removes the custom death message,  however.
 - Re-worked the [Portal Gun](_Portal-Gun), allowing all entities to be teleported through the portals. Any portals placed before this update however will no longer work. Portal launching has also been removed (again) because there's STILL an inconsistency with launching that irritates me.

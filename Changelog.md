@@ -10,7 +10,7 @@ I've procrastinated on this one quite a bit ngl. I had a few other things planne
 - Added a shitpost [Horny](_Horny) effect. When applied to two or more animals that can breed, it'll create babies endlessly until the effect ends.
 - Re-worked the Coord command into being a part of a Map. Right-clicking on a map will now let you save positions (and teleport to them if cheats are enabled). The positions will be saved onto the item instead of onto you, so the positions will no longer reset on death.
 - Slightly changed the [NFT](_NFT) effect dialogue to have it be more accurate to player messages just because.
-- You can once again drag multiple entities with the [Entity Dragger](_Entity-Dragger) just because, again.
+- You can once again drag multiple entities with the [Entity Dragger](_Entity-Dragger) just because (again).
 - Entities being dragged with the [Entity Dragger](_Entity-Dragger) will now stop being dragged if the item is no longer in your main hand.
 # 4.6.1
 - Renamed "Block Replacing Stick" to "Block Swapper".

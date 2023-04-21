@@ -31,3 +31,4 @@
 - [3.19.0](Changelog#3190): Slightly improved the block appearance. 
 - [4.4.0](Changelog#440): The "Break Block" button how has to be double-clicked in order to prevent accidentally breaking the safe via mis-click.
 - [4.5.2](Changelog#452): You can no longer insert items into this block with a hopper.
+- [4.7.0](Changelog#470): Reverted 4.5.2 after realizing this accidentally made the block unusable.

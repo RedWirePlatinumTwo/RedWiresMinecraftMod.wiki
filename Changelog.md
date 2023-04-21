@@ -1,3 +1,8 @@
+# 4.7.0
+I've procrastinated on this one quite a bit ngl. I had a few other things plan but theres some things in this version that I felt like I NEEDED to change.
+- Reverted change with the [Safe](_Safe) where you could no longer insert items with a Hopper because it made the block completely unusable.. my bad.
+- The [Death Countdown](_Death-Countdown) sets your health to 0 instead of dealing damage on expiration. This removes the custom death message,  however.
+
 # 4.6.1
 - Renamed "Block Replacing Stick" to "Block Swapper".
 - Renamed "Block Placing Bow" to "Block Placer".

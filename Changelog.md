@@ -2,7 +2,12 @@
 I've procrastinated on this one quite a bit ngl. I had a few other things plan but theres some things in this version that I felt like I NEEDED to change.
 - Reverted change with the [Safe](_Safe) where you could no longer insert items with a Hopper because it made the block completely unusable.. my bad.
 - The [Death Countdown](_Death-Countdown) sets your health to 0 instead of dealing damage on expiration. This removes the custom death message,  however.
-
+- Re-worked the [Portal Gun](_Portal-Gun), allowing all entities to be teleported through the portals. Any portals placed before this update however will no longer work. Portal launching has also been removed (again) because there's STILL an inconsistency with launching that irritates me.
+- Slightly improved entity "flying" with the [Flying](_Flying) effect.
+- The arrows for the [Market Block](_Market-Block) shop GUI will now appear and disappear depending on what item you scrolled to. Invisible buttons will still play the button click sfx but that's MCreators fault.
+- Added [Universal Hatred](_Universal-Hatred). When applied to an entity, all neutral + hostile entities will immediately target it.
+- Added a shitpost [Horny](_Horny) effect. When applied to two or more animals that can breed, it'll create babies endlessly until the effect ends.
+- Re-worked the Coord command into being a part of a Map. Right-clicking on a map will now let you save positions (and teleport to them if cheats are enabled). The positions will be saved onto the item instead of onto you, so the positions will no longer reset on death.
 # 4.6.1
 - Renamed "Block Replacing Stick" to "Block Swapper".
 - Renamed "Block Placing Bow" to "Block Placer".

@@ -89,6 +89,7 @@ Table of Contents
      - [Luck](_Luck)
      - [Unluck](_Unluck)
    - [Golden Apple Purifying](_Golden-Apple-Purifying)
+   - [Universal Hatred](_Universal-Hatred)
 - Game rules
    - [keepPoints](_keepPoints)
    - [doFunnyVineBoom](_doFunnyVineBoom)
@@ -109,6 +110,7 @@ Table of Contents
    - [Seizure effect](_Seizure)
    - [Cranking 90s](_Cranking-90s)
    - [Feeding a dog a cookie makes it explode (cheats need to be enabled)](https://www.youtube.com/watch?v=LKuh6gYWE0s)
+   - [Horny](_Horny)
 - Commands
   - [Clearitems](_Clearitems)
   - [Weaponspam](_Weaponspam)

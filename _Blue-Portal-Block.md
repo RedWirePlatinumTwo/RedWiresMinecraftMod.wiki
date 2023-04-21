@@ -20,3 +20,5 @@
 - [4.2.5](Changelog#425): Fixed issue where players would be granted temporarily fall damage immunity if they hardly got launched or didn't get launched at all.
 - [4.5.9](Changelog#459): Removed portal launching.
 - [4.5.10](Changelog#4510): Revived portal launching AND you can get launched from portals in creative mode and/or with effects that disable fall damage.
+- [4.7.0](Changeglog#470): Re-worked portal teleportation, allowing all entities to be effected by this block.
+- [4.7.0](Changeglog#470): Removed portal launching *again* because the launching isn't 100% consistent and that bugs me.

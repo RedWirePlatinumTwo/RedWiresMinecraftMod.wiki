@@ -85,7 +85,6 @@ Table of Contents
    - Vanilla Effects that I turned into potions
      - [Levitation](_Levitation)
      - [Resistance](_Resistance)
-     - [Invincibility](_Invincibility)
      - [Luck](_Luck)
      - [Unluck](_Unluck)
    - [Golden Apple Purifying](_Golden-Apple-Purifying)

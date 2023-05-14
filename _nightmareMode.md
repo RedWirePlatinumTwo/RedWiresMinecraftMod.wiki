@@ -34,3 +34,4 @@
 - [4.5.3](Changelog#453): [Zombies](https://minecraft.fandom.com/wiki/Zombie) will have a 20% chance to not take damage.
 - [4.5.4](Changelog#454): Fixed game crashing when loading a world with this gamerule on.
 - [4.8.0](Changelog#480): Changed zombie damage-blocking method. The shield block sfx will also play if a zombie blocks damage.
+- [4.8.0](Changelog#480): Changing this gamerule to false via command sets your health to max.

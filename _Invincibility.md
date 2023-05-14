@@ -1,10 +1,8 @@
-# What this potion is
-- A combination of [Resistance](https://minecraft.fandom.com/wiki/Resistance) V and [Flying](_Flying), so you can't take physical damage nor fall damage.
-# How 2 make potion
-- Brew a [Resistance](https://minecraft.fandom.com/wiki/Resistance) potion and a [Mod Item](_Mod-Item) together.
-
-![invincibility recipe](https://user-images.githubusercontent.com/85127483/202032613-b2e35627-9efc-441f-8864-d337060b193b.png)
+# Effect icon
+![invincibility upscaled](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/10e6c611-7162-4ab6-b8ef-6583a451d463)
+# Obtaining
+- This effect can only be obtained through creative mode or with commands.
+# Description
+- Blocks all sources of damage, *including* void damage and the kill command. Things that set your health to 0 instead of dealing damage, such as [Death Countdown](_Death-Countdown), will still kill you.
 # Change History
-- [2.17.5](Changelog#2175): Introduced potion.
-- [3.0.0](Changelog#300): Replaced [Slow Falling](https://minecraft.fandom.com/wiki/Slow_Falling) with [Flying](_Flying).
-- [4.2.0](Changelog#420): This potion can now be brewed with a [Mod Item](_Mod-Item).
+- [4.8.0](Changelog#480): Introduced effect.

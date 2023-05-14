@@ -13,3 +13,4 @@
 - [3.15.0](Changelog#3150): This effect deals less damage based on armor.
 - [4.2.0](Changelog#420): Reverted 3.15.0 because funni.
 - [4.2.2](Changelog#422): Fixed bug where the effect would do its thing even *without* having the effect applied.
+- [4.8.0](Changelog#480): Damage will not be repeated if [Invincibility](_Invincibility) is applied.

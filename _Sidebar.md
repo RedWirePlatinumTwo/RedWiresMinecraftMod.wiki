@@ -90,6 +90,7 @@ Table of Contents
      - [Unluck](_Unluck)
    - [Golden Apple Purifying](_Golden-Apple-Purifying)
    - [Universal Hatred](_Universal-Hatred)
+   - [Invincibility](_Invincibility)
 - Game rules
    - [keepPoints](_keepPoints)
    - [doFunnyVineBoom](_doFunnyVineBoom)

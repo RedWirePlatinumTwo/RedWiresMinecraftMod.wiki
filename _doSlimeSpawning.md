@@ -1,5 +1,5 @@
 # Description
-- If disabled, slimes will insantly be teleported into the void (despawning on spawn will just have the slime model exist in the world, but the entity won't exactly.. be there).
+- If disabled, slimes will simply not spawn.
 - If disabled via a command, all slimes straight up die.
 # Change History
 - [2.3.0](Changelog#230): Introduced gamerule.

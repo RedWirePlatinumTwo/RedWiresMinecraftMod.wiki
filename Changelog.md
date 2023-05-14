@@ -1,3 +1,10 @@
+# 4.8.0
+v5.0.0 is expected to come soon, but that's whenever MCreator 2023.2 comes out lmao
+- When a Zombie blocks damage (if [nightmareMode](_nightmareMode) is on), the "before entity hurt" event gets cancelled instead of giving the zombie Resistance V for 0.5s. Additionally, the shield block sfx will play to indicate that a zombie did not take damage.
+- The "entity spawns" event will be cancelled if a slime spawns and [doSlimeSpawning](_doSlimeSpawning) is disabled to disable slime spawning entirely, instead of teleporting the slime to the void.
+- Re-Added [Invincibility](_Invincibility). Instead of adding health based on the damage taken (which won't work for super-high damage) or combining Resistance V and [Flying](_Flying), the "before entity hurt" event gets cancelled, nullifying *all* damage, *EVEN* the kill command does nothing. Certain things that set your health to 0 instead of dealing damage, such as [Death Countdown](_Death-Countdown), will still kill.
+- The [Uno Reverse Card](_Uno-Reverse-Card) will give [Invincibility](_Invincibility) for 15s instead of giving Regen 255, Resistance 5, and Flying for 1 minute (I only really did that out of frustration when the first instance of Invincibility didn't work, not gonna lie).
+
 # 4.7.0
 I've procrastinated on this one quite a bit ngl. I had a few other things planned but theres some things in this version that I felt like I NEEDED to change.
 - Reverted change with the [Safe](_Safe) where you could no longer insert items with a Hopper because it made the block completely unusable.. my bad.

@@ -102,6 +102,7 @@ Table of Contents
    - [Insta-Explosion Creepers](_Insta-Explosion-Creepers)
    - [Auto-Ignited Creepers](_Auto-Ignited-Creepers)
    - [craftSpecialItems](_craftSpecialItems)
+   - [strongerFarmland](_strongerFarmland)
 - Shitpost things
    - [Uno Reverse Card](_Uno-Reverse-Card)
    - [Shit](_Shit)

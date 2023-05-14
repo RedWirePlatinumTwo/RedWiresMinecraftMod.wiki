@@ -21,4 +21,5 @@
 - [3.9.13](Changelog#3913): Fixed game crashing when holding this item or having the [Uno Reverse](_Uno-Reverse) effect applied because I'm stupi
 - [3.15.0](Changelog#3150): Holding this item deals 4% less damage to attacking entities per each armor point.
 - [4.2.0](Changelog#420): Removed item from the [Market Block](_Market-Block).
-- [4.3.2](Changelog#432): Armor reduction is based on the attacked entity's armor instead of your own.
+- [4.3.2](Changelog#432): Fixed bug where armor reduction is based on your armor instead of the attacking entity.
+- [4.8.0](Changelog#480): This item now gives [Invincibility](_Invincibility) for 15s instead of Resistance, Regeneration, and Flying for 1 minute.

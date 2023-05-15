@@ -6,7 +6,7 @@
 * [Jump Boost](https://minecraft.fandom.com/wiki/Jump_Boost) 5
 * [Debuff Immunity](_Debuff-Immunity)
 * [Invincibility](_Invincibility)
-* [Infinite Time](_Infinite-Time)
+* [Time Reversing](_Time-Reversing)
 * [Regeneration](https://minecraft.fandom.com/wiki/Regeneration) 255
 - Because why not release your anger on block game.
 # Change History

@@ -15,7 +15,7 @@
 * [Wardens](https://minecraft.fandom.com/wiki/Warden) deal no damage but have knockback 1000.
 * The [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) has a 10% to knock you off the map on attack.
 * All hostile monsters will constantly pursue the closest player regardless of distance.
-* [Zombies](https://minecraft.fandom.com/wiki/Zombie) will have a 20% chance to not take damage.
+* [Zombies](https://minecraft.fandom.com/wiki/Zombie) will have a 20% chance to not take damage. The shield block sfx will play when it blocks damage.
 * Oh... and don't try drinking milk to get rid of the death countdown effect. That's only going to kill you faster.
 # Change History
 - [2.17.0](Changelog#2170): Introduced gamerule.

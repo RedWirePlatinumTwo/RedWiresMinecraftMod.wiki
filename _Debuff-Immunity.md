@@ -17,4 +17,4 @@
 - [4.3.2](Changelog#432): The effect is now instant instead of timed.
 - [4.3.2](Changelog#432): Reverted 2.11.0.
 - [4.8.1](Changelog#481): Effect is no longer instant + Increased potion time to 30s.
-- [4.8.2](Changelog#482): This effect now removes [Universal Hatred](_Universal-Hatred)
+- [4.8.2](Changelog#482): This effect now removes [Universal Hatred](_Universal-Hatred).

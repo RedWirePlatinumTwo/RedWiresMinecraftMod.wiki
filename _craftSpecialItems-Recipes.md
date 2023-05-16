@@ -50,7 +50,6 @@
 ![zombie horse spawn egg](https://user-images.githubusercontent.com/85127483/202025899-57ee337f-3446-457f-8a49-6d3ae78690b2.png)
 ![zombie spawn egg](https://user-images.githubusercontent.com/85127483/202025901-66367dc5-224e-41c4-95af-7328097c4bce.png)
 ![zombie villager spawn egg](https://user-images.githubusercontent.com/85127483/202025902-b8fab3ae-e31d-460a-9256-1c88ed67da01.png)
-
 ![invincibility recipe](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/046edeef-da95-4da8-b379-808a6f2d533d)
 
 (For the Invincibility effect, Resistance + Mod item)

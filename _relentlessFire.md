@@ -3,3 +3,4 @@
 # Change History
 - [2.8.0](Changelog#280): Introduced gamerule.
 - [2.17.0](Changelog#2170): Entities can no longer spread fire if they have the [Fire Resistance](https://minecraft.fandom.com/wiki/Fire_Resistance) effect.
+- [4.8.1](Changelog#481): Entities can no longer spread fire if they have [Invincibility](_Invincibility).

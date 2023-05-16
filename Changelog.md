@@ -1,3 +1,7 @@
+# 4.8.2
+Some more effect things that I forgot to do AAAAAAAAAAAFHUHDifnJHKD
+- [Debuff Immunity](_Debuff-Immunity) now removes [Universal Hatred](_Universal-Hatred) (although it is currently impossible to reset the attack target of an entity. However, no entities will target any effected entity if Debuff Immunity is applied beforehand).
+- [Buff Immunity](_Buff-Immunity) now removes [Invincibility](_Invincibility).
 # 4.8.1
 Not gonna lie, I kind of regret creating the Godly Apple, but I also don't know what to replace it with.. specifically in terms of making Debuff Immunity. Also, I felt like making Debuff + Buff Immunity instant was *too* bad of a nerf.
 - Absorption effect level given from [Godly Apple](_Godly-Apple) decreased from 5 -> 4.

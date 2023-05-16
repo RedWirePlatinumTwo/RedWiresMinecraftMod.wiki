@@ -9,3 +9,4 @@
 # Change History
 - [4.8.0](Changelog#480): Introduced effect.
 - [4.8.1](Changelog#481): Entities will no longer react to being hit with this effect applied.
+- [4.8.1](Changelog#481): Added a recipe for this effect.

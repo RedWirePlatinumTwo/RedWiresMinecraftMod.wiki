@@ -1,3 +1,11 @@
+# 4.8.1
+Not gonna lie, I kind of regret creating the Godly Apple, but I also don't know what to replace it with.. specifically in terms of making Debuff Immunity. Also, I felt like making Debuff + Buff Immunity instant was *too* bad of a nerf.
+- Absorption effect level given from [Godly Apple](_Godly-Apple) decreased from 5 -> 4.
+- Increased [Debuff Immunity](_Debuff-Immunity) potion time from Instant -> 30s.
+- Increased [Buff Immunity](_Buff-Immunity) potion time from Instant -> 15s.
+- Slightly changed [Invincibility](_Invincibility) so that entities do not react to damage.
+- The fall damage sfx will no longer play if [Slime Boots](_Slime-Boots) are equipped and not crouching.
+- Re-added the brewing recipe for [Invincibility](_Invincibility) that was previously used for the Resistance V + [Flying](_Flying) combo potion.
 # 4.8.0
 v5.0.0 is expected to come soon, but that's whenever MCreator 2023.2 comes out lmao
 - When a Zombie blocks damage (if [nightmareMode](_nightmareMode) is on), the "before entity hurt" event gets cancelled instead of giving the zombie Resistance V for 0.5s. Additionally, the shield block sfx will play to indicate that a zombie did not take damage.

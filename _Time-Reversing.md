@@ -15,3 +15,4 @@
 - [3.4.0](Changelog#340): This effect increases the [Frozen](_Frozen) effect time.
 - [4.2.0](Changelog#420): This effect no longer reverses the time of [Death Countdown](_Death-Countdown).
 - [4.3.2](Changelog#432): Reverted 2.15.1 and 4.2.0.
+- [4.8.1](Changelog#481): This effect now reverses [Horny](_Horny), [Universal Hatred](_Universal-Hatred), and [Invincibility](_Invincibility).

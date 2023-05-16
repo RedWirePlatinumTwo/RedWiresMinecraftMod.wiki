@@ -16,3 +16,4 @@
 - [3.13.8](Changelog#3138): Fixed slime sound sometimes playing more than once.
 - [4.5.9](Changelog#459): You can once again bounce with this item equipped in creative mode.
 - [4.5.10](Changelog#4510): Fixed slime sound not playing on bounce + made the sound quieter.
+- [4.8.1](Changelog#481): The fall damage sfx no longer plays when bouncing from heights ~4 blocks or higher.

@@ -44,15 +44,15 @@
 ![wither skeleton head](https://user-images.githubusercontent.com/85127483/202025894-a0b657fa-2c9d-44af-988a-69712547c2c1.png)
 ![wither spawn egg](https://user-images.githubusercontent.com/85127483/202025896-94a2529a-21cc-4bbc-9ce8-7ea0fec5392b.png)
 ![wolf spawn egg](https://user-images.githubusercontent.com/85127483/202025897-d88caecb-6940-4efc-ab0c-8fd258cea427.png)
-(the blue tag for the wolf spawn egg represents the `forge:meat` tag, letting you use any meat item)
 
+(the blue tag for the wolf spawn egg represents the `forge:meat` tag, letting you use any meat item)
 ![zombie horse spawn egg](https://user-images.githubusercontent.com/85127483/202025899-57ee337f-3446-457f-8a49-6d3ae78690b2.png)
 ![zombie spawn egg](https://user-images.githubusercontent.com/85127483/202025901-66367dc5-224e-41c4-95af-7328097c4bce.png)
 ![zombie villager spawn egg](https://user-images.githubusercontent.com/85127483/202025902-b8fab3ae-e31d-460a-9256-1c88ed67da01.png)
 ![invincibility recipe](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/046edeef-da95-4da8-b379-808a6f2d533d)
+
 (For the Invincibility effect, Resistance + Mod item)
-
 ![seizure recipe](https://user-images.githubusercontent.com/85127483/218895162-faaf1965-d4b8-46eb-a761-e981f6e4b97a.png)
-(For the Seizure effect, Awkward potion + Mod item)
 
+(For the Seizure effect, Awkward potion + Mod item)
 ![warden spawn egg](https://user-images.githubusercontent.com/85127483/229314673-e9c302ca-76ea-4f7b-9c74-fc61a171119b.png)

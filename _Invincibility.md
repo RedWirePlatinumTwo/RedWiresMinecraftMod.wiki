@@ -6,3 +6,4 @@
 - Blocks all sources of damage, *including* void damage and the kill command. Things that set your health to 0 instead of dealing damage, such as [Death Countdown](_Death-Countdown), will still kill you.
 # Change History
 - [4.8.0](Changelog#480): Introduced effect.
+- [4.8.1](Changelog#481): Entities will no longer react to being hit with this effect applied.

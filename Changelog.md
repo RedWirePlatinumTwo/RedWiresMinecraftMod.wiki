@@ -38,7 +38,7 @@ I've procrastinated on this one quite a bit ngl. I had a few other things planne
 - Certain sub-commands will no longer occur if cheats are not enabled. (ex: using "/gamerule doSlimeSpawning false" with cheats off killing all slimes anyway)
 - Removed Netherite Ingot and Netherite Block from the [Market-Block](_Market-Block).
 # 4.6.0
-- The [Block swapper](_Block-Swapper) has been reverted to replace blocks by right-clicking due to a crash that could randomly occur when replacing blocks in creative mode. Blocks that are supposed to be "normally" placed when holding the [Block swapper](_Block-Swapper) in your hand will immediately destroy the block.
+- The [Block swapper](_Block-Swapper) has been reverted to replace blocks by right-clicking due to a crash that could randomly occur when replacing blocks. Blocks that are supposed to be "normally" placed when holding the [Block swapper](_Block-Swapper) in your hand will immediately destroy the block.
 - Entities with the [Flying](_Flying) effect can now fly towards an entity that they are targeting. Fly speed is affected by [Swiftness](https://minecraft.fandom.com/wiki/Swiftness) and [Slowness](https://minecraft.fandom.com/wiki/Slowness).
 - All Chest types can no longer be replaced with the [Block swapper](_Block-Swapper).
 - The confirmation GUI for the [back](_back) command will now show the dimension you died at. (If you died with this mod on pre-4.6.0 then the dimension string will show as something like "ResourceKey[blahblahblah]" but will update if you die in this update)

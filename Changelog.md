@@ -8,6 +8,7 @@ Not gonna lie, I kind of regret creating the Godly Apple, but I also don't know 
 - Re-added the brewing recipe for [Invincibility](_Invincibility) that was previously used for the Resistance V + [Flying](_Flying) combo potion.
 - Fire will no longer spread if [Invincibility](_Invincibility) is applied and [relentlessFire](_relentlessFire) is on.
 - Removed the longer [Resistance](_Resistance) potion variant.
+- [Time Reversing](_Time-Reversing) now reverses [Horny](_Horny), [Hatred](_Hatred), and [Invincibility](_Invincibility) because I forgot to do that when adding the effects lmao.
 # 4.8.0
 v5.0.0 is expected to come soon, but that's whenever MCreator 2023.2 comes out lmao
 - When a Zombie blocks damage (if [nightmareMode](_nightmareMode) is on), the "before entity hurt" event gets cancelled instead of giving the zombie Resistance V for 0.5s. Additionally, the shield block sfx will play to indicate that a zombie did not take damage.

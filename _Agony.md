@@ -14,3 +14,4 @@
 - [4.2.0](Changelog#420): Reverted 3.15.0 because funni.
 - [4.2.2](Changelog#422): Fixed bug where the effect would do its thing even *without* having the effect applied.
 - [4.8.0](Changelog#480): Damage will not be repeated if [Invincibility](_Invincibility) is applied.
+- [4.8.3](Changelog#483): Reverted 4.2.0 ![troll 32x32](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/103813ef-dcd7-4ea9-9920-cd2be4a94142)

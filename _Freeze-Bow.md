@@ -6,7 +6,8 @@
 ![freeze bow recipe](https://user-images.githubusercontent.com/85127483/201545664-45d52f53-3a7a-46da-aa0f-9f1464c754b6.png)
 # Mechanic
 - Uses [Snowflakes](_Snowflake) as bullets and applies the [Frozen](_Frozen) effect to the hit entity for 3 seconds.
-- Applies the [Fragility](_Fragility) effect to [Blazes](https://minecraft.fandom.com/wiki/Blazes)
+- Applies the [Fragility](_Fragility) effect to [Blazes](https://minecraft.fandom.com/wiki/Blazes).
+- Does not freeze [Endermen](https://minecraft.fandom.com/wiki/Enderman) due to them constantly trying to tp out of the ice.
 # Stats
 - Projectile damage: 4
 - Durability: 384

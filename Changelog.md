@@ -2,7 +2,14 @@
 I've added some plugins to MCreator and the source damage plugin has been a HUGE help since I don't have to manually calculate armor damage reduction AND the armor actually actually takes damage. Plugins: [Procedures Plus](https://mcreator.net/plugin/95170/procedures-plus-forge-1165-1182-1192) + [Damage Source](https://mcreator.net/plugin/93380/plugin-damage-source-plugin-forge-1192).
 
 I also thought that ender pearls deal 4 damage, but turns out it deals 5.
-
+- Increased [Ender Stick](_Ender-Stick) damage from 4 -> 5. Damage can now be reduced based on Protection and Fall Damage enchantments.
+- [Agony](_Agony) no longer ignores armor.
+- Slightly improved the [Grenade](_Grenade) and [Grenade Launcher](_Grenade-Launcher).
+- If an entity had the [Universal Hatred](_Universal-Hatred) effect and it died, any entity attacking it will stop.
+- Armor protection is now 100% accurate for the following: [Uno Reverse](_Uno-Reverse), [Uno Reverse Card](_Uno-Reverse-Card), [Fragility](_Fragility), and [Shotgun](_Shotgun).
+- [Laxatives](_Laxatives) still ignore armor just because it wouldn't make sense if it didn't.
+- The [dealdamage](_dealdamage) command damages armor by default instead of ignoring it.
+- Entities will no longer react when hit with a [Fire Extinguisher](_Fire-Extinguisher) bullet as it isn't meant to damage them to begin with.
 # 4.8.2
 Some more effect things that I forgot to do AAAAAAAAAAAFHUHDifnJHKD
 - [Debuff Immunity](_Debuff-Immunity) now removes [Universal Hatred](_Universal-Hatred) (although it is currently impossible to reset the attack target of an entity. However, no entities will target any effected entity if Debuff Immunity is applied beforehand).

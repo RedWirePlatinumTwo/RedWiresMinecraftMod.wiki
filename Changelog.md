@@ -12,6 +12,7 @@ I also thought that ender pearls deal 4 damage, but turns out it deals 5.
 - The [dealdamage](_dealdamage) command damages armor by default instead of ignoring it.
 - Entities will no longer react when hit with a [Fire Extinguisher](_Fire-Extinguisher) bullet as it isn't meant to damage them to begin with.
 - Revamped the [Entity Provoker](_Entity-Provoker). Instead of right-clicking on an entity and having it shoot an arrow to another entity, you now right click on 2 entities to make them both target each other.
+- Endermen will no longer be frozen with a [Freeze Bow](_Freeze-Bow) because of the fact that they'll constantly try to tp out of the ice and therefore, sometimes the ice won't go away when they die.
 # 4.8.2
 Some more effect things that I forgot to do AAAAAAAAAAAFHUHDifnJHKD
 - [Debuff Immunity](_Debuff-Immunity) now removes [Universal Hatred](_Universal-Hatred) (although it is currently impossible to reset the attack target of an entity. However, no entities will target any effected entity if Debuff Immunity is applied beforehand).

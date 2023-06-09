@@ -25,3 +25,4 @@
 - [3.6.2](Changelog#362): Increased cooldown from 1.1s -> 3s.
 - [3.9.7](Changelog#397): The item will not place ice blocks if the entity dies immediately on hit.
 - [3.13.11](Changelog#31311): The item uses [Snowflakes](_Snowflake) in crafting and as bullets instead of a [Snow block](https://minecraft.fandom.com/wiki/Snow_Block).
+- [4.8.3](Changelog#483): [Endermen](https://minecraft.fandom.com/wiki/Enderman) will no longer be frozen.

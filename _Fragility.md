@@ -13,6 +13,7 @@
 - [3.4.0](Changelog#340): If a [Blaze](https://minecraft.fandom.com/wiki/Blaze) is hit with a [Freeze Bow](_Freeze-Bow), this effect will also be applied.
 - [3.9.6](Changelog#396): Attempted to fix issue where extra damage taken would bypass armor.
 - [3.9.9](Changelog#399): Decreased Fragility damage bonuses per level from 100% -> 50%.
+- [4.8.3](Changelog#483): Armor reduction is now accurate and not manually calculated.
 - [3.9.12](Changelog#3912): Added a death message if someone dies while having this effect. 
 - [3.13.9](Changelog#3139): *Actually* fixed issue where extra damage would bypass armor.
 - [4.3.1](Changelog#431): Added a death message if someone dies from another entity while having this effect applied.

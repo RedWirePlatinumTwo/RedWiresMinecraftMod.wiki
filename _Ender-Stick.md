@@ -8,6 +8,7 @@
 - When in your main-hand, increases your reach distance to 32.5, letting you teleport to any block within that distance by right-clicking on it.
 - Nullifies fall damage on teleportation but deals 4 damage.
 # Stats
+- Damage on-teleportation: 5
 - Max Stack Size: 1
 - Durability: 50
 - Cooldown: 1s
@@ -32,3 +33,4 @@
 - [3.13.8](Changelog#3138): Fixed teleportation SFX sometimes playing more than once at a time.
 - [4.5.3](Changelog#453): Decreased reach distance on item unequip from 5 -> 4.5 (aka regular reach distance).
 - [4.5.3](Changelog#453): Increased reach distance on item equip from 32 -> 32.5.
+- [4.8.3](Changelog#483): Increased damage from 4 -> 5. Damage can be reduced with Protection or Fall Damage.

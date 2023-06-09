@@ -1,5 +1,5 @@
 Table of Contents
-- Plugins Used
+- Plugins used
   - [Procedures Plus](https://mcreator.net/plugin/95170/procedures-plus-forge-1165-1182-1192)
   - [Damage Source](https://mcreator.net/plugin/93380/plugin-damage-source-plugin-forge-1192)
 - Weapons

@@ -5,6 +5,8 @@ I also thought that ender pearls deal 4 damage, but turns out it deals 5.
 - Increased [Ender Stick](_Ender-Stick) damage from 4 -> 5. Damage can now be reduced based on Protection and Fall Damage enchantments.
 - Slightly improved the [Grenade](_Grenade) and [Grenade Launcher](_Grenade-Launcher).
 - If an entity had the [Universal Hatred](_Universal-Hatred) effect and it died, any entity attacking it will stop.
+- [Universal Hatred](_Universal-Hatred) will now do nothing if it is applied to a player in creative mode, and will instantly remove the effect.
+- The [Horny](_Horny) effect will now instantly be removed to any entity that isn't an animal.
 - Armor protection is now 100% accurate for the following damage sources: [Uno Reverse](_Uno-Reverse), [Uno Reverse Card](_Uno-Reverse-Card), [Fragility](_Fragility), [Agony](_Agony), and [Shotgun](_Shotgun).
 - [Laxatives](_Laxatives) still ignore armor just because it wouldn't make sense if it didn't.
 - The [dealdamage](_dealdamage) command damages armor by default instead of ignoring it.

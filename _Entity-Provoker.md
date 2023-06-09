@@ -3,7 +3,7 @@
 # Obtaining
 - This item is only obtainable through creative mode or with commands.
 # Mechanic
-- When right-clicked on an entity, makes it face the opposite of you and shoots an arrow. This could make other hostile/neutral mobs attack each other if programmed to do so. (example: an iron golem attacking another iron golem)
+- When you right click on 2 entities, they will both immediately target each other. If you right click the same entity twice, it will (try to) attack itself (Always works if it's a melee entity, such as a [Zombie](https://minecraft.fandom.com/wiki/Zombie)).
 # Stats
 - Max Stack Size: 1
 # Change History
@@ -14,3 +14,4 @@
 - [3.9.6](Changelog#396): Increased item price from 2,147,483,647 -> 9,223,372,036,854,775,807 points.
 - [4.2.0](Changelog#420): Removed item from the [Market Block](_Market-Block).
 - [4.2.8](Changelog#428): Item no longer affects players.
+- [4.8.3](Changelog#483): Revamped item, which now works by right-clicking on two entities.

@@ -6,3 +6,4 @@
 - When two or more animals that can breed are effected by this, the animals can endlessly create babies while the effect is active.
 # Change History
 - [4.7.0](Changelog#470): Introduced effect.
+- [4.8.3](Changelog#483): This effect will be removed if the effected entity isn't an animal.

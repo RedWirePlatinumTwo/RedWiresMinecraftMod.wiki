@@ -23,3 +23,4 @@
 - [4.2.11](Changelog#4211): [Grenades](_grenade) launched from this item will explode a second sooner than throwing a [grenade](_grenade).
 - [4.2.12](Changelog#4212): Fixed issue where [Grenades](_Grenade) that touches the ground will explode within 3 seconds instead of 2.
 - [4.3.0](Changelog#430): Re-designed the item texture.
+- [4.8.3](Changelog#483): Slightly improved item.

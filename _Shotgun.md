@@ -22,3 +22,4 @@
 - [4.3.0](Changelog#430): Slightly changed item texture.
 - [4.5.3](Changelog#453): Slightly improved item damage.
 - [4.5.3](Changelog#453): Decreased shotgun max range from ~20 blocks -> 15 blocks.
+- [4.8.3](Changelog#483): Armor reduction is now accurate and not manually calculated.

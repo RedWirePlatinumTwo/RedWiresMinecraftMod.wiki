@@ -12,3 +12,4 @@
 - [3.9.13](Changelog#3913): Fixed game crashing when this effect is applied or holding an [Uno Reverse Card](_Uno-Reverse-Card) because I'm stupi
 - [3.15.0](Changelog#3150): Effect damage deals 4% less damage per each armor point.
 - [4.3.2](Changelog#432): Armor reduction is based on the attacked entity's armor instead of your own.
+- [4.8.3](Changelog#483): Armor reduction is now accurate and not manually calculated.

@@ -8,7 +8,6 @@ I also thought that ender pearls deal 4 damage, but turns out it deals 5.
 - [Universal Hatred](_Universal-Hatred) will now do nothing if it is applied to a player in creative mode, and will instantly remove the effect.
 - The [Horny](_Horny) effect will now instantly be removed to any entity that isn't an animal.
 - Armor protection is now 100% accurate for the following damage sources: [Uno Reverse](_Uno-Reverse), [Uno Reverse Card](_Uno-Reverse-Card), [Fragility](_Fragility), [Agony](_Agony), and [Shotgun](_Shotgun).
-- [Laxatives](_Laxatives) still ignore armor just because it wouldn't make sense if it didn't.
 - The [dealdamage](_dealdamage) command damages armor by default instead of ignoring it.
 - Entities will no longer react when hit with a [Fire Extinguisher](_Fire-Extinguisher) bullet as it isn't meant to damage them to begin with.
 - Revamped the [Entity Provoker](_Entity-Provoker). Instead of right-clicking on an entity and having it shoot an arrow to another entity, you now right click on 2 entities to make them both target each other.

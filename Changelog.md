@@ -1,3 +1,7 @@
+# 4.8.3
+I've added some plugins to MCreator and the source damage plugin has been a HUGE help since I don't have to manually calculate armor damage reduction AND the armor actually actually takes damage. Plugins: [Procedures Plus](https://mcreator.net/plugin/95170/procedures-plus-forge-1165-1182-1192) + [Damage Source](https://mcreator.net/plugin/93380/plugin-damage-source-plugin-forge-1192).
+I also thought that ender pearls deal 4 damage, but turns out it deals 5.
+
 # 4.8.2
 Some more effect things that I forgot to do AAAAAAAAAAAFHUHDifnJHKD
 - [Debuff Immunity](_Debuff-Immunity) now removes [Universal Hatred](_Universal-Hatred) (although it is currently impossible to reset the attack target of an entity. However, no entities will target any effected entity if Debuff Immunity is applied beforehand).

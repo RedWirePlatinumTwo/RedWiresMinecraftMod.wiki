@@ -6,3 +6,5 @@
 - When an entity is effected, all neutral and hostile entities will immediately start targeting it.
 # Change History
 - [4.7.0](Changelog#470): Introduced effect.
+- [4.8.3](Changelog#483): Entities will stop attacking if they're targeting an already-dead entity due to this effect.
+- [4.8.3](Changelog#483): This effect will immediately be removed if applied to a player in creative mode.

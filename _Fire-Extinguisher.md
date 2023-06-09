@@ -20,3 +20,4 @@
 - [3.19.0](Changelog#3190): Added a fire extinguisher texture model, removing the Fire Extinguisher Bullet item.
 - [4.2.0](Changelog#420): Slightly improved accurate of floating projectiles.
 - [4.2.0](Changelog#420): Increased floating projectile lifespan from 5s -> 6s.
+- [4.8.3](Changelog#483): Entities no longer react to being hit with a fire extinguisher projectile.

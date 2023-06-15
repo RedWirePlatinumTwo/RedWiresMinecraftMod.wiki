@@ -30,10 +30,13 @@
     3. Change your entity price (points earned from killing entities) to whatever number you want. (except for 0 because it'll reset to 10)
     4. Change your multiplier price (points needed to double block and entity kill price) to whatever number you want.
     5. Press the funni gacha button
+- Netherite Ingots and Blocks can only be purchased once unlocked by obtaining a Netherite Ingot.
 - The [Luck](https://minecraft.fandom.com/wiki/Luck) effect decreases all item prices by 10% per effect level.
 - The [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect increases all item prices by 15% per effect level.
 
 # Items and their corresponding prices
+- Netherite Block - 18,000,000
+- Netherite Ingot - 2,000,000
 - Diamond - 10,000
 - Diamond Block - 90,000
 - Gold Ingot - 5,000
@@ -104,3 +107,6 @@
 - [4.5.7](Changelog#457): The "ShopItem" value is now *only* a player variable.
 - [4.6.1](Changelog#461): Removed Netherite block and Netherite ingot from the shop.
 - [4.7.0](Changelog#470): The arrows for the shop gui now appear and disappear based on what item you're on.
+- [4.8.4](Changelog#484): Increased Luck discount from 10% -> 20% per level.
+- [4.8.4](Changelog#484): Increased Unluck price gouge from 15% -> 40% per level.
+- [4.8.4](Changelog#484): Netherite Ingots and Blocks can now be purchased again _BUT_ you have to have an netherite ingot in your inventory to unlock it.

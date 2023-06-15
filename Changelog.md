@@ -11,7 +11,7 @@ Okay I know I said that I removed portal-launching for good, but I brought it ba
 - `autoconfirm` has been renamed to `confirmTP` and now syncs across all worlds. The value will be stored in `\config\redsmodconfig.json`. Currently only `confirmTP` is there, but _maybe_ i'll add more stuff in the future.
 - Reverted the position-saving thing into a [command](_pos), BUT the saved positions are saved in a json file instead of an entity/item NBT. The file will be stored in `\saves\worldname\data\savedpositions.json`. The file will be created whenever you use the command.
 - You can once again purchase Netherite Ingots and Netherite Blocks in the [Market Block](_Market-Block) BUT you have to have a Netherite Ingot in your inventory to unlock it.
-- The `EatCooldownTime` entity NBT is no longer used (when feeding a cookie to a wolf + with cheats enabled). Additionally, the eating sounds are now accurate.
+- The `EatCooldownTime` entity NBT is no longer used (when feeding a cookie to a wolf + with cheats enabled). Additionally, the eating sounds are now accurately timed.
 # 4.8.3
 I've added some plugins to MCreator and the source damage plugin has been a HUGE help since I don't have to manually calculate armor damage reduction AND the armor actually actually takes damage. Plugins: [Procedures Plus](https://mcreator.net/plugin/95170/procedures-plus-forge-1165-1182-1192) + [Damage Source](https://mcreator.net/plugin/93380/plugin-damage-source-plugin-forge-1192).
 

@@ -22,3 +22,4 @@
 - [4.5.10](Changelog#4510): Revived portal launching AND you can get launched from portals in creative mode and/or with effects that disable fall damage.
 - [4.7.0](Changeglog#470): Re-worked portal teleportation, allowing all entities to be effected by this block.
 - [4.7.0](Changeglog#470): Removed portal launching *again* because the launching isn't 100% consistent and that bugs me.
+- [4.8.4](Changelog#484): Revived portal launching again, now (HOPEFULLY) being consistent with launching.

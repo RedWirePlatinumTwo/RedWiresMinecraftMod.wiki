@@ -138,6 +138,7 @@ Table of Contents
    - [Unmount](_unmount)
    - [Target](_target)
    - [Multicommand](_multicommand)
+   - [Pos](_pos)
 - Entities
    - [Grenade Entity](_Grenade-Entity)
 - [Vanilla changes and additions](_Vanilla-Changes)

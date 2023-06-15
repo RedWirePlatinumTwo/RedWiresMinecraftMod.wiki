@@ -4,6 +4,6 @@
 # Description
 - Attempts to make `[targeter]` attack `[victim]` if possible.
 - Requires cheats: yes
-- Positions are saved under `\config\redsmodconfig.json`.
+- Positions are saved under `\saves\worldname\data\savedpositions.json`.
 # Changelog
 - [4.8.4](Changelog#484): (Re-)introduced command.

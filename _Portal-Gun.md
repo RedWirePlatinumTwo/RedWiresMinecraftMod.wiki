@@ -10,7 +10,7 @@
 - When getting launched from a portal, you will not take fall damage until after you land.
 - Like Ghast Fireballs, the projectiles float but have a max lifespan of 6 seconds.
 # Stats
-- Cooldown: 0.5s
+- Portal Cooldown: 0.5s for players, 2s for other entities
 - Damage: 0
 - Durability: inf
 - Max Stack Size: 1

@@ -10,16 +10,4 @@
 - Hardness: 1
 - Blast Resistance: 10
 # Change History
-- [3.11.0](Changelog#3110): Introduced block.
-- [3.11.1](Changelog#3111): Fixed bug where placing down this block where the same block previously had been makes it destroy itself.
-- [3.11.2](Changelog#3112): Improved block cooldown after being teleported.
-- [3.11.2](Changelog#3112): Players can now get launched from this block on teleportation.
-- [3.12.0](Changelog#3120): Players can only teleport in portals they placed down.
-- [3.12.1](Changelog#3121): Fixed inconsistency with player launching on teleportation, *but* launching only works if the player isn't in creative mode.
-- [3.13.4](Changelog#3134): Improved block launch velocity.
-- [3.19.0](Changelog#3190): The block now uses a flat block model instead of a pressure plate model. 
-- [4.2.5](Changelog#425): Fixed issue where players would be granted temporarily fall damage immunity if they hardly got launched or didn't get launched at all.
-- [4.5.9](Changelog#459): Removed portal launching.
-- [4.5.10](Changelog#4510): Revived portal launching AND you can get launched from portals in creative mode and/or with effects that disable fall damage.
-- [4.7.0](Changeglog#470): Re-worked portal teleportation, allowing all entities to be effected by this block.
-- [4.7.0](Changeglog#470): Removed portal launching *again* because the launching isn't 100% consistent and that bugs me.
+- See [blue portal block change history](_Blue-Portal-Block#change-history).

@@ -2,12 +2,16 @@
 Okay I know I said that I removed portal-launching for good, but I brought it back for the 3rd time and now it should (HOPEFULLY) be consistent, in terms of you actually being launched.
 - Brought back portal launching for the 3rd time.
 - Decreased portal cooldown from 2s -> 0.5s. Non-players going through portals will still have a 2s cooldown.
+- The enderman TP sound effect will play at both portals instead of at one specific portal.
+- Fixed a number of sounds for mod items so now all players can hear it.
 - Increased [Luck](https://minecraft.fandom.com/wiki/Luck) discount for the [Market Block](_Market-Block) from 10% -> 20% per level.
 - Increased [Unluck](https://minecraft.fandom.com/wiki/Unluck) price gouge for the [Market Block](_Market-Block) from 15% -> 40% per level.
 - If the sell price of an item ends up being greater than the buying price, it  will now be the same as the buying price.
 - The bounding boxes for all blocks with custom models are now accurate to the models.
 - `autoconfirm` has been renamed to `confirmTP` and now syncs across all worlds. The value will be stored in `\config\redsmodconfig.json`. Currently only `confirmTP` is there, but _maybe_ i'll add more stuff in the future.
--
+- Reverted the position-saving thing into a [command](_pos), BUT the saved positions are saved in a json file instead of an entity/item NBT. The file will be stored in `\saves\worldname\data\savedpositions.json`. The file will be created whenever you use the command.
+- You can once again purchase Netherite Ingots and Netherite Blocks in the [Market Block](_Market-Block) BUT you have to have a Netherite Ingot in your inventory to unlock it.
+- The `EatCooldownTime` entity NBT is no longer used (when feeding a cookie to a wolf + with cheats enabled). Additionally, the eating sounds are now accurate.
 # 4.8.3
 I've added some plugins to MCreator and the source damage plugin has been a HUGE help since I don't have to manually calculate armor damage reduction AND the armor actually actually takes damage. Plugins: [Procedures Plus](https://mcreator.net/plugin/95170/procedures-plus-forge-1165-1182-1192) + [Damage Source](https://mcreator.net/plugin/93380/plugin-damage-source-plugin-forge-1192).
 

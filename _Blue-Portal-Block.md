@@ -8,6 +8,7 @@
 - Max Stack Size: 64
 - Hardness: 1
 - Blast Resistance: 10
+- Portal Cooldown: 0.5s for players, 2s for other entities
 # Change History
 - [3.11.0](Changelog#3110): Introduced block.
 - [3.11.1](Changelog#3111): Fixed bug where placing down this block where the same block previously had been makes it destroy itself.
@@ -23,3 +24,4 @@
 - [4.7.0](Changeglog#470): Re-worked portal teleportation, allowing all entities to be effected by this block.
 - [4.7.0](Changeglog#470): Removed portal launching *again* because the launching isn't 100% consistent and that bugs me.
 - [4.8.4](Changelog#484): Revived portal launching again, now (HOPEFULLY) being consistent with launching.
+- [4.8.4](Changelog#484): Players will have a 0.5s cooldown for portals, but other entities will have a 2s cooldown.

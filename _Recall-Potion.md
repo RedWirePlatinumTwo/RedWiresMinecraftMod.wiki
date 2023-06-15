@@ -31,4 +31,4 @@
 - [3.9.11](Changelog#3911): Decreased max stack size from 64 -> 1.
 - [3.10.6](Changelog#3106): The item now glows.
 - [4.2.10](Changelog#4210): The item will (most of the time) stop the burp sound from playing after usage.
-- [4.8.4](Changelog#484): Drinking this item and having [respawnLastBedClicked](_respawnLastBedClicked) disabled will teleport it to the vanilla player spawn point instead of wherever a bed was last right-clicked.
+- [4.8.4](Changelog#484): Drinking this item and having [respawnLastClickedBed](_respawnLastClickedBed) disabled will teleport it to the vanilla player spawn point instead of wherever a bed was last right-clicked.

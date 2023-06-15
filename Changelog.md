@@ -9,7 +9,7 @@ Okay I know I said that I removed portal-launching for good, but I brought it ba
 - If the sell price of an item ends up being greater than the buying price, it  will now be the same as the buying price.
 - The bounding boxes for all blocks with custom models are now accurate to the models.
 - [`autoconfirm`](_back) has been renamed to `confirmTP` and now syncs across all worlds. The value will be stored in `\config\redsmodconfig.json`. Currently only `confirmTP` is there, but _maybe_ i'll add more stuff in the future.
-- Reverted the position-saving thing into a [command](_pos), BUT the saved positions are saved in a json file instead of an entity/item NBT. The file will be stored in `\saves\worldname\data\savedpositions.json`. The file will be created whenever you use the command.
+- Reverted the position-saving thing into a [command](_pos), BUT the saved positions are saved in a json file instead of an entity/item NBT. The file is stored in `\saves\worldname\data\savedpositions.json`, and is created whenever you use the command.
 - You can once again purchase Netherite Ingots and Netherite Blocks in the [Market Block](_Market-Block) BUT you have to have a Netherite Ingot in your inventory to unlock it.
 - The `EatCooldownTime` entity NBT is no longer used (when feeding a cookie to a wolf + with cheats enabled). Additionally, the eating sounds are now accurately timed.
 - If [respawnLastClickedBed](_respawnLastClickedBed) is disabled, drinking a [Recall Potion](_Recall-Potion) will teleport you to the vanilla player spawn point instead of wherever you last right-clicked a bed.

@@ -1,10 +1,10 @@
 # Required Parameters
-- none
+- none - Opens up the confirmation GUI to teleport where you last died - or immediately teleports you if `confirmTP` is off.
 # Parameters
 - confirmTP - Sends a chat with the autoconfirm value.
 - confirmTP `[bool]` - Turns autoconfirm on or off.
 # Description
-- Opens up a confirmation GUI and -if pressed Yes-  teleports you back to the dimension and location of wherever you died. 
+- Simply lets you go _back_ to where you died.
 - If confirmTP is disabled, you can skip the confirmation GUI and teleport back to your death spot immediately.
 - confirmTP is on by default. It's saved in `\config\redsmodconfig.json` (the file will be created upon loading the game)
 # Confirmation GUI

@@ -33,7 +33,7 @@
 ![skeleton head](https://user-images.githubusercontent.com/85127483/202025874-aee9d489-cdce-410a-a626-1537d496f769.png)
 ![skeleton horse spawn egg](https://user-images.githubusercontent.com/85127483/202025876-aed47c8d-f1af-45f8-9365-ed4d5f2f398f.png)
 ![skeleton spawn egg](https://user-images.githubusercontent.com/85127483/202025879-6a6356b4-2acf-4322-b2f0-a4459b809260.png)
-![slime boots](https://user-images.githubusercontent.com/85127483/202025881-7295525f-b476-458c-a68a-3cc89ef63d67.png)
+![slime boots recipe](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/c863e58f-a6ee-40e6-9692-209c3e7beb87)
 ![slime spawn egg](https://user-images.githubusercontent.com/85127483/202025882-7d59781f-c1eb-43bc-a380-36f5cc92a2c2.png)
 ![special milk](https://user-images.githubusercontent.com/85127483/202025883-b268e8ca-bf21-472a-80b7-cd5cd649398a.png)
 ![spider spawn egg](https://user-images.githubusercontent.com/85127483/202025885-735aa181-8f22-4ef3-93d8-3eb29ccd4964.png)

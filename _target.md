@@ -1,4 +1,4 @@
-# Required Parameters
+# Parameters
 - `[targeters]` - The entity(s) to do the attacking.
 - `[victim]` - The entity to be attacked.
 # Description

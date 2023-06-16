@@ -20,6 +20,7 @@ Okay I know I said that I removed portal-launching for good, but I brought it ba
 - You can once again purchase Netherite Ingots and Netherite Blocks in the [Market Block](_Market-Block) BUT you have to have a Netherite Ingot in your inventory to unlock it.
 - The `EatCooldownTime` entity NBT is no longer used (when feeding a cookie to a wolf + with cheats enabled). Additionally, the eating sounds are now accurately timed.
 - If [respawnLastClickedBed](_respawnLastClickedBed) is disabled, drinking a [Recall Potion](_Recall-Potion) will teleport you to the vanilla player spawn point instead of wherever you last right-clicked a bed.
+- Replaced Slime Blocks to Slime Balls in the [Slime Boots](_Slime-Boots) crafting recipe.
 # 4.8.3
 I've added some plugins to MCreator and the source damage plugin has been a HUGE help since I don't have to manually calculate armor damage reduction AND the armor actually actually takes damage. Plugins: [Procedures Plus](https://mcreator.net/plugin/95170/procedures-plus-forge-1165-1182-1192) + [Damage Source](https://mcreator.net/plugin/93380/plugin-damage-source-plugin-forge-1192).
 

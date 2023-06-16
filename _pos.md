@@ -1,6 +1,5 @@
 # Required Parameters
-- `[targeters]` - The entity(s) to do the attacking.
-- `[victim]` - The entity to be attacked.
+- save `[posname]`
 # Description
 - Attempts to make `[targeter]` attack `[victim]` if possible.
 - Requires cheats: yes

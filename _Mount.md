@@ -1,4 +1,4 @@
-# Required Parameters
+# Parameters
 - `[rider]` - The entity that sits on top of the ridden entity.
 - `[tomount]` - The entity that will be ridden.
 # Description

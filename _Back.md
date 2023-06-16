@@ -1,6 +1,6 @@
 # Required Parameters
 - none
-# Optional Parameters
+# Parameters
 - confirmTP - Sends a chat with the autoconfirm value.
 - confirmTP `[bool]` - Turns autoconfirm on or off.
 # Description

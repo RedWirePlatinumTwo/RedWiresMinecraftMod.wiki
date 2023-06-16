@@ -20,3 +20,4 @@
 - [3.16.1](Changelog#3161): The block can now be broken faster with [Pickaxes](https://minecraft.fandom.com/wiki/Pickaxe).
 - [4.2.0](Changelog#420): Changed crafting recipe for the block.
 - [4.2.0](Changelog#420): Decreased [Slowness](https://minecraft.fandom.com/wiki/Slowness) II duration after stepping on the block from 20s -> 5s.
+- [4.8.5](Changelog#485): Only living entities can now trigger this block.

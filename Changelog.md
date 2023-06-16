@@ -1,3 +1,8 @@
+# 4.8.5
+Just uhhhhhhhhhhhhhhh a quick change I semi-forgot to do.
+- `\config\redsmodconfig.json` will now be created when the game loads.
+- `\saves\worldname\data\savedpositions.json` will now be created when a world fully loads.
+- Only living entities can activate Portal blocks and [Slime Traps](_Slime-Trap).
 # 4.8.4
 Okay I know I said that I removed portal-launching for good, but I brought it back for the 3rd time and now it should (HOPEFULLY) be consistent, in terms of you actually being launched.
 - Brought back portal launching for the 3rd time.

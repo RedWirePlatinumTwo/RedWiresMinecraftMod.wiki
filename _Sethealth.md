@@ -1,4 +1,4 @@
-# Required Parameters
+# Parameters
 - `[entity]` - The specified entities to be effected by this command.
 - `[health]` - The health value. Setting this above an entities max health simply gives them max health.
 # Description

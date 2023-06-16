@@ -1,4 +1,4 @@
-# Required Parameters
+# Parameters
 - `[plrs]` - The players to be effected by this command
 - `[amount]` - The hunger value, minimum 0.
 # Description

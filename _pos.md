@@ -1,4 +1,4 @@
-# Required Parameters
+# Parameters
 - save `[posname]` - Saves your current position as `posname`. This cannot be another name that already exists.
 - goto `[posname]` - Teleports you to a saved position. This can only be used if cheats are enabled.
 - get `[posname]` - Sends a chat with the position name, dimension, and coordinates.

@@ -6,7 +6,7 @@
 # Description
 - Opens up a confirmation GUI and -if pressed Yes-  teleports you back to the dimension and location of wherever you died. 
 - If confirmTP is disabled, you can skip the confirmation GUI and teleport back to your death spot immediately.
-- confirmTP is on by default. It's saved in `\config\redsmodconfig.json` (the file will be created upon using the command)
+- confirmTP is on by default. It's saved in `\config\redsmodconfig.json` (the file will be created upon loading the game)
 # Confirmation GUI
 - This will only show if `confirmTP` is on.
 

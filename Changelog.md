@@ -1,3 +1,5 @@
+# 4.8.6
+- Slightly increased [Slime Boots](_Slime-Boots) bounce to have it be more accurate to slime blocks.
 # 4.8.5
 Just uhhhhhhhhhhhhhhh a quick change I semi-forgot to do.
 - `\config\redsmodconfig.json` will now be created when the game loads.

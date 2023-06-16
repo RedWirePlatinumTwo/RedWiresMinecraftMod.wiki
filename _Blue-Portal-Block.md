@@ -25,3 +25,4 @@
 - [4.7.0](Changeglog#470): Removed portal launching *again* because the launching isn't 100% consistent and that bugs me.
 - [4.8.4](Changelog#484): Revived portal launching again, now (HOPEFULLY) being consistent with launching.
 - [4.8.4](Changelog#484): Players will have a 0.5s cooldown for portals, but other entities will have a 2s cooldown.
+- [4.8.5](Changelog#485): Only living entities will be teleported through portals.

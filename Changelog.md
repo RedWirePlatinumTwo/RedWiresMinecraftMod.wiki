@@ -1,7 +1,7 @@
 # 4.8.8
 - Portals can no longer stack with other portals with the [Portal Gun](_Portal-Gun).
 - Portals can no longer directly be broken but *can* be indirectly broken.
-- Moved both portal blocks to the Redstone creative category. Portal values will once again be set if manually placed by a plyer.
+- Moved both portal blocks to the Redstone creative category. Portal values will once again be set if manually placed by a player.
 # 4.8.7
 - The [Portal Gun](_Portal-Gun) now shoots [Blue Portal Blocks](_Blue-Portal-Block) by left-clicking and [Orange Portal Blocks](_Orange-Portal-Block) by right-clicking. Your reach distance will be set to 0, however, to prevent breaking a block you meant to place a blue portal at.
 - Re-named mod to "RedWire's Mod" instead of "RedWire's Miscellaneous Mod".

@@ -8,7 +8,7 @@
 # Stats
 - Portal Cooldown: 0.5s for players, 2s for other entities
 - Max Stack Size: 64
-- Hardness: 1
-- Blast Resistance: 10
+- Hardness: -1
+- Blast Resistance: 3,600,000
 # Change History
 - See [blue portal block change history](_Blue-Portal-Block#change-history).

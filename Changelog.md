@@ -1,5 +1,6 @@
 # 4.8.7
 - The [Portal Gun](_Portal-Gun) now shoots [Blue Portal Blocks](_Blue-Portal-Block) by left-clicking and [Orange Portal Blocks](_Orange-Portal-Block) by right-clicking. Your reach distance will be set to 0, however, to prevent breaking a block you meant to place a blue portal at.
+- Re-named mod to "RedWire's Mod" instead of "RedWire's Miscellaneous Mod".
 # 4.8.6
 - Slightly increased [Slime Boots](_Slime-Boots) bounce to have it be more accurate to slime blocks.
 # 4.8.5

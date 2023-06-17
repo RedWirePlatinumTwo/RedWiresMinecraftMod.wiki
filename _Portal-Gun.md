@@ -5,10 +5,11 @@
 
 ![portal gun recipe](https://user-images.githubusercontent.com/85127483/201553308-c815add6-e621-49be-b916-1bcd685f473d.png)
 # Mechanic
-- Shoots both [Blue Portal Blocks](_Blue%20Portal%20Block) and [Orange Portal Blocks](_Orange%20Portal%20Block) subsequently, letting the player hop through them.
+- Shoots both [Blue Portal Blocks](_Blue-Portal-Block) by left-clicking and [Orange Portal Blocks](_Orange-Portal-Block) by right clicking, letting the player hop through them.
 - Nullifies fall damage on teleportation.
 - When getting launched from a portal, you will not take fall damage until after you land.
 - Like Ghast Fireballs, the projectiles float but have a max lifespan of 6 seconds.
+- Sets your reach distance to 0 to prevent accidentally breaking a block from shooting a blue portal.
 # Stats
 - Portal Cooldown: 0.5s for players, 2s for other entities
 - Damage: 0
@@ -19,3 +20,4 @@
 - [3.11.2](Changelog#3112): Slightly improved portal placing.
 - [3.12.0](Changelog#3120): Decreased cooldown from 1s -> 0.5s.
 - [3.12.0](Changelog#3120): The item projectiles now float.
+- [4.8.7](Changelog#487): Blue portals are created by left-clicking and Orange portals are creating by right-clicking instead of the portal gun swapping between the 2. Reach distance is set to 0 to prevent accidentally breaking blocks.

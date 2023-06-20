@@ -1,3 +1,6 @@
+# 4.8.9
+- The [Block Placer](_Block-Placer) will no longer constantly be on cooldown when an arrow is flying.
+- Increased [Block Placer](_Block-Placer) cooldown from 0.5s -> 1.1s.
 # 4.8.8
 - Portals can no longer stack with other portals with the [Portal Gun](_Portal-Gun).
 - Portals can no longer directly be broken but *can* be indirectly broken.

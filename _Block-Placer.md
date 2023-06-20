@@ -6,11 +6,10 @@
 ![bpb recipe](https://user-images.githubusercontent.com/85127483/201545837-362d8493-9063-4388-ba32-1b8502b92dce.png)
 # Mechanic
 - Places down the given block in your off-hand to wherever the bow projectile lands.
-- Locks itself on cooldown-mode if a projectile is flying to prevent block-duping.
 # Stats
 - Projectile damage: 2
 - Durability: 384
-- Cooldown: 0.5s
+- Cooldown: 1.1s
 # Change History
 - [1.4.1](Changelog#141): The item can only be used if the item in the last slot of your hotbar is a valid block.
 - [1.4.2](Changelog#142): Gave the item a grass-block like texture instead of a direct clone of the original bow.
@@ -26,3 +25,5 @@
 - [3.10.2](Changelog#3102): Block to place is now based on your off-hand instead of the last slot of your hotbar.
 - [4.2.0](Changelog#420): [Infblockplacing](_infblockplacing) now effects this item.
 - [4.6.1](Changelog#461): Renamed item to "Block Placer".
+- [4.8.9](Changelog#489): Increased item cooldown from 0.5s -> 1.1s.
+- [4.8.9](Changelog#489): This item will no longer constantly be on cooldown when a projectile is flying.

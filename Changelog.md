@@ -1,7 +1,7 @@
 # 4.8.10
 - Changed mod so it no longer needs the [Damage Source plugin](https://mcreator.net/plugin/93380/plugin-damage-source-plugin-forge-1192) so it won't hold me back (if and) when I upgrade this mod to a later version.
 - The [Uno Reverse](_Uno-Reverse) and [Uno Reverse Card](_Uno-Reverse-Card) will no longer damage entities if the target entity is in creative (somehow, slimes can "damage" players if the player clips into one).
-- Reverted the change where the Invincibility effect will have entities not react to damage at all because it makes the Uno Reverse Card + effect less entertaining.
+- Reverted the change where the [Invincibility](_Invincibility) effect will have entities not react to damage at all because it makes the Uno Reverse Card + effect less entertaining.
 - The [Market Block](_Market-Block) enchantment-buying and level-buying prices will now be effected by [Luck](https://minecraft.fandom.com/wiki/Luck) and [Unluck](https://minecraft.fandom.com/wiki/Unluck).
 # 4.8.9
 - The [Block Placer](_Block-Placer) will no longer constantly be on cooldown when an arrow is flying.

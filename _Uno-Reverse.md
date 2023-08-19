@@ -13,3 +13,4 @@
 - [3.15.0](Changelog#3150): Effect damage deals 4% less damage per each armor point.
 - [4.3.2](Changelog#432): Armor reduction is based on the attacked entity's armor instead of your own.
 - [4.8.3](Changelog#483): Armor reduction is now accurate and not manually calculated.
+- [4.8.10](Changelog#4810): This effect will no longer damage entities that can "damage" you in creative mode (such as slimes).

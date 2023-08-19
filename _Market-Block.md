@@ -31,8 +31,8 @@
     4. Change your multiplier price (points needed to double block and entity kill price) to whatever number you want.
     5. Press the funni gacha button
 - Netherite Ingots and Blocks can only be purchased once unlocked by obtaining a Netherite Ingot.
-- The [Luck](https://minecraft.fandom.com/wiki/Luck) effect decreases all item prices by 10% per effect level.
-- The [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect increases all item prices by 15% per effect level.
+- The [Luck](https://minecraft.fandom.com/wiki/Luck) effect decreases most prices by 10% per effect level.
+- The [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect increases most prices by 15% per effect level.
 
 # Items and their corresponding prices
 - Netherite Block - 18,000,000
@@ -110,3 +110,4 @@
 - [4.8.4](Changelog#484): Increased Luck discount from 10% -> 20% per level.
 - [4.8.4](Changelog#484): Increased Unluck price gouge from 15% -> 40% per level.
 - [4.8.4](Changelog#484): Netherite Ingots and Blocks can now be purchased again _BUT_ you have to have an netherite ingot in your inventory to unlock it.
+- [4.8.10](Changelog#4810): The enchantment-buying and level-buying prices are now effected by the Luck and Unluck effects.

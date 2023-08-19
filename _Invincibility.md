@@ -10,3 +10,4 @@
 - [4.8.0](Changelog#480): Introduced effect.
 - [4.8.1](Changelog#481): Entities will no longer react to being hit with this effect applied.
 - [4.8.1](Changelog#481): Added a recipe for this effect.
+- [4.8.10](Changelog#4810): Reverted the "Entities will no longer react to being hit with this effect applied" change just because I felt like it.

@@ -20,3 +20,4 @@
 - [4.3.2](Changelog#432): Fixed bug where armor reduction is based on your armor instead of the attacking entity.
 - [4.8.0](Changelog#480): This item now gives [Invincibility](_Invincibility) for 15s instead of Resistance, Regeneration, and Flying for 1 minute.
 - [4.8.3](Changelog#483): Armor reduction is now accurate and not manually calculated.
+- [4.8.10](Changelog#4810): This item will no longer damage entities that can "damage" you in creative mode (such as slimes).

@@ -1,6 +1,5 @@
 Table of Contents
 - Plugins used
-  - [Procedures Plus](https://mcreator.net/plugin/95170/procedures-plus-forge-1165-1182-1192)
   - [File Manager](https://mcreator.net/plugin/64638/file-creator)
 - Weapons
   - [Lava Bow](_Lava-Bow)

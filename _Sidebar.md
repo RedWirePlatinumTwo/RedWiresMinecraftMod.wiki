@@ -1,5 +1,5 @@
 Table of Contents
-- Plugins used
+- Plugin used
   - [File Manager](https://mcreator.net/plugin/64638/file-creator)
 - Weapons
   - [Lava Bow](_Lava-Bow)

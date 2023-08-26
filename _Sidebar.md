@@ -36,9 +36,7 @@ Table of Contents
   - [Portal Gun](_Portal-Gun)
 - Misc. Items
   - [Spawn Eggs](_Spawn-Eggs)
-    - [Iron Golem Spawn Egg](_Spawn-Eggs#iron-golem-spawn-egg)
     - [Wither Spawn Egg](_Spawn-Eggs#wither-spawn-egg)
-    - [Snow Golem Spawn Egg](_Spawn-Eggs#snow-golem-spawn-egg)
     - [Illusioner Spawn Egg](_Spawn-Eggs#illusioner-spawn-egg)
     - [Ender Dragon Spawn Egg](_Spawn-Eggs#ender-dragon-spawn-egg)
   - [Items that really only exist to brew custom potion effects](_Brewing-Items)

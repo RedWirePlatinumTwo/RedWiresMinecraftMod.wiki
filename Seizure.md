@@ -10,7 +10,7 @@
 - [2.7.2](Changelog#272): Introduced effect.
 - [2.7.3](Changelog#273): Renamed effect to "Seizure".
 - [2.7.3](Changelog#273): Replaced the vine boom SFX to the enderman teleport SFX.
-- [2.8.0](Changelog#280): The [Debuff Immunity](_Debuff-Immunity) effect now removes this.
+- [2.8.0](Changelog#280): The [Debuff Immunity](Debuff-Immunity) effect now removes this.
 - [2.11.0](Changelog#2110): Made seizures more violent.
-- [2.12.2](Changelog#2122): Having the [Debuff Immunity](_Debuff-Immunity) effect will disable this effect completely.
+- [2.12.2](Changelog#2122): Having the [Debuff Immunity](Debuff-Immunity) effect will disable this effect completely.
 - [3.6.0](Changelog#360): Slightly changed the seizure teleportation thing.

@@ -20,7 +20,7 @@
 - [3.6.2](Changelog#362): Increased cooldown from 1.1s -> 1.5s.
 - [3.9.6](Changelog#396): Decreased grenade projectile hit damage from 8 -> 0.
 - [3.10.4](Changelog#3104): Increased item durability from 100 -> 128.
-- [4.2.11](Changelog#4211): [Grenades](Grenade) launched from this item will explode a second sooner than throwing a [grenade](_grenade).
+- [4.2.11](Changelog#4211): [Grenades](Grenade) launched from this item will explode a second sooner than throwing a [grenade](Grenade).
 - [4.2.12](Changelog#4212): Fixed issue where [Grenades](Grenade) that touches the ground will explode within 3 seconds instead of 2.
 - [4.3.0](Changelog#430): Re-designed the item texture.
 - [4.8.3](Changelog#483): Slightly improved item.

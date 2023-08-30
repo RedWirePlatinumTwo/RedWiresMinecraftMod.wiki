@@ -1,9 +1,9 @@
 # Block image
 ![2022-11-13_12 46 07](https://user-images.githubusercontent.com/85127483/201552520-9dc98b4a-d2b2-4fed-b323-28c5e060c965.png)
 # Obtaining
-- This block is unobtainable, but can be placed with the [Portal Gun](_Portal-Gun).
+- This block is unobtainable, but can be placed with the [Portal Gun](Portal-Gun).
 # Mechanic
-- If a player steps on this and there is an [Orange Portal Block](_Orange-Portal-Block) placed down, the player will get teleported to it. The player will also get "launched" on teleportation based on fall speed, granting temporary immunity to fall damage until landing.
+- If a player steps on this and there is an [Orange Portal Block](Orange-Portal-Block) placed down, the player will get teleported to it. The player will also get "launched" on teleportation based on fall speed, granting temporary immunity to fall damage until landing.
 # Stats
 - Max Stack Size: 64
 - Hardness: -1
@@ -26,6 +26,6 @@
 - [4.8.4](Changelog#484): Revived portal launching again, now (HOPEFULLY) being consistent with launching.
 - [4.8.4](Changelog#484): Players will have a 0.5s cooldown for portals, but other entities will have a 2s cooldown.
 - [4.8.5](Changelog#485): Only living entities will be teleported through portals.
-- [4.8.8](Changelog#488): Portals can no longer be stacked on other portals with the [Portal Gun](_Portal-Gun).
+- [4.8.8](Changelog#488): Portals can no longer be stacked on other portals with the [Portal Gun](Portal-Gun).
 - [4.8.8](Changelog#488): Moved both portal blocks to the Redstone category (instead of no category).
 - [4.8.8](Changelog#488): Portals can no longer be directly broken, but can be indirectly broken (ex: breaking the block under a portal, or from explosions that break the block under).

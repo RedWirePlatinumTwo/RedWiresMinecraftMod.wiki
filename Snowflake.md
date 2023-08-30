@@ -5,7 +5,7 @@
 
 ![snowflake recipe](https://user-images.githubusercontent.com/85127483/202367976-d0b32591-fe91-4bb9-9889-20a900b2a07c.png)
 # Usage
-- Used as bullets for the [Freeze Bow](_Freeze-Bow)
+- Used as bullets for the [Freeze Bow](Freeze-Bow)
 # Stats
 - Max Stack Size: 64
 # Change History

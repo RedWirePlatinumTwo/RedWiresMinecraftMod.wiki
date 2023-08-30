@@ -5,7 +5,7 @@
 
 ![portal gun recipe](https://user-images.githubusercontent.com/85127483/201553308-c815add6-e621-49be-b916-1bcd685f473d.png)
 # Mechanic
-- Shoots both [Blue Portal Blocks](_Blue-Portal-Block) by left-clicking and [Orange Portal Blocks](_Orange-Portal-Block) by right clicking, letting the player hop through them.
+- Shoots both [Blue Portal Blocks](Blue-Portal-Block) by left-clicking and [Orange Portal Blocks](Orange-Portal-Block) by right clicking, letting the player hop through them.
 - Nullifies fall damage on teleportation.
 - When getting launched from a portal, you will not take fall damage until after you land.
 - Like Ghast Fireballs, the projectiles float but have a max lifespan of 6 seconds.

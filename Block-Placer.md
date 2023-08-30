@@ -23,7 +23,7 @@
 - [3.2.15](Changelog#3215): Fixed bug where shooting a single block would not place it and consume the item, in exchange for the item constantly being on cooldown until the projectile lands.
 - [3.9.6](Changelog#396): Decreased damage from 8 -> 2.
 - [3.10.2](Changelog#3102): Block to place is now based on your off-hand instead of the last slot of your hotbar.
-- [4.2.0](Changelog#420): [Infblockplacing](_infblockplacing) now effects this item.
+- [4.2.0](Changelog#420): [Infblockplacing](infblockplacing) now effects this item.
 - [4.6.1](Changelog#461): Renamed item to "Block Placer".
 - [4.8.9](Changelog#489): Increased item cooldown from 0.5s -> 1.1s.
 - [4.8.9](Changelog#489): This item will no longer constantly be on cooldown when a projectile is flying.

@@ -21,7 +21,7 @@
 - [2.17.0](Changelog#2170): Introduced gamerule.
 - [2.17.1](Changelog#2171): Having this gamerule enabled will change universalAnger to true and forgiveDeadPlayers to false
 - [2.17.8](Changelog#2178): Made drowning slightly less brutal.
-- [2.17.12](Changelog#21712): Players can no longer use the [Market](Market) when this gamerule is enabled.
+- [2.17.12](Changelog#21712): Players can no longer use the [Market Block](Market-Block) when this gamerule is enabled.
 - [3.5.0](Changelog#350): Spiders can now latch onto players.
 - [3.9.12](Changelog#3912): Added a death message when dying from a Spider latching onto a player.
 - [3.9.13](Changelog#3913): Fixed bug where getting killed by a latched spider would cause the game to crash.

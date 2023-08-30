@@ -1,291 +1,291 @@
 # 4.8.10
 - Changed mod so it no longer needs the [Damage Source plugin](https://mcreator.net/plugin/93380/plugin-damage-source-plugin-forge-1192) so it won't hold me back (if and) when I upgrade this mod to a later version.
-- The [Uno Reverse](_Uno-Reverse) and [Uno Reverse Card](_Uno-Reverse-Card) will no longer damage entities if the target entity is in creative (somehow, slimes can "damage" players if the player clips into one).
-- Reverted the change where the [Invincibility](_Invincibility) effect will have entities not react to damage at all because it makes the Uno Reverse Card + effect less entertaining.
-- The [Market Block](_Market-Block) enchantment-buying and level-buying prices will now be effected by [Luck](https://minecraft.fandom.com/wiki/Luck) and [Unluck](https://minecraft.fandom.com/wiki/Unluck).
+- The [Uno Reverse](Uno-Reverse) and [Uno Reverse Card](Uno-Reverse-Card) will no longer damage entities if the target entity is in creative (somehow, slimes can "damage" players if the player clips into one).
+- Reverted the change where the [Invincibility](Invincibility) effect will have entities not react to damage at all because it makes the Uno Reverse Card + effect less entertaining.
+- The [Market Block](Market-Block) enchantment-buying and level-buying prices will now be effected by [Luck](https://minecraft.fandom.com/wiki/Luck) and [Unluck](https://minecraft.fandom.com/wiki/Unluck).
 # 4.8.9
-- The [Block Placer](_Block-Placer) will no longer constantly be on cooldown when an arrow is flying.
-- Increased [Block Placer](_Block-Placer) cooldown from 0.5s -> 1.1s.
+- The [Block Placer](Block-Placer) will no longer constantly be on cooldown when an arrow is flying.
+- Increased [Block Placer](Block-Placer) cooldown from 0.5s -> 1.1s.
 # 4.8.8
-- Portals can no longer stack with other portals with the [Portal Gun](_Portal-Gun).
+- Portals can no longer stack with other portals with the [Portal Gun](Portal-Gun).
 - Portals can no longer directly be broken but *can* be indirectly broken.
 - Moved both portal blocks to the Redstone creative category. Portal values will once again be set if manually placed by a player.
 # 4.8.7
-- The [Portal Gun](_Portal-Gun) now shoots [Blue Portal Blocks](_Blue-Portal-Block) by left-clicking and [Orange Portal Blocks](_Orange-Portal-Block) by right-clicking. Your reach distance will be set to 0, however, to prevent breaking a block you meant to place a blue portal at.
+- The [Portal Gun](Portal-Gun) now shoots [Blue Portal Blocks](Blue-Portal-Block) by left-clicking and [Orange Portal Blocks](Orange-Portal-Block) by right-clicking. Your reach distance will be set to 0, however, to prevent breaking a block you meant to place a blue portal at.
 - Re-named mod to "RedWire's Mod" instead of "RedWire's Miscellaneous Mod".
 # 4.8.6
-- Slightly increased [Slime Boots](_Slime-Boots) bounce to have it be more accurate to slime blocks.
+- Slightly increased [Slime Boots](Slime-Boots) bounce to have it be more accurate to slime blocks.
 # 4.8.5
 Just uhhhhhhhhhhhhhhh a quick change I semi-forgot to do.
 - `\config\redsmodconfig.json` will now be created when the game loads.
 - `\saves\worldname\data\savedpositions.json` will now be created when a world fully loads.
-- Only living entities can activate Portal blocks and [Slime Traps](_Slime-Trap).
+- Only living entities can activate Portal blocks and [Slime Traps](Slime-Trap).
 # 4.8.4
 Okay I know I said that I removed portal-launching for good, but I brought it back for the 3rd time and now it should (HOPEFULLY) be consistent, in terms of you actually being launched.
 - Brought back portal launching for the 3rd time.
 - Decreased portal cooldown from 2s -> 0.5s. Non-players going through portals will still have a 2s cooldown.
 - The enderman TP sound effect will play at both portals instead of at one specific portal.
 - Fixed a number of sounds for mod items so now all players can hear it.
-- Increased [Luck](https://minecraft.fandom.com/wiki/Luck) discount for the [Market Block](_Market-Block) from 10% -> 20% per level.
-- Increased [Unluck](https://minecraft.fandom.com/wiki/Unluck) price gouge for the [Market Block](_Market-Block) from 15% -> 40% per level.
+- Increased [Luck](https://minecraft.fandom.com/wiki/Luck) discount for the [Market Block](Market-Block) from 10% -> 20% per level.
+- Increased [Unluck](https://minecraft.fandom.com/wiki/Unluck) price gouge for the [Market Block](Market-Block) from 15% -> 40% per level.
 - If the sell price of an item ends up being greater than the buying price, it  will now be the same as the buying price.
 - The bounding boxes for all blocks with custom models are now accurate to the models.
-- [`autoconfirm`](_back) has been renamed to `confirmTP` and now syncs across all worlds. The value will be stored in `\config\redsmodconfig.json`. Currently only `confirmTP` is there, but _maybe_ i'll add more stuff in the future.
-- Reverted the position-saving thing into a [command](_pos), BUT the saved positions are saved in a json file instead of an entity/item NBT. The file is stored in `\saves\worldname\data\savedpositions.json`, and is created whenever you use the command.
-- You can once again purchase Netherite Ingots and Netherite Blocks in the [Market Block](_Market-Block) BUT you have to have a Netherite Ingot in your inventory to unlock it.
+- [`autoconfirm`](back) has been renamed to `confirmTP` and now syncs across all worlds. The value will be stored in `\config\redsmodconfig.json`. Currently only `confirmTP` is there, but _maybe_ i'll add more stuff in the future.
+- Reverted the position-saving thing into a [command](pos), BUT the saved positions are saved in a json file instead of an entity/item NBT. The file is stored in `\saves\worldname\data\savedpositions.json`, and is created whenever you use the command.
+- You can once again purchase Netherite Ingots and Netherite Blocks in the [Market Block](Market-Block) BUT you have to have a Netherite Ingot in your inventory to unlock it.
 - The `EatCooldownTime` entity NBT is no longer used (when feeding a cookie to a wolf + with cheats enabled). Additionally, the eating sounds are now accurately timed.
-- If [respawnLastClickedBed](_respawnLastClickedBed) is disabled, drinking a [Recall Potion](_Recall-Potion) will teleport you to the vanilla player spawn point instead of wherever you last right-clicked a bed.
-- Replaced Slime Blocks to Slime Balls in the [Slime Boots](_Slime-Boots) crafting recipe.
+- If [respawnLastClickedBed](respawnLastClickedBed) is disabled, drinking a [Recall Potion](Recall-Potion) will teleport you to the vanilla player spawn point instead of wherever you last right-clicked a bed.
+- Replaced Slime Blocks to Slime Balls in the [Slime Boots](Slime-Boots) crafting recipe.
 # 4.8.3
 I've added some plugins to MCreator and the source damage plugin has been a HUGE help since I don't have to manually calculate armor damage reduction AND the armor actually actually takes damage. Plugins: [Procedures Plus](https://mcreator.net/plugin/95170/procedures-plus-forge-1165-1182-1192) + [Damage Source](https://mcreator.net/plugin/93380/plugin-damage-source-plugin-forge-1192).
 
 I also thought that ender pearls deal 4 damage, but turns out it deals 5.
-- Increased [Ender Stick](_Ender-Stick) damage from 4 -> 5. Damage can now be reduced based on Protection and Fall Damage enchantments.
-- Slightly improved the [Grenade](_Grenade) and [Grenade Launcher](_Grenade-Launcher).
-- If an entity had the [Universal Hatred](_Universal-Hatred) effect and it died, any entity attacking it will stop.
-- [Universal Hatred](_Universal-Hatred) will now do nothing if it is applied to a player in creative mode, and will instantly remove the effect.
-- The [Horny](_Horny) effect will now instantly be removed to any entity that isn't an animal.
-- Armor protection is now 100% accurate for the following damage sources: [Uno Reverse](_Uno-Reverse), [Uno Reverse Card](_Uno-Reverse-Card), [Fragility](_Fragility), [Agony](_Agony), and [Shotgun](_Shotgun).
-- The [dealdamage](_dealdamage) command damages armor by default instead of ignoring it.
-- Entities will no longer react when hit with a [Fire Extinguisher](_Fire-Extinguisher) bullet as it isn't meant to damage them to begin with.
-- Revamped the [Entity Provoker](_Entity-Provoker). Instead of right-clicking on an entity and having it shoot an arrow to another entity, you now right click on 2 entities to make them both target each other.
-- Endermen will no longer be frozen with a [Freeze Bow](_Freeze-Bow) because of the fact that they'll constantly try to tp out of the ice and therefore, sometimes the ice won't go away when they die.
+- Increased [Ender Stick](Ender-Stick) damage from 4 -> 5. Damage can now be reduced based on Protection and Fall Damage enchantments.
+- Slightly improved the [Grenade](Grenade) and [Grenade Launcher](Grenade-Launcher).
+- If an entity had the [Universal Hatred](Universal-Hatred) effect and it died, any entity attacking it will stop.
+- [Universal Hatred](Universal-Hatred) will now do nothing if it is applied to a player in creative mode, and will instantly remove the effect.
+- The [Horny](Horny) effect will now instantly be removed to any entity that isn't an animal.
+- Armor protection is now 100% accurate for the following damage sources: [Uno Reverse](Uno-Reverse), [Uno Reverse Card](Uno-Reverse-Card), [Fragility](Fragility), [Agony](Agony), and [Shotgun](Shotgun).
+- The [dealdamage](dealdamage) command damages armor by default instead of ignoring it.
+- Entities will no longer react when hit with a [Fire Extinguisher](Fire-Extinguisher) bullet as it isn't meant to damage them to begin with.
+- Revamped the [Entity Provoker](Entity-Provoker). Instead of right-clicking on an entity and having it shoot an arrow to another entity, you now right click on 2 entities to make them both target each other.
+- Endermen will no longer be frozen with a [Freeze Bow](Freeze-Bow) because of the fact that they'll constantly try to tp out of the ice and therefore, sometimes the ice won't go away when they die.
 # 4.8.2
 Some more effect things that I forgot to do AAAAAAAAAAAFHUHDifnJHKD
-- [Debuff Immunity](_Debuff-Immunity) now removes [Universal Hatred](_Universal-Hatred) (although it is currently impossible to reset the attack target of an entity. However, no entities will target any effected entity if Debuff Immunity is applied beforehand).
-- [Buff Immunity](_Buff-Immunity) now removes [Invincibility](_Invincibility).
+- [Debuff Immunity](Debuff-Immunity) now removes [Universal Hatred](Universal-Hatred) (although it is currently impossible to reset the attack target of an entity. However, no entities will target any effected entity if Debuff Immunity is applied beforehand).
+- [Buff Immunity](Buff-Immunity) now removes [Invincibility](Invincibility).
 # 4.8.1
 Not gonna lie, I kind of regret creating the Godly Apple, but I also don't know what to replace it with.. specifically in terms of making Debuff Immunity. Also, I felt like making Debuff + Buff Immunity instant was *too* bad of a nerf.
-- Absorption effect level given from [Godly Apple](_Godly-Apple) decreased from 5 -> 4.
-- Increased [Debuff Immunity](_Debuff-Immunity) potion time from Instant -> 30s.
-- Increased [Buff Immunity](_Buff-Immunity) potion time from Instant -> 15s.
-- Slightly changed [Invincibility](_Invincibility) so that entities do not react to damage.
-- The fall damage sfx will no longer play if [Slime Boots](_Slime-Boots) are equipped and not crouching.
-- Re-added the brewing recipe for [Invincibility](_Invincibility) that was previously used for the Resistance V + [Flying](_Flying) combo potion.
-- Fire will no longer spread if [Invincibility](_Invincibility) is applied and [relentlessFire](_relentlessFire) is on.
-- Removed the longer [Resistance](_Resistance) potion variant.
-- [Time Reversing](_Time-Reversing) now reverses [Horny](_Horny), [Universal Hatred](_Universal-Hatred), and [Invincibility](_Invincibility) because I forgot to do that when adding the effects lmao.
+- Absorption effect level given from [Godly Apple](Godly-Apple) decreased from 5 -> 4.
+- Increased [Debuff Immunity](Debuff-Immunity) potion time from Instant -> 30s.
+- Increased [Buff Immunity](Buff-Immunity) potion time from Instant -> 15s.
+- Slightly changed [Invincibility](Invincibility) so that entities do not react to damage.
+- The fall damage sfx will no longer play if [Slime Boots](Slime-Boots) are equipped and not crouching.
+- Re-added the brewing recipe for [Invincibility](Invincibility) that was previously used for the Resistance V + [Flying](Flying) combo potion.
+- Fire will no longer spread if [Invincibility](Invincibility) is applied and [relentlessFire](relentlessFire) is on.
+- Removed the longer [Resistance](Resistance) potion variant.
+- [Time Reversing](Time-Reversing) now reverses [Horny](Horny), [Universal Hatred](Universal-Hatred), and [Invincibility](Invincibility) because I forgot to do that when adding the effects lmao.
 # 4.8.0
 v5.0.0 is expected to come soon, but that's whenever MCreator 2023.2 comes out lmao
-- When a Zombie blocks damage (if [nightmareMode](_nightmareMode) is on), the "before entity hurt" event gets cancelled instead of giving the zombie Resistance V for 0.5s. Additionally, the shield block sfx will play to indicate that a zombie did not take damage.
-- The "entity spawns" event will be cancelled if a slime spawns and [doSlimeSpawning](_doSlimeSpawning) is disabled to disable slime spawning entirely, instead of teleporting the slime to the void.
-- Re-added [Invincibility](_Invincibility). Instead of adding health based on the damage taken (which won't work for super-high damage) or combining Resistance V and [Flying](_Flying), the "before entity hurt" event gets cancelled, nullifying *all* damage, *EVEN* the kill command does nothing. Certain things that set your health to 0 instead of dealing damage, such as [Death Countdown](_Death-Countdown), will still kill.
-- The [Uno Reverse Card](_Uno-Reverse-Card) will give [Invincibility](_Invincibility) for 15s instead of giving Regen 255, Resistance 5, and [Flying](_Flying) for 1 minute (I only really did that out of frustration when the first instance of Invincibility didn't work, not gonna lie).
-- Added gamerule [strongerFarmland](_strongerFarmland). When enabled, crops will not be destroyed when trampled.
-- Swapped Resistance V and [Flying](_Flying) for [Invincibility](_Invincibility) for gamerule [imFuckingPissedMode](_imFuckingPissedMode).
-- The [Agony](_Agony) effect will not repeat damage if you have [Invincibility](_Invincibility).
-- Changing [nightmareMode](_nightmareMode) to false via command will set your health to max because of the half-health setting thing.
+- When a Zombie blocks damage (if [nightmareMode](nightmareMode) is on), the "before entity hurt" event gets cancelled instead of giving the zombie Resistance V for 0.5s. Additionally, the shield block sfx will play to indicate that a zombie did not take damage.
+- The "entity spawns" event will be cancelled if a slime spawns and [doSlimeSpawning](doSlimeSpawning) is disabled to disable slime spawning entirely, instead of teleporting the slime to the void.
+- Re-added [Invincibility](Invincibility). Instead of adding health based on the damage taken (which won't work for super-high damage) or combining Resistance V and [Flying](Flying), the "before entity hurt" event gets cancelled, nullifying *all* damage, *EVEN* the kill command does nothing. Certain things that set your health to 0 instead of dealing damage, such as [Death Countdown](Death-Countdown), will still kill.
+- The [Uno Reverse Card](Uno-Reverse-Card) will give [Invincibility](Invincibility) for 15s instead of giving Regen 255, Resistance 5, and [Flying](Flying) for 1 minute (I only really did that out of frustration when the first instance of Invincibility didn't work, not gonna lie).
+- Added gamerule [strongerFarmland](strongerFarmland). When enabled, crops will not be destroyed when trampled.
+- Swapped Resistance V and [Flying](Flying) for [Invincibility](Invincibility) for gamerule [imFuckingPissedMode](imFuckingPissedMode).
+- The [Agony](Agony) effect will not repeat damage if you have [Invincibility](Invincibility).
+- Changing [nightmareMode](nightmareMode) to false via command will set your health to max because of the half-health setting thing.
 # 4.7.0
 I've procrastinated on this one quite a bit ngl. I had a few other things planned but theres some things in this version that I felt like I NEEDED to change.
-- Reverted change with the [Safe](_Safe) where you could no longer insert items with a Hopper because it made the block completely unusable.. my bad.
-- The [Death Countdown](_Death-Countdown) sets your health to 0 instead of dealing damage on expiration. This removes the custom death message,  however.
+- Reverted change with the [Safe](Safe) where you could no longer insert items with a Hopper because it made the block completely unusable.. my bad.
+- The [Death Countdown](Death-Countdown) sets your health to 0 instead of dealing damage on expiration. This removes the custom death message,  however.
 - Re-worked Portal blocks, allowing all entities to be teleported through the portals. Any portals placed before this update however will no longer work. Portal launching has also been removed (again) because there's STILL an inconsistency with launching that irritates me.
 - Instead of trying to "improve" the portal cooldown thing, it is once again a flat 2s instead of 0.25s with an additional block check to see if you're standing on a portal or not.
-- Slightly improved entity "flying" with the [Flying](_Flying) effect.
-- The arrows for the [Market Block](_Market-Block) shop GUI will now appear and disappear depending on what item you scrolled to. Invisible buttons will still play the button click sfx but that's MCreators fault.
-- Added [Universal Hatred](_Universal-Hatred). When applied to an entity, all neutral + hostile entities will immediately target it.
-- Added a shitpost [Horny](_Horny) effect. When applied to two or more animals that can breed, it'll create babies endlessly until the effect ends.
+- Slightly improved entity "flying" with the [Flying](Flying) effect.
+- The arrows for the [Market Block](Market-Block) shop GUI will now appear and disappear depending on what item you scrolled to. Invisible buttons will still play the button click sfx but that's MCreators fault.
+- Added [Universal Hatred](Universal-Hatred). When applied to an entity, all neutral + hostile entities will immediately target it.
+- Added a shitpost [Horny](Horny) effect. When applied to two or more animals that can breed, it'll create babies endlessly until the effect ends.
 - Re-worked the Coord command into being a part of a Map. Right-clicking on a map will now let you save positions (and teleport to them if cheats are enabled). The positions will be saved onto the item instead of onto you, so the positions will no longer reset on death.
-- Slightly changed the [NFT](_NFT) effect dialogue to have it be more accurate to player messages just because.
-- You can once again drag multiple entities with the [Entity Dragger](_Entity-Dragger) just because (again).
-- Entities being dragged with the [Entity Dragger](_Entity-Dragger) will now stop being dragged if the item is no longer in your main hand.
+- Slightly changed the [NFT](NFT) effect dialogue to have it be more accurate to player messages just because.
+- You can once again drag multiple entities with the [Entity Dragger](Entity-Dragger) just because (again).
+- Entities being dragged with the [Entity Dragger](Entity-Dragger) will now stop being dragged if the item is no longer in your main hand.
 # 4.6.1
 - Renamed "Block Replacing Stick" to "Block Swapper".
 - Renamed "Block Placing Bow" to "Block Placer".
 - Removed Molotov. The flame thrower is simply better.
 - Certain sub-commands will no longer occur if cheats are not enabled. (ex: using "/gamerule doSlimeSpawning false" with cheats off killing all slimes anyway)
-- Removed Netherite Ingot and Netherite Block from the [Market-Block](_Market-Block).
+- Removed Netherite Ingot and Netherite Block from the [Market-Block](Market-Block).
 # 4.6.0
-- The [Block swapper](_Block-Swapper) has been reverted to replace blocks by right-clicking due to a crash that could randomly occur when replacing blocks. Blocks that are supposed to be "normally" placed when holding the [Block swapper](_Block-Swapper) in your hand will immediately destroy the block.
-- Entities with the [Flying](_Flying) effect can now fly towards an entity that they are targeting. Fly speed is affected by [Swiftness](https://minecraft.fandom.com/wiki/Swiftness) and [Slowness](https://minecraft.fandom.com/wiki/Slowness).
-- All Chest types can no longer be replaced with the [Block swapper](_Block-Swapper).
-- The confirmation GUI for the [back](_back) command will now show the dimension you died at. (If you died with this mod on pre-4.6.0 then the dimension string will show as something like "ResourceKey[blahblahblah]" but will update if you die in this update)
-- Added a [coord](_coord) command. This command allows you to save, remove, get, and teleport to custom coordinates. Unfortunately due to MCreator's (current) limitations, the coordinate data is saved as NBT data, which will reset on death.
+- The [Block swapper](Block-Swapper) has been reverted to replace blocks by right-clicking due to a crash that could randomly occur when replacing blocks. Blocks that are supposed to be "normally" placed when holding the [Block swapper](Block-Swapper) in your hand will immediately destroy the block.
+- Entities with the [Flying](Flying) effect can now fly towards an entity that they are targeting. Fly speed is affected by [Swiftness](https://minecraft.fandom.com/wiki/Swiftness) and [Slowness](https://minecraft.fandom.com/wiki/Slowness).
+- All Chest types can no longer be replaced with the [Block swapper](Block-Swapper).
+- The confirmation GUI for the [back](back) command will now show the dimension you died at. (If you died with this mod on pre-4.6.0 then the dimension string will show as something like "ResourceKey[blahblahblah]" but will update if you die in this update)
+- Added a [coord](coord) command. This command allows you to save, remove, get, and teleport to custom coordinates. Unfortunately due to MCreator's (current) limitations, the coordinate data is saved as NBT data, which will reset on death.
 # 4.5.10
 Me removing the portal launch thing was totally an april fools joke... totally.
 - Revived portal launching, letting you additionally get launched in creative and/or with other fall-damage disabling effects.
-- Fixed [Slime Boots](_Slime-Boots) slime sfx not playing on bounce (and made the sound quieter).
+- Fixed [Slime Boots](Slime-Boots) slime sfx not playing on bounce (and made the sound quieter).
 # 4.5.9
-- You can now bounce with [Slime Boots](_Slime-Boots) in creative and/or with other effects that disable fall damage.
+- You can now bounce with [Slime Boots](Slime-Boots) in creative and/or with other effects that disable fall damage.
 - Portal blocks will no longer launch you on teleportation due to some issues.
 # 4.5.8
 No this isn't an April Fools update, MCreator kinda fucked up the "Command Executed" event so I had to update it
-- Executing specific commands will once again run additional commands. (ex: setting [doSlimeSpawning](_doSlimeSpawning) to false will once again kill all slimes)
-- You can now craft a Warden Spawn Egg with a [Mod Item](_Mod-Item).
+- Executing specific commands will once again run additional commands. (ex: setting [doSlimeSpawning](doSlimeSpawning) to false will once again kill all slimes)
+- You can now craft a Warden Spawn Egg with a [Mod Item](Mod-Item).
 # 4.5.7
-- After realizing I basically don't need "ShopItem" to be a [Market Block](_Market-Block) NBT tag anymore, this value is now *purely* a player variable.
-- Improved the [Soul Furnace](_Soul-Furnace) to make it more furnace-accurate.
+- After realizing I basically don't need "ShopItem" to be a [Market Block](Market-Block) NBT tag anymore, this value is now *purely* a player variable.
+- Improved the [Soul Furnace](Soul-Furnace) to make it more furnace-accurate.
 # 4.5.6
 I've avoided using the "block tick update" thing for too long now, and it's made some things SO much easier.
-- Re-worked the [Soul Furnace](_Soul-Furnace) so now it will smelt all items x3 as fast instead of instantly. You also no longer need a [Mod Item](_Mod-Item) to craft it.
-- Re-worked the [Reforger](_Reforger) so that the "upgrade" button is no longer needed. Some text labels have also been added to clarify what item goes into what slot.
-- The [Reforger](_Reforger) will no longer naturally spawn in worlds because I apparently... forgot to do that.
-- The "ShopItem" value is now a player variable as well as an NBT tag so it can sync to multiple [Market Blocks](_Market-Block).
-- The [Time Bomb](_Time-Bomb) will no longer freeze world loading at 100% mid-detonation.
-- Fixed [Oil](_Oil) fire-spreading causing the game to crash on world rejoin.
+- Re-worked the [Soul Furnace](Soul-Furnace) so now it will smelt all items x3 as fast instead of instantly. You also no longer need a [Mod Item](Mod-Item) to craft it.
+- Re-worked the [Reforger](Reforger) so that the "upgrade" button is no longer needed. Some text labels have also been added to clarify what item goes into what slot.
+- The [Reforger](Reforger) will no longer naturally spawn in worlds because I apparently... forgot to do that.
+- The "ShopItem" value is now a player variable as well as an NBT tag so it can sync to multiple [Market Blocks](Market-Block).
+- The [Time Bomb](Time-Bomb) will no longer freeze world loading at 100% mid-detonation.
+- Fixed [Oil](Oil) fire-spreading causing the game to crash on world rejoin.
 # 4.5.5
 The reforger feels a little dumb if you're not upgrading an iron-tier or lower item *without* any enchantments, so I decided to buff it a little.
-- Decreased items needed to upgrade another item with the [Reforger](_Reforger) by 1.
-- Changed the [Auto-Stairer](_Auto-Bridger) creative category to Tools.
+- Decreased items needed to upgrade another item with the [Reforger](Reforger) by 1.
+- Changed the [Auto-Stairer](Auto-Bridger) creative category to Tools.
 # 4.5.4
 I was really hoping that the "all hostile entities target player" thing wouldn't crash the game like it did with [spider latching](Changelog#3913) aaaaand it did. Also figured out that preventing it was really easy too. Now I feel omega dumb.
-- Fixed game crashing when loading up a world with [nightmareMode](_nightmareMode) on.
-- The [Auto-Bridger](_Auto-Bridger) can now be swapped to an Auto-Stairer, letting you be able to create stairs downwards with blocks.
-- Slightly changed [Auto-Bridger](_Auto-Bridger) item texture.
+- Fixed game crashing when loading up a world with [nightmareMode](nightmareMode) on.
+- The [Auto-Bridger](Auto-Bridger) can now be swapped to an Auto-Stairer, letting you be able to create stairs downwards with blocks.
+- Slightly changed [Auto-Bridger](Auto-Bridger) item texture.
 # 4.5.3
-- The first iteration for [cmdrepeat](_cmdrepeat) will no longer be slightly delayed. (Also figured out why commands were repeating 1 less times than normal)
-- All hostile monsters will now constantly pursue the closest player regardless of distance if [nightmareMode](_nightmareMode) is enabled.
-- [Zombies](https://minecraft.fandom.com/wiki/Zombie) will have a 20% chance to not take damage if [nightmareMode](_nightmareMode) is enabled.
-- Slightly improved [Shotgun](_shotgun) damage.
-- Decreased [Shotgun](_shotgun) max distance for bonus damage from ~20 -> 15.
-- The [Ender Stick](_Ender-stick) will now reset your reach distance to 4.5 instead of 5.
-- Increased [Ender Stick](_Ender-stick) reach distance when equipped from 32 -> 32.5.
+- The first iteration for [cmdrepeat](cmdrepeat) will no longer be slightly delayed. (Also figured out why commands were repeating 1 less times than normal)
+- All hostile monsters will now constantly pursue the closest player regardless of distance if [nightmareMode](nightmareMode) is enabled.
+- [Zombies](https://minecraft.fandom.com/wiki/Zombie) will have a 20% chance to not take damage if [nightmareMode](nightmareMode) is enabled.
+- Slightly improved [Shotgun](shotgun) damage.
+- Decreased [Shotgun](shotgun) max distance for bonus damage from ~20 -> 15.
+- The [Ender Stick](Ender-stick) will now reset your reach distance to 4.5 instead of 5.
+- Increased [Ender Stick](Ender-stick) reach distance when equipped from 32 -> 32.5.
 # 4.5.2
 If I had a nickel for every time I had a shop exploit in my mod, I'd have two nickels. Which isn't a lot, but it's weird that it happened twice.
-- You can no longer place a hopper under a [Market Block](_Market-Block) to get shop items for free.
-- You can no longer use a hopper to put items into a [Safe](_Safe).
+- You can no longer place a hopper under a [Market Block](Market-Block) to get shop items for free.
+- You can no longer use a hopper to put items into a [Safe](Safe).
 # 4.5.1
-- You can now kill entities with the [sethealth](_sethealth) command.
-- Added a `[delaytime]` parameter to [cmdrepeat](_cmdrepeat).
+- You can now kill entities with the [sethealth](sethealth) command.
+- Added a `[delaytime]` parameter to [cmdrepeat](cmdrepeat).
 - Removed the whole "using a cmdrepeat within a cmdrepeat" limit. You may now use multiple cmdrepeats within cmdrepeats at your own risk.
-- Added a 'NoBuild' variable so players that are unallowed to build via [canbuild](_canbuild) will not be able to bypass it by rejoining the world.
-- Removed the cmdrepeat limit with [multicommand](_multicommand).
-- Increased [Grenade Entity](_Grenade-Entity) max health from 1 -> 5.
-- The [Grenade Entity](_Grenade-Entity) is no longer immune to fire, lightning, player attacks, arrows, falling anvils, explosions, and [Tridents](https://minecraft.fandom.com/wiki/Trident).
+- Added a 'NoBuild' variable so players that are unallowed to build via [canbuild](canbuild) will not be able to bypass it by rejoining the world.
+- Removed the cmdrepeat limit with [multicommand](multicommand).
+- Increased [Grenade Entity](Grenade-Entity) max health from 1 -> 5.
+- The [Grenade Entity](Grenade-Entity) is no longer immune to fire, lightning, player attacks, arrows, falling anvils, explosions, and [Tridents](https://minecraft.fandom.com/wiki/Trident).
 # 4.5.0
 Found out why certain commands weren't working in cmdrepeat, woopie!!
-- Removed the `[entity]` parameter for [cmdrepeat](_cmdrepeat).
-- Changed [cmdrepeat](_cmdrepeat) `[cmdmessage]` parameter type from `message` to `string`.
-- Changed [setforgedata](_setforgedata) `[stringval]` parameter type from `message` to `string`.
+- Removed the `[entity]` parameter for [cmdrepeat](cmdrepeat).
+- Changed [cmdrepeat](cmdrepeat) `[cmdmessage]` parameter type from `message` to `string`.
+- Changed [setforgedata](setforgedata) `[stringval]` parameter type from `message` to `string`.
 
 The main change about the above 2 patch notes is that you will have to use quotes for strings with multiple words. For example, `/cmdrepeat 1 summon zombie` will now be `/cmdrepeat 1 "summon zombie"`.
-- The `[ignorearmor]` parameter for [dealdamage](_dealdamage) is now optional instead of required, it will be `true` by default.
-- The [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) once again has a 10% chance to fling you off the map if [nightmareMode](_nightmareMode) is enabled.
-- [nightmareMode](_nightmareMode) no longer auto-changes universalAnger and forgiveDeadPlayers to true because I misunderstood how universalAnger works.
-- Fixed bug where having the [Flying](_Flying) effect enabled, leaving, and rejoining the world will make you unable to fly.
-- Changed the recipe for [Cranking 90s](_Cranking-90s).
-- Added [multicommand](_multicommand), allowing you to executing multiple commands at once!
+- The `[ignorearmor]` parameter for [dealdamage](dealdamage) is now optional instead of required, it will be `true` by default.
+- The [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) once again has a 10% chance to fling you off the map if [nightmareMode](nightmareMode) is enabled.
+- [nightmareMode](nightmareMode) no longer auto-changes universalAnger and forgiveDeadPlayers to true because I misunderstood how universalAnger works.
+- Fixed bug where having the [Flying](Flying) effect enabled, leaving, and rejoining the world will make you unable to fly.
+- Changed the recipe for [Cranking 90s](Cranking-90s).
+- Added [multicommand](multicommand), allowing you to executing multiple commands at once!
 # 4.4.8
-- Changed the `[targeter]` param name to `[targeters]` for the [target](_target) command.
+- Changed the `[targeter]` param name to `[targeters]` for the [target](target) command.
 - You can now make multiple entities set their attack targets to a single entity.
 # 4.4.7
-- Improved [cmdrepeat](_cmdrepeat) again so repeating commands that effect multiple entities will effect all entities at once instead of one entity at a time.
+- Improved [cmdrepeat](cmdrepeat) again so repeating commands that effect multiple entities will effect all entities at once instead of one entity at a time.
 - Repeating commands for a certain entity will stop executing when the entity dies.
 # 4.4.6
-- Fixed [cmdrepeat](_cmdrepeat) repeating commands exactly 1 less times than its supposed to.. for some reason.
-- Added an `[entity]` parameter to [cmdrepeat](_cmdrepeat) because commands starting with `execute at`, `execute as` etc. don't want to work.
+- Fixed [cmdrepeat](cmdrepeat) repeating commands exactly 1 less times than its supposed to.. for some reason.
+- Added an `[entity]` parameter to [cmdrepeat](cmdrepeat) because commands starting with `execute at`, `execute as` etc. don't want to work.
 # 4.4.5
-- The [cmdrepeat](_cmdrepeat) command now has a 1-tick wait time between each command repeated.
+- The [cmdrepeat](cmdrepeat) command now has a 1-tick wait time between each command repeated.
 - Increased cmdrepeat max use from 1,000 -> 1,200.
 # 4.4.4
 Haha, four.
-- The sell price of a [Market Block](_Market-Block) item no longer changes from discounts or price increases.
+- The sell price of a [Market Block](Market-Block) item no longer changes from discounts or price increases.
 - Removed the `Bad Omen` + `Hero of the Village` emerald + emerald block price changing gimmick because.. well..
   1. Having hero of the village applied would make selling emeralds/emerald blocks give more points than buying.
   2. I personally feel like it would be dumb leaving the Bad Omen price increase by itself.
 # 4.4.3
-- Fixed certain labels within the [Market Block](_Market-Block) GUIs displaying incorrectly when your balance is negative.
-- The value editors for the [Market Block](_Market-Block) cheat menu now round the numbers.
+- Fixed certain labels within the [Market Block](Market-Block) GUIs displaying incorrectly when your balance is negative.
+- The value editors for the [Market Block](Market-Block) cheat menu now round the numbers.
 # 4.4.2
-- [canbuild](_canbuild), [unmount](_unmount), and [target](_target) now require cheats to be enabled.
+- [canbuild](canbuild), [unmount](unmount), and [target](target) now require cheats to be enabled.
 # 4.4.1
-- Added a sell price label in the [Market Block](_Market-Block) shop GUI.
+- Added a sell price label in the [Market Block](Market-Block) shop GUI.
 - Fixed incorrect comma placement for negative balances.
-- Accidentally made the multiplier value changer in the [Market Block](_Market-Block) cheat menu change your block mine price, so uhh thats resolved.
+- Accidentally made the multiplier value changer in the [Market Block](Market-Block) cheat menu change your block mine price, so uhh thats resolved.
 # 4.4.0
 - Updated mod version from `1.19.2 - 43.1.47` to `1.19.2 - 43.2.0`. It's not *exactly* a version upgrade so I'm not considering this v5.0 lmao
-- The [Trash](_Trash) and [Safe](_Safe) block GUI buttons now have to be double-clicked to prevent button mis-clicks from potentially occurring.
-- Changed a majority of textboxes to labels for value displayers within the [Market Blocks](_Market-Block) GUIs, for ***good*** this time.
-- [Market Block](_Market-Block) cash-related values will be highlighted green and have a dollar sign in front of the text. If the values are higher than 1,000, then commas will be placed accordingly. (ex: the netherite ingot item price will show as `$3,000,000` instead of `3000000`)
-- You can now edit the multiplier price within the [Market Blocks](_Market-Block) cheat menu.
-- Attempting to convert a [Grenade Entity](_Grenade-Entity) into a spawn egg with the [Entity to spawn egg converter](_entity-to-spawn-egg-converter) will give the player a [grenade](_grenade) instead.
-- Added an [unmount](_unmount) command.
-- Changed the `mounted` variable name in the [mount](_mount) command to `rider`.
-- Added a [target](_target) command, similar to the [Entity Provoker](_Entity-Provoker) except it requires more effort.
+- The [Trash](Trash) and [Safe](Safe) block GUI buttons now have to be double-clicked to prevent button mis-clicks from potentially occurring.
+- Changed a majority of textboxes to labels for value displayers within the [Market Blocks](Market-Block) GUIs, for ***good*** this time.
+- [Market Block](Market-Block) cash-related values will be highlighted green and have a dollar sign in front of the text. If the values are higher than 1,000, then commas will be placed accordingly. (ex: the netherite ingot item price will show as `$3,000,000` instead of `3000000`)
+- You can now edit the multiplier price within the [Market Blocks](Market-Block) cheat menu.
+- Attempting to convert a [Grenade Entity](Grenade-Entity) into a spawn egg with the [Entity to spawn egg converter](entity-to-spawn-egg-converter) will give the player a [grenade](grenade) instead.
+- Added an [unmount](unmount) command.
+- Changed the `mounted` variable name in the [mount](mount) command to `rider`.
+- Added a [target](target) command, similar to the [Entity Provoker](Entity-Provoker) except it requires more effort.
 # 4.3.4
-- Instead of affecting all [Market Block](_Market-Block) items, [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_Of_The_Village) affects specifically Emeralds and Emerald blocks.
+- Instead of affecting all [Market Block](Market-Block) items, [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_Of_The_Village) affects specifically Emeralds and Emerald blocks.
 - Increased [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_Of_The_Village) discount from 10% -> 50%.
 - Having the [Bad Omen](https://minecraft.fandom.com/wiki/Bad_Omen) effect applied increases the prices of Emeralds and Emerald blocks by 60%.
 # 4.3.3
 - Removed a Luck potion after noticing that there is already an existing vanilla Luck potion. 
 - Removed the longer variations of Luck and Unluck potions.
-- If the item in your main hand has the [Fortune](https://minecraft.fandom.com/wiki/Fortune) enchantment, it will increase obtaining the [Four Leaf Clover](_Four-Leaf-Clover) by another 0.3% with a total of 1.2% with Fortune III.
-- Decreased [Godly Apple](_Godly-Apple) max stack size from 64 -> 1.
+- If the item in your main hand has the [Fortune](https://minecraft.fandom.com/wiki/Fortune) enchantment, it will increase obtaining the [Four Leaf Clover](Four-Leaf-Clover) by another 0.3% with a total of 1.2% with Fortune III.
+- Decreased [Godly Apple](Godly-Apple) max stack size from 64 -> 1.
 - Increased strong Luck potion time from 1m30s -> 2m30s.
 - Increased Unluck potion time from 45s -> 2m30s
 - Increased strong Unluck potion from 22s -> 1m15s.
-- In addition to curing [Zombie Villagers](https://minecraft.fandom.com/wiki/Zombie_Villager), the [Golden Apple](https://minecraft.fandom.com/wiki/Golden_Apple) can also purify certain potions. Check [Golden Apple Purifying](_Golden-Apple-Purifying) for more info.
+- In addition to curing [Zombie Villagers](https://minecraft.fandom.com/wiki/Zombie_Villager), the [Golden Apple](https://minecraft.fandom.com/wiki/Golden_Apple) can also purify certain potions. Check [Golden Apple Purifying](Golden-Apple-Purifying) for more info.
 - Slightly decreased strong Levitation potion time.
 # 4.3.2
-- [Laxatives](_Laxatives) will ignore armor on damage.
-- [Debuff Immunity](_Debuff-Immunity) and [Buff Immunity](_Buff-Immunity) effects are now instant instead of timed.
+- [Laxatives](Laxatives) will ignore armor on damage.
+- [Debuff Immunity](Debuff-Immunity) and [Buff Immunity](Buff-Immunity) effects are now instant instead of timed.
 - Removed the immunityNeutrality gamerule.
 - Removed the Infinite Time effect.
-- [Debuff Immunity](_Debuff-Immunity) can remove the [Bad Omen](https://minecraft.fandom.com/wiki/Bad_Omen) effect again.
-- [Buff Immunity](_Buff-Immunity) can remove the [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_of_the_Village) effect again.
-- [Time Reversing](_Time-Reversing) can once again reverse itself and [Death Countdown](_Death-Countdown).
-- Fixed issue where the [Uno Reverse Card](_Uno-Reverse-Card) + [Uno Reverse](_Uno-Reverse) effect armor damage reduction was based on *your* armor points instead of the attacking entity.
+- [Debuff Immunity](Debuff-Immunity) can remove the [Bad Omen](https://minecraft.fandom.com/wiki/Bad_Omen) effect again.
+- [Buff Immunity](Buff-Immunity) can remove the [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_of_the_Village) effect again.
+- [Time Reversing](Time-Reversing) can once again reverse itself and [Death Countdown](Death-Countdown).
+- Fixed issue where the [Uno Reverse Card](Uno-Reverse-Card) + [Uno Reverse](Uno-Reverse) effect armor damage reduction was based on *your* armor points instead of the attacking entity.
 # 4.3.1
 - Added a death message string for `death.attack.fragility.player`.
 # 4.3.0
 Uhh.. it's been a minute, aha.
-- Players can no longer drag multiple entities at once with the [Entity Dragger](_Entity-Dragger).
-- Killing an entity with the [Entity Dragger](_Entity-Dragger) will no longer make you unable to drag other entities.
-- Re-designed the [Grenade Launcher](_Grenade-Launcher) so it is no longer a heavily scaled-down recolored image.
-- Improved the [Sniper](_Sniper) design.
-- Slightly changed the [Shotgun](_Shotgun) design.
-- The [Grenade Entity](_Grenade-Entity) will no longer disobey the laws of gravity.
-- [Grenade Entities](_Grenade-Entity) explode on death and no longer despawn after 4 seconds.
-- Added a [Four Leaf Clover](_Four-Leaf-Clover).
-- Re-Added the [Luck](_Luck) and [Unluck](_Unluck) potions.
-- The [Luck](https://minecraft.fandom.com/wiki/Luck) effect will provide a 10% discount for all [market items](_Market#items-and-their-corresponding-prices) per effect level, and the [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect will increase all [market items](_Market#items-and-their-corresponding-prices) by 15% per effect level. [Hero of the village](https://minecraft.fandom.com/wiki/Hero_of_the_Village) will also add a 10% discount (effect level not included).
-- Removed [TNT](https://minecraft.fandom.com/wiki/TNT) from the [Market Block](_Market-Block).
-- Added placeholder text for the entity kill price textbox in the [Market's](_Market-Block) cheat menu.
-- Added a [setforgedata](_setforgedata) command.
+- Players can no longer drag multiple entities at once with the [Entity Dragger](Entity-Dragger).
+- Killing an entity with the [Entity Dragger](Entity-Dragger) will no longer make you unable to drag other entities.
+- Re-designed the [Grenade Launcher](Grenade-Launcher) so it is no longer a heavily scaled-down recolored image.
+- Improved the [Sniper](Sniper) design.
+- Slightly changed the [Shotgun](Shotgun) design.
+- The [Grenade Entity](Grenade-Entity) will no longer disobey the laws of gravity.
+- [Grenade Entities](Grenade-Entity) explode on death and no longer despawn after 4 seconds.
+- Added a [Four Leaf Clover](Four-Leaf-Clover).
+- Re-Added the [Luck](Luck) and [Unluck](Unluck) potions.
+- The [Luck](https://minecraft.fandom.com/wiki/Luck) effect will provide a 10% discount for all [market items](Market#items-and-their-corresponding-prices) per effect level, and the [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect will increase all [market items](Market#items-and-their-corresponding-prices) by 15% per effect level. [Hero of the village](https://minecraft.fandom.com/wiki/Hero_of_the_Village) will also add a 10% discount (effect level not included).
+- Removed [TNT](https://minecraft.fandom.com/wiki/TNT) from the [Market Block](Market-Block).
+- Added placeholder text for the entity kill price textbox in the [Market's](Market-Block) cheat menu.
+- Added a [setforgedata](setforgedata) command.
 - Thick and Mundane potions can be re-brewed into Awkward potions with a [Nether Wart](https://minecraft.fandom.com/wiki/Nether_Wart).
-- The [Repair torch](_Repair-Torch) no longer can repair [Med-Mists](_Med-Mist).
-- Decreased max health of [Grenade Entity](_Grenade-Entity) from 99 -> 1.
+- The [Repair torch](Repair-Torch) no longer can repair [Med-Mists](Med-Mist).
+- Decreased max health of [Grenade Entity](Grenade-Entity) from 99 -> 1.
 # 4.2.16
-- Added a confirmation GUI when using the [back command](_back).
+- Added a confirmation GUI when using the [back command](back).
 - Made the message that appears if using /back but you haven't died slightly more threatening.
-- 'autoconfirm' is now an optional parameter in [back](_back). When enabled, you immediately teleport to your death spot without the confirmation.
+- 'autoconfirm' is now an optional parameter in [back](back). When enabled, you immediately teleport to your death spot without the confirmation.
 # 4.2.15
-- The Block mine price and Entity kill price will reset itself to their default values is gamerule [keepPoints](_keepPoints) is off.
-- Changed [keepPoints](_keepPoints) display name from "Keep points after death" to "Keep points (and stats) after death"
-- The [Market's](_Market-Block) multiplier price modifier will now round itself to the nearest multiple of 10 instead of 5... just because I felt like it.. again.
+- The Block mine price and Entity kill price will reset itself to their default values is gamerule [keepPoints](keepPoints) is off.
+- Changed [keepPoints](keepPoints) display name from "Keep points after death" to "Keep points (and stats) after death"
+- The [Market's](Market-Block) multiplier price modifier will now round itself to the nearest multiple of 10 instead of 5... just because I felt like it.. again.
 # 4.2.14
-- The [Market's](_Market-Block) multiplier price modifier will now round itself to the nearest multiple of 5.. just because I felt like it.
+- The [Market's](Market-Block) multiplier price modifier will now round itself to the nearest multiple of 5.. just because I felt like it.
 # 4.2.13
-- The [Grenade Entity](_Grenade-Entity) no longer plays hurt/death sounds.
+- The [Grenade Entity](Grenade-Entity) no longer plays hurt/death sounds.
 # 4.2.12
-- The [Grenade Launcher](_Grenade-Launcher) *properly* makes an explosion after 2 seconds (if it touches the ground) instead of 3.
+- The [Grenade Launcher](Grenade-Launcher) *properly* makes an explosion after 2 seconds (if it touches the ground) instead of 3.
 # 4.2.11
-- Added a Grenade model + [Entity](_Grenade-Entity).
+- Added a Grenade model + [Entity](Grenade-Entity).
 - Removed the Grenade particle.
-- Increased [Grenade](_Grenade) fuse time from 2s -> 3s.
-- The [Grenade](_Grenade) will now fuse as soon as its thrown instead of whenever it touches the ground.
-- The [Grenade Launcher](_Grenade-Launcher) now works similarly to the [Grenade](_Grenade), but with a fuse time of 2s.
-- Decreased the [Shotguns](_Shotgun) max shoot range from ~30 blocks -> ~20 blocks.
+- Increased [Grenade](Grenade) fuse time from 2s -> 3s.
+- The [Grenade](Grenade) will now fuse as soon as its thrown instead of whenever it touches the ground.
+- The [Grenade Launcher](Grenade-Launcher) now works similarly to the [Grenade](Grenade), but with a fuse time of 2s.
+- Decreased the [Shotguns](Shotgun) max shoot range from ~30 blocks -> ~20 blocks.
 # 4.2.10
-- You will not get extra [bandages](_bandage) or [medkits](_med-kit) if you're on creative mode.
-- The [bandages](_bandage), [medkits](_med-kit), [recall potions](_recall-potion) and [special milk](_special-milk) will (most of the time) stop the eat/burp sounds from playing after consuming it.
-- Added sounds for [bandages](_bandage) and [medkits](_med-kit).
+- You will not get extra [bandages](bandage) or [medkits](med-kit) if you're on creative mode.
+- The [bandages](bandage), [medkits](med-kit), [recall potions](recall-potion) and [special milk](special-milk) will (most of the time) stop the eat/burp sounds from playing after consuming it.
+- Added sounds for [bandages](bandage) and [medkits](med-kit).
 # 4.2.9
-- [Special milk](_Special-Milk) is no longer chunky. (aka this makes drinking sounds instead of eating sounds)
-- If you used a [Bandage](_Bandage) or [MedKit](_Med-Kit) and you didn't restore any health, you will get the item back instead of wasting it.
+- [Special milk](Special-Milk) is no longer chunky. (aka this makes drinking sounds instead of eating sounds)
+- If you used a [Bandage](Bandage) or [MedKit](Med-Kit) and you didn't restore any health, you will get the item back instead of wasting it.
 # 4.2.8
-- The [Entity to Spawn Egg Converter](_Entity-to-Spawn-Egg-Converter), [Entity Dragger](_Entity-Dragger) and [Entity Provoker](_Entity-Provoker) items no longer effect players.
-- Changed how the [Auto-Bridger](_Auto-Bridger) works. Instead of focusing on what it CAN'T bridge over, it instead focuses on what it CAN bridge over.
+- The [Entity to Spawn Egg Converter](Entity-to-Spawn-Egg-Converter), [Entity Dragger](Entity-Dragger) and [Entity Provoker](Entity-Provoker) items no longer effect players.
+- Changed how the [Auto-Bridger](Auto-Bridger) works. Instead of focusing on what it CAN'T bridge over, it instead focuses on what it CAN bridge over.
 # 4.2.7
-- Improved the [Entity to Spawn Egg Converter](_Entity-to-Spawn-Egg-Converter), so named entities will no longer not work with spawn egg conversion. For some reason, you still can't convert the [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) into an egg. Oh well.. guess she's just built different.
-- You can now bridge with [shit](_shit) without the block count being drained. Dunno why you would, but now you can.
+- Improved the [Entity to Spawn Egg Converter](Entity-to-Spawn-Egg-Converter), so named entities will no longer not work with spawn egg conversion. For some reason, you still can't convert the [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) into an egg. Oh well.. guess she's just built different.
+- You can now bridge with [shit](shit) without the block count being drained. Dunno why you would, but now you can.
 # 4.2.6
 - Fixed issue where the points gained from killing an entity would give points based on YOUR max health instead of the killed entity.
 - [Iron Golems](https://minecraft.fandom.com/wiki/Iron_Golem) and [Snow Golems](https://minecraft.fandom.com/wiki/Snow_Golem) no longer give points as they can be built and would make getting points _too_ easy. (especially with iron golems and their 100 health)
-- Slightly changed one of the texts from the [Market's](_Market-Block) point multiplier GUI just to clarify what the points for entities mean.
+- Slightly changed one of the texts from the [Market's](Market-Block) point multiplier GUI just to clarify what the points for entities mean.
 - Increased the multiplier price after increasing points earned from blocks/entities from 2.25 -> 2.5.
 # 4.2.5
-- Instead of nerfing the [Soul Furnace](_Soul-Furnace) block itself, I instead made it you can only get it with the [mod item](_Mod-item).
+- Instead of nerfing the [Soul Furnace](Soul-Furnace) block itself, I instead made it you can only get it with the [mod item](Mod-item).
 - Fixed an issue where you would get fall damage resistance from portal blocks if you hardly/didn't get launched.
 # 4.2.4
 - Fixed some things from 4.2.3 where certain events wouldn't occur.. woops.
@@ -294,43 +294,43 @@ Uhh.. it's been a minute, aha.
 - Combined a bunch of MCreator global procedures to save like ~100kb of file size cause why not.
 # 4.2.2
 - Your balance will now properly show when you have the point multiplier GUI opened.
-- Fixed bug where you'll repeatedly take damage even if you didn't have the [Agony](_Agony) effect.
+- Fixed bug where you'll repeatedly take damage even if you didn't have the [Agony](Agony) effect.
 # 4.2.1
-- The [special milk](_special-milk) item now properly leaves a bucket after being consumed.. because I forgot to do that.
+- The [special milk](special-milk) item now properly leaves a bucket after being consumed.. because I forgot to do that.
 - Decreased saturation of all food items by 0.1
-- [Laxatives](_Laxatives) no longer restores hunger bars nor does it give any saturation.
+- [Laxatives](Laxatives) no longer restores hunger bars nor does it give any saturation.
 # 4.2.0
 Revamped the wiki! Additionally I've made some much-needed changes with this while working on everything. Also haha funny weed number.
 - Removed the following mod potions: Haste, Mining Fatigue, Hunger, Nausea, Glowing, Blindness, Absorption, Dolphins Grace, Luck and Unluck. A majority of these potions were quite frankly useless and some were just hard to figure out how to balance.
 - Removed the "Lethal Poison" potion, after realizing that:
 - having a potion that uses a [wither rose](https://minecraft-archive.fandom.com/wiki/Wither_Rose) and a poison potion as a recipe
-- BUT the potion itself uses [Fragility](_Fragility) instead of the wither effect and poison simply makes no sense.
-- Added [Death pushback](_Death-pushback). This effect will be in chests for [nightmareMode](_nightmareMode) instead of [time reversing](_Time-Reversing) for balancing purposes.
-- Both [Time Reversing](_Time-Reversing) and [Infinite Time](_Infinite-Time) no longer reverse the [Death Countdown](_Death-Countdown) effect.
-- Removed the infbridging command. Instead, [infblockplacing](_infblockplacing) will effect both the [Auto-bridger](_Auto-bridger) and the [Block placer](_Block-Placer).
-- Added [special milk.](_Special-Milk)
+- BUT the potion itself uses [Fragility](Fragility) instead of the wither effect and poison simply makes no sense.
+- Added [Death pushback](Death-pushback). This effect will be in chests for [nightmareMode](nightmareMode) instead of [time reversing](Time-Reversing) for balancing purposes.
+- Both [Time Reversing](Time-Reversing) and [Infinite Time](Infinite-Time) no longer reverse the [Death Countdown](Death-Countdown) effect.
+- Removed the infbridging command. Instead, [infblockplacing](infblockplacing) will effect both the [Auto-bridger](Auto-bridger) and the [Block placer](Block-Placer).
+- Added [special milk.](Special-Milk)
 - [Raw Copper Blocks](https://minecraft.fandom.com/wiki/Block_of_Raw_Copper) can now be smelted through furnaces or blast furnaces.
-- the [cranking 90s](_cranking-90s) effect no longer deletes placed blocks after 0.5s due to it sometimes causing the game to crash.
-- the [milk potion](_milk) now uses [special milk](_special-milk) instead of a regular milk bucket.
-- You can now brew the [Invincibility potion](_invincibility-potion) with a [mod item](_mod-item) and a [resistance potion.](_resistance)
-- The [market block](_Market-Block) now uses any planks for its crafting recipe instead of just using oak planks
-- Changed the crafting recipes for the [land mine](_land-mine) and [slime trap](_slime-trap)
-- Reduced the Slowness II duration from stepping on a [slime trap](_slime-trap) from 20s -> 5s.
+- the [cranking 90s](cranking-90s) effect no longer deletes placed blocks after 0.5s due to it sometimes causing the game to crash.
+- the [milk potion](milk) now uses [special milk](special-milk) instead of a regular milk bucket.
+- You can now brew the [Invincibility potion](invincibility-potion) with a [mod item](mod-item) and a [resistance potion.](resistance)
+- The [market block](Market-Block) now uses any planks for its crafting recipe instead of just using oak planks
+- Changed the crafting recipes for the [land mine](land-mine) and [slime trap](slime-trap)
+- Reduced the Slowness II duration from stepping on a [slime trap](slime-trap) from 20s -> 5s.
 - Floating projectiles should be more accurate.
 - Increased floating projectile lifespan from 5s -> 6s.
-- Reduced the Resistance II duration from consuming a [godly apple](_godly-apple) from 5 minutes -> 2 minutes.
+- Reduced the Resistance II duration from consuming a [godly apple](godly-apple) from 5 minutes -> 2 minutes.
 - Removed the "stronger resistance" potion.
-- The [Block swapper](_Block-Swapper) can no longer replace [safes](_safe), [trash](_trash), [market blocks](_Market-Block), [time bombs](_time-bomb), or [reforgers](_reforger)
-- Reduced the potion durations by 5s for [cranking 90s](_cranking-90s)
+- The [Block swapper](Block-Swapper) can no longer replace [safes](safe), [trash](trash), [market blocks](Market-Block), [time bombs](time-bomb), or [reforgers](reforger)
+- Reduced the potion durations by 5s for [cranking 90s](cranking-90s)
 - Removed Points-Per-Minute. It was a quick and easy thing for me to add for players to earn points, but I never really _liked_ it. It made this mod too afk-to-win.
-- Replaced the Points-Per-Minute section in the [market gui](_Market-Block) with a point multiplier manager.
+- Replaced the Points-Per-Minute section in the [market gui](Market-Block) with a point multiplier manager.
 - You can now earn points from simply breaking blocks.
-- The [auto-bridger](_auto-bridger) can no longer bridge over [safes](_safe) and [trash blocks](_trash)
+- The [auto-bridger](auto-bridger) can no longer bridge over [safes](safe) and [trash blocks](trash)
 - removed the weakenCreepers gamerule.
-- gamerule [doSlimeSpawning](_doSlimeSpawning) no longer effects magma cubes.
-- The [Agony](_Agony) effect purposely ignores armor on damage.
-- Removed a majority of chat feedbacks that appear from buttons on the [Market Block](_Market-Block).
-- Removed all OP items I jokingly added to the [Market Block](_Market-Block) for an absurd amount of points simply because I don't find it funny anymore.
+- gamerule [doSlimeSpawning](doSlimeSpawning) no longer effects magma cubes.
+- The [Agony](Agony) effect purposely ignores armor on damage.
+- Removed a majority of chat feedbacks that appear from buttons on the [Market Block](Market-Block).
+- Removed all OP items I jokingly added to the [Market Block](Market-Block) for an absurd amount of points simply because I don't find it funny anymore.
 # 4.1.2
 I'm revamping the wiki, and oh boy.. it's gonna take a while. By the time I'm finished I'll release v4.2.0
 - Removed the little extra knockback from the Water Bow and Molotov.

@@ -8,7 +8,7 @@
 ![enchantment buy gui](https://user-images.githubusercontent.com/85127483/224524513-0af7f97d-b41a-4938-968a-e358c5aa676d.png)
 ![donation gui](https://user-images.githubusercontent.com/85127483/224524554-33060189-b2b2-43ca-9859-88eac84e9223.png)
 ![market cheat gui](https://user-images.githubusercontent.com/85127483/224524526-1d074aaf-9e83-4b6c-bc69-c7cfdc49d20c.png)
-- You will only see this if [nightmareMode](_nightmareMode) is enabled:
+- You will only see this if [nightmareMode](nightmareMode) is enabled:
 
 ![market nightmaremode](https://user-images.githubusercontent.com/85127483/202041357-dd1b846f-c143-4904-92f4-9d17f4e8fd5e.png)
 # Obtaining
@@ -41,7 +41,7 @@
 - Diamond Block - 90,000
 - Gold Ingot - 5,000
 - Gold Block - 45,000
-- [Wolf Item Manager](_Wolf-Item-Manager) - 7,500
+- [Wolf Item Manager](Wolf-Item-Manager) - 7,500
 - Redstone - 400
 - Redstone Block - 3,600
 - Anvil - 6,200
@@ -103,7 +103,7 @@
 - [4.4.4](Changelog#444): The sell price of an item no longer changes based on discounts and/or price increases.
 - [4.4.4](Changelog#444): Undid the Bad Omen + Hero of the Village thingy for 4.3.4.
 - [4.5.2](Changelog#452): Fixed exploit where you could get items for free with a hopper.
-- [4.5.6](Changelog#456): The "ShopItem" value is now a player variable as well as an NBT tag so it can sync to multiple [Market Blocks](_Market-Block).
+- [4.5.6](Changelog#456): The "ShopItem" value is now a player variable as well as an NBT tag so it can sync to multiple [Market Blocks](Market-Block).
 - [4.5.7](Changelog#457): The "ShopItem" value is now *only* a player variable.
 - [4.6.1](Changelog#461): Removed Netherite block and Netherite ingot from the shop.
 - [4.7.0](Changelog#470): The arrows for the shop gui now appear and disappear based on what item you're on.

@@ -6,15 +6,15 @@
 ![laxative recipe](https://user-images.githubusercontent.com/85127483/202120105-41f81886-fedd-467f-b965-7a32c354334b.png)
 - The glass blocks are hardly visible in this picture, blame MCreator
 # Mechanic
-- On consumed, makes you [shit](_Shit) and also damages you while shidding.
+- On consumed, makes you [shit](Shit) and also damages you while shidding.
 # Stats
 - Max stack size: 64
 # Change History
 - [1.12.0](Changelog#1120): Introduced item.
 - [2.4.2](Changelog#242): Using this item on a chicken will make it fard eggs.
 - [2.4.2](Changelog#242): The fard SFX now only plays once.
-- [2.4.7](Changelog#247): Fixed the item sometimes dropping 64 [shit](_shit) blocks at once and only being able to pick up around 2, at the cost of everything being in a single stack instead of spread out.
-- [2.4.8](Changelog#248): Entities now shit out 1 [shit](_shit) block per tick.
+- [2.4.7](Changelog#247): Fixed the item sometimes dropping 64 [shit](shit) blocks at once and only being able to pick up around 2, at the cost of everything being in a single stack instead of spread out.
+- [2.4.8](Changelog#248): Entities now shit out 1 [shit](shit) block per tick.
 - [2.4.8](Changelog#248): The item can be used on any entity.
 - [2.4.8](Changelog#248): Players can now consume this item.
 - [2.5.0](Changelog#250): The item is now craftable.

@@ -21,11 +21,11 @@
     12. [Candles](https://minecraft.fandom.com/wiki/Candle)
     13. [Anvils](https://minecraft.fandom.com/wiki/Anvil)
     14. [Cake](https://minecraft.fandom.com/wiki/Cake) (to prevent infinite hunger bar regaining from one cake)
-    15. [Safes](_Safe)
-    16. [Reforgers](_Reforger)
-    17. [Trash](_trash)
-    18. [Market Blocks](_market)
-    19. [Time Bombs](_time-bomb)
+    15. [Safes](Safe)
+    16. [Reforgers](Reforger)
+    17. [Trash](trash)
+    18. [Market Blocks](market)
+    19. [Time Bombs](time-bomb)
     20. [Chests](https://minecraft.fandom.com/wiki/Chest)
     21. [Ender Chests](https://minecraft.fandom.com/wiki/Ender_Chest)
     22. [Trapped Chests](https://minecraft.fandom.com/wiki/Trapped_Chest)
@@ -47,7 +47,7 @@
 - [3.10.2](Changelog#3102): Block to replace is now based on your off-hand instead of the last slot of your hotbar.
 - [3.10.3](Changelog#3103): The item can no longer break blocks
 - [3.10.3](Changelog#3103): Replacing blocks with this item now works by left-clicking on it instead of right-clicking.
-- [4.2.0](Changelog#420): Added [safes](_safe), [trash](_trash), [market blocks](_market), [time bombs](_time-bomb), and [reforgers](_reforger) to the list of blocks that cannot be replaced by this item.
+- [4.2.0](Changelog#420): Added [safes](safe), [trash](trash), [market blocks](market), [time bombs](time-bomb), and [reforgers](reforger) to the list of blocks that cannot be replaced by this item.
 - [4.6.0](Changelog#460): This item once again works by right-clicking instead of left-clicking due to a crash that would sometimes occur when using this item in creative mode.
 - [4.6.1](Changelog#461): Renamed item to "Block Swapper".
 - [4.6.0](Changelog#460): This item can no longer replace any chests.

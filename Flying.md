@@ -11,10 +11,10 @@
 # Change History
 - [1.13.0](Changelog#1130): Changed registry name from `flying_effect` to `flying`.
 - [1.13.0](Changelog#1130): Changed potion recipe from Any Potion + [Shulker Box](https://minecraft.fandom.com/wiki/Shulker_Box) to Awkward Potion + [Shulker Box](https://minecraft.fandom.com/wiki/Shulker_Box).
-- [2.15.2](Changelog#2152): Having the [Time Reversing](_Time-Reversing) effect and this effect applied simultaneously previously made it impossible to stop flying. The "automatically flying when mid-air" thing was disabled as a work-around.
-- [2.15.3](Changelog#2153): Fixed issue again with [Time Reversing](_Time-Reversing) and this effect being applied, re-enabling the "automatically flying when mid-air" feature.
+- [2.15.2](Changelog#2152): Having the [Time Reversing](Time-Reversing) effect and this effect applied simultaneously previously made it impossible to stop flying. The "automatically flying when mid-air" thing was disabled as a work-around.
+- [2.15.3](Changelog#2153): Fixed issue again with [Time Reversing](Time-Reversing) and this effect being applied, re-enabling the "automatically flying when mid-air" feature.
 - [3.0.0](Changelog#300): Nullified fall damage for all entities instead of just the player when applied.
-- [3.5.0](Changelog#350): This effect will *only* not attempt to make you fly mid-air if you have the [Time Reversing](_Time-Reversing) or [Infinite Time](_Infinite-Time) effect applied.
+- [3.5.0](Changelog#350): This effect will *only* not attempt to make you fly mid-air if you have the [Time Reversing](Time-Reversing) or [Infinite Time](Infinite-Time) effect applied.
 - [4.5.0](Changelog#450): Fixed bug where having this effect applied and leaving+rejoining a world will make players unable to fly.
 - [4.6.0](Changelog#460): Entities with this effect can now fly towards an entity that they are targeting. Fly speed is affected by [Swiftness](https://minecraft.fandom.com/wiki/Swiftness) and [Slowness](https://minecraft.fandom.com/wiki/Slowness).
 - [4.7.0](Changelog#470): Slightly improved entity flying.

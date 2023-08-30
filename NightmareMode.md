@@ -1,15 +1,15 @@
 # Description
-- Makes Minecraft harder but in a different way than [insanityMode](_insanityMode).
+- Makes Minecraft harder but in a different way than [insanityMode](insanityMode).
 - This is purely an idea suggested by my friend, here's what this mode does:
 ***
-* Gives you [Death Countdown](_Death-Countdown) for 20 minutes. Chests are scattered around the map that have the [Death Pushback](_Death-Pushback) potion that instantly increases the countdown by 3 minutes.
+* Gives you [Death Countdown](Death-Countdown) for 20 minutes. Chests are scattered around the map that have the [Death Pushback](Death-Pushback) potion that instantly increases the countdown by 3 minutes.
 * Begin with 10 health points instead of 20. Increasing your max health is by equipping armor and gaining armor values over 10.
 * [Creepers](https://minecraft.fandom.com/wiki/Creeper) have an explosion force of 64 instead of 3.
 * Raw meat has a 90% chance to give you poison III for 50 seconds.
 * Cooked meat has a 5% chance to give you poison I for 20 seconds.
-* Being lit on fire gives you the [Fragility](_Fragility) effect for 60 seconds.
-* [Raid captains](https://minecraft.fandom.com/wiki/Raid_Captain) wield [Chainsaws](_Chainsaw).
-* The [market block](_Market) cannot be used.
+* Being lit on fire gives you the [Fragility](Fragility) effect for 60 seconds.
+* [Raid captains](https://minecraft.fandom.com/wiki/Raid_Captain) wield [Chainsaws](Chainsaw).
+* The [market block](Market) cannot be used.
 * Taking drowning damage (or any damage while drowning) pushes you into the water, similar to early Minecraft versions.
 * [Spiders](https://minecraft.fandom.com/wiki/Spider) can latch onto you, dealing constant damage like fire. However, it makes spiders able to be insta-killed.
 * [Wardens](https://minecraft.fandom.com/wiki/Warden) deal no damage but have knockback 1000.
@@ -21,7 +21,7 @@
 - [2.17.0](Changelog#2170): Introduced gamerule.
 - [2.17.1](Changelog#2171): Having this gamerule enabled will change universalAnger to true and forgiveDeadPlayers to false
 - [2.17.8](Changelog#2178): Made drowning slightly less brutal.
-- [2.17.12](Changelog#21712): Players can no longer use the [Market](_Market) when this gamerule is enabled.
+- [2.17.12](Changelog#21712): Players can no longer use the [Market](Market) when this gamerule is enabled.
 - [3.5.0](Changelog#350): Spiders can now latch onto players.
 - [3.9.12](Changelog#3912): Added a death message when dying from a Spider latching onto a player.
 - [3.9.13](Changelog#3913): Fixed bug where getting killed by a latched spider would cause the game to crash.

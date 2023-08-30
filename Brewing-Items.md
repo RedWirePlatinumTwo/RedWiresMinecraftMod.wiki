@@ -1,16 +1,16 @@
 # Upvote
 ![upvote upscaled](https://user-images.githubusercontent.com/85127483/201546718-8ba28b60-7213-4dc3-a4d7-97b36cb0d34e.png)
-- Used to brew [Amplifier Increaser](_Amplifier-Increaser)
+- Used to brew [Amplifier Increaser](Amplifier-Increaser)
 # Infinity
 ![infinity upscaled](https://user-images.githubusercontent.com/85127483/201546774-322b10b8-dcb3-4953-a23e-b75ea81760c2.png)
-- Used to brew [Item Duping](_Item%-Duping)
+- Used to brew [Item Duping](Item%-Duping)
 # Hourglass
 ![hourglass upscaled](https://user-images.githubusercontent.com/85127483/201546818-3944ecea-ebbb-4f67-9624-4c86ea8ab8f2.png)
-- Used to brew [Time Reversing](_Time-Reversing)
+- Used to brew [Time Reversing](Time-Reversing)
 # Non Fungible Token
 ![nft upscaled](https://user-images.githubusercontent.com/85127483/201547088-91302819-6e1b-476f-8ba4-561dc6bd3825.png)
-- Used to brew [NFT](_NFT)
+- Used to brew [NFT](NFT)
 # Omori with a gun
 ![omori with a gun](https://user-images.githubusercontent.com/85127483/201547163-7724fdf1-a11b-426a-ab3e-6bb54d2486a6.png)
-- Used to brew [Agony](_Agony)
+- Used to brew [Agony](Agony)
 - Fun fact: [Play OMORI right fucking now](https://store.steampowered.com/app/1150690/OMORI/)

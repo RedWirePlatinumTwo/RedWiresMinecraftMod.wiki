@@ -3,7 +3,7 @@
 # Obtaining
 - This item is only obtainable with the [getmoditem](getmoditem) command.
 # Usage
-- Can be used to craft some items that you would normally would only be able to access with commands or in creative mode. For recipes, [click this](_craftSpecialItems-Recipes)
+- Can be used to craft some items that you would normally would only be able to access with commands or in creative mode. For recipes, [click this](craftSpecialItems-Recipes)
 # Stats
 - Max Stack Size: 64
 # Change History

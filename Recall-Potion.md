@@ -10,7 +10,7 @@
 - Max Stack Size: 1
 - Consume time: 1.6s (like food items)
 # Fun fact
-- This is blatantly obvious reference to [Terraria's Recall Potion](https://terraria.fandom.com/wiki/Recall_Potion), the only difference being the item texture. This also is intentional, unlike the [Sandgrave Bow](_Sandgrave%20Bow)
+- This is blatantly obvious reference to [Terraria's Recall Potion](https://terraria.fandom.com/wiki/Recall_Potion), the only difference being the item texture. This also is intentional, unlike the [Sandgrave Bow](Sandgrave-Bow)
 # Change History
 - [1.7.0](Changelog#170): Introduced item.
 - [1.7.1](Changelog#171): The item now works in any dimension instead of just the overworld.
@@ -31,4 +31,4 @@
 - [3.9.11](Changelog#3911): Decreased max stack size from 64 -> 1.
 - [3.10.6](Changelog#3106): The item now glows.
 - [4.2.10](Changelog#4210): The item will (most of the time) stop the burp sound from playing after usage.
-- [4.8.4](Changelog#484): Drinking this item and having [respawnLastClickedBed](_respawnLastClickedBed) disabled will teleport it to the vanilla player spawn point instead of wherever a bed was last right-clicked.
+- [4.8.4](Changelog#484): Drinking this item and having [respawnLastClickedBed](respawnLastClickedBed) disabled will teleport it to the vanilla player spawn point instead of wherever a bed was last right-clicked.

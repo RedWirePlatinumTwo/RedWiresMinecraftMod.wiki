@@ -12,4 +12,4 @@
 # What if I encounter a bug/glitch?
 Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues please and ty.
 ***
-For info on items, see the Table of Contents.
+For info on items, see the page list.

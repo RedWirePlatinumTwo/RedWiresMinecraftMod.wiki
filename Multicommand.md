@@ -5,4 +5,4 @@
 - Requires cheats: yes
 # Changelog
 - [4.5.0](Changelog#450): Introduced command.
-- [4.5.1](Changelog#451): Removed the [cmdrepeat](_cmdrepeat) limit with this command because it was dumb.
+- [4.5.1](Changelog#451): Removed the [cmdrepeat](cmdrepeat) limit with this command because it was dumb.

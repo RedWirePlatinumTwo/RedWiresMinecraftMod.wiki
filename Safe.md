@@ -22,7 +22,7 @@
 - [3.15.1](Changelog#3151): Slightly changed the position of dropped blocks.
 - [3.16.0](Changelog#3160): Passwords entered in this block will save when destroyed.
 - [3.16.1](Changelog#3161): Brightened block texture.
-- [3.16.3](Changelog#3153): Changed [Iron Key](_Iron-Key) in the crafting recipe for this block with a [Trapped Chest](https://minecraft.fandom.com/wiki/Trapped_Chest).
+- [3.16.3](Changelog#3153): Changed [Iron Key](Iron-Key) in the crafting recipe for this block with a [Trapped Chest](https://minecraft.fandom.com/wiki/Trapped_Chest).
 - [3.17.0](Changelog#3170): Added text to the block password GUI.
 - [3.18.0](Changelog#3180): Slightly improved block breaking.
 - [3.18.1](Changelog#3181): The submit button in the block GUI no longer needs to be pressed twice to access the storage.

@@ -18,7 +18,7 @@
 5. Warped Roots
 6. Nether Sprouts
 7. Crimson Roots
-- Can be used to brew [Cranking 90s](_Cranking%2090s)
+- Can be used to brew [Cranking 90s](Cranking-90s)
 # Stats
 - Max Stack Size: 1
 # Change History
@@ -29,8 +29,8 @@
 - [2.3.2](Changelog#232): Fixed accidentally putting [Bone Meal](https://minecraft.fandom.com/wiki/Bone_Meal) in a crafting recipe for this item instead of [White Dye](https://minecraft.fandom.com/wiki/White_Dye).
 - [3.10.2](Changelog#3102): Block to place is now based on your off-hand instead of the last slot of your hotbar. _However_ this makes it so you can _ONLY_ use this in your main-hand.
 - [3.10.6](Changelog#3106): Added a couple blocks that cannot be bridged over with this item.
-- [3.19.0](Changelog#3190): The item can no longer replace portal blocks, [Slime Traps](_Slime-Trap), and [Land Mines](_Land-Mines).
-- [4.2.0](Changelog#420): The item can no longer bridge over [Safes](_Safe) and [Trash blocks](_Trash)
+- [3.19.0](Changelog#3190): The item can no longer replace portal blocks, [Slime Traps](Slime-Trap), and [Land Mines](Land-Mines).
+- [4.2.0](Changelog#420): The item can no longer bridge over [Safes](Safe) and [Trash blocks](Trash)
 - [4.2.8](Changelog#428): Reworked item, focusing on what it specifically _CAN_ bridge over instead of what it can't.
 - [4.5.4](Changelog#454): Changed item texture.
 - [4.5.4](Changelog#454): This item can now be swapped to an auto-stairer by right-clicking with it in your hand.

@@ -19,6 +19,9 @@ It's here!! You may have noticed that the table of contents on my wiki is _gone_
 - Added a [Potion Item Generator](Potion-Item-Generator) block, generating items used to brew specific potions that can't be normally brewed in survival.
 - Added parameter `pos overwrite [name]` to [pos](pos).
 - Mod command messages (aside from getting values) will now respect sendCommandFeedback.
+- Re-arranged items to their more appropriate creative categories.
+- Following the ways of the other potions, the [Recall Potion](Recall-Potion) no longer glows.
+- Changed a couple of potion effect colors to prevent having some potions being near-impossible to tell apart.
 # 4.8.10
 - Changed mod so it no longer needs the [Damage Source plugin](https://mcreator.net/plugin/93380/plugin-damage-source-plugin-forge-1192) so it won't hold me back (if and) when I upgrade this mod to a later version.
 - The [Uno Reverse](Uno-Reverse) and [Uno Reverse Card](Uno-Reverse-Card) will no longer damage entities if the target entity is in creative (somehow, slimes can "damage" players if the player clips into one).

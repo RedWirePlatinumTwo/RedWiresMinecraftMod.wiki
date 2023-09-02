@@ -12,6 +12,7 @@ It's here!! You may have noticed that the table of contents on my wiki is _gone_
 - [nightmareMode](nightmareMode) pull-on-damage will now only occur if you took drowning damage specifically.
 - Improved the `Number2String` procedure used for the [Market Block](Market-Block) so instead of it being `Procedure1 -> file -> Procedure2`, its now just `Procedure1 -> Procedure2`.
 - Added [Flushed Emoji](Brewing-items#Flushed-Emoji), used to brew [Horny](Horny).
+- Updated the flushed emoji sprite to make it look better (and more cursed simultaneously) 
 - Added [Angry Emoji](Brewing-items#Angry-Emoji), used to brew [Universal Hatred](Universal-Hatred).
 - Added [Paint Bucket](Paint-bucket), essentially the `/fill` command but with some extra quirks. Default replace block is `minecraft:air` and the default bucket size is `3x3x3`.
 - Added a [pbucket](pbucket) command, configurations for the [Paint bucket](_Paint-bucket).

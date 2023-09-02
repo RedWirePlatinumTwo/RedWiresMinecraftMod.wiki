@@ -1,8 +1,10 @@
 # Parameters
-- `[plrs]` - The players to be effected by this command
-- `[amount]` - The hunger value, minimum 0.
+- `[plrs]` - The specified players to be effected by this command.
+- set `[hunger]` Setting this above an entities max hunger simply gives them max hunger.
+- add `[hunger]` - Adds a specific amount of hunger to an entity. Can be negative.
+- max - Restores max hunger to the entity.
 # Description
-- Sets the given `[plrs]` hunger value to `[amount]`.
+- Allows you to simply set, add, or restore max hunger to `[plrs]`.
 - Requires cheats: yes
 # Change History
 - [3.12.0](Changelog#3120): Introduced command.

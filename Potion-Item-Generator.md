@@ -7,11 +7,10 @@
 
 ![PIG recipe](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/83f348e2-5598-4990-a122-f29e810c9bb9)
 # Mechanic
-- Lets you keep items in a secure storage unit by creating a password. This block can only be broken by accessing the storage and pressing the "Break Block" button.
-- Additionally emits a redstone signal upon creating/entering the right password for 1.5s.
+- Generates a random [Brewing Item](Brewing-Items) every second, letting you brew specific potions without directly enabling cheats.
 # Stats
 - Max Stack Size: 64
-- Hardness: -1
+- Hardness: 1
 - Blast Resistance: 10
 # Change History
 - [5.0.0](Changelog#500): Introduced block.

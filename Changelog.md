@@ -8,9 +8,12 @@ It's here!! You may have noticed that the table of contents on my wiki is _gone_
 - Updated the dimension-getting thing for [back](back) and [pos](pos). Instead, it will be the dimension id (`minecraft:nether`) instead of `Nether`. This time, instead of saying "if you died or saved a position before this update screw you lolol", these dimensions will automatically update *just* before teleporting to said positions.
 - Removed mount, unmount, and dealdamage due to those commands now being a part of the original game.
 - Removed Iron Golem Spawn Egg and Snow Golem Spawn Egg for the same reason mentioned above.
-
+- Changed sethealth to health[health] and sethunger to hunger[hunger].
+- Added [Flushed Emoji](Brewing-items#Flushed-Emoji), used to brew [Horny](Horny).
+- Added [Angry Emoji](Brewing-items#Angry-Emoji), used to brew [Universal Hatred](Universal-Hatred).
 - Added [Paint Bucket](Paint-bucket), essentially the `/fill` command but with some extra quirks.
-- Added a [pbucket](pbucket) command, configurations for the [Paint bucket](_Paint-bucket).
+- Added a [pbucket](pbucket) command, configurations for the [Paint bucket](_Paint-bucket). Default replace block is `minecraft:air` and the default bucket size is `3x3x3`.
+- Added a [Potion Item Generator](Potion Item Generator) block, generating items used to brew specific potions that can't be normally brewed in survival.
 # 4.8.10
 - Changed mod so it no longer needs the [Damage Source plugin](https://mcreator.net/plugin/93380/plugin-damage-source-plugin-forge-1192) so it won't hold me back (if and) when I upgrade this mod to a later version.
 - The [Uno Reverse](Uno-Reverse) and [Uno Reverse Card](Uno-Reverse-Card) will no longer damage entities if the target entity is in creative (somehow, slimes can "damage" players if the player clips into one).

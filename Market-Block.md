@@ -4,8 +4,8 @@
 ![market menu gui](https://user-images.githubusercontent.com/85127483/202040986-016a9b0a-8cc5-4b2e-8b42-1527ffcd6521.png)
 ![shop gui](https://user-images.githubusercontent.com/85127483/224532990-76ab24a9-1268-47ee-aa61-30004e099d7b.png)
 ![multiplier gui](https://user-images.githubusercontent.com/85127483/224524507-ae2fa625-570a-44b5-a25d-90b6a6b4a19f.png)
-![level gui](https://user-images.githubusercontent.com/85127483/224524510-095a4745-881a-4f49-8822-a45ffa136bcb.png)
-![enchantment buy gui](https://user-images.githubusercontent.com/85127483/224524513-0af7f97d-b41a-4938-968a-e358c5aa676d.png)
+![level gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/27a7990d-993c-4954-bc38-f43170219151)
+![enchantment buy gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/a124ae4f-0ea4-4cf1-8d26-a876cbebc2e2)
 ![donation gui](https://user-images.githubusercontent.com/85127483/224524554-33060189-b2b2-43ca-9859-88eac84e9223.png)
 ![market cheat gui](https://user-images.githubusercontent.com/85127483/224524526-1d074aaf-9e83-4b6c-bc69-c7cfdc49d20c.png)
 - You will only see this if [nightmareMode](nightmareMode) is enabled:

@@ -6,6 +6,9 @@ It's here!! You may have noticed that the table of contents on my wiki is _gone_
 1. Compliance with the new EULA changes which (apparently) prohibit guns. Realistic guns or not, I don't want my mod to get taken down ;(
 2. The other healing items (bandage,medkit,medmist,repair torch) simply feel out of place and I don't really know *how* to make those items "good" compared to the other additions I've added.
 - Updated the dimension-getting thing for [back](back) and [pos](pos). Instead, it will be the dimension id (`minecraft:nether`) instead of `Nether`. This time, instead of saying "if you died or saved a position before this update screw you lolol", these dimensions will automatically update *just* before teleporting to said positions.
+- Removed mount, unmount, and dealdamage due to those commands now being a part of the original game.
+- Removed Iron Golem Spawn Egg and Snow Golem Spawn Egg for the same reason mentioned above.
+
 - Added [Paint Bucket](Paint-bucket), essentially the `/fill` command but with some extra quirks.
 - Added a [pbucket](pbucket) command, configurations for the [Paint bucket](_Paint-bucket).
 # 4.8.10

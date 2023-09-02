@@ -8,7 +8,7 @@ It's here!! You may have noticed that the table of contents on my wiki is _gone_
 - Updated the dimension-getting thing for [back](back) and [pos](pos). Instead, it will be the dimension id (`minecraft:nether`) instead of `Nether`. This time, instead of saying "if you died or saved a position before this update screw you lolol", these dimensions will automatically update *just* before teleporting to said positions.
 - Removed mount, unmount, and dealdamage due to those commands now being a part of the original game.
 - Removed Iron Golem Spawn Egg and Snow Golem Spawn Egg for the same reason mentioned above.
-- Changed sethealth to health[health] and sethunger to hunger[hunger].
+- Changed sethealth to [health](health) and sethunger to [hunger](hunger).
 - [nightmareMode](nightmareMode) pull-on-damage will now only occur if you took drowning damage specifically.
 - Improved the `Number2String` procedure used for the [Market Block](Market-Block) so instead of it being `Procedure1 -> file -> Procedure2`, its now just `Procedure1 -> Procedure2`.
 - Added [Flushed Emoji](Brewing-items#Flushed-Emoji), used to brew [Horny](Horny).

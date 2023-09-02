@@ -3,7 +3,7 @@
 # GUI images
 ![PIG gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/7d79cca0-1809-45be-8e4a-a4aa9aed7364)
 # Obtaining
-- This block is obtainable with 1 [Brewing Stand](https://minecraft-archive.fandom.com/wiki/Brewing-Stand) and 1 [Chest](https://minecraft.fandom.com/wiki/Chest), and 1 [Mod Item](Mod-Item) anywhere through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
+- This block is obtainable with 1 [Brewing Stand](https://minecraft-archive.fandom.com/wiki/Brewing_Stand) and 1 [Chest](https://minecraft.fandom.com/wiki/Chest), and 1 [Mod Item](Mod-Item) anywhere through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
 
 ![PIG recipe](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/83f348e2-5598-4990-a122-f29e810c9bb9)
 # Mechanic

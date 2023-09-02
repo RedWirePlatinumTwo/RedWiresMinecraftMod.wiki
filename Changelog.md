@@ -1,7 +1,7 @@
 # 5.0.0
 It's here!! You may have noticed that the table of contents on my wiki is _gone_ and now all the pages are listed from the home page. I accidentally deleted it while removing some items from my mod and decided to make all pages visible (removing the _ before the title) so I don't have to re-write the whole thing.
 - Upgraded mod version from `1.19.2` to `1.20.1`.
-- Fixed issue where killing an entity with [sethealth](sethealth) will set your *own* death coordinates and dimension to the other entities killed.
+- Fixed issue where killing an entity with [health](health) will set your *own* death coordinates and dimension to the other entities killed.
 - Removed the Sniper and Shotgun (and all fortnite related items) for 2 reasons:
 1. Compliance with the new EULA changes which (apparently) prohibit guns. Realistic guns or not, I don't want my mod to get taken down ;(
 2. The other healing items (bandage,medkit,medmist,repair torch) simply feel out of place and I don't really know *how* to make those items "good" compared to the other additions I've added.

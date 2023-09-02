@@ -1,5 +1,5 @@
 # Block image
-![2023-09-02_15 48 09](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/08bd47b7-ee50-496e-9366-4a89b5a9b64a)
+![PIG](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/94d8238d-e0b3-45cf-a660-9718b5603b2b)
 # GUI images
 ![PIG gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/7d79cca0-1809-45be-8e4a-a4aa9aed7364)
 # Obtaining

@@ -9,6 +9,8 @@ It's here!! You may have noticed that the table of contents on my wiki is _gone_
 - Removed mount, unmount, and dealdamage due to those commands now being a part of the original game.
 - Removed Iron Golem Spawn Egg and Snow Golem Spawn Egg for the same reason mentioned above.
 - Changed sethealth to health[health] and sethunger to hunger[hunger].
+- [nightmareMode](nightmareMode) pull-on-damage will now only occur if you took drowning damage specifically.
+- Improved the `Number2String` procedure used for the [Market Block](Market-Block) so instead of it being `Procedure1 -> file -> Procedure2`, its now just `Procedure1 -> Procedure2`.
 - Added [Flushed Emoji](Brewing-items#Flushed-Emoji), used to brew [Horny](Horny).
 - Added [Angry Emoji](Brewing-items#Angry-Emoji), used to brew [Universal Hatred](Universal-Hatred).
 - Added [Paint Bucket](Paint-bucket), essentially the `/fill` command but with some extra quirks. Default replace block is `minecraft:air` and the default bucket size is `3x3x3`.

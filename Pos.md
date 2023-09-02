@@ -13,3 +13,4 @@
 - You can manually edit positions and create new ones, just please follow the format okay thanks lmao
 # Changelog
 - [4.8.4](Changelog#484): (Re-)introduced command.
+- [5.0.0](Changelog#500): Added parameter `overwrite`.

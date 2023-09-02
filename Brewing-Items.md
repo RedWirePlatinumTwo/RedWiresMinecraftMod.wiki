@@ -14,3 +14,9 @@
 ![omori with a gun](https://user-images.githubusercontent.com/85127483/201547163-7724fdf1-a11b-426a-ab3e-6bb54d2486a6.png)
 - Used to brew [Agony](Agony)
 - Fun fact: [Play OMORI right fucking now](https://store.steampowered.com/app/1150690/OMORI/)
+# Flushed Emoji
+![horny icon upscaled](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/2f7a92ef-c847-49f0-aa67-80e4329cfe78)
+- Used to brew [Horny](Horny)
+# Angry Emoji
+![angri upscaled](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/d827589e-8e04-4927-aedb-f5df6f94c9b4)
+- Used to brew [Universal Hatred](Universal-Hatred)

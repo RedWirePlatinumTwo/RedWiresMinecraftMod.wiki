@@ -15,7 +15,7 @@ It's here!! You may have noticed that the table of contents on my wiki is _gone_
 - Added [Angry Emoji](Brewing-items#Angry-Emoji), used to brew [Universal Hatred](Universal-Hatred).
 - Added [Paint Bucket](Paint-bucket), essentially the `/fill` command but with some extra quirks. Default replace block is `minecraft:air` and the default bucket size is `3x3x3`.
 - Added a [pbucket](pbucket) command, configurations for the [Paint bucket](_Paint-bucket).
-- Added a [Potion Item Generator](Potion Item Generator) block, generating items used to brew specific potions that can't be normally brewed in survival.
+- Added a [Potion Item Generator](Potion-Item-Generator) block, generating items used to brew specific potions that can't be normally brewed in survival.
 - Added parameter `pos overwrite [name]` to [pos](pos).
 # 4.8.10
 - Changed mod so it no longer needs the [Damage Source plugin](https://mcreator.net/plugin/93380/plugin-damage-source-plugin-forge-1192) so it won't hold me back (if and) when I upgrade this mod to a later version.

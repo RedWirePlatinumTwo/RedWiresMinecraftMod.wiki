@@ -9,3 +9,4 @@
 # Change History
 - [4.7.0](Changelog#470): Introduced effect.
 - [4.8.3](Changelog#483): This effect will be removed if the effected entity isn't an animal.
+- [5.0.0](Changelog#500): Added a recipe for this effect.

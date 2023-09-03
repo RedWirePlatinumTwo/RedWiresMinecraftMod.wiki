@@ -4,7 +4,7 @@
 - This weapon is only obtainable through creative mode or with commands.
 # Mechanic
 - Replaces a certain area of blocks with the block in your off-hand by right-clicking.
-- If the replace block is an air block, All non-air blocks will be replaced with the off-hand block. Otherwise, the paint bucket will *only* replace that specific block with the off-hand block.
+- If the replacement block is an air block, All non-air blocks will be replaced with the off-hand block. Otherwise, the paint bucket will *only* replace that specific block with the off-hand block.
 - The default replace block is `minecraft:air` and size is `3x3x3`. These can be changed with the [pbucket](pbucket) command.
 # Stats
 - Max stack size: 1

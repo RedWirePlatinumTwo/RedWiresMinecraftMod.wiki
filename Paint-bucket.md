@@ -10,3 +10,4 @@
 - Max stack size: 1
 # Change History
 - [5.0.0](Changelog#500): Introduced item.
+- [5.0.1](Changelog#501): Added a direction check on block-replace.

@@ -15,3 +15,4 @@
 - Blast Resistance: 10
 # Change History
 - [5.0.0](Changelog#500): Introduced block.
+- [5.0.1](Changelog#501): Changed one of the side textures for this block.

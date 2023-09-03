@@ -14,7 +14,7 @@ It's here!! You may have noticed that the table of contents on my wiki is _gone_
 - Added [Flushed Emoji](Brewing-items#Flushed-Emoji), used to brew [Horny](Horny).
 - Updated the flushed emoji sprite to make it look better (and more cursed simultaneously) 
 - Added [Angry Emoji](Brewing-items#Angry-Emoji), used to brew [Universal Hatred](Universal-Hatred).
-- Added [Paint Bucket](Paint-bucket), essentially the `/fill` command but with some extra quirks. Default replace block is `minecraft:air` and the default bucket size is `3x3x3`.
+- Added [Paint Bucket](Paint-bucket), essentially the `/fill` command but with some extra quirks. Default replacement block is `minecraft:air` and the default bucket size is `3x3x3`.
 - Added a [pbucket](pbucket) command, configurations for the [Paint bucket](_Paint-bucket).
 - Added a [Potion Item Generator](Potion-Item-Generator) block, generating items used to brew specific potions that can't be normally brewed in survival.
 - Added parameter `pos overwrite [name]` to [pos](pos).

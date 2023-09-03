@@ -1,3 +1,7 @@
+# 5.0.1
+- Changed one of the sides of the [Potion Item Generator](Potion-Item-Generator) because one of the sides was a (very) old effect icon for [Time Reversing](Time-Reversing).
+- Added a direction check for the [Paint Bucket](Paint-Bucket) so blocks that are replaced won't face the same area.
+- Added mod version checker, which will send a message upon joining a world if this mod is out of date.
 # 5.0.0
 It's here!! You may have noticed that the table of contents on my wiki is _gone_ and now all the pages are listed from the home page. I accidentally deleted it while removing some items from my mod and decided to make all pages visible (removing the _ before the title) so I don't have to re-write the whole thing.
 - Upgraded mod version from `1.19.2` to `1.20.1`.

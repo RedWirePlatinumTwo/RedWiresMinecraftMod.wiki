@@ -1,3 +1,5 @@
+# 5.0.2
+- Updated mod checker to prevent inaccurate messaging (ex: message saying `4.8.10` is the latest version from `5.0.1` because `8` is greater than `0` and `10` is greater than `1`.
 # 5.0.1
 - Changed one of the sides of the [Potion Item Generator](Potion-Item-Generator) because one of the sides was a (very) old effect icon for [Time Reversing](Time-Reversing).
 - Added a direction check for the [Paint Bucket](Paint-Bucket) so blocks that are replaced won't face the same direction.

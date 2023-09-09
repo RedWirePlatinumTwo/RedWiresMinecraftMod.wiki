@@ -1,7 +1,7 @@
 # 5.1.0
 Mod updating just got easier babey
 - Added the [redsmod](redsmod) command, letting you manually do a version check, edit the auto-version checker when joining a world, and even download the latest version of my mod!
-- Using `[iterator]` in a [cmdrepeat](cmdrepeat) command string will replace `[iterator]` with the number iteration with the loop (ex: using `/cmdrepeat 4 "give @s apple [iterator"` will give you 10 apples since it gives 1,2,3, then 4 apples)
+- Using `[iterator]` in a [cmdrepeat](cmdrepeat) command string will replace `[iterator]` with the number iteration with the loop (ex: using `/cmdrepeat 4 "give @s apple [iterator]"` will give you 10 apples since it gives 1,2,3, then 4 apples)
 # 5.0.2
 - Updated mod checker to prevent inaccurate messaging (ex: message saying `4.8.10` is the latest version from `5.0.1` because `8` is greater than `0` and `10` is greater than `1`.
 # 5.0.1

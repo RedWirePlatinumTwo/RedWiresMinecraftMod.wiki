@@ -9,3 +9,4 @@
 - [4.4.2](Changelog#442): This command now requires cheats to be enabled.
 - [4.4.8](Changelog#448): Changed `[targeter]` to `[targeters]`.
 - [4.4.8](Changelog#448): More than one entity can attack `[victim]` instead of only 1 entity.
+- [5.0.2](Changelog#502): This command can no longer be used to make an entity attack itself.

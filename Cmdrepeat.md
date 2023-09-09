@@ -1,6 +1,6 @@
 # Required Parameters
 - `[timestorepeat]` - The amount of times to repeat the command. Maximum 1,000.
-- `[cmdmessage]` - The command to repeat. Using `[iterator]` within a command string will replace `[iterator]` with the iteration number for the command loop.
+- `[cmdmessage]` - The command to repeat. Using `[iterator]` within a command string will replace `[iterator]` with the iteration number for the command loop. (ex: using `/cmdrepeat 4 "give @s apple [iterator]"` will give you 10 apples since it gives 1,2,3, then 4 apples)
 # Parameters
 - `[delaytime]` - whether or not the command to be repeated should have a 1-tick delay between each repitition. true by default.
 # Description

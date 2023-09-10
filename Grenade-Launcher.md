@@ -24,3 +24,4 @@
 - [4.2.12](Changelog#4212): Fixed issue where [Grenades](Grenade) that touches the ground will explode within 3 seconds instead of 2.
 - [4.3.0](Changelog#430): Re-designed the item texture.
 - [4.8.3](Changelog#483): Slightly improved item.
+- [5.1.1](Changelog#511): Slightly improved item (again).

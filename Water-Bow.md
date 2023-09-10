@@ -27,3 +27,4 @@
 - [3.9.9](Changelog#399): [Blazes](https://minecraft.fandom.com/wiki/Blaze) properly deal more damage if they have the [Fragility](Fragility) effect applied.
 - [4.1.0](Changelog#410): Increased damage from 2 -> 4.
 - [4.1.2](Changelog#412): Removed the slight extra knockback on projectile hit.. again.
+- [5.1.1](Changelog#511): Fixed blaze bonus damage after removing the Damage Source plugin.

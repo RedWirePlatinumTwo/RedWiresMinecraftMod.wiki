@@ -27,3 +27,4 @@
 - [4.2.11](Changelog#4211): Increased fuse time from 2s -> 3s.
 - [4.2.11](Changelog#4211): The item will now start fusing as soon as it's thrown instead of when it touches the ground.
 - [4.8.3](Changelog#483): Slightly improved item.
+- [5.1.1](Changelog#511): Slightly improved item (again).

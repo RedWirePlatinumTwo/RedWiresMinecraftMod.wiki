@@ -1,6 +1,6 @@
 # 5.1.1
 - Changed mod license from `Academic Free License 3.0` to `All Rights Reserved` since I never released the source code (and don't plan to).
-- Slightly improved the [Grenade](Grenade) and [Grenade Launcher](Grenade Launcher) (again).
+- Slightly improved the [Grenade](Grenade) and [Grenade Launcher](Grenade-Launcher) (again).
 - The [Water Bow](Water Bow) once again deals the proper bonus damage to blazes since I forgot to update that when removing the Damage Source Plugin.
 - Increased [mod command](redsmod) download timeout from 5s -> 10s.
 # 5.1.0

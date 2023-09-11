@@ -1,3 +1,7 @@
+# 5.1.2
+- Added sub-command `/cmdrepeat stop`, which will end all looping commands executed from you.
+- Changed `delaytime` to `tickdelay` for [cmdrepeat](cmdrepeat).
+- Re-named the lightning command to [smite](smite).
 # 5.1.1
 - Changed mod license from `Academic Free License 3.0` to `All Rights Reserved` since I never released the source code (and don't plan to).
 - Slightly improved the [Grenade](Grenade) and [Grenade Launcher](Grenade-Launcher) (again).

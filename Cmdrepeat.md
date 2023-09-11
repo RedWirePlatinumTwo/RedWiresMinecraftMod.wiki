@@ -1,8 +1,8 @@
-# Required Parameters
+# Parameters
 - `[timestorepeat]` - The amount of times to repeat the command. Maximum 1,000.
 - `[cmdmessage]` - The command to repeat. Using `[iterator]` within a command string will replace `[iterator]` with the iteration number for the command loop. (ex: using `/cmdrepeat 4 "give @s apple [iterator]"` will give you 10 apples since it gives 1,2,3, then 4 apples)
-# Parameters
-- `[delaytime]` - whether or not the command to be repeated should have a 1-tick delay between each repitition. true by default.
+# Optional Parameters
+- `[tickdelay]` - whether or not the command to be repeated should have a 1-tick delay between each repetition. true by default.
 # Description
 - Executes `[cmdmessage]` `[timestorepeat]` times with a 1-tick wait delay.
 - Requires cheats: yes
@@ -22,3 +22,5 @@
 - [4.5.1](Changelog#451): Removed the whole "using a cmdrepeat within a cmdrepeat" limit. You may now use multiple cmdrepeats within cmdrepeats at your own risk.
 - [4.5.3](Changelog#453): The first command repeated is no longer slightly delayed.
 - [5.1.0](Changelog#510): Using `[iterator]` within a command string will replace `[iterator]` with the iteration number for the command loop.
+- [5.1.2](Changelog#512): Added the stop sub-command.
+- [5.1.2](Changelog#512): Changed `delaytime` to `tickdelay`.

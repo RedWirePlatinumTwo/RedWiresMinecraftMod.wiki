@@ -24,3 +24,4 @@
 - [5.1.0](Changelog#510): Using `[iterator]` within a command string will replace `[iterator]` with the iteration number for the command loop.
 - [5.1.2](Changelog#512): Added the stop sub-command.
 - [5.1.2](Changelog#512): Changed `delaytime` to `tickdelay`.
+- [5.1.3](Changelog#513): _**FUCK**_

@@ -1,3 +1,5 @@
+# 5.1.4
+- Sub-command `/cmdrepeat stop` is back! I kind of had to re-make the whole command just for this to work but.. it works!!
 # 5.1.3
 - Unfortunately had to remove the ability to [end looping commands](cmdrepeat) because minecraft SUCKS. I can't use `Thread.sleep` in a separate thread otherwise the game will randomly crash with an error `java.lang.IllegalStateException: Accessing LegacyRandomSource from multiple threads`, and if I *DON'T* use Thread.sleep in a separate thread, all game stuff (entities) basically freeze until the loop ends. AAAAAAAAAAAAAGH
 # 5.1.2

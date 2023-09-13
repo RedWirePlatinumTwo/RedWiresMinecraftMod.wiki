@@ -1,6 +1,7 @@
 # Parameters
 - `[timestorepeat]` - The amount of times to repeat the command. Maximum 1,000.
 - `[cmdmessage]` - The command to repeat. Using `[iterator]` within a command string will replace `[iterator]` with the iteration number for the command loop. (ex: using `/cmdrepeat 4 "give @s apple [iterator]"` will give you 10 apples since it gives 1,2,3, then 4 apples)
+- stop - Ends all looping commands (if using 1 tick delay)
 # Optional Parameters
 - `[tickdelay]` - whether or not the command to be repeated should have a 1-tick delay between each repetition. true by default.
 # Description
@@ -25,3 +26,4 @@
 - [5.1.2](Changelog#512): Added the stop sub-command.
 - [5.1.2](Changelog#512): Changed `delaytime` to `tickdelay`.
 - [5.1.3](Changelog#513): _**FUCK**_
+- [5.1.4](Changelog#514): Revived the stop sub-command :)

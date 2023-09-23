@@ -1,6 +1,5 @@
 # Description
-- Makes Minecraft harder but in a different way than [insanityMode](insanityMode).
-- This is purely an idea suggested by someone I knew, here's what this mode does:
+- Makes Minecraft harder but in a different way than [insanityMode](insanityMode). Here's what this mode does:
 ***
 * Gives you [Death Countdown](Death-Countdown) for 20 minutes. Chests are scattered around the map that have the [Death Pushback](Death-Pushback) potion that instantly increases the countdown by 3 minutes.
 * Begin with 10 health points instead of 20. Increasing your max health is by equipping armor and gaining armor values over 10.

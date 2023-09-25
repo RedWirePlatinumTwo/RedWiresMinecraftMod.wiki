@@ -3,11 +3,11 @@
 # GUI Image
 ![soul furnace gui](https://user-images.githubusercontent.com/85127483/229257503-475f96fe-59fe-47f1-88d8-d1b53d8811a5.png)
 # Obtaining
-- This block is obtainable with 1 [Furnace](https://minecraft-archive.fandom.com/wiki/Furnace) and 1 [Soul Campfire](https://minecraft-archive.fandom.com/wiki/Campfire) anywhere through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
+- This block is obtainable with 1 [Furnace](https://minecraft-archive.fandom.com/wiki/Furnace) and 1 [Soul Campfire](https://minecraft-archive.fandom.com/wiki/Campfire) anywhere through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
 ![soul furnace recipe](https://user-images.githubusercontent.com/85127483/229035214-14350bab-99e1-4623-9443-3621c13af935.png)
 # Mechanic
-- Like a [Furnace](https://minecraft.fandom.com/wiki/Furnace), you can smelt any item in this but 3 times as fast.
+- Like a [Furnace](https://minecraft.wiki/w/Furnace), you can smelt any item in this but 3 times as fast.
 # Stats
 - Max Stack Size: 64
 - Hardness: 3.5
@@ -17,7 +17,7 @@
 - [3.18.0](Changelog#3180): Introduced block, replacing the `/autosmelt` command.
 - [3.18.1](Changelog#3181): Fixed block not properly counting items when smelting.
 - [3.18.1](Changelog#3181): Added a fuel label. 
-- [3.18.5](Changelog#3185): The block now exclusively uses [Coal](https://minecraft.fandom.com/wiki/Coal), [Charcoal](https://minecraft.fandom.com/wiki/Charcoal), and [Coal](https://minecraft.fandom.com/wiki/Coal) as fuel.
+- [3.18.5](Changelog#3185): The block now exclusively uses [Coal](https://minecraft.wiki/w/Coal), [Charcoal](https://minecraft.wiki/w/Charcoal), and [Coal](https://minecraft.wiki/w/Coal) as fuel.
 - [3.19.0](Changelog#3190): Due to complications with the fuel system, I just removed it entirely. So no fuel, only smelting.
 - [3.19.1](Changelog#3191): The block now properly drops itself.
 - [4.0.2](Changelog#402): Fixed some smelting issues.

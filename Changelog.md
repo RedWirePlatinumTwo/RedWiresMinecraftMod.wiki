@@ -1,3 +1,6 @@
+# 5.2.1
+- Removed a couple other nightmaremode-related stuff I forgot about.
+- Tamed monsters will not follow/teleport to you if attacking an entity that attacked you.
 # 5.2.0
 I've had this tameable monsters idea in the back of my head ever since 5.0.0, but I just haven't ever gotten around to doing it. Now I have.
 Also, I replaced the minecraft.fandom.com links with minecraft.wiki because the fandom wiki is no longer supported (and is also being vandalized, smh)

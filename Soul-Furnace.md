@@ -3,7 +3,7 @@
 # GUI Image
 ![soul furnace gui](https://user-images.githubusercontent.com/85127483/229257503-475f96fe-59fe-47f1-88d8-d1b53d8811a5.png)
 # Obtaining
-- This block is obtainable with 1 [Furnace](https://minecraft-archive.fandom.com/wiki/Furnace) and 1 [Soul Campfire](https://minecraft-archive.fandom.com/wiki/Campfire) anywhere through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
+- This block is obtainable with 1 [Furnace](https://minecraft.wiki/w/Furnace) and 1 [Soul Campfire](https://minecraft.wiki/w/Campfire) anywhere through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
 ![soul furnace recipe](https://user-images.githubusercontent.com/85127483/229035214-14350bab-99e1-4623-9443-3621c13af935.png)
 # Mechanic

@@ -4,7 +4,7 @@
 ![code gui](https://user-images.githubusercontent.com/85127483/202040695-f9a0d694-f3a7-4e35-b44e-558509e35a9c.png)
 ![safe storage gui](https://user-images.githubusercontent.com/85127483/224524676-c392d1a2-ee18-4310-bdc0-773169d9328f.png)
 # Obtaining
-- This block is obtainable with 8 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) and 1 [Trapped Chest](https://minecraft.fandom.com/wiki/Trapped_Chest) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
+- This block is obtainable with 8 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) and 1 [Trapped Chest](https://minecraft.wiki/w/Trapped_Chest) through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
 ![safe recipe](https://user-images.githubusercontent.com/85127483/201558168-b5d2fc45-f6a9-432d-b1d2-dfcc54651e94.png)
 # Mechanic
@@ -22,7 +22,7 @@
 - [3.15.1](Changelog#3151): Slightly changed the position of dropped blocks.
 - [3.16.0](Changelog#3160): Passwords entered in this block will save when destroyed.
 - [3.16.1](Changelog#3161): Brightened block texture.
-- [3.16.3](Changelog#3153): Changed [Iron Key](Iron-Key) in the crafting recipe for this block with a [Trapped Chest](https://minecraft.fandom.com/wiki/Trapped_Chest).
+- [3.16.3](Changelog#3153): Changed [Iron Key](Iron-Key) in the crafting recipe for this block with a [Trapped Chest](https://minecraft.wiki/w/Trapped_Chest).
 - [3.17.0](Changelog#3170): Added text to the block password GUI.
 - [3.18.0](Changelog#3180): Slightly improved block breaking.
 - [3.18.1](Changelog#3181): The submit button in the block GUI no longer needs to be pressed twice to access the storage.

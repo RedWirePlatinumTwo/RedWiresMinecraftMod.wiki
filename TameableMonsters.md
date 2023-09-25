@@ -23,3 +23,4 @@
 - When an Undead Monster is tamed, it will no longer take "regular" fire damage but still takes damage from fire blocks and lava.
 # Change History
 - [5.2.0](Changelog#520): Introduced gamerule.
+- [5.2.1](Changelog#521): Tamed monsters will not follow/teleport to you if attacking an entity that attacked you.

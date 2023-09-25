@@ -1,11 +1,11 @@
 # Item texture
 ![slime boots upscaled](https://user-images.githubusercontent.com/85127483/201554487-2c560edd-c1fd-488e-9589-0fb1eefb45e9.png)
 # Obtaining
-- This item is obtainable with 4 [Slime balls](https://minecraft.fandom.com/wiki/Slimeball) and 1 [Mod Item](Mod-Item) through the [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
+- This item is obtainable with 4 [Slime balls](https://minecraft.wiki/w/Slimeball) and 1 [Mod Item](Mod-Item) through the [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
 ![slime boots recipe](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/2b2b23c5-05e6-4881-9a18-fcf01db96246)
 # Mechanic
-- Similar to landing on a [Slime Block](https://minecraft.fandom.com/wiki/Slime_Block), Slime Boots nullify fall damage and make you bounce, unless you crouch.
+- Similar to landing on a [Slime Block](https://minecraft.wiki/w/Slime_Block), Slime Boots nullify fall damage and make you bounce, unless you crouch.
 # Stats
 - Max Stack Size: 1
 # Change History

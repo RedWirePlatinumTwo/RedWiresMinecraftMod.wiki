@@ -18,5 +18,8 @@
 - Shulker - Shulker Shell
 - Silverfish - Cobblestone
 - Wither - Withered Rose
+----
+- Monsters that get tamed get Swiftness and Strength I.
+- When an Undead Monster is tamed, it will no longer take "regular" fire damage but still takes damage from fire blocks and lava.
 # Change History
 - [5.2.0](Changelog#520): Introduced gamerule.

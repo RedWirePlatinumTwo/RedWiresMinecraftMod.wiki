@@ -1,3 +1,9 @@
+# 5.2.0
+I've had this tameable monsters idea in the back of my head ever since 5.0.0, but I just haven't ever gotten around to doing it. Now I have.
+Also, I'll be replacing the minecraft.fandom.com links with minecraft.wiki because the fandom wiki is no longer supported (and is also being vandalized, smh)
+- As per community request, gamerule nightmareMode has been removed. By extension, the Death Countdown and Death Pushback effects have been removed aswell.
+- Increased [cmdrepeat](cmdrepeat) max repeat limit from 1,200 -> 50,000.
+- Added gamerule [tameableMonsters](TameableMonsters), letting you tame any monster (except for Creepers). Undead tamed monsters will not take damage from fire (but will still take damage from lava and fire blocks). Once tamed, all monsters gain Swiftness and Strength.
 # 5.1.4
 - Sub-command `/cmdrepeat stop` is back! I kind of had to re-make the whole command just for this to work but.. it works without crashing your game!!
 # 5.1.3

@@ -2,7 +2,7 @@
 ![blueprint upscaled](https://user-images.githubusercontent.com/85127483/228096283-bc5d80b6-d0d8-4581-9cd7-5550ebf0096d.png)
 ![stair blueprint upscaled](https://user-images.githubusercontent.com/85127483/228096286-0c7b8ff7-c107-4245-a293-88bbb0e8d28f.png)
 # Obtaining
-- This weapon is obtainable with 3 [Stone](https://minecraft.wiki/w/Stone), 1 [Paper](https://minecraft.wiki/w/Paper), 1 [Blue Dye](https://minecraft-archive.fandom.com/wiki/Blue_Dye), 1 [White Dye](https://minecraft-archive.fandom.com/wiki/White_Dye), and, 1 [Wooden Pickaxe](https://minecraft-archive.fandom.com/wiki/Pickaxe) through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
+- This weapon is obtainable with 3 [Stone](https://minecraft.wiki/w/Stone), 1 [Paper](https://minecraft.wiki/w/Paper), 1 [Blue Dye](https://minecraft-archive.fandom.com/wiki/Blue_Dye), 1 [White Dye](https://minecraft.wiki/w/White_Dye), and, 1 [Wooden Pickaxe](https://minecraft.wiki/w/Pickaxe) through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
 ![autobridger recipe alt](https://user-images.githubusercontent.com/85127483/228096636-54672152-9b98-4662-95b7-6c388b0fc36d.png)
 ![autobridger recipe](https://user-images.githubusercontent.com/85127483/228096638-b59418bc-fb33-4f43-abe6-66024fbdd327.png)

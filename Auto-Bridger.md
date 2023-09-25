@@ -2,7 +2,7 @@
 ![blueprint upscaled](https://user-images.githubusercontent.com/85127483/228096283-bc5d80b6-d0d8-4581-9cd7-5550ebf0096d.png)
 ![stair blueprint upscaled](https://user-images.githubusercontent.com/85127483/228096286-0c7b8ff7-c107-4245-a293-88bbb0e8d28f.png)
 # Obtaining
-- This weapon is obtainable with 3 [Stone](https://minecraft.wiki/w/Stone), 1 [Paper](https://minecraft.fandom.com/wiki/Paper), 1 [Blue Dye](https://minecraft-archive.fandom.com/wiki/Blue_Dye), 1 [White Dye](https://minecraft-archive.fandom.com/wiki/White_Dye), and, 1 [Wooden Pickaxe](https://minecraft-archive.fandom.com/wiki/Pickaxe) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
+- This weapon is obtainable with 3 [Stone](https://minecraft.wiki/w/Stone), 1 [Paper](https://minecraft.wiki/w/Paper), 1 [Blue Dye](https://minecraft-archive.fandom.com/wiki/Blue_Dye), 1 [White Dye](https://minecraft-archive.fandom.com/wiki/White_Dye), and, 1 [Wooden Pickaxe](https://minecraft-archive.fandom.com/wiki/Pickaxe) through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
 ![autobridger recipe alt](https://user-images.githubusercontent.com/85127483/228096636-54672152-9b98-4662-95b7-6c388b0fc36d.png)
 ![autobridger recipe](https://user-images.githubusercontent.com/85127483/228096638-b59418bc-fb33-4f43-abe6-66024fbdd327.png)
@@ -26,7 +26,7 @@
 - [1.7.9](Changelog#179): The item can now bridge over any non-solid block instead of just air.
 - [1.7.9](Changelog#179): The item now works in your off-hand.
 - [1.8.2](Changelog#182): You can now bridge with leaf blocks without having the block count be drained.
-- [2.3.2](Changelog#232): Fixed accidentally putting [Bone Meal](https://minecraft.fandom.com/wiki/Bone_Meal) in a crafting recipe for this item instead of [White Dye](https://minecraft.fandom.com/wiki/White_Dye).
+- [2.3.2](Changelog#232): Fixed accidentally putting [Bone Meal](https://minecraft.wiki/w/Bone_Meal) in a crafting recipe for this item instead of [White Dye](https://minecraft.wiki/w/White_Dye).
 - [3.10.2](Changelog#3102): Block to place is now based on your off-hand instead of the last slot of your hotbar. _However_ this makes it so you can _ONLY_ use this in your main-hand.
 - [3.10.6](Changelog#3106): Added a couple blocks that cannot be bridged over with this item.
 - [3.19.0](Changelog#3190): The item can no longer replace portal blocks, [Slime Traps](Slime-Trap), and [Land Mines](Land-Mines).

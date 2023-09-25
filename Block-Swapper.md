@@ -1,34 +1,34 @@
 # Item texture
 ![block replacing stick upscaled](https://user-images.githubusercontent.com/85127483/201542021-361caa7a-c711-43c0-926e-c4850a9b60a3.png)
 # Obtaining
-- This weapon is obtainable by combining a [Stick](https://minecraft.fandom.com/wiki/Stick) and [Target](https://minecraft.fandom.com/wiki/Target) together with a [Smithing table](https://minecraft.fandom.com/wiki/Smithing_Table)
+- This weapon is obtainable by combining a [Stick](https://minecraft.wiki/w/Stick) and [Target](https://minecraft.wiki/w/Target) together with a [Smithing table](https://minecraft.wiki/w/Smithing_Table)
 
 ![bps recipe](https://user-images.githubusercontent.com/85127483/201545827-596e359e-9747-41ee-bd19-e320c9bfddf1.png)
 # Mechanic
 - Replaces most blocks with the block in your off-hand by right-clicking on it.
 - The following are the blocks that will NOT be replaced by this item:
-    1. [End portal frames](https://minecraft.fandom.com/wiki/End_Portal_Frame) (and the [portal blocks](https://minecraft.fandom.com/wiki/End_Portal_(block)))
-    2. [Nether portal blocks](https://minecraft.fandom.com/wiki/Nether_Portal_(block))
-    3. [Pistons](https://minecraft.fandom.com/wiki/Piston)
-    4. [Mob Spawners](https://minecraft.fandom.com/wiki/Spawner)
-    5. [Fire + Soul Fire](https://minecraft.fandom.com/wiki/Fire)
-    6. [2-block tall plants](https://minecraft.fandom.com/wiki/Plant#Blocks) (to prevent plant duping)
-    7. [Slabs](https://minecraft.fandom.com/wiki/Slab)
-    8. [Snow](https://minecraft.fandom.com/wiki/Snow)
-    9. [Potted plants](https://minecraft.fandom.com/wiki/Flower_Pot)
-    10. [Shulker boxes](https://minecraft.fandom.com/wiki/Shulker_Box)
-    11. [Turtle Eggs](https://minecraft.fandom.com/wiki/Turtle_Egg)
-    12. [Candles](https://minecraft.fandom.com/wiki/Candle)
-    13. [Anvils](https://minecraft.fandom.com/wiki/Anvil)
-    14. [Cake](https://minecraft.fandom.com/wiki/Cake) (to prevent infinite hunger bar regaining from one cake)
+    1. [End portal frames](https://minecraft.wiki/w/End_Portal_Frame) (and the [portal blocks](https://minecraft.wiki/w/End_Portal_(block)))
+    2. [Nether portal blocks](https://minecraft.wiki/w/Nether_Portal_(block))
+    3. [Pistons](https://minecraft.wiki/w/Piston)
+    4. [Mob Spawners](https://minecraft.wiki/w/Spawner)
+    5. [Fire + Soul Fire](https://minecraft.wiki/w/Fire)
+    6. [2-block tall plants](https://minecraft.wiki/w/Plant#Blocks) (to prevent plant duping)
+    7. [Slabs](https://minecraft.wiki/w/Slab)
+    8. [Snow](https://minecraft.wiki/w/Snow)
+    9. [Potted plants](https://minecraft.wiki/w/Flower_Pot)
+    10. [Shulker boxes](https://minecraft.wiki/w/Shulker_Box)
+    11. [Turtle Eggs](https://minecraft.wiki/w/Turtle_Egg)
+    12. [Candles](https://minecraft.wiki/w/Candle)
+    13. [Anvils](https://minecraft.wiki/w/Anvil)
+    14. [Cake](https://minecraft.wiki/w/Cake) (to prevent infinite hunger bar regaining from one cake)
     15. [Safes](Safe)
     16. [Reforgers](Reforger)
     17. [Trash](trash)
     18. [Market Blocks](market)
     19. [Time Bombs](time-bomb)
-    20. [Chests](https://minecraft.fandom.com/wiki/Chest)
-    21. [Ender Chests](https://minecraft.fandom.com/wiki/Ender_Chest)
-    22. [Trapped Chests](https://minecraft.fandom.com/wiki/Trapped_Chest)
+    20. [Chests](https://minecraft.wiki/w/Chest)
+    21. [Ender Chests](https://minecraft.wiki/w/Ender_Chest)
+    22. [Trapped Chests](https://minecraft.wiki/w/Trapped_Chest)
 # Stats
 - Max Stack Size: 1
 - Durability: 384
@@ -38,7 +38,7 @@
 - [1.4.0](Changelog#140): Added a crafting recipe.
 - [1.4.1](Changelog#141): The item can only be used if the item in the last slot of your hotbar is a valid block.
 - [1.4.1](Changelog#141): Decreased durability from inf -> 384.
-- [1.4.2](Changelog#142): The item can no longer be used on [Beds](https://minecraft.fandom.com/wiki/Bed) or [Doors](https://minecraft.fandom.com/wiki/Doors).
+- [1.4.2](Changelog#142): The item can no longer be used on [Beds](https://minecraft.wiki/w/Bed) or [Doors](https://minecraft.wiki/w/Doors).
 - [1.7.0](Changelog#170): The item cannot be used if the block to replace and the block in the last slot of your hotbar are the same block.
 - [2.6.2](Changelog#262): The item can no longer replace bedrock.
 - [3.1.8](Changelog#318): I decided to revert the change in 2.6.2 and 1.4.1 because... god knows why

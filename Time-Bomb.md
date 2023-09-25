@@ -3,7 +3,7 @@
 # GUI Image
 ![time bomb gui](https://user-images.githubusercontent.com/85127483/202041269-385f8718-b4b3-4212-a9e0-e991c3a22fa6.png)
 # Obtaining
-- This block is obtainable with 7 [Gun Powder](https://minecraft-archive.fandom.com/wiki/Gun_Powder), 1 [TNT](https://minecraft-archive.fandom.com/wiki/TNT), and 1 [Clock](https://minecraft-archive.fandom.com/wiki/Clock) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
+- This block is obtainable with 7 [Gun Powder](https://minecraft.wiki/w/Gun_Powder), 1 [TNT](https://minecraft.wiki/w/TNT), and 1 [Clock](https://minecraft.wiki/w/Clock) through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
 ![time bomb recipe](https://user-images.githubusercontent.com/85127483/201558880-649bb407-47bd-4f00-8b13-cbea02243e69.png)
 # Mechanic
@@ -16,6 +16,6 @@
 # Change History
 - [3.18.0](Changelog#3180): Introduced block.
 - [3.19.2](Changelog#3192): Increased explosion power from 6 -> 8.
-- [3.19.2](Changelog#3192): Added more [Gun Powder](https://minecraft-archive.fandom.com/wiki/Gun_Powder) to the crafting recipe. 
+- [3.19.2](Changelog#3192): Added more [Gun Powder](https://minecraft.wiki/w/Gun_Powder) to the crafting recipe. 
 - [3.19.3](Changelog#3193): Increased minimum fuse time from 1s -> 2s.
 - [4.5.6](Changelog#456): Fixed block from making worlds freeze on 100% loading if rejoining the world mid-detonation.

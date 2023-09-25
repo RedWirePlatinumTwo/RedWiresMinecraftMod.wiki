@@ -27,3 +27,4 @@
 - [5.1.2](Changelog#512): Changed `delaytime` to `tickdelay`.
 - [5.1.3](Changelog#513): _**FUCK**_
 - [5.1.4](Changelog#514): Revived the stop sub-command :)
+- [5.2.0](Changelog#520): Increased max command use from 1,200 -> 50,000.

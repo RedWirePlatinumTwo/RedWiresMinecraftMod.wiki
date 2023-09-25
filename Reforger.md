@@ -3,18 +3,18 @@
 # GUI Image
 ![reforger gui](https://user-images.githubusercontent.com/85127483/229034787-262c1ac5-f5ed-4a55-bdb8-7e26301ba87b.png)
 # Obtaining
-- This block is obtainable with 4 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) and 1 [Crafting table](https://minecraft-archive.fandom.com/wiki/Crafting_Table)... with a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
+- This block is obtainable with 4 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) and 1 [Crafting table](https://minecraft-archive.fandom.com/wiki/Crafting_Table)... with a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
 ![reforger recipe](https://user-images.githubusercontent.com/85127483/201559211-2919dd50-9756-4ae3-b9f4-f6bdc48a7268.png)
 # Mechanic
-- Allows you to upgrade Armors, Horse Armors, and Tools up to Diamond-tier. It's similar to the [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table) BUT you need more than 1 item to upgrade items. The main use is to keep enchantments you may have on lower-tier items.
+- Allows you to upgrade Armors, Horse Armors, and Tools up to Diamond-tier. It's similar to the [Smithing Table](https://minecraft.wiki/w/Smithing_Table) BUT you need more than 1 item to upgrade items. The main use is to keep enchantments you may have on lower-tier items.
 - The upgrading formula is as follows:
 * Armor: Leather/Gold/Chainmail -> Iron -> Diamond
 * Tools Wooden -> Stone/Gold -> Iron -> Diamond
 * Horse Armor: Leather/Gold -> Iron -> Diamond
-* Stone-tier upgrade loot: [Cobblestones](https://minecraft.fandom.com/wiki/Cobblestone)
-* Iron-tier upgrade loot: [Iron Ingots](https://minecraft.fandom.com/wiki/Iron_Ingot)
-* Diamond-tier upgrade loot: [Diamonds](https://minecraft.fandom.com/wiki/Diamond)
+* Stone-tier upgrade loot: [Cobblestones](https://minecraft.wiki/w/Cobblestone)
+* Iron-tier upgrade loot: [Iron Ingots](https://minecraft.wiki/w/Iron_Ingot)
+* Diamond-tier upgrade loot: [Diamonds](https://minecraft.wiki/w/Diamond)
 
 - Amount of loot needed to upgrade:
 * Chestplate: 7

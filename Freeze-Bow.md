@@ -1,13 +1,13 @@
 # Item texture
 ![freeze bow upscaled](https://user-images.githubusercontent.com/85127483/201495469-b8488d07-c9e8-4cee-8f6a-2253942ccd5b.png)
 # Obtaining
-- This weapon is obtainable by combining a [Bow](https://minecraft.fandom.com/wiki/Bow) and [Snowflake](Snowflake) together with a [Smithing table](https://minecraft.fandom.com/wiki/Smithing_Table)
+- This weapon is obtainable by combining a [Bow](https://minecraft.wiki/w/Bow) and [Snowflake](Snowflake) together with a [Smithing table](https://minecraft.wiki/w/Smithing_Table)
 
 ![freeze bow recipe](https://user-images.githubusercontent.com/85127483/201545664-45d52f53-3a7a-46da-aa0f-9f1464c754b6.png)
 # Mechanic
 - Uses [Snowflakes](Snowflake) as bullets and applies the [Frozen](Frozen) effect to the hit entity for 3 seconds.
-- Applies the [Fragility](Fragility) effect to [Blazes](https://minecraft.fandom.com/wiki/Blazes).
-- Does not freeze [Endermen](https://minecraft.fandom.com/wiki/Enderman) due to them constantly trying to tp out of the ice.
+- Applies the [Fragility](Fragility) effect to [Blazes](https://minecraft.wiki/w/Blazes).
+- Does not freeze [Endermen](https://minecraft.wiki/w/Enderman) due to them constantly trying to tp out of the ice.
 # Stats
 - Projectile damage: 4
 - Durability: 384
@@ -22,8 +22,8 @@
 - [3.6.0](Changelog#360): Fixed annoying bug where hitting yourself with a freeze bow will cause you to be *basically* permanently frozen.
 - [3.6.0](Changelog#360): Properly applied a cooldown to the item.
 - [3.6.0](Changelog#360): Changed projectile texture to a [Snowflake](Snowflake).
-- [3.6.0](Changelog#360): [Withers](https://minecraft.fandom.com/wiki/Wither) hit by this item will freeze for 1.5s instead of 3s.
+- [3.6.0](Changelog#360): [Withers](https://minecraft.wiki/w/Wither) hit by this item will freeze for 1.5s instead of 3s.
 - [3.6.2](Changelog#362): Increased cooldown from 1.1s -> 3s.
 - [3.9.7](Changelog#397): The item will not place ice blocks if the entity dies immediately on hit.
-- [3.13.11](Changelog#31311): The item uses [Snowflakes](Snowflake) in crafting and as bullets instead of a [Snow block](https://minecraft.fandom.com/wiki/Snow_Block).
-- [4.8.3](Changelog#483): [Endermen](https://minecraft.fandom.com/wiki/Enderman) will no longer be frozen.
+- [3.13.11](Changelog#31311): The item uses [Snowflakes](Snowflake) in crafting and as bullets instead of a [Snow block](https://minecraft.wiki/w/Snow_Block).
+- [4.8.3](Changelog#483): [Endermen](https://minecraft.wiki/w/Enderman) will no longer be frozen.

@@ -4,7 +4,7 @@
 - This item is only obtainable through creative mode or with commands.
 # Mechanic
 - Converts entities into their corresponding spawn eggs.
-- Does not convert the [Ender Dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) into a spawn egg because she's simply built different. (I actually don't know why but it just won't work)
+- Does not convert the [Ender Dragon](https://minecraft.wiki/w/Ender_Dragon) into a spawn egg because she's simply built different. (I actually don't know why but it just won't work)
 # Stats
 - Max Stack Size: 1
 # Fun fact

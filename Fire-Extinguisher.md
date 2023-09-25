@@ -1,7 +1,7 @@
 # Item texture
 ![fire extinguisher upscaled](https://user-images.githubusercontent.com/85127483/201494063-5917705e-2857-4572-b962-971e9774cab8.png)
 # Obtaining
-- This item is obtainable with 4 [Iron Ingots](https://minecraft.fandom.com/wiki/Iron_Ingot), 2 [Redstone](https://minecraft.fandom.com/wiki/Redstone_Dust), and 1 [Lever](https://minecraft.fandom.com/wiki/Lever) through the [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
+- This item is obtainable with 4 [Iron Ingots](https://minecraft.wiki/w/Iron_Ingot), 2 [Redstone](https://minecraft.wiki/w/Redstone_Dust), and 1 [Lever](https://minecraft.wiki/w/Lever) through the [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
 ![fire extinguisher recipe](https://user-images.githubusercontent.com/85127483/201545774-4b76fd18-9be4-4a80-b174-63d477b7b256.png)
 # Mechanic

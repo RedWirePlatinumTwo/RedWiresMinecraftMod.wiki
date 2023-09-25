@@ -12,12 +12,12 @@
 
 ![market nightmaremode](https://user-images.githubusercontent.com/85127483/202041357-dd1b846f-c143-4904-92f4-9d17f4e8fd5e.png)
 # Obtaining
-- This block is obtainable with 3 [Planks (any)](https://minecraft-archive.fandom.com/wiki/Planks) and 2 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) through a [Crafting table](https://minecraft.fandom.com/wiki/Crafting_Table)
+- This block is obtainable with 3 [Planks (any)](https://minecraft-archive.fandom.com/wiki/Planks) and 2 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
 ![market recipe](https://user-images.githubusercontent.com/85127483/201580498-09263198-0f99-4f60-bc50-78ad5c412be4.png)
 # Mechanics
 - Point earning (aside from selling items):
-    1. Killing entities (besides [Iron Golems](https://minecraft.fandom.com/wiki/Iron_Golem) and [Snow Golems](https://minecraft.fandom.com/wiki/Snow_Golem)) gives you points based on their max health except for the [wither](https://minecraft.fandom.com/wiki/Wither) which gives 9,000,000 points and the [ender dragon](https://minecraft.fandom.com/wiki/Ender_Dragon) giving 27,000,000.
+    1. Killing entities (besides [Iron Golems](https://minecraft.wiki/w/Iron_Golem) and [Snow Golems](https://minecraft.wiki/w/Snow_Golem)) gives you points based on their max health except for the [wither](https://minecraft.wiki/w/Wither) which gives 9,000,000 points and the [ender dragon](https://minecraft.wiki/w/Ender_Dragon) giving 27,000,000.
     2. Mining blocks (except for blocks with a hardness value of 0).
 - Regular menu options:
     1. Buy/Sell listed items. Selling gives you 80% of the purchase price for balancing or something idk
@@ -31,8 +31,8 @@
     4. Change your multiplier price (points needed to double block and entity kill price) to whatever number you want.
     5. Press the funni gacha button
 - Netherite Ingots and Blocks can only be purchased once unlocked by obtaining a Netherite Ingot.
-- The [Luck](https://minecraft.fandom.com/wiki/Luck) effect decreases most prices by 10% per effect level.
-- The [Unluck](https://minecraft.fandom.com/wiki/Unluck) effect increases most prices by 15% per effect level.
+- The [Luck](https://minecraft.wiki/w/Luck) effect decreases most prices by 10% per effect level.
+- The [Unluck](https://minecraft.wiki/w/Unluck) effect increases most prices by 15% per effect level.
 
 # Items and their corresponding prices
 - Netherite Block - 18,000,000
@@ -77,9 +77,9 @@
 - [3.17.0](Changelog#3170): Introduced block, replacing the `/shop` command.
 - [3.18.0](Changelog#3180): The block's ShopItem NBT value will reset to 0 if below 0 or above the maximum amount of shop items - 1.
 - [3.18.0](Changelog#3180): Changed a majority of textboxes to labels in the blocks GUIs.
-- [3.18.2](Changelog#3182): Fixed bug where [Smooth Stone](https://minecraft.fandom.com/wiki/Smooth_Stone) doesn't show up in the shop list and shows [Cobblestone](https://minecraft.fandom.com/wiki/Cobblestone) a second time.
+- [3.18.2](Changelog#3182): Fixed bug where [Smooth Stone](https://minecraft.wiki/w/Smooth_Stone) doesn't show up in the shop list and shows [Cobblestone](https://minecraft.wiki/w/Cobblestone) a second time.
 - [3.18.2](Changelog#3182): The block will now save the last shop item you looked at instead of having to click the arrows to get back to that specific item. 
-- [4.1.0](Changelog#410): Removed [Blaze Powder](https://minecraft.fandom.com/wiki/Blaze_Powder) from the shop list.
+- [4.1.0](Changelog#410): Removed [Blaze Powder](https://minecraft.wiki/w/Blaze_Powder) from the shop list.
 - [4.1.1](Changelog#411): Flipped the top block texture upside down.
 - [4.1.1](Changelog#411): The block can now rotate to face you upon being placed.
 - [4.2.0](Changelog#420): The crafting recipe for the block uses any planks instead of oak planks.

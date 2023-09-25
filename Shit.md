@@ -15,6 +15,6 @@
 - [3.10.5](Changelog#3105): Replaced all block SFX with fard with extra reverb.
 - [3.13.6](Changelog#3136): This block should no longer naturally generate in worlds.
 - [3.14.0](Changelog#3140): Changed block texture.
-- [3.16.1](Changelog#3161): This block can be broken faster with [Shovels](https://minecraft.wiki/w/Shovels)
+- [3.16.1](Changelog#3161): This block can be broken faster with [Shovels](https://minecraft.wiki/w/Shovel)
 - [3.16.2](Changelog#3162): Changed the block SFX again.
 - [3.19.0](Changelog#3190): Added a model for the block.

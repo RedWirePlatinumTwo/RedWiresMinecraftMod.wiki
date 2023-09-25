@@ -1,13 +1,13 @@
 # Description
 - If enabled, applies the following effects to you:
-* [Strength](https://minecraft.fandom.com/wiki/Strength) 255
-* [Haste](https://minecraft.fandom.com/wiki/Haste) 255
-* [Speed](https://minecraft.fandom.com/wiki/Speed) 5
-* [Jump Boost](https://minecraft.fandom.com/wiki/Jump_Boost) 5
+* [Strength](https://minecraft.wiki/w/Strength) 255
+* [Haste](https://minecraft.wiki/w/Haste) 255
+* [Speed](https://minecraft.wiki/w/Speed) 5
+* [Jump Boost](https://minecraft.wiki/w/Jump_Boost) 5
 * [Debuff Immunity](Debuff-Immunity)
 * [Invincibility](Invincibility)
 * [Time Reversing](Time-Reversing)
-* [Regeneration](https://minecraft.fandom.com/wiki/Regeneration) 255
+* [Regeneration](https://minecraft.wiki/w/Regeneration) 255
 - Because why not release your anger on block game.
 # Change History
 - [2.7.0](Changelog#270): Introduced gamerule.

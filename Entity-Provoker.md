@@ -3,7 +3,7 @@
 # Obtaining
 - This item is only obtainable through creative mode or with commands.
 # Mechanic
-- When you right click on 2 entities, they will both immediately target each other. If you right click the same entity twice, it will (try to) attack itself (Always works if it's a melee entity, such as a [Zombie](https://minecraft.fandom.com/wiki/Zombie)).
+- When you right click on 2 entities, they will both immediately target each other. If you right click the same entity twice, it will (try to) attack itself (Always works if it's a melee entity, such as a [Zombie](https://minecraft.wiki/w/Zombie)).
 # Stats
 - Max Stack Size: 1
 # Change History

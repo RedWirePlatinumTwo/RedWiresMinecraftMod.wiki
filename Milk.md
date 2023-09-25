@@ -8,5 +8,5 @@
 - Removes all effects from an entity. I really only made this so I can remove effects from entity without having to use the /effect command.
 # Change History
 - [2.13.8](Changelog#2138): Introduced effect.
-- [2.16.2](Changelog#2162): This effect can now be brewed with an Awkward potion and [Milk Bucket](https://minecraft.fandom.com/wiki/Milk_Bucket) because empty glass bottles won't work :(
-- [4.2.0](Changelog#420): Replaced [Milk Bucket](https://minecraft.fandom.com/wiki/Milk_Bucket) with [Special Milk](Special-Milk).
+- [2.16.2](Changelog#2162): This effect can now be brewed with an Awkward potion and [Milk Bucket](https://minecraft.wiki/w/Milk_Bucket) because empty glass bottles won't work :(
+- [4.2.0](Changelog#420): Replaced [Milk Bucket](https://minecraft.wiki/w/Milk_Bucket) with [Special Milk](Special-Milk).

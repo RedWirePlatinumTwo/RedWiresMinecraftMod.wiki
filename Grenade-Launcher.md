@@ -1,7 +1,7 @@
 # Item texture
 ![grenade launcher upscaled](https://user-images.githubusercontent.com/85127483/216889887-de22719a-5def-4ca7-b9e3-afacd0d0cd48.png)
 # Obtaining
-- This weapon is obtainable by combining a [Bow](https://minecraft.fandom.com/wiki/Bow) and [Grenade](Grenade) together with a [Smithing table](https://minecraft.fandom.com/wiki/Smithing_Table)
+- This weapon is obtainable by combining a [Bow](https://minecraft.wiki/w/Bow) and [Grenade](Grenade) together with a [Smithing table](https://minecraft.wiki/w/Smithing_Table)
 
 ![grenade launcher recipe](https://user-images.githubusercontent.com/85127483/216897217-22ea6474-232a-4704-b01c-02b2028fda0c.png)
 # Mechanic

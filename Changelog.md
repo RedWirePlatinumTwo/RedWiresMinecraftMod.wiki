@@ -1,3 +1,8 @@
+# 5.2.2
+- Setting [instaExplodeCreepers](instaExplodeCreepers) will set the Creeper's Fuse value to 1 instead of 0 because it makes them explode instantly *on spawn* (apparently I've somehow never noticed this until now).
+- Fixed bug where you could tame entities with nothing in your main hand (if [tameableMonsters](tameableMonsters) is enabled).
+- Tamed monsters will now only follow you if in the same dimension as you (only put this in so entities don't try tp-ing to you and kill themselves in the process).
+- Tamed monsters will *not* teleport to you if you've been damaged recently (this is to prevent them tp-ing to you when in lava, fire, etc).
 # 5.2.1
 - Removed a couple other nightmaremode-related stuff I forgot about.
 - Tamed monsters will not follow/teleport to you if attacking an entity that attacked you.

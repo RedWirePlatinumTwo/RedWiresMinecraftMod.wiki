@@ -12,7 +12,7 @@
 - Ghast - Ghast Tear
 - Hoglin/Zoglin - Raw Porkchop
 - Slime - Slimeball
-- Magma Slime - Magma Cream
+- Magma Cube - Magma Cream
 - Phantom - Phantom Membrane
 - Piglin/Piglin Brute/Zombified Piglin - Gold Ingot
 - Shulker - Shulker Shell
@@ -24,3 +24,4 @@
 # Change History
 - [5.2.0](Changelog#520): Introduced gamerule.
 - [5.2.1](Changelog#521): Tamed monsters will not follow/teleport to you if attacking an entity that attacked you.
+- [5.2.2](Changelog#522): Tamed monsters will not follow if in a different dimension and if damaged recently.

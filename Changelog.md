@@ -1,3 +1,8 @@
+# 5.2.3
+A couple other things I didn't think about doing (and added)
+- Iron Golems and Snow Golems will (mostly) not target tamed monsters and will be unable to damage them (unless the monster is attacking it also).
+- A message will appear if any tamed monster dies.
+- Setting a number value with [setforgedata](setforgedata) will automatically round the number.
 # 5.2.2
 - Setting [instaExplosionCreepers](instaExplosionCreepers) will set the Creeper's Fuse value to 1 instead of 0 because it makes them explode instantly *on spawn* (apparently I've somehow never noticed this until now).
 - Fixed bug where you could tame entities with nothing in your main hand (if [tameableMonsters](tameableMonsters) is enabled).

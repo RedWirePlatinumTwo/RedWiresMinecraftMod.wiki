@@ -25,3 +25,5 @@
 - [5.2.0](Changelog#520): Introduced gamerule.
 - [5.2.1](Changelog#521): Tamed monsters will not follow/teleport to you if attacking an entity that attacked you.
 - [5.2.2](Changelog#522): Tamed monsters will not follow/tp if in a different dimension and will not *specifically* tp to you if damaged recently.
+- [5.2.3](Changelog#523): Iron Golems and Snow Golems will (mostly) not target tamed monsters and will be unable to damage them (unless the monster is attacking it also).
+- [5.2.3](Changelog#523): A message will appear if any tamed monster dies.

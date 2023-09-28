@@ -1,3 +1,5 @@
+# 5.2.4
+- Fixed *minor* mistake for the tamed monster death message.
 # 5.2.3
 A couple other things I didn't think about doing (and added)
 - Iron Golems and Snow Golems will (mostly) not target tamed monsters and will be unable to damage them (unless the monster is attacking it also).

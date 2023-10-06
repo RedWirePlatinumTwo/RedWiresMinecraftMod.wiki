@@ -27,3 +27,6 @@
 - [5.2.2](Changelog#522): Tamed monsters will not follow/tp if in a different dimension and will not *specifically* tp to you if damaged recently.
 - [5.2.3](Changelog#523): Iron Golems and Snow Golems will (mostly) not target tamed monsters and will be unable to damage them (unless the monster is attacking it also).
 - [5.2.3](Changelog#523): A message will appear if any tamed monster dies.
+- [5.2.5](Changelog#525): Tamed entities will no longer target tamed monsters.
+- [5.2.5](Changelog#525): If you attack an entity (excludes naturally tamed entities + tamed monsters), your tamed monsters will also attack (instead of just being attacked).
+- [5.2.5](Changelog#525): If a tamed monster is attacked, it will fight back (excludes yourself).

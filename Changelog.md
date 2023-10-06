@@ -1,3 +1,8 @@
+# 5.2.5
+Some *more* additions I didn't think about for the tameable monsters thing.
+- Tamed entities will no longer target tamed monsters.
+- If you attack an entity (excludes naturally tamed entities + tamed monsters), your tamed monsters will also attack (instead of just *being* attacked).
+- If a tamed monster is attacked, it will fight back (excludes yourself).
 # 5.2.4
 - Fixed *minor* mistake for the tamed monster death message.
 # 5.2.3

@@ -30,3 +30,5 @@
 - [5.2.5](Changelog#525): Tamed entities will no longer target tamed monsters.
 - [5.2.5](Changelog#525): If you attack an entity (excludes naturally tamed entities + tamed monsters), your tamed monsters will also attack (instead of just being attacked).
 - [5.2.5](Changelog#525): If a tamed monster is attacked, it will fight back (excludes yourself).
+- [5.2.6](Changelog#526): If a tamed monster gets attacked, all of your other tamed monsters within a 16 block radius will also fight the entity that attacked.
+- [5.2.6](Changelog#526): Tamed monsters will now only attack an entity that you attacked if it is not tamed at *all* (instead of checking if you're *not* the owner of the entity you hit).

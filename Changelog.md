@@ -1,3 +1,14 @@
+# 5.3.0
+- Removed the Chainsaw weapon as it didn't really serve much of a purpose beyond the no-longer-existing nightmareMode gamerule.
+- Fixed `/hunger [entity] set [number]` and `/hunger [entity] max` not working.
+- the KnifeCooldown, AttackCooldown and EnderStickCooldown ForgeData NBT values are no longer used.
+- The following global variables have been removed (used for the [back](Back) command):
+1. DeathDimension
+2. DeathX
+3. DeathY
+4. DeathZ
+- The "LastDeathLocation" NBT values will be used instead.
+- Added a [clone](Clone) command, letting you copy and entity and the NBT values onto said clone.
 # 5.2.6
 - If a tamed monster gets attacked, all of your other tamed monsters within a 16 block radius will also fight the entity that attacked.
 - Tamed monsters will now only attack an entity that you attacked if it is not tamed at *all* (instead of checking if you're *not* the owner of the entity you hit).

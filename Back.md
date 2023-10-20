@@ -20,3 +20,4 @@
 - [4.2.16](Changelog#4216): Added the `autoconfirm` optional parameter.
 - [4.6.0](Changelog#460): The confirmation GUI for this command now shows the dimension you died at.
 - [4.8.4](Changelog#484): Changed `autoconfirm` to `confirmTP`, additionally making it sync to all worlds.
+- [5.3.0](Changelog#530): This command now uses already-existing NBT values for the death dimension + coords instead of global variables.

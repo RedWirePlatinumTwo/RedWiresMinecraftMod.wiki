@@ -10,3 +10,4 @@
 - [3.12.0](Changelog#3120): Introduced command.
 - [3.13.0](Changelog#3130): Fixed feedback message.
 - [5.0.0](Changelog#500): Revamped command, adding a few extra parameters.
+- [5.3.0](Changelog#530): Fixed bug where 2/3 of the command didn't work because I didn't playtest it.

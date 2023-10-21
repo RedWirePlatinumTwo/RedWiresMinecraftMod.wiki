@@ -1,7 +1,7 @@
 # 5.3.0
 - Removed the Chainsaw weapon as it didn't really serve much of a purpose beyond the no-longer-existing nightmareMode gamerule.
 - Fixed `/hunger [entity] set [number]` and `/hunger [entity] max` not working.
-- the KnifeCooldown, AttackCooldown and EnderStickCooldown NBT values within ForgeData are no longer used.
+- The KnifeCooldown, AttackCooldown and EnderStickCooldown NBT values within ForgeData are no longer used.
 - The following global variables have been removed (used for the [back](Back) command):
 1. DeathDimension
 2. DeathX

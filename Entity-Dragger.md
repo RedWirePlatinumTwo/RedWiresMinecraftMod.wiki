@@ -14,3 +14,4 @@
 - [4.3.0](Changelog#430): Fixed bug where killing an entity with the item will make players unable to drag another entity.
 - [4.7.0](Changelog#470): Reverted 4.3.0.
 - [4.7.0](Changelog#470): Entities being dragged because of this item will stop being dragged if a player no longer has this item in their main hand.
+- [5.3.1](Changelog#531): Entities will no longer take suffocation damage while being dragged.

@@ -1,3 +1,6 @@
+# 5.3.1
+- Dragging entities around with the [Entity Dragger](Entity-Dragger) no longer makes it deal suffocation damage.
+- The death message for tamed monsters will now include custom item names.
 # 5.3.0
 - Removed the Chainsaw weapon as it didn't really serve much of a purpose beyond the no-longer-existing nightmareMode gamerule.
 - Fixed `/hunger [entity] set [number]` and `/hunger [entity] max` not working.

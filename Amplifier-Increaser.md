@@ -10,3 +10,4 @@
 # Change History
 - [2.16.0](Changelog#2160): Introduced effect. 
 - [3.3.3](Changelog#333): This effect now applies to [Uno Reverse](Uno-Reverse).
+[5.4.0](Changelog#540): Improved the effect (and by that, I mean I no longer have to manually list out every single effect, instead this simply just adds +1 amplifier to all applied effects, whether or not it actually does anything).

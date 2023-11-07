@@ -17,3 +17,4 @@
 - [4.2.0](Changelog#420): Reverted 2.16.3 due to the game sometime crashing.
 - [4.2.0](Changelog#420): Reduced potion durations by 5s.
 - [4.5.0](Changelog#450): Changed brewing recipe to Auto-Bridger and Seizure potion.
+- [5.4.0](Changelog#540): Fixed bug where this effect removes [Debuff Immunity](Debuff-Immunity) instead of itself when an entity reaches the maximum block height.

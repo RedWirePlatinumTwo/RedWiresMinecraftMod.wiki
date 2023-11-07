@@ -34,6 +34,7 @@ Obligatory x.x.1 patch *sigh*
 2. DeathX
 3. DeathY
 4. DeathZ
+5. HasDied
 - The "LastDeathLocation" NBT values will be used instead.
 - Added a [clone](Clone) command, letting you copy and entity and the NBT values onto said clone.
 # 5.2.6

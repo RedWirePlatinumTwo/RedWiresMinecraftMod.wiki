@@ -1,5 +1,5 @@
 # Description
-- Allows you to tame all monsters (except for creepers) when enabled. The items needed to tame said monster *mostly* correspond with the item(s) they drop on death, but the list of entities/items are as such:
+- Allows you to tame all monsters (except for slimes + magma cubes) when enabled. The items needed to tame said monster *mostly* correspond with the item(s) they drop on death, but the list of entities/items are as such:
 ----
 - Zombie/Zombie Horse/Zombie Villager/Husk/Drowned - Rotten Flesh
 - Skeleton/Skeleton Horse/Wither Skeleton/Stray - Bone
@@ -11,8 +11,7 @@
 - Illusioner/Ravager/Evoker/Pillager - Emerald
 - Ghast - Ghast Tear
 - Hoglin/Zoglin - Raw Porkchop
-- Slime - Slimeball
-- Magma Cube - Magma Cream
+- Creeper - Gunpowder
 - Phantom - Phantom Membrane
 - Piglin/Piglin Brute/Zombified Piglin - Gold Ingot
 - Shulker - Shulker Shell

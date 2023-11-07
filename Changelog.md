@@ -12,6 +12,8 @@
 - Added shitpost gamerule [deathButFunny](deathButFunny), which takes [Flowey's death in the Undertale Genocide Package](https://www.youtube.com/watch?v=JfyXB2JHkoM&t=62) and turns it into an absolute joke because.. uhh.. funny.
 - Added gamerule [damageGoBrr](damageGoBrr). When enabled, Sets the `Attack Speed` attribute for all entities to max, *but* removes I-Frames as well.
 - Further improved [Paint bucket](Paint-Bucket) block-replacing so that all replaced blocks copy *all* their properties onto new blocks instead of just the direction.
+- Slightly improved [multicommand](multicommand).
+- Slightly improved [Entity Provoker](Entity-Provoker) entity-selecting.
 # 5.3.1
 - Dragging entities around with the [Entity Dragger](Entity-Dragger) no longer makes it deal suffocation damage.
 - The death message for tamed monsters will now include custom item names.

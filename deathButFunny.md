@@ -5,3 +5,4 @@
 # Change History
 - [5.4.0](Changelog#540): Introduced gamerule.
 - [5.4.1](Changelog#541): Creepers will no longer detonate themselves during the funny death phase.
+- [5.4.2](Changelog#542): This gamerule no longer applies to the Ender Dragon.

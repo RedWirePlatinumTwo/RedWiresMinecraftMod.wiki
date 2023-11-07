@@ -1,6 +1,6 @@
 # Description
 - So basically, when this is enabled it takes [Flowey's death in the Undertale Genocide Package](https://www.youtube.com/watch?v=JfyXB2JHkoM&t=62) and turns it into an absolute joke. This is originally a shitpost roblox exploit script I made, but I re-made it for my mod since roblox exploiting is dead (kinda hope it stays that way ngl). What this actually does is play the flowey audio, disables AI for the entities, and then "kills" it like 7 more times while spawning red carpets that cannot be picked up (fake blood).
-- **Warning:** Slimes/Magma cubes cannot be (initially) spawned with No AI when this is enabled. I have this set to turn off on spawn because if a larger slime is killed, the smaller slimes will also spawn in with no AI
+- **Warning:** Slimes/Magma cubes cannot be (initially) spawned with No AI when this is enabled. I have this set to turn off on spawn because if a larger slime is killed, the smaller slimes will also spawn in with no AI.
 - I am also aware that when a player dies in survival, they'll have to wait until they "fully" die to actually respawn. However, I am not fixing this because I find it funny.
 # Change History
 - [5.4.0](Changelog#540): Introduced gamerule.

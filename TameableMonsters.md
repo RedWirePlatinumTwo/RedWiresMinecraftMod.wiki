@@ -32,3 +32,4 @@
 - [5.2.6](Changelog#526): If a tamed monster gets attacked, all of your other tamed monsters within a 16 block radius will also fight the entity that attacked.
 - [5.2.6](Changelog#526): Tamed monsters will now only attack an entity that you attacked if it is not tamed at *all* (instead of checking if you're *not* the owner of the entity you hit).
 - [5.3.1](Changelog#531): The death message for tamed monsters now includes custom item names.
+- [5.4.0](Changelog#540): Creepers can now be tamed, but Slimes and Magma Cubes can no longer be tamed.

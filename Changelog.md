@@ -1,3 +1,6 @@
+# 5.4.1
+Obligatory x.x.1 patch *sigh*
+- Creepers will no longer explode out of spite when doing the "custom" death (if [deathButFunny](deathButFunny) is enabled).
 # 5.4.0
 - Improved the following effects: [debuff immunity](debuff-immunity), [buff immunity](buff-immunity), [amplifier increaser](amplifier-increaser), [time reversing](time-reversing).
 - Creepers can now be tamed with [tameableMonsters](tameableMonsters), *but* Slimes and Magma cubes can no longer be tamed (until I figure out how to pass on ForgeData onto smaller slimes). Creepers will not receive Speed or Strength because if they explode, the effects will linger.

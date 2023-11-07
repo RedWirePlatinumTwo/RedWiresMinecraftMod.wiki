@@ -14,3 +14,4 @@
 - [4.3.2](Changelog#432): This effect now removes [Hero of the Village](https://minecraft.fandom.com/wiki/Hero_of_the_Village).
 - [4.8.1](Changelog#481): Effect is no longer instant + Increased potion time to 15s.
 - [4.8.2](Changelog#482): This effect now removes [Invincibility](Invincibility).
+[5.4.0](Changelog#540): Improved the effect (and by that, I mean I no longer have to manually list out every positive effect for this effect, instead I changed it to detect all negative applied effects and remove it).

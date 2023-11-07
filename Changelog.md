@@ -8,7 +8,7 @@
 - Damage taking with the [Agony](Agony) effect will use the same damage source when repeating damage instead of using `mob_attack` damage source.
 - Increased [P.I.G.](Potion-Item-Generator) item generation time from 1s -> 5s.
 - Added an [IFrame-Removing](IFrame-Remover) effect.
-- Added a [Range Spam](Range-Spam) effect, which makes ranged entities spam whatever projectiles they shoot (Does not apply to Blazes and Ghasts, but *maybe* I'll make it work for them).
+- Added a [Range Spam](Range-Spam) effect, which makes ranged entities spam whatever projectiles they shoot (Does not apply to Blazes and Ghasts, but *maybe* I'll make it work for them in the future).
 - Added shitpost gamerule [deathButFunny](deathButFunny), which takes [Flowey's death in the Undertale Genocide Package](https://www.youtube.com/watch?v=JfyXB2JHkoM&t=62) and turns it into an absolute joke because.. uhh.. funny.
 - Added gamerule [damageGoBrr](damageGoBrr). When enabled, Sets the `Attack Speed` attribute for all entities to max, *but* removes I-Frames as well.
 - Further improved [Paint bucket](Paint-Bucket) block-replacing so that all replaced blocks copy *all* their properties onto new blocks instead of just the direction.

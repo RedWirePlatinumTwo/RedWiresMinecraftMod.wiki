@@ -14,8 +14,8 @@
 - Further improved [Paint bucket](Paint-Bucket) block-replacing so that all replaced blocks copy *all* their properties onto new blocks instead of just the direction.
 - Slightly improved [multicommand](multicommand).
 - Slightly improved [Entity Provoker](Entity-Provoker) entity-selecting.
-- Added [Broken Shield](Broken-Shield), used to brew [IFrame Remover](IFrame-Remover).
-- Added [Glowing Bow](Glowing-Bow), used to brew [Range Spam](Range-Spam).
+- Added [Broken Shield](Brewing-Items#Broken-Shield), used to brew [IFrame Remover](IFrame-Remover).
+- Added [Glowing Bow](Brewing-Items#Glowing-Bow), used to brew [Range Spam](Range-Spam).
 # 5.3.1
 - Dragging entities around with the [Entity Dragger](Entity-Dragger) no longer makes it deal suffocation damage.
 - The death message for tamed monsters will now include custom item names.

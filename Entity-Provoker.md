@@ -15,3 +15,4 @@
 - [4.2.0](Changelog#420): Removed item from the [Market Block](Market-Block).
 - [4.2.8](Changelog#428): Item no longer affects players.
 - [4.8.3](Changelog#483): Revamped item, which now works by right-clicking on two entities.
+- [5.4.0](Changelog#540): Slightly improved entity-selecting.

@@ -24,3 +24,4 @@
 - [3.9.4](Changelog#394): Added a death message for this effect.
 - [3.9.12](Changelog#3912): Modified the death message.
 - [4.7.0](Changelog#470): The effect dialogue is now more accurate to player messages.
+- [5.4.0](Changelog#540): Re-worked effect so it will still work even after leaving and rejoining a world.

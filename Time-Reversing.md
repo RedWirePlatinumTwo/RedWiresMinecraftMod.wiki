@@ -16,3 +16,4 @@
 - [4.2.0](Changelog#420): This effect no longer reverses the time of [Death Countdown](Death-Countdown).
 - [4.3.2](Changelog#432): Reverted 2.15.1 and 4.2.0.
 - [4.8.1](Changelog#481): This effect now reverses [Horny](Horny), [Universal Hatred](Universal-Hatred), and [Invincibility](Invincibility).
+- [5.4.0](Changelog#540): Improved the effect.

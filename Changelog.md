@@ -1,6 +1,6 @@
 # 5.4.0
 - Improved the following effects: [debuff immunity](debuff-immunity), [buff immunity](buff-immunity), [amplifier increaser](amplifier-increaser), [time reversing](time-reversing).
-- Creepers can now be tamed with [tameableMonsters](tameableMonsters), *but* Slimes and Magma cubes can no longer be tamed (until I figure out how to pass on ForgeData onto smaller slimes) Creepers will not receive Speed or Strength because if they explode, the effects will linger.
+- Creepers can now be tamed with [tameableMonsters](tameableMonsters), *but* Slimes and Magma cubes can no longer be tamed (until I figure out how to pass on ForgeData onto smaller slimes). Creepers will not receive Speed or Strength because if they explode, the effects will linger.
 - Removed the following commands: canbuild, setforgedata.
 - Re-worked the [grenade entity](grenade-entity) so leaving & rejoining a world no longer prevents grenades from exploding.
 - Re-worked the [NFT](NFT) effect so it can no longer be avoided by leaving + rejoining the world.

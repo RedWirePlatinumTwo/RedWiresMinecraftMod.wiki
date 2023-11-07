@@ -16,7 +16,7 @@
 - Slightly improved [Entity Provoker](Entity-Provoker) entity-selecting.
 - Added [Broken Shield](Brewing-Items#Broken-Shield), used to brew [IFrame Remover](IFrame-Remover).
 - Added [Glowing Bow](Brewing-Items#Glowing-Bow), used to brew [Range Spam](Range-Spam).
-- Added [setenchantmentlevel](setenchantmentlevel), allowing you to easily modify the levels of a specific enchantment (or all of them).
+- Added [setenchantmentlevel](setenchantmentlevel), allowing you to easily modify the levels of a specific enchantment (or all of them) of the item in your main-hand.
 # 5.3.1
 - Dragging entities around with the [Entity Dragger](Entity-Dragger) no longer makes it deal suffocation damage.
 - The death message for tamed monsters will now include custom item names.

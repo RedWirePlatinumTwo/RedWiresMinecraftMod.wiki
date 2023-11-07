@@ -20,3 +20,9 @@
 # Angry Emoji
 ![angri upscaled](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/d827589e-8e04-4927-aedb-f5df6f94c9b4)
 - Used to brew [Universal Hatred](Universal-Hatred)
+# Broken Shield
+![broken shield upscaled](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/289c7362-1fdb-470d-a10f-8b5fb1551f1f)
+- Used to brew [IFrame Remover](IFrame-Remover)
+# Glowing Bow
+![glowing bow upscaled](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/1f1cf69b-1aa0-4583-9589-39d9affdae48)
+- Used to brew [Range Spam](Range-Spam)

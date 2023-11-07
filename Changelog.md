@@ -1,3 +1,16 @@
+# 5.4.0
+- Improved the following effects: [debuff immunity](debuff-immunity), [buff immunity](buff-immunity), [amplifier increaser](amplifier-increaser), [time reversing](time-reversing).
+- Creepers can now be tamed with [tameableMonsters](tameableMonsters), *but* Slimes and Magma cubes can no longer be tamed (until I figure out how to pass on ForgeData onto smaller slimes).
+- Removed the following commands: canbuild, setforgedata.
+- Re-worked the [grenade entity](grenade-entity) so leaving & rejoining a world no longer prevents grenades from exploding.
+- Fixed "bug" where the NFT effect can be avoided by leaving + rejoining the world.
+- Fixed slight bug where [Cranking 90s](Cranking-90s) will remove the [Debuff Immunity](Debuff-Immunity) effect instead of itself when an entity reaches max block height.
+- Damage taking with the [Agony](Agony) effect will use the same damage source when repeating damage instead of using `mob_attack` damage source.
+- Increased [P.I.G.](Potion-Item-Generator) item generation time from 1s -> 5s.
+- Added an [IFrame-Removing](IFrame-Remover) effect.
+- Added a [Range Spam](Range-Spam) effect, which makes ranged entities spam whatever projectiles they shoot (Does not apply to Blazes and Ghasts, but *maybe* I'll make it work for them).
+- Added shitpost gamerule [deathButFunny](deathButFunny), which takes [Flowey's death in the Undertale Genocide Package](https://www.youtube.com/watch?v=JfyXB2JHkoM&t=62) and turns it into an absolute joke because.. uhh.. funny.
+- Added gamerule [damageGo
 # 5.3.1
 - Dragging entities around with the [Entity Dragger](Entity-Dragger) no longer makes it deal suffocation damage.
 - The death message for tamed monsters will now include custom item names.

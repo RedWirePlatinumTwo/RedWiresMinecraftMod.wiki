@@ -10,7 +10,7 @@
 - Added an [IFrame-Removing](IFrame-Remover) effect.
 - Added a [Range Spam](Range-Spam) effect, which makes ranged entities spam whatever projectiles they shoot (Does not apply to Blazes and Ghasts, but *maybe* I'll make it work for them).
 - Added shitpost gamerule [deathButFunny](deathButFunny), which takes [Flowey's death in the Undertale Genocide Package](https://www.youtube.com/watch?v=JfyXB2JHkoM&t=62) and turns it into an absolute joke because.. uhh.. funny.
-- Added gamerule [damageGo
+- Added gamerule [damageGoBrr](damageGoBrr). When enabled, Sets the `Attack Speed` attribute for all entities to max, *but* removes I-Frames as well.
 # 5.3.1
 - Dragging entities around with the [Entity Dragger](Entity-Dragger) no longer makes it deal suffocation damage.
 - The death message for tamed monsters will now include custom item names.

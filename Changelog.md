@@ -3,7 +3,7 @@
 - Creepers can now be tamed with [tameableMonsters](tameableMonsters), *but* Slimes and Magma cubes can no longer be tamed (until I figure out how to pass on ForgeData onto smaller slimes).
 - Removed the following commands: canbuild, setforgedata.
 - Re-worked the [grenade entity](grenade-entity) so leaving & rejoining a world no longer prevents grenades from exploding.
-- Re-worked [NFT](NFT) effect so it can no longer be avoided by leaving + rejoining the world.
+- Re-worked the [NFT](NFT) effect so it can no longer be avoided by leaving + rejoining the world.
 - Fixed slight bug where [Cranking 90s](Cranking-90s) will remove the [Debuff Immunity](Debuff-Immunity) effect instead of itself when an entity reaches max block height.
 - Damage taking with the [Agony](Agony) effect will use the same damage source when repeating damage instead of using `mob_attack` damage source.
 - Increased [P.I.G.](Potion-Item-Generator) item generation time from 1s -> 5s.

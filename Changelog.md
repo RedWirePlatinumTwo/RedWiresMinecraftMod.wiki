@@ -1,3 +1,5 @@
+# 5.4.2
+- [deathButFunny](deathButFunny) no longer applies to the Ender Dragon.
 # 5.4.1
 Obligatory x.x.1 patch *sigh*
 - Creepers will no longer explode out of spite when doing the "custom" death (if [deathButFunny](deathButFunny) is enabled).

@@ -12,3 +12,4 @@
 - [4.3.0](Changelog#430): Decreased max health from 99 -> 1.
 - [4.5.1](Changelog#451): Increased max health from 1 -> 5.
 - [4.5.1](Changelog#451): This entity is no longer immune to fire, lightning, player attacks, arrows, falling anvils, explosions, and [Tridents](https://minecraft.fandom.com/wiki/Trident).
+- [5.4.0](Changelog#540): The grenade entity now uses an "ExplodeTime" number variable in ForgeData for the explosion countdown.

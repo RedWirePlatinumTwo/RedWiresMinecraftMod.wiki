@@ -8,7 +8,7 @@
 # What is this mod about?
 - Nothing.. really. I guess you could call this a quality-of-life mod with a side of shitposting.
 # How was this mod made?
-- This mod was made in [MCreator](https://mcreator.net/).
+- This mod was made with [MCreator](https://mcreator.net/).
 # What if I encounter a bug/glitch?
 Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues please and ty.
 ***

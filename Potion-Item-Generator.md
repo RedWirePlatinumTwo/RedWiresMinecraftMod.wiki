@@ -13,6 +13,8 @@
 - Max Stack Size: 64
 - Hardness: 1
 - Blast Resistance: 10
+- Item Generation Time: 5s
 # Change History
 - [5.0.0](Changelog#500): Introduced block.
 - [5.0.1](Changelog#501): Changed one of the side textures for this block.
+- [5.4.0](Changelog#540): Increased item generation time from 1s -> 5s.

@@ -1,3 +1,5 @@
+# 5.4.4
+- Added a slight delay for [deathButFunny](deathButFunny) when an entity is killed so its more obvious what entity is dying + improved fake blood/red carpet spawning.
 # 5.4.3
 - [Fragility](Fragility) bonus damage will now use the same damage source instead of defaulting to `mob_attack`.
 # 5.4.2

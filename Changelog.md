@@ -1,3 +1,5 @@
+# 5.4.3
+- [Fragility](Fragility) bonus damage will now use the same damage source instead of defaulting to `mob_attack`.
 # 5.4.2
 - [deathButFunny](deathButFunny) no longer applies to the Ender Dragon.
 # 5.4.1

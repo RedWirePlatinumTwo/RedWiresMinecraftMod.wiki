@@ -1,3 +1,7 @@
+# 5.4.6
+I think I accidentally deleted the [cooked egg](cooked-egg) and [cooked cactus](cooked-cactus) smelting recipes when I purged the wood fuel modifiers a long time ago and never noticed?? uuuUURRRRRRRRRRRRRGH-
+- Re-added the [Cooked Egg](Cooked-Egg) and [Cooked Cactus](Cooked-Cactus) furnace smelting recipes.
+- Moved [Glowing Bow](Brewing-Items#Glowing-Bow) and [Broken Shield](Brewing-Items#Broken-Shield) to the Brewing creative category.
 # 5.4.5
 - Dying with [keepPoints](keepPoints) disabled also effects the multiplier price because I.. never thought about resetting it.
 # 5.4.4

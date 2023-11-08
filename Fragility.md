@@ -17,3 +17,4 @@
 - [3.13.9](Changelog#3139): *Actually* fixed issue where extra damage would bypass armor.
 - [4.3.1](Changelog#431): Added a death message if someone dies from another entity while having this effect applied.
 - [4.8.3](Changelog#483): Armor reduction is now accurate and not manually calculated.
+- [5.4.3](Changelog#543): Bonus damage from this effect will now use the same damage source instead of defaulting to `mob_attack`.

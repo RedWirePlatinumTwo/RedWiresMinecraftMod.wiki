@@ -1,3 +1,5 @@
+# 5.4.5
+- Dying with [keepPoints](keepPoints) disabled also effects the multiplier price because I.. never thought about resetting it.
 # 5.4.4
 - Added a slight delay for [deathButFunny](deathButFunny) when an entity is killed so its more obvious what entity is dying + improved fake blood/red carpet spawning.
 # 5.4.3

@@ -1,3 +1,5 @@
+# 5.4.8
+- Applied Glowing for 4s for dying entities for the [deathButFunny](deathButFunny) gamerule (instead of waiting 1 tick to intentionally show the death animation thingy).
 # 5.4.7
 - Although I no longer support nightmareMode, the concept of having all hostile entities (*not* neutrals) constantly target you kind of seems like an interesting idea, so I changed [insanityMode](insanityMode) to be exactly that instead of applying [Fragility](Fragility) at max level.
 # 5.4.6

@@ -6,7 +6,6 @@
 ![debuff immunity recipe](https://user-images.githubusercontent.com/85127483/201565031-aea90d66-6048-4ddc-8a3a-fd7f092478c8.png)
 # Description
 - Removes all debuffs from you. Instant effect potions will still affect you, such as [Instant Damage](https://minecraft.fandom.com/wiki/Instant_Damage).
-- Will not remove [Fragility](Fragility) if [insanityMode](insanityMode) is enabled.
 # Change History
 - [1.13.0](Changelog#1130): Introduced effect.
 - [2.8.0](Changelog#280): This effect now removes the [Seizure](Seizure) effect.

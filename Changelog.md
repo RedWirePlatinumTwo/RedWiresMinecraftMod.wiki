@@ -1,3 +1,5 @@
+# 5.4.7
+- Although I no longer support nightmareMode, the concept of having all hostile entities (*not* neutrals) constantly target you kind of seems like an interesting idea, so I changed [insanityMode](insanityMode) to be exactly that instead of applying [Fragility](Fragility) at max level.
 # 5.4.6
 I think I accidentally deleted the [cooked egg](cooked-egg) and [cooked cactus](cooked-cactus) smelting recipes when I purged the wood fuel modifiers a long time ago and never noticed?? uuuUURRRRRRRRRRRRRGH-
 - Re-added the [Cooked Egg](Cooked-Egg) and [Cooked Cactus](Cooked-Cactus) furnace smelting recipes.

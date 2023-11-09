@@ -6,3 +6,4 @@
 - [5.4.0](Changelog#540): Introduced gamerule.
 - [5.4.1](Changelog#541): Creepers will no longer detonate themselves during the funny death phase.
 - [5.4.2](Changelog#542): This gamerule no longer applies to the Ender Dragon.
+- [5.4.8](Changelog#548): Entities about to do the funny:tm: death will have the Glowing effect for 4s before getting damaged.

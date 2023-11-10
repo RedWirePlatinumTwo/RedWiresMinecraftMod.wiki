@@ -7,3 +7,4 @@
 - Requires cheats: yes.
 # Change History
 - [5.4.0](Changelog#540): Introduced command.
+- [5.4.9](Changelog#549): Slightly changed `[enchantmentid]` so that the string id no longer needs to be quoted.

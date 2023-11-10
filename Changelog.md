@@ -1,6 +1,6 @@
 # 5.4.9
 - Improved enchantment buying from the [Market Block](Market-Block). Additionally, the `minecraft:` namespace is no longer required when typing out enchantment ids.
-- Slightly changed [setenchantmentlevels](setenchantmentlevels) so that the enchantment id doesn't need to be quoted.
+- Slightly changed [setenchantmentlevel](setenchantmentlevel) so that the enchantment id doesn't need to be quoted.
 # 5.4.8
 - Applied Glowing for 4s for dying entities for the [deathButFunny](deathButFunny) gamerule (instead of waiting 1 tick to intentionally show the death animation thingy).
 # 5.4.7

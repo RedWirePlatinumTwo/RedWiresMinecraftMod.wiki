@@ -4,7 +4,7 @@
 ![market menu gui](https://user-images.githubusercontent.com/85127483/202040986-016a9b0a-8cc5-4b2e-8b42-1527ffcd6521.png)
 ![shop gui](https://user-images.githubusercontent.com/85127483/224532990-76ab24a9-1268-47ee-aa61-30004e099d7b.png)
 ![multiplier gui](https://user-images.githubusercontent.com/85127483/224524507-ae2fa625-570a-44b5-a25d-90b6a6b4a19f.png)
-![level gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/27a7990d-993c-4954-bc38-f43170219151)
+![level gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/8bed712e-5469-4976-bffe-5cf60319fa9b)
 ![enchantment buy gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/a124ae4f-0ea4-4cf1-8d26-a876cbebc2e2)
 ![donation gui](https://user-images.githubusercontent.com/85127483/224524554-33060189-b2b2-43ca-9859-88eac84e9223.png)
 ![market cheat gui](https://user-images.githubusercontent.com/85127483/224524526-1d074aaf-9e83-4b6c-bc69-c7cfdc49d20c.png)
@@ -111,3 +111,4 @@
 - [4.8.4](Changelog#484): Increased Unluck price gouge from 15% -> 40% per level.
 - [4.8.4](Changelog#484): Netherite Ingots and Blocks can now be purchased again _BUT_ you have to have an netherite ingot in your inventory to unlock it.
 - [4.8.10](Changelog#4810): The enchantment-buying and level-buying prices are now effected by the Luck and Unluck effects.
+- [5.4.9](Changelog#549): Improved enchantment buying. Additionally, the `minecraft:` namespace is no longer required when typing out enchantment ids.

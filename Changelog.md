@@ -1,3 +1,7 @@
+# 5.4.11
+- Further improved enchantment-buying with the following changes:
+1. The enchantment-buying GUI no longer closes when successfully buying an enchantment book as I've resolved enchantment books not appearing when the GUI is still open.
+2. You can now buy an enchantment book with *multiple* enchantments! Enchantments can be separated with a comma (no spaces), example: `sharpness,unbreaking`.
 # 5.4.10
 - Changed the enchantment-buying GUI to auto-close when *also* having inventory space + points to buy an enchantment instead of just typing in a valid enchantment id. (I had it to start closing in v5.4.9 because enchantment books for some reason would not show up until *after* the inventory closes).
 # 5.4.9

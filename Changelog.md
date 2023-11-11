@@ -1,3 +1,5 @@
+# 5.4.10
+- Changed the enchantment-buying GUI to auto-close when *also* having inventory space + points to buy an enchantment instead of just typing in a valid enchantment id. (I had it to start closing in v5.4.9 because enchantment books for some reason would not show up until *after* the inventory closes).
 # 5.4.9
 - Improved enchantment buying from the [Market Block](Market-Block). Additionally, the `minecraft:` namespace is no longer required when typing out enchantment ids.
 - Slightly changed [setenchantmentlevel](setenchantmentlevel) so that the enchantment id doesn't need to be quoted.

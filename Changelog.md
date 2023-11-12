@@ -1,3 +1,5 @@
+# 5.4.13
+- Minor tweaks with entity targeting and having [deathButFunny](deathButFunny) enabled.
 # 5.4.12
 - Slight change to enchantment book buying.
 # 5.4.11

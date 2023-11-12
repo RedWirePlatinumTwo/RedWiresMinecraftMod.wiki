@@ -1,3 +1,5 @@
+# 5.4.12
+- Slight change to enchantment book buying.
 # 5.4.11
 - Further improved enchantment-buying with the following changes:
 1. The enchantment-buying GUI no longer closes when successfully buying an enchantment book as I've resolved enchantment books not appearing when the GUI is still open.

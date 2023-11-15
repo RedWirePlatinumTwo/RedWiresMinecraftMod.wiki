@@ -1,3 +1,6 @@
+# 5.5.1
+- Ranged entities will no longer spam attacks when [fucking dying](deathButFunny) or [Frozen](Frozen).
+- Added a couple other deathButFunny checks.
 # 5.5.0
 - Spaces can now be used when listing enchantments with the [Market Block](Market-Block) (and by that I mean the spaces will be automatically removed from the string LOL)
 - Added [forceeffect](ForceEffect), allowing you to add effects to any entity that is immune to effects (for vanilla mobs, its primarily just the Wither and Ender Dragon).

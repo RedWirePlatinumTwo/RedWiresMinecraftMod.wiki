@@ -1,3 +1,7 @@
+# 5.5.0
+- Spaces can now be used when listing enchantments with the [Market Block](Market-Block) (and by that I mean the spaces will be automatically removed from the string LOL)
+- Added [forceeffect](ForceEffect), allowing you to add effects to any entity that is immune to effects (for vanilla mobs, its primarily just the Wither and Ender Dragon).
+- Added [custompotion](CustomPotion), allowing you to create a normal/splash/lingering potion with a list of effects and potion color.
 # 5.4.13
 - Minor tweaks with entity targeting and having [deathButFunny](deathButFunny) enabled.
 # 5.4.12

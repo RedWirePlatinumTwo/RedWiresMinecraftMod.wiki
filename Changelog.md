@@ -1,5 +1,5 @@
 # 5.5.2
-- Improved both [enchantment-buying](Market-Block) and [custom potion making](CustomPotion). These should now be able to support enchantments + effects from other (forge) mods.
+- Improved both [enchantment-buying](Market-Block), [custompotion](CustomPotion), and [forceeffect](ForceEffect). These should now be able to support enchantments + effects from other (forge) mods.
 - If a potion color is not specified with the [CustomPotion](CustomPotion) command, the effect colors will instead be automatically combined instead of being pink by default.
 # 5.5.1
 - Ranged entities will no longer [spam attacks](Range-Spam) when [fucking dying](deathButFunny) or [Frozen](Frozen).

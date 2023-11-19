@@ -112,3 +112,5 @@
 - [4.8.4](Changelog#484): Netherite Ingots and Blocks can now be purchased again _BUT_ you have to have an netherite ingot in your inventory to unlock it.
 - [4.8.10](Changelog#4810): The enchantment-buying and level-buying prices are now effected by the Luck and Unluck effects.
 - [5.4.9](Changelog#549): Improved enchantment buying. Additionally, the `minecraft:` namespace is no longer required when typing out enchantment ids.
+- [5.5.2](Changelog#552): Further improved enchantment buying, allowing for support for enchantments from other (forge) mods.
+- [5.5.3](Changelog#553): Namespaces are no longer required when buying enchantments.

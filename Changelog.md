@@ -1,3 +1,6 @@
+# 5.5.5
+- Haha, five.
+- Fixed certain background commands not executing when changing gamerules with the `gamerule` command.
 # 5.5.4
 So apparently effects will do little to nothing of what they're supposed to do if given an amplifier of 125-127 with [custompotion](custompotion), so.. i've had to decrease the cap a little further.
 - Decreased [custompotion](custompotion) amplifier cap from 127 -> 124.

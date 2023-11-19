@@ -12,3 +12,5 @@
 - Requires cheats: yes.
 # Change History
 - [5.5.0](Changelog#550): Introduced command.
+- [5.5.3](Changelog#553): Decreased amplifier max number from 255 -> 127. (byte value moment)
+- [5.5.3](Changelog#553): Namespaces for effects are no longer required.

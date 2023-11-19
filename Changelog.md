@@ -2,6 +2,7 @@
 - Namespaces are no longer required with [enchantment-buying](Market-Block), [custompotion](CustomPotion), and [forceeffect](ForceEffect). These may still be needed if 2 mods have an overlapping effect/enchantment name. (ex: `minecraft:speed` + `redwiresmod:speed`).
 - Decreased [custompotion](CustomPotion) amplifier max number to 127 (putting anything higher than 128 defaults to 0 amp).
 - Increased [forceeffect](forceeffect) amp + seconds max number to 2,147,483,647 (Same for [custompotion](custompotion), but only for the seconds).
+- Multiple effects can now be applied with [forceeffect](forceeffect) if separated with commas.
 # 5.5.2
 - Improved [enchantment-buying](Market-Block), [custompotion](CustomPotion), and [forceeffect](ForceEffect). These should now be able to support enchantments + effects from other (forge) mods.
 - If a potion color is not specified with the [CustomPotion](CustomPotion) command, the effect colors will instead be automatically combined instead of being pink by default.

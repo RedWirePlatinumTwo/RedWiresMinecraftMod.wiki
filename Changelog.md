@@ -3,7 +3,7 @@ So apparently effects will do little to nothing of what they're supposed to do i
 - Decreased [custompotion](custompotion) amplifier cap from 127 -> 124.
 # 5.5.3
 - Namespaces are no longer required with [enchantment-buying](Market-Block), [custompotion](CustomPotion), and [forceeffect](ForceEffect). These may still be needed if 2 mods have an overlapping effect/enchantment name. (ex: `minecraft:speed` + `redwiresmod:speed`).
-- Decreased [custompotion](CustomPotion) amplifier cap from 255 -> 127 (putting anything higher than 128 defaults to 0 amp).
+- Decreased [custompotion](CustomPotion) amplifier cap from 255 -> 127 (byte value moment).
 - Increased [forceeffect](forceeffect) amp + seconds cap to 2,147,483,646 (Same for [custompotion](custompotion), but only for the seconds).
 - Multiple effects can now be applied with [forceeffect](forceeffect) if separated with commas.
 # 5.5.2

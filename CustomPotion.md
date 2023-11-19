@@ -15,3 +15,4 @@
 - [5.5.2](Changelog#552): Improved command, allowing effects from other (forge) mods to be used with potions.
 - [5.5.3](Changelog#553): Decreased amplifier max number from 255 -> 127. (byte value moment)
 - [5.5.3](Changelog#553): Namespaces for effects are no longer required.
+- [5.5.4](Changelog#554): Decrased amplifier cap from 127 -> 124.

@@ -5,7 +5,7 @@
 - `[amplifier]` - The amplifier to give to the effect, max 2,147,483,646.
 - `[hideParticles]` - Defines if the potion should hide the potion particles.
 # Description
-- Basically the exact same as `effect give`, except you can also apply effects to entities that are normally immune, such as the Wither or Ender Dragon.
+- Basically the exact same as `effect give`, except you can also apply effects to entities that are normally immune, such as the Wither or Ender Dragon. Additionally, multiple effects can be applied without writing the command multiple times + the amplifier number cap is *much* higher.
 - Requires cheats: yes.
 # Change History
 - [5.5.0](Changelog#550): Introduced command.

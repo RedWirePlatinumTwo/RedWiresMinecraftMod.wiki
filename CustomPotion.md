@@ -3,7 +3,7 @@
 - `[effects]` - The effect(s) to add to the potion. Can be multiple if separated by a comma (ex: `strength,speed`).
 # Optional Parameters
 - `[seconds/infinite]` - Defines the time to give the effect(s). Default is 30s.
-- `[amplifier]` - The amplifier to give to the effect(s).
+- `[amplifier]` - The amplifier to give to the effect(s), max 127.
 - `[showParticles]` - Defines if the potion should show the potion particles when applied.
 - `[customName]` - Simply gives the potion a name, works the same way as re-naming something with an Anvil.
 - `[r]` `[g]` `[b]` - Changes the potion color to the given RGB values.

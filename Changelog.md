@@ -1,3 +1,7 @@
+# 5.5.6
+- [CustomPotion](CustomPotion) auto color-picking is now accurate to how the game does it rather than trying to make a formula myself.
+- [Invincibility](Invincibility) will no longer prevent [the funny death](deathButFunny) from happening (blocking damage).
+- Changed damage source that gets blocked when [the funny death](deathButFunny) occurs from `generic` to `generic_kill`.
 # 5.5.5
 Haha, five.
 - Fixed certain background commands not executing when changing gamerules with the `gamerule` command.
@@ -9,6 +13,7 @@ So apparently effects will do little to nothing of what they're supposed to do i
 - Decreased [custompotion](CustomPotion) amplifier cap from 255 -> 127 (byte value moment).
 - Increased [forceeffect](forceeffect) amp + seconds cap to 2,147,483,646 (Same for [custompotion](custompotion), but only for the seconds).
 - Multiple effects can now be applied with [forceeffect](forceeffect) if separated with commas.
+- Changed registry id of [IFrame Remover](IFrame-Remover) to `redwiresmod:iframe_remover`.
 # 5.5.2
 - Improved [enchantment-buying](Market-Block), [custompotion](CustomPotion), and [forceeffect](ForceEffect). These should now be able to support enchantments + effects from other (forge) mods.
 - If a potion color is not specified with the [CustomPotion](CustomPotion) command, the effect colors will instead be automatically combined instead of being pink by default.

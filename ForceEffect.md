@@ -9,5 +9,6 @@
 - Requires cheats: yes.
 # Change History
 - [5.5.0](Changelog#550): Introduced command.
+- [5.5.2](Changelog#552): Improved command, allowing effects from other (forge) mods to be force-applied.
 - [5.5.3](Changelog#553): Namespaces are no longer required when writing effects.
 - [5.5.3](Changelog#553): Multiple effects can now be force-applied.

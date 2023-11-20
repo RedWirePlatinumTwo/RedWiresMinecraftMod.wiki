@@ -1,7 +1,7 @@
 # 5.5.6
 - [CustomPotion](CustomPotion) auto color-picking is now accurate to how the game does it rather than trying to make a formula myself.
 - [Invincibility](Invincibility) will no longer prevent [the funny death](deathButFunny) from happening (blocking damage).
-- Changed damage source that gets blocked when [the funny death](deathButFunny) occurs from `generic` to `generic_kill`.
+- Changed the only damage source that *doesn't* get blocked when [the funny death](deathButFunny) occurs from `generic` to `generic_kill`.
 # 5.5.5
 Haha, five.
 - Fixed certain background commands not executing when changing gamerules with the `gamerule` command.

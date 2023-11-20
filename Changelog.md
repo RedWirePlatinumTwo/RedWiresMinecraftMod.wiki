@@ -1,3 +1,5 @@
+# 5.5.8
+- Improved [imFuckingPissedMode](imFuckingPissedMode) just because I felt like it.
 # 5.5.7
 - You can no longer put multiple of the same effect in a potion with [CustomPotion](CustomPotion).
 # 5.5.6

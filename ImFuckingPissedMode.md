@@ -1,11 +1,10 @@
 # Description
-- If enabled, applies the following effects to you:
+- If enabled, applies the following effects at an infinite time to you:
 * [Strength](https://minecraft.wiki/w/Strength) 2,147,483,646
 * [Haste](https://minecraft.wiki/w/Haste) 2,147,483,646
 * [Speed](https://minecraft.wiki/w/Speed) 5
 * [Debuff Immunity](Debuff-Immunity)
 * [Invincibility](Invincibility)
-* [Time Reversing](Time-Reversing)
 * [Regeneration](https://minecraft.wiki/w/Regeneration) 2,147,483,646
 * [Invincibility](Invincibility)
 * [Uno Reverse](Uno-Reverse)

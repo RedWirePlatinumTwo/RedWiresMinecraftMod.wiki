@@ -14,3 +14,4 @@
 - [2.15.1](Changelog#2151): The effects obtained from this gamerule re-apply when you respawn.
 - [2.15.1](Changelog#2151): You will additionally get the [Time Reversing](Time-Reversing) effect.
 - [4.8.0](Changelog#480): Swapped Resistance and [Flying](Flying) for [Invincibility](Invincibility).
+- [5.5.8](Changelog#558): Improved gamemode just because :3

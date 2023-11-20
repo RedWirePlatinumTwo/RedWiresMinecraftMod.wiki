@@ -1,3 +1,5 @@
+# 5.5.7
+- You can no longer put multiple of the same effect in a potion with [CustomPotion](CustomPotion).
 # 5.5.6
 - [CustomPotion](CustomPotion) auto color-picking is now accurate to how the game does it rather than trying to make a formula myself.
 - [Invincibility](Invincibility) will no longer prevent [the funny death](deathButFunny) from happening (blocking damage).

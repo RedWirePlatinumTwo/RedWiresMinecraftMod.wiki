@@ -1,3 +1,10 @@
+# 5.6.0
+Felt a little silly when making this update
+- Dimensions for [saved positions](pos) will no longer auto-update to the dimension string id.
+- Added a `RedWiresMod.jar` file check when downloading the mod with the [redsmod](redsmod) command.
+- Added gamerule [passiveAggressiveness](PassiveAggressiveness). If enabled, Passive entities will now fight back by shooting arrows at whoever attacks them every 2s.
+- Added a stronger potion variant of [Range Spam](Range-Spam) (amplifiers had always had an influence on this effect, I just forgot to add a stronger range spam potion).
+- Added gamerule [totalChaos](totalChaos), where - if enabled - all the entities gain [Universal Hatred](Universal-Hatred) except for players for no reason.
 # 5.5.8
 - Improved [imFuckingPissedMode](imFuckingPissedMode) just because I felt like it.
 # 5.5.7

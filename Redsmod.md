@@ -9,3 +9,4 @@
 # Changelog
 - [5.1.0](Changelog#510): Introduced command.
 - [5.1.1](Changelog#511): Increased timeout from 5s -> 10s.
+- [5.6.0](Changelog#560): Added a `RedWiresMod.jar` file check for downloading.

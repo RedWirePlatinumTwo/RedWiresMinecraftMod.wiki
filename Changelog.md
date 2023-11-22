@@ -1,3 +1,6 @@
+# 5.6.1
+- Improved passive entity targeting-related stuff for [passiveAggressiveness](passiveAggressiveness).
+- Added warning text in the description for [totalChaos](totalChaos).
 # 5.6.0
 Felt a little silly when making this update
 - Dimensions for [saved positions](pos) will no longer auto-update to the dimension string id.

@@ -1,6 +1,7 @@
 # 5.6.3
 - Passive entities will no longer set to their attack targets to players in creative mode.
 - If more than one entity has [Universal Hatred](Universal-Hatred), other entities will now target the nearest entity with the effect.
+- Passive entities will (once again) only sprint towards targeted entities when shooting instead of constantly sprinting towards them (makes passive entities more likely to live).
 # 5.6.2
 - Ocelots, Cats, Wolves, and Foxes no longer shoot arrows when [passiveAggressiveness](passiveAggressiveness) is enabled.
 - Zombie Villagers will have AI turned on automatically when spawned if [deathButFunny](deathButFunny) is enabled (if a villager dies by a zombie and turns into a zombie villager, the zombie villager would've had no AI).

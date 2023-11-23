@@ -1,4 +1,7 @@
 # Description
-- If enabled, passive entities will now shoot arrows at whoever is attacking them every 2 seconds, sprinting towards them when shooting.
+- If enabled, passive entities will now shoot arrows at whoever is attacking them every 2 seconds, sprinting towards them when shooting. Passive entities can also automatically target any other entity targeting them within 100 blocks.
 # Change History
 - [5.6.0](Changelog#560): Introduced gamerule.
+- [5.6.1](Changelog#561): Improved targeting-related stuff.
+- [5.6.2](Changelog#562): Ocelots, Cats, Wolves, and Foxes no longer shoot arrows when this gamerule is enabled.
+- [5.6.3](Changelog#563): Passive entities will no longer set to their attack targets to players in creative mode.

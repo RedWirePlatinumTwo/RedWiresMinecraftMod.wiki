@@ -1,3 +1,6 @@
+# 5.6.2
+- Ocelots, Cats, Wolves, and Foxes no longer shoot arrows when [passiveAggressiveness](passiveAggressiveness) is enabled.
+- Zombie Villagers will have AI turned on automatically when spawned if [deathButFunny](deathButFunny) is enabled (if a villager dies by a zombie and turns into a zombie villager, the zombie villager would've had no AI).
 # 5.6.1
 - Improved passive entity targeting-related stuff for [passiveAggressiveness](passiveAggressiveness).
 - Added warning text in the description for [totalChaos](totalChaos).

@@ -14,4 +14,4 @@ Report it on https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/issues p
 ***
 For info on items, see the page list.
 
-Fort the list of changes (since I recently accidentally deleted the table of contents and made each content its own page), go [here](Changelog).
+For the list of changes/changelog, go [here](Changelog).

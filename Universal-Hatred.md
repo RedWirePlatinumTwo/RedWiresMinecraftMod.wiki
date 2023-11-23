@@ -11,3 +11,5 @@
 - [4.8.3](Changelog#483): Entities will stop attacking if they're targeting an already-dead entity due to this effect.
 - [4.8.3](Changelog#483): This effect will immediately be removed if applied to a player in creative mode.
 - [5.0.0](Changelog#500): Added a recipe for this effect.
+- [5.6.2](Changelog#562): Slightly improved effect.
+- [5.6.3](Changelog#563): If multiple entities have this effect applied, other entities will now target the nearest entity with this effect.

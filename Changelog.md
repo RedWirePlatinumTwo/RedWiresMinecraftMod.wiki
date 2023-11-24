@@ -1,3 +1,6 @@
+# 5.6.4
+- Setting an entities health to 0 with the [Health](Health) command will now trigger the `LivingDeathEvent` event.
+- Removed the warning from [totalChaos](totalChaos) as it appears the Universal Hatred change in 5.6.3 fixed the lag for normal worlds.
 # 5.6.3
 - Passive entities will no longer set to their attack targets to players in creative mode.
 - If more than one entity has [Universal Hatred](Universal-Hatred), other entities will now target the nearest entity with the effect.

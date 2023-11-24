@@ -1,5 +1,5 @@
 # Description
-- If enabled, passive entities will now shoot arrows at whoever is attacking them every 2 seconds, sprinting towards them when shooting. Passive entities can also automatically target any other entity targeting them within 100 blocks.
+- If enabled, passive entities will now shoot arrows that deal 3 damage (2 for players, apparently) at whoever is attacking them every 2 seconds, sprinting towards them when shooting. Passive entities can also automatically target any other entity targeting them within 100 blocks.
 # Change History
 - [5.6.0](Changelog#560): Introduced gamerule.
 - [5.6.1](Changelog#561): Improved targeting-related stuff.

@@ -10,3 +10,4 @@
 - [3.8.0](Changelog#380): Introduced command.
 - [4.5.1](Changelog#451): You can now kill entities with this command and have it count as a death.
 - [5.0.0](Changelog#500): Revamped command, adding a few extra parameters.
+- [5.6.4](Changelog#564): Setting an entities health to 0 with this command will now manually trigger the `LivingDeathEvent` event.

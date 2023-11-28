@@ -1,3 +1,8 @@
+# 5.7.0
+I was going to add more things but I don't have any idea what to add at the moment 💔 
+- Changed [Real Knife](Real-Knife) cooldown to change based on the Attack Speed attribute.
+- Fixed bug/exploit where leaving and rejoining a world while an entity is doing the [funny death thing](deathButFunny) will drop its death loot twice.
+- Added a [Crawl Keybind](Crawl-Keybind).
 # 5.6.4
 - Setting an entities health to 0 with the [Health](Health) command will now trigger the `LivingDeathEvent` event.
 - Removed the warning from [totalChaos](totalChaos) as it appears the Universal Hatred change in 5.6.3 fixed the lag for normal worlds.

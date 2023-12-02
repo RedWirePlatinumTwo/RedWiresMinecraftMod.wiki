@@ -1,5 +1,5 @@
 # 5.7.1
-Realized too late that i've made point-getting too frustrating, so for *now* I've made some changes.
+Realized too late that i've made point-getting a little too difficult, so for *now* I've made some changes.
 - [Point-getting](Market-Block) from entities is now based on damage dealt to entities (rounded up). Withers and Ender Dragons will still give their bonus when killed. Snow Golems and Iron Golems once again now give points when attacked.
 - Added a version check for [redsmod](redsmod) when downloading to *not* download when the game versions are different (ex: v4.0.0 uses v1.19.2 of minecraft and v5.0.0 uses v1.20.1).
 # 5.7.0

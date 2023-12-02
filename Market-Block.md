@@ -3,7 +3,7 @@
 # GUI Images
 ![market menu gui](https://user-images.githubusercontent.com/85127483/202040986-016a9b0a-8cc5-4b2e-8b42-1527ffcd6521.png)
 ![shop gui](https://user-images.githubusercontent.com/85127483/224532990-76ab24a9-1268-47ee-aa61-30004e099d7b.png)
-![multiplier gui](https://user-images.githubusercontent.com/85127483/224524507-ae2fa625-570a-44b5-a25d-90b6a6b4a19f.png)
+![multiplier gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/9675e3a0-1861-4377-ab96-5999e73b4e7f)
 ![level gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/8bed712e-5469-4976-bffe-5cf60319fa9b)
 ![enchantment buy gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/a124ae4f-0ea4-4cf1-8d26-a876cbebc2e2)
 ![donation gui](https://user-images.githubusercontent.com/85127483/224524554-33060189-b2b2-43ca-9859-88eac84e9223.png)

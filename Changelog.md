@@ -1,7 +1,7 @@
 # 5.7.1
 Realized too late that i've made point-getting too frustrating, so for *now* I've made some changes.
 - Point-getting from entities is now based on damage dealt to entities (rounded up). Withers and Ender Dragons will still give their bonus when killed. Snow Golems and Iron Golems once again now give points when attacked.
-- Added a version check for [redsmod](redsmod) when downloading to *not* download when the game versions are different (ex: 4.0.0 is 1.19.2 and 5.0.0 is 1.20.1).
+- Added a version check for [redsmod](redsmod) when downloading to *not* download when the game versions are different (ex: v4.0.0 uses  v1.19.2 of minecraft and v5.0.0 uses v1.20.1).
 # 5.7.0
 I was going to add more things but I don't have any idea what to add at the moment 💔 
 - Changed [Real Knife](Real-Knife) cooldown to change based on the Attack Speed attribute.

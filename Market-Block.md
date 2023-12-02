@@ -17,7 +17,7 @@
 ![market recipe](https://user-images.githubusercontent.com/85127483/201580498-09263198-0f99-4f60-bc50-78ad5c412be4.png)
 # Mechanics
 - Point earning (aside from selling items):
-    1. Killing entities (besides [Iron Golems](https://minecraft.wiki/w/Iron_Golem) and [Snow Golems](https://minecraft.wiki/w/Snow_Golem)) gives you points based on their max health except for the [wither](https://minecraft.wiki/w/Wither) which gives 9,000,000 points and the [ender dragon](https://minecraft.wiki/w/Ender_Dragon) giving 27,000,000.
+    1. Damaging entities gives you points based on damage dealt (rounded up). The [Wither](https://minecraft.wiki/w/Wither) will give 9,000,000 points when killed and the [Ender dragon](https://minecraft.wiki/w/Ender_Dragon) gives 27,000,000.
     2. Mining blocks (except for blocks with a hardness value of 0).
 - Regular menu options:
     1. Buy/Sell listed items. Selling gives you 80% of the purchase price for balancing or something idk

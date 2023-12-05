@@ -1,3 +1,12 @@
+# 5.7.2
+Buffed point getting some more, with some other changes.
+- The default point price per block broken is now 10 instead of 5. Blocks that can be broken instantly, such as grass, will *no longer* not give points.
+- Having the Luck effect gives block-mining and entity-attacking a 10% bonus per level. Unluck decreases the points given by 20%.
+- Decreased Unluck [Market Block](Market-Block) price increasing per level from 40% -> 30%.
+- Increased [Four Leaf Clover](Four-Leaf-Clover) drop chance (+ Fortune percent increase) from 0.03% -> 2%.
+- Re-worked the [NFT](NFT) effect again to work similar as before.
+- Removed the [Recall Potion](Recall-Potion) crafting recipe because it sucked. Tiny slimes once again drop Recall Potions if killed by players with a 1/14 chance. This number does not increase with the Looting enchantment (and will be staying that way).
+- Leveling up now gives you `2000 * level` points.
 # 5.7.1
 Realized too late that i've made point-getting a little too difficult, so for *now* I've made some changes.
 - [Point-getting](Market-Block) from entities is now based on damage dealt to entities (rounded up). Withers and Ender Dragons will still give their bonus when killed. Snow Golems and Iron Golems once again now give points when attacked.

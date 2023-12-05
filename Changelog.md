@@ -6,6 +6,7 @@ Buffed point getting some more, with some other changes.
 - Increased [Four Leaf Clover](Four-Leaf-Clover) drop chance (+ Fortune percent increase) from 0.03% -> 2%.
 - Re-worked the [NFT](NFT) effect again to work similar as before.
 - Removed the [Recall Potion](Recall-Potion) crafting recipe because it sucked. Tiny slimes once again drop Recall Potions if killed by players with a 1/14 chance. This number does not increase with the Looting enchantment (and will be staying that way).
+- The Ender Dragon and Wither bonus points on death will now be larger based on the entity kill/damage price.
 - Leveling up now gives you `2000 * level` points.
 # 5.7.1
 Realized too late that i've made point-getting a little too difficult, so for *now* I've made some changes.

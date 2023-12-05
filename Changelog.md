@@ -1,6 +1,6 @@
 # 5.7.2
 Buffed point getting some more, with some other changes.
-- The default point price per block broken is now 10 instead of 5. Blocks that can be broken instantly, such as grass, will *no longer* not give points.
+- The default point price per block broken is now 10 instead of 5. Blocks that can be broken instantly, such as grass, will give points once again.
 - Having the Luck effect gives block-mining and entity-attacking a 10% bonus per level. Unluck decreases the points given by 20%.
 - Decreased Unluck [Market Block](Market-Block) price increasing per level from 40% -> 30%.
 - Increased [Four Leaf Clover](Four-Leaf-Clover) drop chance (+ Fortune percent increase) from 0.03% -> 2%.

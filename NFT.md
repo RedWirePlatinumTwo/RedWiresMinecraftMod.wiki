@@ -25,3 +25,4 @@
 - [3.9.12](Changelog#3912): Modified the death message.
 - [4.7.0](Changelog#470): The effect dialogue is now more accurate to player messages.
 - [5.4.0](Changelog#540): Re-worked effect so it will still work even after leaving and rejoining a world.
+- [5.7.2](Changelog#572): Re-worked effect a second time so it works similar to before 5.4.0, but still works after leaving and rejoining a world.

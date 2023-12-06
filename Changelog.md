@@ -1,3 +1,5 @@
+# 5.7.3
+- The [Market Block](Market-Block) will now show an estimated total of how many items you'll be buying + selling, same with buying levels. Additionally, the default number when buying something will be 1 if the "amount" textbox is left empty.
 # 5.7.2
 Buffed point getting some more, with some other changes.
 - The default point price per block broken is now 10 instead of 5. Blocks that can be broken instantly, such as grass, will give points once again.

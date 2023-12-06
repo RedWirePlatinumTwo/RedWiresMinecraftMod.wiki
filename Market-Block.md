@@ -2,9 +2,9 @@
 ![2022-11-13_12 46 25](https://user-images.githubusercontent.com/85127483/201580348-183bdb0d-a7e6-4d52-8d49-88416d3f5c47.png)
 # GUI Images
 ![market menu gui](https://user-images.githubusercontent.com/85127483/202040986-016a9b0a-8cc5-4b2e-8b42-1527ffcd6521.png)
-![shop gui](https://user-images.githubusercontent.com/85127483/224532990-76ab24a9-1268-47ee-aa61-30004e099d7b.png)
+![shop gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/e6d39352-08cc-43ea-8d85-a437ee217ab8)
 ![multiplier gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/9675e3a0-1861-4377-ab96-5999e73b4e7f)
-![level gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/8bed712e-5469-4976-bffe-5cf60319fa9b)
+![level gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/7235738a-d3a3-4a4d-a703-0a17c8ec4a96)
 ![enchantment buy gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/a124ae4f-0ea4-4cf1-8d26-a876cbebc2e2)
 ![donation gui](https://user-images.githubusercontent.com/85127483/224524554-33060189-b2b2-43ca-9859-88eac84e9223.png)
 ![market cheat gui](https://user-images.githubusercontent.com/85127483/224524526-1d074aaf-9e83-4b6c-bc69-c7cfdc49d20c.png)

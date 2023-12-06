@@ -116,4 +116,5 @@
 - [5.5.2](Changelog#552): Further improved enchantment buying, allowing for support for enchantments from other (forge) mods.
 - [5.5.3](Changelog#553): Namespaces are no longer required when buying enchantments.
 - [5.7.1](Changelog#571): Points are now given based on damage dealt to entities instead of killing. Withers and Ender Dragons will still give bonus points when killed. Iron Golems and Snow Golems can be damaged for points.
-- [5.7.2](Changelog#572): Changed block mine price default value to 10. Leveling up will now give points. Additionally, instant-destroy blocks such as grass will once again give points.
+- [5.7.2](Changelog#572): Changed block mine price default value to 10. Leveling up will now give points. Additionally, instant-destroy blocks such as grass will once again give points. Unluck price increase for items/levels/enchantments decreased by 40% -> 30%.
+- [5.7.3](Changelog#573): When purchasing items or levels (or selling items), an estimated total will show up based on the amount. Additionally, the number of items to buy/sell and levels to buy will be 1 by default if the "amount" textbox is empty.

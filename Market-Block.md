@@ -17,12 +17,13 @@
 ![market recipe](https://user-images.githubusercontent.com/85127483/201580498-09263198-0f99-4f60-bc50-78ad5c412be4.png)
 # Mechanics
 - Point earning (aside from selling items):
-    1. Damaging entities gives you points based on damage dealt (rounded up). The [Wither](https://minecraft.wiki/w/Wither) will give 9,000,000 points when killed and the [Ender dragon](https://minecraft.wiki/w/Ender_Dragon) gives 27,000,000.
-    2. Mining blocks (except for blocks with a hardness value of 0).
+    1. Damaging entities gives you points based on damage dealt (rounded up) times 10 (initial points given). The [Wither](https://minecraft.wiki/w/Wither) will give 9,000,000 points when killed and the [Ender dragon](https://minecraft.wiki/w/Ender_Dragon) gives 27,000,000.
+    2. Mining blocks, initial value is 10 points per block broken.
+    3. Leveling up, gives `2000 * level` points. Buying levels does not affect this.
 - Regular menu options:
     1. Buy/Sell listed items. Selling gives you 80% of the purchase price for balancing or something idk
     2. Manage the amount of points earned when killing entities + breaking blocks. Increasing the multiplier doubles the amount of points earned from blocks/entities BUT multiplies the price by 2.5 (and additionally rounds itself to the nearest multiple of 10, just because odd numbers bad)
-    3. Buy Enchantments if you don't feel like aggressively RNG-ing with a villager until they offer that one book you want.
+    3. Buy enchantment books with more than 1 enchantments at max level.
     4. Buy levels, because why not I guess.
 - Cheat menu options:
     1. Change your balance to whatever number you want.
@@ -31,8 +32,8 @@
     4. Change your multiplier price (points needed to double block and entity kill price) to whatever number you want.
     5. Press the funni gacha button
 - Netherite Ingots and Blocks can only be purchased once unlocked by obtaining a Netherite Ingot.
-- The [Luck](https://minecraft.wiki/w/Luck) effect decreases most prices by 10% per effect level.
-- The [Unluck](https://minecraft.wiki/w/Unluck) effect increases most prices by 15% per effect level.
+- The [Luck](https://minecraft.wiki/w/Luck) effect decreases most prices by 20% per effect level. Points earned from breaking blocks and damaging entities are increased by 10%.
+- The [Unluck](https://minecraft.wiki/w/Unluck) effect increases most prices by 30% per effect level. Points earned from breaking blocks and damaging entities are decreased by 20%.
 
 # Items and their corresponding prices
 - Netherite Block - 18,000,000
@@ -114,3 +115,5 @@
 - [5.4.9](Changelog#549): Improved enchantment buying. Additionally, the `minecraft:` namespace is no longer required when typing out enchantment ids.
 - [5.5.2](Changelog#552): Further improved enchantment buying, allowing for support for enchantments from other (forge) mods.
 - [5.5.3](Changelog#553): Namespaces are no longer required when buying enchantments.
+- [5.7.1](Changelog#571): Points are now given based on damage dealt to entities instead of killing. Withers and Ender Dragons will still give bonus points when killed. Iron Golems and Snow Golems can be damaged for points.
+- [5.7.2](Changelog#572): Changed block mine price default value to 10. Leveling up will now give points. Additionally, instant-destroy blocks such as grass will once again give points.

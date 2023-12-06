@@ -12,4 +12,4 @@
 # Change History
 - [4.3.0](Changelog#430): Introduced item.
 - [4.3.3](Changelog#433): [Fortune](https://minecraft.wiki/w/Fortune) can now increase the chances of obtaining this item.
-- [5.7.2](Changelog#572): Increased drop chance + looting percent increase from 0.3% -> 2%.
+- [5.7.2](Changelog#572): Increased drop chance + Fortune percent increase from 0.3% -> 2%.

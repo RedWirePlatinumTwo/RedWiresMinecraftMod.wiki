@@ -1,3 +1,6 @@
+# 5.7.4
+- The enchantment buying GUI within the [Market Block](Market-Block) will now show the total price your enchantment book will be (ignoring incorrectly spelled enchantments and duplicates, of course).
+- Improved the enchantment buying GUI and level buying GUI slightly within the [Market Block](Market-Block).
 # 5.7.3
 - The [Market Block](Market-Block) will now show an estimated total of how many items you'll be buying + selling, same with buying levels. Additionally, the default number when buying something will be 1 if the "amount" textbox is left empty.
 # 5.7.2

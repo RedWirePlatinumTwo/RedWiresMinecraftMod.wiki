@@ -5,6 +5,7 @@ Friendship ended with Forge, now NeoForge is my best friend. And, of course, the
 - (Re-)Added arrows that correspond to their bows.
 - Bow cooldowns are no longer a thing (except for the [Freeze Bow](Freeze-Bow), and [Weaponspam](Weaponspam) will now let you draw a modded bow instantly.
 - Made the [Real Knife](Real-Knife) attack speed attribute-based cooldown accurate and fixed crash if a non-player attacks an entity while holding the knife.
+- Removed Godly Apple. [Debuff-Immunity](Debuff-Immunity) is instead created by a [Resistance](Vanilla-Changes#Potions) potion and a [Golden Apple](https://minecraft.wiki/w/Golden-Apple)
 # 5.7.4
 - The enchantment buying GUI within the [Market Block](Market-Block) will now show the total price your enchantment book will be (ignoring incorrectly spelled enchantments and duplicates, of course).
 - Improved the enchantment buying GUI and level buying GUI slightly within the [Market Block](Market-Block).

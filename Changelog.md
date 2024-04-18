@@ -1,6 +1,6 @@
 # 6.0.0
 Friendship ended with Forge, now NeoForge is my best friend. And, of course, there's a whole bunch of changes in this update.
-- Re-worked all bows to act like bows. (This is mainly responsible for why this update took so long)
+- Re-worked all bows to act like bows. All bows can now be enchanted with the same things a normal bow would be able to. (This is mainly responsible for why this update took so long)
 - All ranged items will now execute their actions from the position of the entity instead of the last position of the arrow (Ex: Water placing after shooting a [Water Bow](Water-Bow).
 - (Re-)Added arrows that correspond to their bows.
 - Bow cooldowns are no longer a thing (except for the [Freeze Bow](Freeze-Bow), and [Weaponspam](Weaponspam) will now let you draw a modded bow instantly.
@@ -29,6 +29,10 @@ Friendship ended with Forge, now NeoForge is my best friend. And, of course, the
 - [Fragility](Fragility) now works by changing the damage dealt to an entity instead of "overriding" it by dealing more damage than the original amount.
 - The [Golden Pickaxe](https://minecraft.wiki/w/Golden_Pickaxe) is now slightly less bad and can now mine the same stuff as an [Iron Pickaxe](https://minecraft.wiki/w/Iron_Pickaxe).
 - Added [customname](CustomName), letting you name entities but simplified because why not.
+- All [tameableMonsters](tameableMonsters) NBT tag checks will now check if the entity exists instead of merely checking if a string isn't empty.
+- The [Laxatives](Laxatives) shidding effect will stop for entities if they are doing [the funny death](deathButFunny).
+- All recipes should now be in their appropriate [Crafting Table](https://minecraft.wiki/w/Crafting_Table) category.
+- Changed the texture for [Omori With A Gun](Brewing-Items#Omori-With-A-Gun) and [Agony](Agony) because the old one broke for some reason :(
 - 
 # 5.7.4
 - The enchantment buying GUI within the [Market Block](Market-Block) will now show the total price your enchantment book will be (ignoring incorrectly spelled enchantments and duplicates, of course).

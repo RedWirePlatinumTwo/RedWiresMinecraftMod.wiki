@@ -1,11 +1,30 @@
 # 6.0.0
 Friendship ended with Forge, now NeoForge is my best friend. And, of course, there's a whole bunch of changes in this update.
-- Re-worked all bows to act like bows.
+- Re-worked all bows to act like bows. (This is mainly responsible for why this update took so long)
 - All ranged items will now execute their actions from the position of the entity instead of the last position of the arrow (Ex: Water placing after shooting a [Water Bow](Water-Bow).
 - (Re-)Added arrows that correspond to their bows.
 - Bow cooldowns are no longer a thing (except for the [Freeze Bow](Freeze-Bow), and [Weaponspam](Weaponspam) will now let you draw a modded bow instantly.
 - Made the [Real Knife](Real-Knife) attack speed attribute-based cooldown accurate and fixed crash if a non-player attacks an entity while holding the knife.
-- Removed Godly Apple. [Debuff-Immunity](Debuff-Immunity) is instead created by a [Resistance](Vanilla-Changes#Potions) potion and a [Golden Apple](https://minecraft.wiki/w/Golden-Apple)
+- Removed Godly Apple. [Debuff-Immunity](Debuff-Immunity) is instead created by a [Resistance](Vanilla-Changes#Potions) potion and a [Golden Apple](https://minecraft.wiki/w/Golden_Apple).
+- Added an [autobridge](Autobridge) command, currently only used to modify the width of bridges/stairs.
+- The [Block Swapper](Block-Swapper) will ignore block restrictions if you're in creative mode. Additionally, you will only get 1 of a specific block if swapping in creative.
+- Re-Added [autoKillCreepers](AutoKillCreepers) because I definitely mis-read a text a long time ago. The "Entity sets its attack target" event has, in fact, not been removed.
+- Fixed all sounds sometimes playing twice.
+- Re-named the [Real Knife](Real-Knife) swing sound to `redwiresmod:knife_swing`.
+- Re-named the [Real Knife](Real-Knife) attack sound to `redwiresmod:knife_damage`.
+- The [CustomPotion](CustomPotion) command will now automatically combine effect names if a custom name isn't specified.
+- The registry id of [Flamethrower](Flamethrower) has been changed to `redwiresmod:flamethrower`.
+- Fixed [Multicommand](multicommand) not executing anything if there is only 1 command to execute.
+- The [Cmdrepeat](Cmdrepeat) and [Multicommands](Multicommand) commands can no longer be used to execute commands players shouldn't be using (Ex: ban, kick)
+- The [Freeze Bow](Freeze-Bow) will now force-apply the [Frozen](Frozen) effect to entities, [Endermen](https://minecraft.wiki/w/Enderman) will only teleport initially from being hit but will stay in the ice. The [Ender Dragon](https://minecraft.wiki/w/Ender Dragon) will deal 10 damage as compensation for the fact that it cannot be frozen.
+- The [Frozen](Frozen) trapping-in-ice action will occur every tick the effect is active instead of on effect start.
+- [Pbucket](pbucket) `getsize` has been changed to `size get` and `setsize` to `size set`. Same applies to the old `getblock` and `setblock` parameters.
+- [Iron Golems](https://minecraft.wiki/w/Iron_Golem) no longer apply for point-acquiring (again, because I made point-getting too easy.. oops).
+- Decreased [Four Leaf Clover](Four-Leaf-Clover) drop chance from 2% -> 1%. Same applies for the Fortune level % increase.
+- [Redsmod](redsmod) can only be used in singleplayer worlds.
+- The [Safe](Safe) block no longer emits a redstone signal.
+- [SetEnchantmentLevel](SetEnchantmentLevel) no longer requires a namespace when naming an enchantment to modify.
+- The [Snowflake](Snowflake) recipe now gives 5 snowflakes instead of 1.
 # 5.7.4
 - The enchantment buying GUI within the [Market Block](Market-Block) will now show the total price your enchantment book will be (ignoring incorrectly spelled enchantments and duplicates, of course).
 - Improved the enchantment buying GUI and level buying GUI slightly within the [Market Block](Market-Block).

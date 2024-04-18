@@ -1,3 +1,10 @@
+# 6.0.0
+Friendship ended with Forge, now NeoForge is my best friend. And, of course, there's a whole bunch of changes in this update.
+- Re-worked all bows to act like bows.
+- All ranged items will now execute their actions from the position of the entity instead of the last position of the arrow (Ex: Water placing after shooting a [Water Bow](Water-Bow).
+- (Re-)Added arrows that correspond to their bows.
+- Bow cooldowns are no longer a thing (except for the [Freeze Bow](Freeze-Bow), and [Weaponspam](Weaponspam) will now let you draw a modded bow instantly.
+- Made the [Real Knife](Real-Knife) attack speed attribute-based cooldown accurate and fixed crash if a non-player attacks an entity while holding the knife.
 # 5.7.4
 - The enchantment buying GUI within the [Market Block](Market-Block) will now show the total price your enchantment book will be (ignoring incorrectly spelled enchantments and duplicates, of course).
 - Improved the enchantment buying GUI and level buying GUI slightly within the [Market Block](Market-Block).

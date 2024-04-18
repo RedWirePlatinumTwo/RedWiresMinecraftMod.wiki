@@ -25,6 +25,11 @@ Friendship ended with Forge, now NeoForge is my best friend. And, of course, the
 - The [Safe](Safe) block no longer emits a redstone signal.
 - [SetEnchantmentLevel](SetEnchantmentLevel) no longer requires a namespace when naming an enchantment to modify.
 - The [Snowflake](Snowflake) recipe now gives 5 snowflakes instead of 1.
+- Passive entities will only auto-target entities targeting them if they are within their line of sight (if [PassiveAggressiveness](PassiveAggressiveness) is enabled).
+- [Fragility](Fragility) now works by changing the damage dealt to an entity instead of "overriding" it by dealing more damage than the original amount.
+- The [Golden Pickaxe](https://minecraft.wiki/w/Golden_Pickaxe) is now slightly less bad and can now mine the same stuff as an [Iron Pickaxe](https://minecraft.wiki/w/Iron_Pickaxe).
+- Added [customname](CustomName), letting you name entities but simplified because why not.
+- 
 # 5.7.4
 - The enchantment buying GUI within the [Market Block](Market-Block) will now show the total price your enchantment book will be (ignoring incorrectly spelled enchantments and duplicates, of course).
 - Improved the enchantment buying GUI and level buying GUI slightly within the [Market Block](Market-Block).

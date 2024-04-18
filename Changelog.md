@@ -17,7 +17,7 @@ Friendship ended with Forge, now NeoForge is my best friend. And, of course, the
 - The registry id of [Flamethrower](Flamethrower) has been changed to `redwiresmod:flamethrower`.
 - Fixed [Multicommand](multicommand) not executing anything if there is only 1 command to execute.
 - The [Cmdrepeat](Cmdrepeat) and [Multicommands](Multicommand) commands can no longer be used to execute commands players shouldn't be using (Ex: ban, kick)
-- The [Freeze Bow](Freeze-Bow) will now force-apply the [Frozen](Frozen) effect to entities, [Endermen](https://minecraft.wiki/w/Enderman) will only teleport initially from being hit but will stay in the ice. The [Ender Dragon](https://minecraft.wiki/w/Ender Dragon) will deal 10 damage as compensation for the fact that it cannot be frozen.
+- The [Freeze Bow](Freeze-Bow) will now force-apply the [Frozen](Frozen) effect to entities, [Endermen](https://minecraft.wiki/w/Enderman) will only teleport initially from being hit but will stay in the ice. The [Ender Dragon](https://minecraft.wiki/w/Ender_Dragon) will deal 10 damage as compensation for the fact that it cannot be frozen.
 - The [Frozen](Frozen) trapping-in-ice action will occur every tick the effect is active instead of on effect start.
 - [Pbucket](pbucket) `getsize` has been changed to `size get` and `setsize` to `size set`. Same applies to the old `getblock` and `setblock` parameters.
 - [Iron Golems](https://minecraft.wiki/w/Iron_Golem) no longer apply for point-acquiring (again, because I made point-getting too easy.. oops).

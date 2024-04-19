@@ -1,3 +1,7 @@
+# 6.0.1
+- Re-worked the [Entity Dragger](Entity-Dragger), multiple entities can be dragged and will not take cramming damage in addition to not taking suffocation damage.
+- Re-named the pbucket command to [paintbucket](Paintbucket-Command).
+- Added a few more [tameableMonsters](tameableMonsters) entity checks that I forgot.
 # 6.0.0
 Friendship ended with Forge, now NeoForge is my best friend. And, of course, there's a whole bunch of changes in this update.
 - Re-worked all bows to act like bows. All bows can now be enchanted with the same things a normal bow would be able to. (This is mainly responsible for why this update took so long)
@@ -19,7 +23,7 @@ Friendship ended with Forge, now NeoForge is my best friend. And, of course, the
 - The [Cmdrepeat](Cmdrepeat) and [Multicommands](Multicommand) commands can no longer be used to execute commands players shouldn't be using (Ex: ban, kick)
 - The [Freeze Bow](Freeze-Bow) will now force-apply the [Frozen](Frozen) effect to entities, [Endermen](https://minecraft.wiki/w/Enderman) will only teleport initially from being hit but will stay in the ice. The [Ender Dragon](https://minecraft.wiki/w/Ender_Dragon) will deal 10 damage as compensation for the fact that it cannot be frozen.
 - The [Frozen](Frozen) trapping-in-ice action will occur every tick the effect is active instead of on effect start.
-- [Pbucket](pbucket) `getsize` has been changed to `size get` and `setsize` to `size set`. Same applies to the old `getblock` and `setblock` parameters.
+- [Pbucket](Paintbucket-Command) `getsize` has been changed to `size get` and `setsize` to `size set`. Same applies to the old `getblock` and `setblock` parameters.
 - [Iron Golems](https://minecraft.wiki/w/Iron_Golem) no longer apply for point-acquiring (again, because I made point-getting too easy.. oops).
 - Decreased [Four Leaf Clover](Four-Leaf-Clover) drop chance from 2% -> 1%. Same applies for the Fortune level % increase.
 - [Redsmod](redsmod) can only be used in singleplayer worlds.
@@ -246,7 +250,7 @@ It's here!! You may have noticed that the table of contents on my wiki is _gone_
 - Updated the flushed emoji sprite to make it look better (and more cursed simultaneously) 
 - Added [Angry Emoji](Brewing-items#Angry-Emoji), used to brew [Universal Hatred](Universal-Hatred).
 - Added [Paint Bucket](Paint-bucket), essentially the `/fill` command but with some extra quirks. Default replacement block is `minecraft:air` and the default bucket size is `3x3x3`.
-- Added a [pbucket](pbucket) command, configurations for the [Paint bucket](_Paint-bucket).
+- Added a [pbucket](Paintbucket-Command) command, configurations for the [Paint bucket](_Paint-bucket).
 - Added a [Potion Item Generator](Potion-Item-Generator) block, generating items used to brew specific potions that can't be normally brewed in survival.
 - Added parameter `pos overwrite [name]` to [pos](pos).
 - Mod command messages (aside from getting values) will now respect sendCommandFeedback.

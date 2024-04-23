@@ -5,8 +5,8 @@
 
 ![freeze bow recipe](https://user-images.githubusercontent.com/85127483/201545664-45d52f53-3a7a-46da-aa0f-9f1464c754b6.png)
 # Mechanic
-- Uses [Snowflakes](Snowflake) as bullets and applies the [Frozen](Frozen) effect to the hit entity for 3 seconds.
-- Applies the [Fragility](Fragility) effect to [Blazes](https://minecraft.wiki/w/Blazes).
+- Uses [Snowflakes](Snowflake) as bullets and force-applies the [Frozen](Frozen) effect to the hit entity for 3 seconds.
+- Applies the [Fragility](Fragility) effect to [Blazes](https://minecraft.wiki/w/Blazes). Damages the [Ender Dragon](https://minecraft.wiki/w/Ender_Dragon) for 10 damage instead of 4 as it cannot be frozen.
 # Stats
 - Projectile damage: 4
 - Durability: 384

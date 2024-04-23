@@ -51,3 +51,4 @@
 - [4.6.0](Changelog#460): This item once again works by right-clicking instead of left-clicking due to a crash that would sometimes occur when using this item in creative mode.
 - [4.6.1](Changelog#461): Renamed item to "Block Swapper".
 - [4.6.0](Changelog#460): This item can no longer replace any chests.
+- [6.0.0](Changelog#600): Block restrictions will be ignored when in creative mode. Additionally, you'll only get 1 of each replaced block if the Block Swapper is used in creative mode.

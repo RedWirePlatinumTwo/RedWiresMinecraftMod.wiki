@@ -3,7 +3,7 @@
 # Plant texture
 ![four leaf clover image](https://user-images.githubusercontent.com/85127483/216895979-acf77d8f-5af4-4bf1-8d10-9ef436106137.png)
 # Obtaining
-- [Tall grass and ferns (including the double variants)](https://minecraft.wiki/w/Grass) have a 2% chance to drop this item, the chances increase by another 2% per [Fortune](https://minecraft.fandom.com/wiki/Fortune) level.
+- [Tall grass and ferns (including the double variants)](https://minecraft.wiki/w/Grass) have a 1% chance to drop this item, the chances increase by another 1% per [Fortune](https://minecraft.fandom.com/wiki/Fortune) level.
 # Mechanic
 - Used to brew the [Luck](Luck) potion.
 - Can _not_ be bridged over with an [Auto-Bridger](Auto-Bridger).

@@ -16,3 +16,4 @@
 - [5.5.3](Changelog#553): Decreased amplifier cap from 255 -> 127. (byte value moment)
 - [5.5.3](Changelog#553): Namespaces for effects are no longer required.
 - [5.5.4](Changelog#554): Decreased amplifier cap from 127 -> 124.
+- [6.0.0](Changelog#600): if a custom name isn't specified, the name of the potion given will be based on the effects (using potion name if possible).

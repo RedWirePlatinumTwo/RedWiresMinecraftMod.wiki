@@ -32,3 +32,4 @@
 - [3.19.2](Changelog#3192): Players can no longer stack laxative damage onto other players.
 - [4.2.1](Changelog#421): Removed the slight saturation that this item gave.
 - [4.3.2](Changelog#432): Reverted 3.15.0.
+- [6.0.0](Changelog#600): Entities will stop shitting if [fucking dying](deathButFunny).

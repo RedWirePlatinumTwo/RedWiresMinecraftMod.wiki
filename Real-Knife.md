@@ -21,3 +21,5 @@
 - [3.9.0](Changelog#390): Added a "death" message.
 - [3.9.12](Changelog#3912): Removed the "death" message.
 - [3.13.8](Changelog#338): Fixed slash SFX sometimes playing multiple times.
+- [5.7.0](Changelog#570): The cooldown of the Real Knife now changes based on the Attack Speed attribute.
+- [6.0.0](Changelog#600): Made the attribute-cooldown more accurate + fixed crash when entities without the Attack Speed attribute attack an entity while holding this item.

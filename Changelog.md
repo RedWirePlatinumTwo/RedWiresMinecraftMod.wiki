@@ -42,6 +42,7 @@ Friendship ended with Forge, now NeoForge is my best friend. And, of course, the
 - The [Laxatives](Laxatives) shidding effect will stop for entities if they are doing [the funny death](deathButFunny).
 - All recipes should now be in their appropriate [Crafting Table](https://minecraft.wiki/w/Crafting_Table) category.
 - Changed the texture for [Omori With A Gun](Brewing-Items#Omori-With-A-Gun) and [Agony](Agony) because the old one broke for some reason :(
+- Changed The [Auto-Stairer](Auto-Bridger) display name to "Auto-Stairer".
 # 5.7.4
 - The enchantment buying GUI within the [Market Block](Market-Block) will now show the total price your enchantment book will be (ignoring incorrectly spelled enchantments and duplicates, of course).
 - Improved the enchantment buying GUI and level buying GUI slightly within the [Market Block](Market-Block).

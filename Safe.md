@@ -9,7 +9,6 @@
 ![safe recipe](https://user-images.githubusercontent.com/85127483/201558168-b5d2fc45-f6a9-432d-b1d2-dfcc54651e94.png)
 # Mechanic
 - Lets you keep items in a secure storage unit by creating a password. This block can only be broken by accessing the storage and pressing the "Break Block" button.
-- Additionally emits a redstone signal upon creating/entering the right password for 1.5s.
 # Stats
 - Max Stack Size: 64
 - Hardness: -1
@@ -32,3 +31,4 @@
 - [4.4.0](Changelog#440): The "Break Block" button how has to be double-clicked in order to prevent accidentally breaking the safe via mis-click.
 - [4.5.2](Changelog#452): You can no longer insert items into this block with a hopper.
 - [4.7.0](Changelog#470): Reverted 4.5.2 after realizing this accidentally made the block unusable.
+- [6.0.0](Changelog#600): This block no longer emits a redstone signal (originally had no storage use and would just emit a redstone signal).

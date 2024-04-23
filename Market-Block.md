@@ -17,7 +17,7 @@
 ![market recipe](https://user-images.githubusercontent.com/85127483/201580498-09263198-0f99-4f60-bc50-78ad5c412be4.png)
 # Mechanics
 - Point earning (aside from selling items):
-    1. Damaging entities gives you points based on damage dealt (rounded up) times 10 (initial points given). The [Wither](https://minecraft.wiki/w/Wither) will give `9,000,000 * EntityDamagePrice/10` points when killed and the [Ender dragon](https://minecraft.wiki/w/Ender_Dragon) gives `27,000,000 * EntityDamagePrice/10`.
+    1. Damaging entities gives you points based on damage dealt (rounded up) times 10 (initial points given) unless the entity attacked is an [Iron Golem]((https://minecraft.wiki/w/Iron_Golem). The [Wither](https://minecraft.wiki/w/Wither) will give `9,000,000 * EntityDamagePrice/10` points when killed and the [Ender dragon](https://minecraft.wiki/w/Ender_Dragon) gives `27,000,000 * EntityDamagePrice/10`.
     2. Mining blocks, initial value is 10 points per block broken.
     3. Leveling up, gives `2000 * level` points. Buying levels does not affect this.
 - Regular menu options:

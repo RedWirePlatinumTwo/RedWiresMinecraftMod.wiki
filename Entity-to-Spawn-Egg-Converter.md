@@ -18,3 +18,4 @@
 - [4.2.7](Changelog#427): Improved the spawn egg conversion method.
 - [4.2.8](Changelog#428): The item no longer affects players.
 - [4.4.0](Changelog#440): Using this item on a [grenade entity](Grenade-entity) will give a [grenade](grenade) instead of a spawn egg.
+- [6.0.2](Changelog#602): The Entity To Spawn Egg Converter can once again be used for the illusioner spawn egg from my mod because I stupidly thought removing that part in 6.0.1 was a good idea.

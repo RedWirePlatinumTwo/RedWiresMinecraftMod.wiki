@@ -11,3 +11,4 @@
 # Change History
 - [3.6.0](Changelog#360): Introduced item.. sort of.
 - [3.13.11](Changelog#31311): Item is now craftable.
+- [6.0.0](Changelog#600): The recipe for this item now gives 5 Snowflakes instead of 1.

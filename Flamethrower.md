@@ -17,3 +17,4 @@
 - [3.6.3](Changelog#363): Projectiles now float and have a max lifespan of 5 seconds.
 - [4.2.0](Changelog#420): Slightly improved accurate of floating projectiles.
 - [4.2.0](Changelog#420): Increased floating projectile lifespan from 5s -> 6s.
+- [6.0.0](Changelog#600): Changed registry id to `redwiresmod:flamethrower`.

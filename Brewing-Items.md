@@ -11,7 +11,7 @@
 ![nft upscaled](https://user-images.githubusercontent.com/85127483/201547088-91302819-6e1b-476f-8ba4-561dc6bd3825.png)
 - Used to brew [NFT](NFT)
 # Omori with a gun
-![omori with gun v2](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/45db459f-528f-49f9-9eb7-e58385ee1dcf)
+![omori with gun v2](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/fd862aee-a05a-4b3c-8fb3-3e4e2edb2bb9)
 - Used to brew [Agony](Agony)
 - Fun fact: [Play OMORI right fucking now](https://store.steampowered.com/app/1150690/OMORI/)
 # Flushed Emoji

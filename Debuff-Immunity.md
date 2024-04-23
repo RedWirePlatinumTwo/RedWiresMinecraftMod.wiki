@@ -18,3 +18,4 @@
 - [4.8.1](Changelog#481): Effect is no longer instant + Increased potion time to 30s.
 - [4.8.2](Changelog#482): This effect now removes [Universal Hatred](Universal-Hatred).
 - [5.4.0](Changelog#540): Improved the effect (and by that, I mean I no longer have to manually list out every negative effect for this effect, instead I changed it to detect all negative applied effects and remove it).
+- [6.0.0](Changelog#600): Changed brewing recipe to a [Resistance](Vanilla-Changes#Potions) potion and [Golden Apple](https://minecraft.fandom.com/wiki/Golden_Apple).

@@ -7,3 +7,4 @@
 - [4.5.0](Changelog#450): Introduced command.
 - [4.5.1](Changelog#451): Removed the [cmdrepeat](cmdrepeat) limit with this command because it was dumb.
 - [5.4.0](Changelog#540): Slightly improved command.
+- [6.0.0](Changelog#600): Fixed command not executing anything if only 1 command is listed. Additionally, this command can no longer be used to execute sub-commands that players should not have permissions to use (ex: kick, ban).

@@ -6,7 +6,7 @@
 ![bps recipe](https://user-images.githubusercontent.com/85127483/201545827-596e359e-9747-41ee-bd19-e320c9bfddf1.png)
 # Mechanic
 - Replaces most blocks with the block in your off-hand by right-clicking on it.
-- The following are the blocks that will NOT be replaced by this item:
+- The following are the blocks that will NOT be replaced by this item (if in survival mode):
     1. [End portal frames](https://minecraft.wiki/w/End_Portal_Frame) (and the [portal blocks](https://minecraft.wiki/w/End_Portal_(block)))
     2. [Nether portal blocks](https://minecraft.wiki/w/Nether_Portal_(block))
     3. [Pistons](https://minecraft.wiki/w/Piston)

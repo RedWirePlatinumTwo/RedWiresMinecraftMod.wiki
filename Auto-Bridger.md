@@ -34,3 +34,4 @@
 - [4.2.8](Changelog#428): Reworked item, focusing on what it specifically _CAN_ bridge over instead of what it can't.
 - [4.5.4](Changelog#454): Changed item texture.
 - [4.5.4](Changelog#454): This item can now be swapped to an auto-stairer by right-clicking with it in your hand.
+- [6.0.0](Changelog#600): Changed Auto-Stairer display name to "Auto-Stairer". Additionally, bridge/stair width can now be modified with the [AutoBridge](autobridge) command.

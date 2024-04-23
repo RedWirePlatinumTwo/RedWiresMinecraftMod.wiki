@@ -27,4 +27,4 @@
 - [3.9.7](Changelog#397): The item will not place ice blocks if the entity dies immediately on hit.
 - [3.13.11](Changelog#31311): The item uses [Snowflakes](Snowflake) in crafting and as bullets instead of a [Snow block](https://minecraft.wiki/w/Snow_Block).
 - [4.8.3](Changelog#483): [Endermen](https://minecraft.wiki/w/Enderman) will no longer be frozen.
-- [6.0.0](Changelog#600): The [Frozen](Frozen) effect will be force-applied to entities, allowing the [Wither](https://minecraft.wiki/w/Wither) to be frozen. Endermen will be frozen but will try to teleport once on arrow hit. The [Ender Dragon](https://minecraft.wiki/w/Ender_Dragon) will deal 10 damage as it cannot be frozen.
+- [6.0.0](Changelog#600): The [Frozen](Frozen) effect will be force-applied to entities, allowing the [Wither](https://minecraft.wiki/w/Wither) to be frozen (for 3 seconds, no longer 1.5). Endermen will be frozen but will try to teleport once on arrow hit. The [Ender Dragon](https://minecraft.wiki/w/Ender_Dragon) will deal 10 damage as it cannot be frozen.

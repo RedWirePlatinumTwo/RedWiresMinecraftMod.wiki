@@ -9,7 +9,7 @@
 Friendship ended with Forge, now NeoForge is my best friend. And, of course, there's a whole bunch of changes in this update.
 - Updated to NeoForge v1.20.4 - 20.4.223
 - Re-worked all bows to act like bows. All bows can now be enchanted with the same things a normal bow would be able to. (This is mainly responsible for why this update took so long)
-- All ranged items will now execute their actions from the position of the entity instead of the last position of the arrow (Ex: Water placing after shooting a [Water Bow](Water-Bow).
+- All ranged items will now execute their actions from the position of the entity instead of the last position of the arrow (Ex: Water placing after shooting a [Water Bow](Water-Bow)).
 - Projectiles from modded bows hitting blocks will now perform their actions on the side the block was hit instead of checking if the block above it is empty.
 - (Re-)Added arrows that correspond to their bows.
 - Bow cooldowns are no longer a thing (except for the [Freeze Bow](Freeze-Bow), and [Weaponspam](Weaponspam) will now let you draw a modded bow instantly.

@@ -1,3 +1,6 @@
+# 6.0.2
+- The [Entity To Spawn Egg Converter](Entity-To-Spawn-Egg-Converter) can once again be used for the illusioner spawn egg from my mod because I stupidly thought removing that part in 6.0.1 was a good idea.
+- Removed the Ender Dragon and Wither spawn eggs from my mod (as I've recently learned there are official spawn eggs for those two).
 # 6.0.1
 - Re-worked the [Entity Dragger](Entity-Dragger), multiple entities can be dragged and will not take cramming damage in addition to not taking suffocation damage.
 - Re-named the pbucket command to [paintbucket](Paintbucket-Command).

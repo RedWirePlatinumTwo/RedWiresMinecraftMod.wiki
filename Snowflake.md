@@ -3,7 +3,7 @@
 # Obtaining
 - This item is obtainable with 5 [Snowballs](https://minecraft.wiki/w/Snowball) through the [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
-![snowflake recipe](https://user-images.githubusercontent.com/85127483/202367976-d0b32591-fe91-4bb9-9889-20a900b2a07c.png)
+![snowflake recipe](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/a9e103fb-fb2d-45f5-acd0-7fce51e26204)
 # Usage
 - Used as bullets for the [Freeze Bow](Freeze-Bow)
 # Stats

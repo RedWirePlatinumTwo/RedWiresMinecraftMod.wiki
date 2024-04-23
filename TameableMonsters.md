@@ -33,3 +33,5 @@
 - [5.2.6](Changelog#526): Tamed monsters will now only attack an entity that you attacked if it is not tamed at *all* (instead of checking if you're *not* the owner of the entity you hit).
 - [5.3.1](Changelog#531): The death message for tamed monsters now includes custom item names.
 - [5.4.0](Changelog#540): Creepers can now be tamed, but Slimes and Magma Cubes can no longer be tamed.
+- [6.0.0](Changelog#600): Most entity checks for this gamerule will check if an entity actually exists instead of checking if a UUID string NBT tag is empty or not.
+- [6.0.1](Changelog#601): Replaced a couple other empty string checks to entity checks.

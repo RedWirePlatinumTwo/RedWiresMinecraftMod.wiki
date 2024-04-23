@@ -1,5 +1,7 @@
 # Potions
-
+![luck recipe](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/cd61007a-33e8-4f00-abcd-093c227f067d)
+![resistance recipe](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/e9aa755f-fb46-47d8-8684-414c4305477c)
+![unluck recipe](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/ec78db39-278d-48de-b4ff-8ca2ab84043f)
 # Recipes
 ![bamboo](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/9042d877-be60-4c1e-ac13-7351d9e931ab)
 ![blaze rod](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/13b273fc-6a14-44fc-9efd-48d44bcc75cb)
@@ -35,4 +37,5 @@
 ![trident](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/f0f937b5-f289-4f11-8775-b1a4eeda4be3)
 ![vine](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/b858a55a-aeb1-4c8f-a16c-41906ba404b1)
 ![web](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/7e7b3b01-93cb-4443-9a9e-be27bb1e9419)
-This page is still a W.I.P.
+
+This page is in W.I.P.

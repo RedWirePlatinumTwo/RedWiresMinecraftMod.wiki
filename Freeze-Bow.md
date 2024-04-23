@@ -7,7 +7,6 @@
 # Mechanic
 - Uses [Snowflakes](Snowflake) as bullets and applies the [Frozen](Frozen) effect to the hit entity for 3 seconds.
 - Applies the [Fragility](Fragility) effect to [Blazes](https://minecraft.wiki/w/Blazes).
-- Does not freeze [Endermen](https://minecraft.wiki/w/Enderman) due to them constantly trying to tp out of the ice.
 # Stats
 - Projectile damage: 4
 - Durability: 384
@@ -27,3 +26,4 @@
 - [3.9.7](Changelog#397): The item will not place ice blocks if the entity dies immediately on hit.
 - [3.13.11](Changelog#31311): The item uses [Snowflakes](Snowflake) in crafting and as bullets instead of a [Snow block](https://minecraft.wiki/w/Snow_Block).
 - [4.8.3](Changelog#483): [Endermen](https://minecraft.wiki/w/Enderman) will no longer be frozen.
+- [6.0.0](Changelog#600): The [Frozen](Frozen) effect will be force-applied to entities, allowing the [Wither](Wither) to be frozen. Endermen will be frozen but will try to teleport once on arrow hit. The [Ender Dragon](https://minecraft.wiki/w/Ender_Dragon) will deal 10 damage as it cannot be frozen.

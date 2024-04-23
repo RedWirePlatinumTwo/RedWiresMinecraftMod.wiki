@@ -8,3 +8,4 @@
 # Change History
 - [5.4.0](Changelog#540): Introduced command.
 - [5.4.9](Changelog#549): Slightly changed `[enchantmentid]` so that the string id no longer needs to be quoted.
+- [6.0.0](Changelog#600): The namespace for an enchantment id is no longer required. For example, `minecraft:sharpness` can be written as just `sharpness`.

@@ -11,3 +11,4 @@
 # Changelog
 - [5.0.0](Changelog#500): Introduced command.
 - [6.0.0](Changelog#600): `getsize` has been changed to `size get` and `setsize` to size set. Same applies to the old `getblock` and `setblock` parameters. The display name of the block will be used when `block get` is used instead of the registry name.
+- [6.0.1](Changelog#601): Re-named command to `paintbucket`.

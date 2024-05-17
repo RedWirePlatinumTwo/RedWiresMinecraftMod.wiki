@@ -1,3 +1,5 @@
+# 6.0.4
+- Fixed armor-swapping not working with the latest minecraft version.
 # 6.0.3
 FINALLY FIGURED OUT WHY THE CHAIN RECIPE WASN'T BEING OVERWRITTEN GRAHHHH
 - Replaced the chain recipe with 6 iron nuggets.

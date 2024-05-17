@@ -1,3 +1,7 @@
+# 6.0.3
+FINALLY FIGURED OUT WHY THE CHAIN RECIPE WASN'T BEING OVERWRITTEN GRAHHHH
+- Replaced the chain recipe with 6 iron nuggets.
+- Re-added the recipes to make chainmail armor.
 # 6.0.2
 - The [Entity To Spawn Egg Converter](Entity-To-Spawn-Egg-Converter) can once again be used for the illusioner spawn egg from my mod because I stupidly thought removing that part in 6.0.1 was a good idea.
 - Removed the Ender Dragon and Wither spawn eggs from my mod (as I've recently learned there are official spawn eggs for those two).

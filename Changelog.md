@@ -1,3 +1,5 @@
+# 6.0.6
+- Fixed bug where entities with the [Horny](Horny) effect could reproduce via mitosis (creating clones of itself without a partner).
 # 6.0.5
 - Right clicking on an entity with a [Brewing Item](Brewing-Items) will now apply the potion effect onto said entity for 30s (unless its an instant effect, in which case it simply does the instant-effect thing instead)
 - The [Horny](Horny) effect now works on non-animals.

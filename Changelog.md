@@ -1,3 +1,5 @@
+# 6.0.7
+- The [Horny](Horny) effect will instantly remove itself from players due to some weird thing where applying it constantly spawns XP orbs while the effect is active (XP orbs are supposed to be dropped when a clone is created + if another entity of the same type with the effect is nearby).
 # 6.0.6
 - Fixed bug where entities with the [Horny](Horny) effect could reproduce via mitosis (creating clones of itself without a partner).
 # 6.0.5

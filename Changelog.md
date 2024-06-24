@@ -1,3 +1,6 @@
+# 6.0.5
+- Right clicking on an entity with a [Brewing Item](Brewing-Items) will now apply the potion effect onto said entity for 30s (unless its an instant effect, in which case it simply does the instant-effect thing instead)
+- The [Horny](Horny) effect now works on non-animals.
 # 6.0.4
 - Fixed armor-swapping not working with the latest minecraft version.
 # 6.0.3

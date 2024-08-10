@@ -1,5 +1,5 @@
 # How do I install this mod?
-1. Download Minecraft `v1.20.4 - 20.4.223` on https://projects.neoforged.net/neoforged/neoforge (If you don't have it, click on this link, which will directly download the installer https://maven.neoforged.net/releases/net/neoforged/neoforge/20.6.117/neoforge-20.6.117-installer.jar)
+1. Download Minecraft `v1.20.6 - 20.6.117` on https://projects.neoforged.net/neoforged/neoforge (If you don't have it, click on this link, which will directly download the installer https://maven.neoforged.net/releases/net/neoforged/neoforge/20.6.117/neoforge-20.6.117-installer.jar)
 2. Run the installer jar file with java. If you don't have it, you can install java from here https://www.java.com/en/download/
 3. Go to the Java Edition install directory (C:\Users\username\AppData\Roaming\\.minecraft) and find a folder named "mods" (or make one)
 4. Copy (or cut) and Paste RedWiresMod.jar into that folder

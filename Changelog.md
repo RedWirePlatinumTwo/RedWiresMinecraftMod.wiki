@@ -1,3 +1,10 @@
+# 7.0.0
+I guess v6 was pretty short-lived lmao
+- Updated mod to Neoforge 1.20.6 - 20.6.117
+- Removed the custom color command args from [CustomPotion](CustomPotion) because, as far as I know, there's no easy way to set the custom potion color in this current version.
+- Added a [Paintbrush](Paintbrush) item, which replaces blocks hovered over with your cursor with the item in your off-hand for each tick.
+- Added a [Paint Key](PaintKey) keybind, the default is 1 because MCreator won't give me an option to set it to the right mouse button.
+- Added a [Paintbrush Command](PaintbrushCmd) which changes how the "painting" works and the paint radius.
 # 6.0.7
 - The [Horny](Horny) effect will instantly remove itself from players due to some weird bug where applying it constantly spawns XP orbs while the effect is active (XP orbs are supposed to be dropped when a clone is created + if another entity of the same type with the effect is nearby).
 # 6.0.6

@@ -1,3 +1,5 @@
+# 7.0.1
+- Fixed bow items being unusable in survival (in exchange for said bows not being able to accept bow enchantments anymore, which i'd have to manually code back in).
 # 7.0.0
 I guess v6 was pretty short-lived lmao
 - Updated mod to Neoforge 1.20.6 - 20.6.117

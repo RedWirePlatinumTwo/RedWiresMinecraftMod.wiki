@@ -1,5 +1,6 @@
 # 8.0.0
 - Updated mod version to NeoForge 1.21.1 - 21.1.65
+- Items can once again be inserted into a [Safe](Safe) with a Hopper, but cannot be taken out with a Hopper.
 # 7.0.1
 - Fixed bow items being unusable in survival (in exchange for said bows not being able to accept bow enchantments anymore, which i'd have to manually code back in).
 # 7.0.0

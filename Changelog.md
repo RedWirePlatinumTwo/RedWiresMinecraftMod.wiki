@@ -1,3 +1,7 @@
+# 8.0.2
+So... According to the newest Minecraft snapshot, Slime blocks dealing fall damage when you crouch is actually a bug. I've made some changes according to this.
+- [Slime Boots](Slime-Boots) will no longer make you deal fall damage if you crouch. Instead, you just simply don't bounce.
+- Temporarily added a global trigger to make Slime blocks not deal fall damage if you land on them until I upgrade the mod version again.
 # 8.0.1
 - The [Block Placer](Block-Placer) bow is now useable in survival (again).
 - Fixed minor issue where the bow pullback textures didn't revert once you stopped using said bow.

@@ -1,5 +1,5 @@
 # 8.0.3
-- Fixed another of damage-related triggers not working as intended.
+- Fixed a number of damage-related triggers not working as intended.
 # 8.0.2
 So... According to the newest Minecraft snapshot, Slime blocks dealing fall damage when you crouch is actually a bug. I've made some changes according to this.
 - [Slime Boots](Slime-Boots) will no longer make you deal fall damage if you crouch. Instead, you just simply don't bounce.

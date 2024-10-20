@@ -1,3 +1,5 @@
+# 8.0.4
+- Some custom food items *may* or may not have been always edible even if it wasn't supposed to be (as of 8.0.0).
 # 8.0.3
 - Fixed a number of damage-related triggers not working as intended.
 # 8.0.2

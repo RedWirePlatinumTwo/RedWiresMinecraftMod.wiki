@@ -6,6 +6,7 @@
 - Increased Raw Copper Block XP reward from 1 -> 6.3
 - Increased Raw Gold Block XP reward from 1 -> 9
 - Replaced the Rotten Flesh in the [Laxatives](Laxatives) crafting recipe to a [Mod Item](Mod-Item).
+- Removed the player check when applying [Laxatives](Laxatives) to an entity. Additionally, you can stack laxatives to other entities again.
 # 8.0.4
 - Some custom food items *may* or may not have been always edible even if it wasn't supposed to be (as of 8.0.0).
 # 8.0.3

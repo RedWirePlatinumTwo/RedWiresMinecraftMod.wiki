@@ -1,4 +1,4 @@
-# List of Recipes
+# Crafting Recipes
 ![bamboo](https://user-images.githubusercontent.com/85127483/202022686-89879089-e078-41a1-8426-de77593c411a.png)
 ![blaze rod](https://user-images.githubusercontent.com/85127483/202022694-4573f5e4-5006-47d1-b72a-815ecf375752.png)
 ![bone block](https://user-images.githubusercontent.com/85127483/202022697-ea2fe813-e84a-4e22-ae03-ce1ebc25c0a4.png)
@@ -33,6 +33,10 @@
 ![green dye](https://user-images.githubusercontent.com/85127483/202023058-9da62507-c617-448c-94af-06134fcd94c4.png)
 ![green dye 2](https://user-images.githubusercontent.com/85127483/202023059-154174a7-531b-4872-a467-4b1a94db0849.png)
 ![raw copper smelt](https://user-images.githubusercontent.com/85127483/202023060-af75c9d1-3d4c-43f6-9436-c670f96c7ba3.png)
+# Brewing Recipes
+![luck recipe](https://github.com/user-attachments/assets/a59338c8-01cc-4fc3-897e-a66f4650afb9)
+![resistance recipe](https://github.com/user-attachments/assets/ce719305-0768-4791-99fb-c289a6acf126)
+![unluck recipe](https://github.com/user-attachments/assets/373498f5-c82b-4f4f-bac6-0b523efd132a)
 # Misc. Additions
 - [Bonemeal](https://minecraft.fandom.com/wiki/Bone_Meal) is useable on [sugarcanes](https://minecraft.fandom.com/wiki/Sugar_Cane) and can be used to grow it up to 20 blocks high.
 - Overwritten the [magma block](https://minecraft.fandom.com/wiki/Magma_Block) and [cactus](https://minecraft.fandom.com/wiki/Cactus) smelting recipes. Making [green dye](https://minecraft.fandom.com/wiki/Green_Dye) is done through the [crafting table](https://minecraft.fandom.com/wiki/Crafting_Table) instead.

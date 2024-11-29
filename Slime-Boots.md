@@ -19,3 +19,4 @@
 - [4.8.1](Changelog#481): The fall damage sfx no longer plays when bouncing from heights ~4 blocks or higher.
 - [4.8.4](Changelog#484): Replaced Slime Blocks with Slime balls for the crafting recipe.
 - [4.8.6](Changelog#486): Slightly increased bounciness.
+- [8.0.2](Changelog#802): Slime Boots will no longer make you deal fall damage if you crouch. Instead, you just simply don't bounce.

@@ -25,3 +25,4 @@
 - [4.2.5](Changelog#425): Added [Mod Item](Mod-Item) to the block crafting recipe.
 - [4.5.6](Changelog#456): Re-worked block. Now, this will smelt all items 3 times as fast instead of instantly. The [Mod Item](Mod-Item) is no longer needed to craft this.
 - [4.5.7](Changelog#457): Improved block to make it more furnace-accurate.
+- [8.0.5](Changelog#805): The Soul Furnace now gives XP to players based on item smelted.

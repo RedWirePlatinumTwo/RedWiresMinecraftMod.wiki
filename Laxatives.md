@@ -3,7 +3,7 @@
 # Obtaining
 - This item can be obtained with an 3 [Glass Blocks](https://minecraft.wiki/w/Glass) and 1 [Rotten Flesh](https://minecraft.wiki/w/Rotten_Flesh) through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
-![laxative recipe](https://user-images.githubusercontent.com/85127483/202120105-41f81886-fedd-467f-b965-7a32c354334b.png)
+![laxative recipe](https://github.com/user-attachments/assets/c1c06ce3-7d08-4b66-a685-0e95b9c45216)
 - The glass blocks are hardly visible in this picture, blame MCreator
 # Mechanic
 - On consumed, makes you [shit](Shit) and also damages you while shidding.
@@ -33,3 +33,4 @@
 - [4.2.1](Changelog#421): Removed the slight saturation that this item gave.
 - [4.3.2](Changelog#432): Reverted 3.15.0.
 - [6.0.0](Changelog#600): Entities will stop shitting if [fucking dying](deathButFunny).
+- [8.0.5](Changelog#805): Replaced the Rotten Flesh in the crafting recipe to a [Mod Item](Mod-Item).

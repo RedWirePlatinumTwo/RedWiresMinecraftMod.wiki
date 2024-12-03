@@ -1,7 +1,7 @@
 # Item texture
 ![laxatives upscaled](https://user-images.githubusercontent.com/85127483/202119597-33ba66ff-28e8-4962-9001-e9d5a6a1ae26.png)
 # Obtaining
-- This item can be obtained with an 3 [Glass Blocks](https://minecraft.wiki/w/Glass) and 1 [Rotten Flesh](https://minecraft.wiki/w/Rotten_Flesh) through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
+- This item can be obtained with an 3 [Glass Blocks](https://minecraft.wiki/w/Glass) and 1 [Mod Item](Mod-Item) through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
 ![laxative recipe](https://github.com/user-attachments/assets/c1c06ce3-7d08-4b66-a685-0e95b9c45216)
 - The glass blocks are hardly visible in this picture, blame MCreator

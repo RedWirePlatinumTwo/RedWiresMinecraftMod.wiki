@@ -5,8 +5,10 @@
 - Obtaining [Green Dye](https://minecraft.fandom.com/wiki/Green_Dye) is instead done through the [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table)
 # Stats
 - Hunger bar regain: 5
-- Saturation: 0.25
+- Saturation: 0.35
+- Smelt XP reward: 0.35
 - Always consumable: no
 - Max stack size: 64
 # Change History
 - [2.6.4](Changelog#264): Decreased saturation from 0.6 -> 0.35.
+- [8.0.5](Changelog#805): Decreased smelt XP reward from 1 -> 0.35

@@ -1,5 +1,7 @@
 # Block image
 ![uncrafting table image](https://github.com/user-attachments/assets/36ebfa61-14fb-4ca7-9521-f6bf9446caa3)
+# GUI Image
+![uncrafting gui](https://github.com/user-attachments/assets/3cfcfe2d-77fe-48a9-a5d2-a9846e7447a1)
 # Obtaining
 - This block can be obtained by crafting 4 Warped Hyphaes together in a Crafting Table.
 

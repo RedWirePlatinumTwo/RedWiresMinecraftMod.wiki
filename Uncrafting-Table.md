@@ -1,0 +1,14 @@
+# Block image
+![uncrafting table image](https://github.com/user-attachments/assets/36ebfa61-14fb-4ca7-9521-f6bf9446caa3)
+# Obtaining
+- This block can be obtained by crafting 4 Warped Hyphaes together in a Crafting Table.
+
+![uncrafting table recipe](https://github.com/user-attachments/assets/126986a1-da24-47da-9477-8c09636df026)
+# Mechanic
+- Uses the same mechanics as a regular Crafting Table, except you put the item to uncraft in the 1x1 slot, and the output items will appear in the 3x3 slots.
+# Stats
+- Max Stack Size: 64
+- Hardness: 2.5
+- Blast Resistance: 2.5
+# Change History
+- [8.1.0](Changelog#810): Introduced block.

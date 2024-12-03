@@ -8,7 +8,7 @@
 # 8.1.0
 - Reverted the bounding box change for the [Trash](Trash) and [Shit](Shit) blocks from [4.8.4](Changelog#484) due to the fact that it causes a noticeable FPS drop from simply *hovering over* and breaking the block. (And, somehow, I only noticed it yesterday)
 - The [Soul Furnace](Soul-Furnace) also drops XP when the block is destroyed.
-- Added an [Uncrafting Table](Crafting-Table). Performs the same way as a crafting table, except you put the item you want to uncraft in the 1x1 slot, and the ingredients appear in the 3x3 slots.
+- Added an [Uncrafting Table](Uncrafting-Table). Performs the same way as a crafting table, except you put the item you want to uncraft in the 1x1 slot, and the ingredients appear in the 3x3 slots.
 # 8.0.5
 - The [Soul Furnace](Soul-Furnace) now gives players XP based on the item smelted.
 - Decreased [Cooked Egg](Cooked-Egg) XP reward from 1 -> 0.35

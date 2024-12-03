@@ -32,3 +32,4 @@
 - [4.5.2](Changelog#452): You can no longer insert items into this block with a hopper.
 - [4.7.0](Changelog#470): Reverted 4.5.2 after realizing this accidentally made the block unusable.
 - [6.0.0](Changelog#600): This block no longer emits a redstone signal (originally had no storage use and would just emit a redstone signal).
+- [8.0.0](Changelog#800): Items can once again be inserted into a Safe with a Hopper, but cannot be taken out with a Hopper.

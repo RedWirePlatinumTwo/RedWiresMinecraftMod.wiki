@@ -1,3 +1,8 @@
+# 8.1.1
+- The [Uncrafting Table](Uncrafting-Table) now has a crafting recipe.
+- Shaped recipes with a "width" less than 3 now properly show up in the output slots of the [Uncrafting Table](Uncrafting-Table) just to make it more visually appealing.
+- Added gamerule [wolfExplodeWhenCookie](WolfExplodeWhenCookie) just to make that one random shitpost feature I added more apparent.
+- Feeding wolves with cookies to make them explode no longer checks if you have cheats enabled (instead checking if the gamerule is enabled).
 # 8.1.0
 - Reverted the bounding box change for the [Trash](Trash) and [Shit](Shit) blocks from [4.8.4](Changelog#484) due to the fact that it causes a noticeable FPS drop from simply *hovering over* and breaking the block. (And, somehow, I only noticed it yesterday)
 - The [Soul Furnace](Soul-Furnace) also drops XP when the block is destroyed.

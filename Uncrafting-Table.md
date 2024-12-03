@@ -15,3 +15,4 @@
 # Change History
 - [8.1.0](Changelog#810): Introduced block.
 - [8.1.1](Changelog#811): Fixed shaped recipes so they appear as they should in a regular crafting table. Additionally, a crafting recipe for this block has been added.
+- [8.1.2](Changelog#812): The Uncrafting Table is no longer a block entity.

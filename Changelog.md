@@ -1,3 +1,5 @@
+# 8.1.2
+- Deleted the Paint keybind. Instead, the [Paintbrush](Paintbrush) will activate based on what you have the "use item" keybind set to (which is the right mouse button by default).
 # 8.1.1
 - The [Uncrafting Table](Uncrafting-Table) now has a crafting recipe.
 - Shaped recipes with a "width" less than 3 now properly show up in the output slots of the [Uncrafting Table](Uncrafting-Table) just to make it more visually appealing.

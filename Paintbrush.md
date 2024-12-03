@@ -8,3 +8,4 @@
 - Max Stack Size: 1
 # Change History
 - [7.0.0](Changelog#700): Introduced item.
+- [8.1.2](Changelog#812): Deleted the paint keybind. instead, the Paintbrush now activates based on what you have the "use item" keybind set to.

@@ -6,6 +6,8 @@
 - Paints over blocks with the block in your off-hand by holding down the right mouse button (or what else you have the "use item" keybind set to). By default, it replaces blocks. This can be adjusted with the [Paintbrush Command](PaintbrushCmd)
 # Stats
 - Max Stack Size: 1
+# Fun fact
+- This item appeared in a dream of mine and I woke up like "o shit thats actually a good idea"
 # Change History
 - [7.0.0](Changelog#700): Introduced item.
 - [8.1.2](Changelog#812): Deleted the paint keybind. instead, the Paintbrush now activates based on what you have the "use item" keybind set to.

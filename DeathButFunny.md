@@ -7,3 +7,4 @@
 - [5.4.2](Changelog#542): This gamerule no longer applies to the Ender Dragon.
 - [5.4.8](Changelog#548): Entities about to do the funny:tm: death will have the Glowing effect for 4s before getting damaged.
 - [5.6.2](Changelog#562): Zombie Villagers can no longer be (initially) spawned with AI disabled if this gamerule is enabled.
+- [8.1.3](Changelog#813): Entities doing the custom death will no longer be "attacked" by other entities considering that it's already dead.

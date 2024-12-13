@@ -1,5 +1,5 @@
 # 8.1.3
-- When [taming a monster](tameableMonsters), a modified version of that entity will be spawned and the original will be despawned. The original will not attack players and iron golems, will not burn in the sun, and also will not be seen as an enemy (by iron golems and such).
+- When [taming a monster](tameableMonsters), a modified version of that entity will be spawned and the original will be despawned. The modified entity will not attack players and iron golems, will not burn in the sun, and also will not be seen as an enemy (by iron golems and such).
 - [Tamed monsters](tameableMonsters) will no longer despawn.
 - [Tamed monsters](tameableMonsters) will have their `generic:movement_speed` and `generic:attack_damage` attributes modified on tame instead of giving the strength and swiftness potion effects. This also no longer excludes creepers.
 - The display name for [tamed monsters](tameableMonsters) will also include the health stat.

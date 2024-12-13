@@ -1,5 +1,5 @@
 # Description
-- Allows you to tame most monsters (except for slimes + magma cubes and the ender dragon) when enabled. The items needed to tame said monster *mostly* correspond with the item(s) they drop on death, but the list of entities/items are as such:
+- Allows you to tame most monsters (except for slimes + magma cubes and the ender dragon) when enabled. The items needed to tame said monster mostly correspond with the item(s) they drop on death, but the list of entities/items are as such:
 ----
 - Zombie/Zombie Horse/Zombie Villager/Husk/Drowned - Rotten Flesh
 - Skeleton/Skeleton Horse/Wither Skeleton/Stray - Bone
@@ -35,3 +35,9 @@
 - [5.4.0](Changelog#540): Creepers can now be tamed, but Slimes and Magma Cubes can no longer be tamed.
 - [6.0.0](Changelog#600): Most entity checks for this gamerule will check if an entity actually exists instead of checking if a UUID string NBT tag is empty or not.
 - [6.0.1](Changelog#601): Replaced a couple other empty string checks to entity checks.
+- [8.1.3](Changelog#813):
+1. When taming a monster, a modified version of that entity will be spawned and the original will be despawned. The modified entity will not attack players and iron golems, will not burn in the sun, and also will not be seen as an enemy (by iron golems and such).
+2. Tamed monsters will no longer despawn.
+3. Tamed monsters will have their generic:movement_speed and generic:attack_damage attributes modified on tame instead of giving the strength and swiftness potion effects. This also no longer excludes creepers.
+4. The display name for tamed monsters will also include the health stat.
+5. Tamed monsters can be fed to increase their health. Rotten flesh will increase health by 8.

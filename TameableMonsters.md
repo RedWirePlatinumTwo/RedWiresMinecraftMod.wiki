@@ -18,8 +18,8 @@
 - Silverfish - Cobblestone
 - Wither - Withered Rose
 ----
-- Monsters that get tamed get Swiftness and Strength I.
-- When an Undead Monster is tamed, it will no longer take "regular" fire damage but still takes damage from fire blocks and lava.
+- Monsters that get tamed will have their `generic:movement_speed` modified to 0.35 (if lower) and will deal +2 damage (increases the `generic:attack_damage` attribute by 2).
+- When an Undead Monster is tamed, it will no longer burn in the sun, won't attack players and iron golems, and also will not be seen as an enemy (by iron golems and other entities that attack enemies).
 # Change History
 - [5.2.0](Changelog#520): Introduced gamerule.
 - [5.2.1](Changelog#521): Tamed monsters will not follow/teleport to you if attacking an entity that attacked you.

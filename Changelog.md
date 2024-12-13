@@ -1,3 +1,6 @@
+# 8.1.4
+- [Tamed monsters](tameableMonsters) will no longer (try to) attack themselves because they were previously attacking you.
+- Changed exiting and rejoining a world while an entity is doing the [custom death](deathButFunny) so it will drop its loot on death depending on the custom death phase.
 # 8.1.3
 - When [taming a monster](tameableMonsters), a modified version of that entity will be spawned and the original will be despawned. The modified entity will not attack players and iron golems, will not burn in the sun, and also will not be seen as an enemy (by iron golems and such).
 - [Tamed monsters](tameableMonsters) will no longer despawn.

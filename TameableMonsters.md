@@ -41,3 +41,4 @@
 3. Tamed monsters will have their `generic:movement_speed` and `generic:attack_damage` attributes modified on tame instead of giving the strength and swiftness potion effects. This also no longer excludes creepers.
 4. The display name for tamed monsters will also include the health stat.
 5. Tamed monsters can be fed to increase their health. Rotten flesh will increase health by 8.
+- [8.1.4](Changelog#814): Tamed monsters will no longer (try to) attack themselves because they were previously attacking you.

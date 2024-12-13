@@ -38,6 +38,6 @@
 - [8.1.3](Changelog#813):
 1. When taming a monster, a modified version of that entity will be spawned and the original will be despawned. The modified entity will not attack players and iron golems, will not burn in the sun, and also will not be seen as an enemy (by iron golems and such).
 2. Tamed monsters will no longer despawn.
-3. Tamed monsters will have their generic:movement_speed and generic:attack_damage attributes modified on tame instead of giving the strength and swiftness potion effects. This also no longer excludes creepers.
+3. Tamed monsters will have their `generic:movement_speed` and `generic:attack_damage` attributes modified on tame instead of giving the strength and swiftness potion effects. This also no longer excludes creepers.
 4. The display name for tamed monsters will also include the health stat.
 5. Tamed monsters can be fed to increase their health. Rotten flesh will increase health by 8.

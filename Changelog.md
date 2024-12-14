@@ -1,3 +1,8 @@
+# 8.1.5
+- Entities that are targeting you whilst your [tamed monsters](tameableMonsters) are attacking it will re-focus its attention on the monsters (based on whoever hits it first).
+- [Tamed monsters](tameableMonsters) will no longer attacked another tamed monster when it was previously untamed and attacking you.
+- Wardens can no longer be [tamed](tameableMonsters).
+- [Tamed monsters](tameableMonsters) will no longer target you if you accidentally (or intentionally) attack it.
 # 8.1.4
 - [Tamed monsters](tameableMonsters) will no longer (try to) attack themselves because they were previously attacking you.
 - Changed exiting and rejoining a world while an entity is doing the [custom death](deathButFunny) so it will drop its loot on death depending on the custom death phase.

@@ -42,3 +42,8 @@
 4. The display name for tamed monsters will also include the health stat.
 5. Tamed monsters can be fed to increase their health. Rotten flesh will increase health by 8.
 - [8.1.4](Changelog#814): Tamed monsters will no longer (try to) attack themselves because they were previously attacking you.
+- [8.1.5](Changelog#815):
+1. Entities that are targeting you whilst your tamed monsters are attacking it will re-focus its attention on the monsters (based on whoever hits it first).
+2. Tamed monsters will no longer attacked another tamed monster when it was previously untamed and attacking you.
+Wardens can no longer be tamed.
+3. Tamed monsters will no longer target you if you accidentally (or intentionally) attack it.

@@ -1,5 +1,5 @@
 # 8.1.6
-- [Tamed monsters](tameableMonsters) will no longer players from sleeping.
+- [Tamed monsters](tameableMonsters) will no longer prevent players from sleeping.
 - Wardens can once again become [tamed](tameableMonsters), and will only target entities with the UUID from its `AttackEnt` data tag.
 # 8.1.5
 - Entities that are targeting you whilst your [tamed monsters](tameableMonsters) are attacking it will re-focus its attention on the monsters (based on whoever hits it first).

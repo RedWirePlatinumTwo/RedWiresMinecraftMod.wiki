@@ -16,6 +16,7 @@
 - Shulker - Shulker Shell
 - Silverfish - Cobblestone
 - Wither - Withered Rose
+- Warden - Sculk Catalyst
 ----
 - Monsters that get tamed will have their `generic:movement_speed` modified to 0.35 (if lower) and will deal +2 damage (increases the `generic:attack_damage` attribute by 2).
 - When an Undead Monster is tamed, it will no longer burn in the sun, won't attack players and iron golems, and also will not be seen as an enemy (by iron golems and other entities that attack enemies).
@@ -46,3 +47,6 @@
 2. Tamed monsters will no longer attacked another tamed monster when it was previously untamed and attacking you.
 3. Wardens can no longer be tamed.
 4. Tamed monsters will no longer target you if you accidentally (or intentionally) attack it.
+- [8.1.6](Changelog#816):
+1. Tamed monsters will no longer players from sleeping.
+2. Wardens can once again become tamed, and will only target entities with the UUID from its AttackEnt data tag.

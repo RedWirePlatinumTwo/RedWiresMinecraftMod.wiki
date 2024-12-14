@@ -45,5 +45,5 @@
 - [8.1.5](Changelog#815):
 1. Entities that are targeting you whilst your tamed monsters are attacking it will re-focus its attention on the monsters (based on whoever hits it first).
 2. Tamed monsters will no longer attacked another tamed monster when it was previously untamed and attacking you.
-Wardens can no longer be tamed.
-3. Tamed monsters will no longer target you if you accidentally (or intentionally) attack it.
+3. Wardens can no longer be tamed.
+4. Tamed monsters will no longer target you if you accidentally (or intentionally) attack it.

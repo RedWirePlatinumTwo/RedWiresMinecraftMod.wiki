@@ -3,7 +3,6 @@
 ----
 - Zombie/Zombie Horse/Zombie Villager/Husk/Drowned - Rotten Flesh
 - Skeleton/Skeleton Horse/Wither Skeleton/Stray - Bone
-- Warden - Sculk Catalyst
 - Blaze - Blaze Powder
 - Spider/Cave Spider - Spider Eye
 - Guardian/Elder Guardian - Prismarine Shard

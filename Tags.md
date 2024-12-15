@@ -30,7 +30,7 @@
     "redwiresmod:blue_portal",
     "redwiresmod:orange_portal"
 # forge:replace_ignore_blocks
-   "minecraft:bedrock",
+    "minecraft:bedrock",
     "minecraft:end_portal_frame",
     "minecraft:end_portal",
     "minecraft:end_gateway",

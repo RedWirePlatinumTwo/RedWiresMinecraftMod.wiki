@@ -59,3 +59,9 @@
 - [8.1.6](Changelog#816):
 1. Tamed monsters will no longer players from sleeping.
 2. Wardens can once again become tamed, and will only target entities with the UUID from its AttackEnt data tag.
+- [8.1.7](Changelog#817): Tamed monsters will no longer target Creepers and Ghasts.
+- [8.1.8](Changelog#818):
+1. Soooo turns out the whole "modded entities can't burn in the sun" for tamed monsters only applies to zombies, so.. all undead tamed monsters will have the fire resistance effect applied for an infinite time when taming and reloading the world.
+2. A handful of monsters will be able to attack creepers (all monsters that can use ranged attacks instead of melee).
+3. Withers can no longer be tamed (hard to "control" and also makes the client laggy for some reason)
+4. Hoglins/Zoglins can no longer be tamed (They don't attack when given a target)

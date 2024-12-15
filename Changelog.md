@@ -1,3 +1,5 @@
+# 8.1.7
+- [Tamed monsters] will no longer target Creepers and Ghasts.
 # 8.1.6
 - [Tamed monsters](tameableMonsters) will no longer prevent players from sleeping.
 - Wardens can once again become [tamed](tameableMonsters), and will only target entities with the UUID from its `AttackEnt` data tag.

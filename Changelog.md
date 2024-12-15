@@ -1,6 +1,8 @@
 # 8.1.8
 - Soooo turns out the whole "modded entities can't burn in the sun" for [tamed monsters](tameableMonsters) only applies to zombies, so.. all undead tamed monsters will have the fire resistance effect applied for an infinite time when taming and reloading the world.
 - A [handful of monsters](tameableMonsters#entities-that-can-attack-creepers) will be able to attack creepers (all monsters that can use ranged attacks instead of melee).
+- Withers can no longer be [tamed](tameableMonsters) (hard to "control" and also makes the client laggy for some reason).
+- Hoglins/Zoglins can no longer be [tamed](tameableMonsters) (They don't attack when given a target)
 # 8.1.7
 - [Tamed monsters](tameableMonsters) will no longer target Creepers and Ghasts.
 # 8.1.6

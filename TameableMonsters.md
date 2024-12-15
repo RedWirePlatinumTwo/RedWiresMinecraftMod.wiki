@@ -16,8 +16,8 @@
 - Silverfish - Cobblestone
 - Warden - Sculk Catalyst
 ----
-- Monsters that get tamed will have their `generic:movement_speed` modified to 0.35 (if lower) and will deal +2 damage (increases the `generic:attack_damage` attribute by 2).
-- When an Undead Monster is tamed, it will no longer burn in the sun, won't attack players and iron golems, will not be seen as an enemy (by iron golems and other entities that attack enemies), and also won't prevent players from sleeping.
+- Monsters that get tamed will have their `generic:movement_speed` modified to 0.35 (if lower), will deal +2 damage (increases the `generic:attack_damage` attribute by 2), and also will have fire resistance applied with an infinite time (if undead).
+- When an Undead Monster is tamed, it won't attack players and iron golems, will not be seen as an enemy (by iron golems and other entities that attack enemies), and also won't prevent players from sleeping.
 # Entities that can attack creepers
 - Creeper
 - Wither

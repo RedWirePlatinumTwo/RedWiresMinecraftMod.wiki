@@ -20,7 +20,6 @@
 - When an Undead Monster is tamed, it won't attack players and iron golems, will not be seen as an enemy (by iron golems and other entities that attack enemies), and also won't prevent players from sleeping.
 # Entities that can attack creepers
 - Creeper
-- Wither
 - Guardian/Elder Guardian
 - Stray/Skeleton/Wither Skeleton
 - Blaze

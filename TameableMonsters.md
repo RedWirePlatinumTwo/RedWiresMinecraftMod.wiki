@@ -1,8 +1,8 @@
 # Description
 - Allows you to tame most monsters (except for slimes + magma cubes and the ender dragon) when enabled. The items needed to tame said monster mostly correspond with the item(s) they drop on death, but the list of entities/items are as such:
 ----
-- Zombie/Zombie Horse/Zombie Villager/Husk/Drowned - Rotten Flesh
-- Skeleton/Skeleton Horse/Wither Skeleton/Stray - Bone
+- Zombie/Zombie Villager/Husk/Drowned - Rotten Flesh
+- Skeleton/Wither Skeleton/Stray - Bone
 - Blaze - Blaze Powder
 - Spider/Cave Spider - Spider Eye
 - Guardian/Elder Guardian - Prismarine Shard

@@ -1,3 +1,6 @@
+# 8.2.0
+- Changed the [taming](tameableMonsters) for Enderman from an Ender Pearl to Carved Pumpkin (didn't think about how you'd be throwing the pearls trying to tame an Enderman).
+- Added gamerule [tamedPetsAutoAttack](TamedPetsAutoAttack), which lets any tamed animals (and monsters) automatically pursue most entities targeting you.
 # 8.1.8
 - Soooo turns out the whole "modded entities can't burn in the sun" for [tamed monsters](tameableMonsters) only applies to zombies, so.. all undead tamed monsters will have the fire resistance effect applied for an infinite time when taming and reloading the world.
 - A [handful of monsters](tameableMonsters#entities-that-can-attack-creepers) will be able to attack creepers (all monsters that can use ranged attacks instead of melee).

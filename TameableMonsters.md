@@ -6,7 +6,7 @@
 - Blaze - Blaze Powder
 - Spider/Cave Spider - Spider Eye
 - Guardian/Elder Guardian - Prismarine Shard
-- Enderman/Endermite - Ender Pearl
+- Enderman/Endermite - Carved Pumpkin
 - Illusioner/Ravager/Evoker/Pillager - Emerald
 - Ghast - Ghast Tear
 - Creeper - Gunpowder
@@ -64,3 +64,4 @@
 2. A handful of monsters will be able to attack creepers (all monsters that can use ranged attacks instead of melee).
 3. Withers can no longer be tamed (hard to "control" and also makes the client laggy for some reason)
 4. Hoglins/Zoglins can no longer be tamed (They don't attack when given a target)
+- [8.2.0](Changelog#820): Changed Enderman taming item from Ender Pearl to Carved Pumpkin.

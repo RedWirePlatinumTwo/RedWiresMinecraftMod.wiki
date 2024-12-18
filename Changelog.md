@@ -3,6 +3,8 @@
 - A [handful of monsters](tameableMonsters#entities-that-can-attack-creepers) will be able to attack creepers (all monsters that can use ranged attacks instead of melee).
 - Withers can no longer be [tamed](tameableMonsters) (hard to "control" and also makes the client laggy for some reason)
 - Hoglins/Zoglins can no longer be [tamed](tameableMonsters) (They don't attack when given a target)
+- Fixed [Invincibility](Invincibility) not working since the [8.0.0](Changelog#800) damage trigger event changes.
+- Changed the item to [tame](tameableMonsters) an Enderman from an Ender Pearl to a Carved Pumpkin (didn't think about how you'd throw the pearls trying to tame one).
 # 8.1.7
 - [Tamed monsters](tameableMonsters) will no longer target Creepers and Ghasts.
 # 8.1.6

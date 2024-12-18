@@ -11,3 +11,4 @@
 - [4.8.1](Changelog#481): Entities will no longer react to being hit with this effect applied.
 - [4.8.1](Changelog#481): Added a recipe for this effect.
 - [4.8.10](Changelog#4810): Reverted the "Entities will no longer react to being hit with this effect applied" change just because I felt like it.
+- [8.0.0](Changelog#800): Fixed Invincibility not working since the [8.0.0](Changelog#800) damage trigger event changes.

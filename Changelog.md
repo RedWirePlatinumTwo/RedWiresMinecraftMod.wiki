@@ -3,6 +3,7 @@
 - Deleted all useless advancements that had the registry name of `redwiresmod:unlock_[item_id]`, instead of using those to unlock mod recipes, you simply unlock all `redwiresmod` recipes when loading in a world.
 - Added subtitles to all mod sound effects.
 - Added a [Jetpack](Jetpack) item. Acts as a chestplate that gives no armor points (like the Elytra) and allows you to propel upwards. It's duration last 15 seconds with a speed of 2.5, allowing you to go up to 75 blocks for the whole duration. Jetpack start + loop sound effects have also been added.
+- [Entity Dragger](Entity-Dragger), [Laxatives](Laxatives), and [Brewing items (when right clicked on an entity)](Brewing-Items) now only apply to *living* entities.
 # 8.2.0
 - Changed the [taming](tameableMonsters) for Enderman from an Ender Pearl to Carved Pumpkin (didn't think about how you'd be throwing the pearls trying to tame an Enderman).
 - Added gamerule [tamedPetsAutoAttack](TamedPetsAutoAttack), which lets any tamed animals (and monsters) automatically pursue most entities targeting you.

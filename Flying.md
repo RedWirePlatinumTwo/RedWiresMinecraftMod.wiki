@@ -18,3 +18,4 @@
 - [4.5.0](Changelog#450): Fixed bug where having this effect applied and leaving+rejoining a world will make players unable to fly.
 - [4.6.0](Changelog#460): Entities with this effect can now fly towards an entity that they are targeting. Fly speed is affected by [Swiftness](https://minecraft.wiki/w/Swiftness) and [Slowness](https://minecraft.wiki/w/Slowness).
 - [4.7.0](Changelog#470): Slightly improved entity flying.
+- [8.3.0](Changelog#830): Reverted change in [1.13.0](Changelog#1130) due to the fact it causes a crash when trying to save the game after giving yourself the effect with [custompotion](custompotion).

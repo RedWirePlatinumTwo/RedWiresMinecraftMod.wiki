@@ -34,3 +34,4 @@
 - [4.3.2](Changelog#432): Reverted 3.15.0.
 - [6.0.0](Changelog#600): Entities will stop shitting if [fucking dying](deathButFunny).
 - [8.0.5](Changelog#805): Replaced the Rotten Flesh in the crafting recipe to a [Mod Item](Mod-Item). Additionally, you can re-apply this to other players and stack it.
+- [8.3.0](Changelog#830): Laxatives now only effects living entities.

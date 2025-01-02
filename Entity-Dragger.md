@@ -16,3 +16,4 @@
 - [4.7.0](Changelog#470): Entities being dragged because of this item will stop being dragged if a player no longer has this item in their main hand.
 - [5.3.1](Changelog#531): Entities will no longer take suffocation damage while being dragged.
 - [6.0.1](Changelog#601): Re-worked the Entity Dragger, multiple entities can be dragged and will not take cramming damage in addition to not taking suffocation damage.
+- [8.3.0](Changelog#830): Entity dragger now only effects living entities.

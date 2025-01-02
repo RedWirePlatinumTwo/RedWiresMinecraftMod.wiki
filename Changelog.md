@@ -1,3 +1,8 @@
+# 8.3.0
+- Changed the registry name of the [Flying](Flying) effect from `redwiresmod:flying` to `redwiresmod:flying_effect` due to a weird error where if you gave yourself the effect *specifically* with the [custompotion](custompotion) command and pressed ESC to open the menu (which auto-saves your game), the game will crash specifically because of the old registry name.
+- Deleted all useless advancements that had the registry name of `redwiresmod:unlock_[item_id]`, instead of using those to unlock mod recipes, you simply unlock all `redwiresmod` recipes when loading in a world.
+- Added subtitles to all mod sound effects.
+- Added a [Jetpack](Jetpack) item. Acts as a chestplate that gives no armor points (like the Elytra) and allows you to propel upwards. It's duration last 15 seconds with a speed of 2.5, allowing you to go up to 75 blocks for the whole duration. Jetpack start + loop sound effects have also been added.
 # 8.2.0
 - Changed the [taming](tameableMonsters) for Enderman from an Ender Pearl to Carved Pumpkin (didn't think about how you'd be throwing the pearls trying to tame an Enderman).
 - Added gamerule [tamedPetsAutoAttack](TamedPetsAutoAttack), which lets any tamed animals (and monsters) automatically pursue most entities targeting you.

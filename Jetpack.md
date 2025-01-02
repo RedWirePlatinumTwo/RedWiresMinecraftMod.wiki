@@ -1,4 +1,4 @@
-# Jetpack Item Texture
+# Item texture
 ![jetpack upscaled](https://github.com/user-attachments/assets/a4ec638d-586a-433f-8d6f-e6159ab42ec2)
 # Jetpack Model + Overlay
 ![jetpack model + overlay](https://github.com/user-attachments/assets/6c75efd4-a0bf-4852-b6d0-2bf3b5f86581)

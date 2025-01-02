@@ -26,3 +26,6 @@
 # Glowing Bow
 ![glowing bow upscaled](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/1f1cf69b-1aa0-4583-9589-39d9affdae48)
 - Used to brew [Range Spam](Range-Spam)
+# Mechanics
+- Used to brew the specified mod effects
+- Can also be right-clicked on an entity to give it the effect for 30 seconds

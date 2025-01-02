@@ -3,7 +3,7 @@
 # Jetpack Model + Overlay
 ![jetpack model + overlay](https://github.com/user-attachments/assets/6c75efd4-a0bf-4852-b6d0-2bf3b5f86581)
 # Obtaining
-- This item can be crafted with 2 Fireworks and an Iron Chestplate in the middle in a Crafting Table
+- This item can be crafted with 2 Fireworks and an Iron Chestplate in the middle within a Crafting Table
 
 ![jetpack recipe](https://github.com/user-attachments/assets/832dcf92-7f54-415c-99ce-0636e27c9a73)
 # Mechanic

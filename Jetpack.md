@@ -11,6 +11,7 @@
 - Falling and activating the Jetpack will quickly bring your fall speed to a halt and continue with flying upwards.
 - Instantly sets your fall distance to 0 whenever used.
 - Will instantly come to a stop if the Jetpack fuel runs out.
+- Fuel recharges on it's own as long as you are grounded (or in creative, where you can use the jetpack infinitely).
 # Stats
 - Flight speed: 2.5
 - Flight Duration: 15s

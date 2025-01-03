@@ -1,7 +1,7 @@
 # Item texture
 ![jetpack upscaled](https://github.com/user-attachments/assets/f75e9f77-2eb9-4021-8729-f78e515473ca)
 # Jetpack Model + Overlay
-![jetpack model + overlay](https://github.com/user-attachments/assets/6c75efd4-a0bf-4852-b6d0-2bf3b5f86581)
+![jetpack model + overlay](https://github.com/user-attachments/assets/e6965c4d-8ee9-4a4f-b024-ed49a2a9e671)
 # Obtaining
 - This item can be crafted with 2 Fireworks and an Iron Chestplate in the middle within a Crafting Table
 

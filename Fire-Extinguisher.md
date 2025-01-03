@@ -3,7 +3,7 @@
 # Obtaining
 - This item is obtainable with 4 [Iron Ingots](https://minecraft.wiki/w/Iron_Ingot), 2 [Redstone](https://minecraft.wiki/w/Redstone_Dust), and 1 [Lever](https://minecraft.wiki/w/Lever) through the [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
-![fire extinguisher recipe](https://user-images.githubusercontent.com/85127483/201545774-4b76fd18-9be4-4a80-b174-63d477b7b256.png)
+![fire extinguisher recipe](https://github.com/user-attachments/assets/d08bb5ff-cbc9-4c1c-9260-722dabdbf0d9)
 # Mechanic
 - Does not use anything for bullets.
 - Extinguishes fire in a 5x5x5 area.

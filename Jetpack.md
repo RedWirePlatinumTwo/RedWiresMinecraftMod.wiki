@@ -9,7 +9,7 @@
 # Mechanic
 - When equipped, allows players to propel themselves upwards by holding space (or whatever the Jump keybind is set to).
 - Falling and activating the Jetpack will quickly bring your fall speed to a halt and continue with flying upwards.
-- Instantly sets your fall distance to 0 whenever used.
+- Will bring your fall speed/damage to a halt once you start flying up/stop going down.
 - Will instantly come to a stop if the Jetpack fuel runs out.
 - Fuel recharges on it's own as long as you are grounded (or in creative, where you can use the jetpack infinitely).
 # Stats

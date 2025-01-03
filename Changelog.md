@@ -1,3 +1,11 @@
+# 8.3.1
+- Updated the [Fire Extinguisher](Fire-Extinguisher) texture.
+- Updated the [Jerry Can](Jerry-Can) texture.
+- Updated the [Grenade](Grenade) texture.
+- Updated the [Jetpack](Jetpack) texture.
+- [Oil](Oil) will no longer spread fire if raining (unless there's something covering it).
+- [RelentlessFire](relentlessFire) will also no longer spread fire if raining unless something is covering it.
+- The [Jetpack](Jetpack) will no longer immediately nullify your fall damage upon use. However, once your fall speed comes to a halt/you start going upwards, your fall distance will be gone.
 # 8.3.0
 - Changed the registry name of the [Flying](Flying) effect from `redwiresmod:flying` to `redwiresmod:flying_effect` due to a weird error where if you gave yourself the effect *specifically* with the [custompotion](custompotion) command and pressed ESC to open the menu (which auto-saves your game), the game will crash specifically because of the old registry name.
 - Deleted all useless advancements that had the registry name of `redwiresmod:unlock_[item_id]`, instead of using those to unlock mod recipes, you simply unlock all `redwiresmod` recipes when loading in a world.

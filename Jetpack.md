@@ -1,11 +1,11 @@
 # Item texture
-![jetpack upscaled](https://github.com/user-attachments/assets/a4ec638d-586a-433f-8d6f-e6159ab42ec2)
+![jetpack upscaled](https://github.com/user-attachments/assets/f75e9f77-2eb9-4021-8729-f78e515473ca)
 # Jetpack Model + Overlay
 ![jetpack model + overlay](https://github.com/user-attachments/assets/6c75efd4-a0bf-4852-b6d0-2bf3b5f86581)
 # Obtaining
 - This item can be crafted with 2 Fireworks and an Iron Chestplate in the middle within a Crafting Table
 
-![jetpack recipe](https://github.com/user-attachments/assets/832dcf92-7f54-415c-99ce-0636e27c9a73)
+![jetpack recipe](https://github.com/user-attachments/assets/589c27fb-34f5-4681-acf2-12120fe0b65f)
 # Mechanic
 - When equipped, allows players to propel themselves upwards by holding space (or whatever the Jump keybind is set to).
 - Falling and activating the Jetpack will quickly bring your fall speed to a halt and continue with flying upwards.
@@ -17,3 +17,4 @@
 - Flight Duration: 15s
 # Change History
 - [8.3.0](Changelog#830): Introduced Jetpack.
+- [8.3.1](Changelog#831): Updated jetpack texture.

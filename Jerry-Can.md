@@ -1,5 +1,5 @@
 # Item texture
-![jerry can recipe](https://github.com/user-attachments/assets/e786dd8f-75d8-446b-9c46-8538a8e878b3)
+![jerry can upscaled](https://github.com/user-attachments/assets/70ea9174-3b60-4cd1-914e-1c70ab026eab)
 # Obtaining
 - This item is obtainable with 5 [Bricks](https://minecraft.wiki/w/Brick), 1 [Flint](https://minecraft.wiki/w/Flint) through the [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 

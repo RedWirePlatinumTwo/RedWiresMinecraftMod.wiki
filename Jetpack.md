@@ -17,4 +17,6 @@
 - Flight Duration: 15s
 # Change History
 - [8.3.0](Changelog#830): Introduced Jetpack.
-- [8.3.1](Changelog#831): Updated jetpack texture.
+- [8.3.1](Changelog#831):
+1. Updated jetpack texture.
+2. The Jetpack will no longer immediately nullify your fall damage upon use. However, once your fall speed comes to a halt/you start going upwards, your fall distance will be gone.

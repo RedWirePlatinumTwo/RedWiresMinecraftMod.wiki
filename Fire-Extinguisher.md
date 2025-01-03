@@ -1,5 +1,5 @@
 # Item texture
-![fire extinguisher upscaled](https://user-images.githubusercontent.com/85127483/201494063-5917705e-2857-4572-b962-971e9774cab8.png)
+![fire extinguisher upscaled](https://github.com/user-attachments/assets/c42abcf4-50df-4486-97ec-20a73a040b23)
 # Obtaining
 - This item is obtainable with 4 [Iron Ingots](https://minecraft.wiki/w/Iron_Ingot), 2 [Redstone](https://minecraft.wiki/w/Redstone_Dust), and 1 [Lever](https://minecraft.wiki/w/Lever) through the [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
@@ -21,3 +21,4 @@
 - [4.2.0](Changelog#420): Slightly improved accurate of floating projectiles.
 - [4.2.0](Changelog#420): Increased floating projectile lifespan from 5s -> 6s.
 - [4.8.3](Changelog#483): Entities no longer react to being hit with a fire extinguisher projectile.
+- [8.3.1](Changelog#831): Updated fire extinguisher texture.

@@ -1,9 +1,9 @@
 # Item texture
-![jerry can upscaled](https://user-images.githubusercontent.com/85127483/201541058-5eb2122d-7698-4785-882e-08696487194c.png)
+![jerry can recipe](https://github.com/user-attachments/assets/e786dd8f-75d8-446b-9c46-8538a8e878b3)
 # Obtaining
 - This item is obtainable with 5 [Bricks](https://minecraft.wiki/w/Brick), 1 [Flint](https://minecraft.wiki/w/Flint) through the [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
-![jerry can recipe](https://user-images.githubusercontent.com/85127483/201545787-e930f8de-cb32-4660-90fd-8b8e92447e30.png)
+![jerry can recipe](https://github.com/user-attachments/assets/b713a7bc-757e-4ada-8f2c-b15b6cd740f1)
 # Mechanic
 - Places down [Oil](Oil) that has a special fire spread, letting it spread diagonally or with other Oil blocks 1 block above/below it.
 # Stats
@@ -14,3 +14,4 @@
 - [3.2.1](Changelog#321): Attempted to improve [Oil](Oil) placement.. ironically making it worse.
 - [3.2.3](Changelog#323): Reverted the change in 3.2.1.
 - [3.11.2](Changelog#3112): Slightly improved [Oil](Oil) placement.
+- [8.3.1](Changelog#831): Updated jerry can texture.

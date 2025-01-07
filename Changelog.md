@@ -1,3 +1,8 @@
+# 8.3.2
+- Fixed a number of item-related actions not working since [8.1.8](Changelog#818) (ex: commands like [setenchantmentlevel](SetEnchantmentLevel) and [Durability](Durability) didn't work since the change).
+- Modded bow pullback textures will now reset to default if the item is dropped.
+- [Tamed monsters](tameableMonsters) will no longer be able to convert to another entity (ex: Zombie to Drowned, Skeleton to Stray, etc etc)
+- Fixed the [Market Block](Market-Block) enchantment-buying option that was broken since [7.0.0](Changelog#700) due to changed code (I completely forgot to fix it).
 # 8.3.1
 - Updated the [Fire Extinguisher](Fire-Extinguisher) texture.
 - Updated the [Jerry Can](Jerry-Can) texture.

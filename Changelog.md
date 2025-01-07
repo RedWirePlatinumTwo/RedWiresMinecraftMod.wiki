@@ -1,5 +1,5 @@
 # 8.3.2
-- The [Jetpack](Jetpack) fuel overlay will now hide when F1 is pressed.
+- The [Jetpack](Jetpack) fuel overlay will now be hidden when F1 is pressed to toggle overlay visiblity.
 - Fixed a number of item-related actions not working since [8.1.8](Changelog#818) (ex: commands like [SetEnchantmentLevel](SetEnchantmentLevel) and [Durability](Durability) didn't work since the change).
 - Modded bow pullback textures will now reset to default if the item is dropped.
 - [Tamed monsters](tameableMonsters) will no longer be able to convert to another entity (ex: Zombie to Drowned, Skeleton to Stray, etc etc)

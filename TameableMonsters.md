@@ -18,6 +18,7 @@
 ----
 - Monsters that get tamed will have their `generic:movement_speed` modified to 0.35 (if lower), will deal +2 damage (increases the `generic:attack_damage` attribute by 2), and also will have fire resistance applied with an infinite time (if undead).
 - When an Undead Monster is tamed, it won't attack players and iron golems, will not be seen as an enemy (by iron golems and other entities that attack enemies), and also won't prevent players from sleeping.
+- Tamed Monsters will not be able to convert to another entity to prevent losing its modded behavior (Ex: Zombie Villager to Villager, Zombie to Drowned, etc.)
 # Entities that can attack creepers
 - Creeper
 - Guardian/Elder Guardian
@@ -65,3 +66,4 @@
 3. Withers can no longer be tamed (hard to "control" and also makes the client laggy for some reason)
 4. Hoglins/Zoglins can no longer be tamed (They don't attack when given a target)
 - [8.2.0](Changelog#820): Changed Enderman taming item from Ender Pearl to Carved Pumpkin.
+- [8.3.2](Changelog#832): Tamed monsters can no longer be converted to another entity.

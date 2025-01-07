@@ -20,3 +20,4 @@
 - [8.3.1](Changelog#831):
 1. Updated jetpack texture.
 2. The Jetpack will no longer immediately nullify your fall damage upon use. However, once your fall speed comes to a halt/you start going upwards, your fall distance will be gone.
+- [8.3.2](Changelog#832): The fuel overlay will now be hidden when F1 is pressed to toggle overlay visiblity.

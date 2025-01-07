@@ -8,9 +8,6 @@
 ![enchantment buy gui](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/ce921174-81ad-4705-944f-94d177aa83b4)
 ![donation gui](https://user-images.githubusercontent.com/85127483/224524554-33060189-b2b2-43ca-9859-88eac84e9223.png)
 ![market cheat gui](https://user-images.githubusercontent.com/85127483/224524526-1d074aaf-9e83-4b6c-bc69-c7cfdc49d20c.png)
-- You will only see this if [nightmareMode](nightmareMode) is enabled:
-
-![market nightmaremode](https://user-images.githubusercontent.com/85127483/202041357-dd1b846f-c143-4904-92f4-9d17f4e8fd5e.png)
 # Obtaining
 - This block is obtainable with 3 [Planks (any)](https://minecraft-archive.fandom.com/wiki/Planks) and 2 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
@@ -119,3 +116,4 @@
 - [5.7.2](Changelog#572): Changed block mine price default value to 10. Leveling up will now give points. Additionally, instant-destroy blocks such as grass will once again give points. Unluck price increase for items/levels/enchantments decreased by 40% -> 30%.
 - [5.7.3](Changelog#573): When purchasing items or levels (or selling items), an estimated total will show up based on the amount. Additionally, the number of items to buy/sell and levels to buy will be 1 by default if the "amount" textbox is empty.
 - [6.0.0](Changelog#600): Iron Golems can once again *not* be used to farm points because I underestimated how easy it would be to earn points that way.
+- [8.3.2](Changelog#832): The enchantment-buying option has been fixed after having been broken since [7.0.0](Changelog#700).

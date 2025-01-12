@@ -1,5 +1,5 @@
 # Effect icon
-![eevul emojee upscael](https://github.com/user-attachments/assets/819161d1-500b-45df-afe0-02503b3420bc)
+![shut the fucking up](https://github.com/user-attachments/assets/3ab2d30c-52db-4ae4-8a4d-24dc10a57cb7)
 # Obtaining
 - This effect can be obtained with a [Devil Emoji](Brewing-Items#Devil-Emoji) and an Awkward Potion
 

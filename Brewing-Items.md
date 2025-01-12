@@ -26,6 +26,9 @@
 # Glowing Bow
 ![glowing bow upscaled](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/1f1cf69b-1aa0-4583-9589-39d9affdae48)
 - Used to brew [Range Spam](Range-Spam)
+# Devil Emoji
+![eevul emojee upscael](https://github.com/user-attachments/assets/73d8fbc3-13ed-4262-9a80-38f9a7f16ad0)
+- Used to brew [Going to Hell](Going-to-Hell)
 # Mechanics
 - Used to brew the specified mod effects
 - Can also be right-clicked on an entity to give it the effect for 30 seconds

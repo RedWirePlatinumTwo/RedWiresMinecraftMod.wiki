@@ -1,3 +1,8 @@
+# 8.4.1
+- Decreased [Potion Item Generator](Potion-Item-Generator) generation time from 5s -> 2.5s.
+- Right clicking on an entity with a [brewing item](Brewing-Items) will take away one of said item if in Survival mode.
+- [Brewing item](Brewing-Items) right-clicking now forces the effect and can also stack the time.
+- [Going to hell](Going-to-Hell) is no longer instantaneous.
 # 8.4.0
 - Fixed the [Flying](Flying) effect not allowing you to fly when swapping to/from Creative mode.
 - [Flying](Flying) entities targeting another entity will now be able to noclip through walls to get to their target instead of being stuck behind walls.

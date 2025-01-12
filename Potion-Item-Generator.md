@@ -7,7 +7,7 @@
 
 ![PIG recipe](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/83f348e2-5598-4990-a122-f29e810c9bb9)
 # Mechanic
-- Generates a random [Brewing Item](Brewing-Items) every 5 seconds, letting you brew specific potions without directly enabling cheats.
+- Generates a random [Brewing Item](Brewing-Items) every 2.5 seconds, letting you brew specific potions without directly enabling cheats.
 - Referred to as P.I.G. for short.
 # Stats
 - Max Stack Size: 64
@@ -17,3 +17,4 @@
 - [5.0.0](Changelog#500): Introduced block.
 - [5.0.1](Changelog#501): Changed one of the side textures for this block.
 - [5.4.0](Changelog#540): Increased item generation time from 1s -> 5s.
+- [8.4.1](Changelog#841): Decreased item generation time from 5s -> 2.5s.

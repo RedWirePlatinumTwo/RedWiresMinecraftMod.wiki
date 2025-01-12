@@ -32,4 +32,4 @@
 # Mechanics
 - Used to brew the specified mod effects
 - Can also be right-clicked on an entity to give it the effect for 30 seconds
-- Can be generated with [PIG](PIG)
+- Can be generated with [P.I.G.](Potion-Item-Generator)

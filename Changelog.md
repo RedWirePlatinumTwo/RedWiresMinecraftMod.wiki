@@ -3,7 +3,7 @@
 - [Flying](Flying) entities targeting another entity will now be able to noclip through walls to get to their target instead of being stuck behind walls.
 - Added command [Flynoclip](Flynoclip), allows you to toggle whether or not you want to noclip through blocks when flying (creative flying only).
 - Added effect [Going to hell](Going-to-Hell), which sets `noPhysics` for entities to true so they fall to the void and die.
-- Added brewing item [Devil Emoji](Brewing-Items#Devil-Emoji) which is used to brew [Going to hell](Going-to-Hell) (and, like other brewing items, can be generated from [PIG](PIG) and right-clicked with said item in hand on an entity to apply the effect).
+- Added brewing item [Devil Emoji](Brewing-Items#Devil-Emoji) which is used to brew [Going to hell](Going-to-Hell)
 - Removed the period at the end of all command output texts just so it fits with other command texts.
 # 8.3.2
 - The [Jetpack](Jetpack) fuel overlay will now be hidden when F1 is pressed to toggle overlay visiblity.

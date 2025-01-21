@@ -21,3 +21,6 @@
 1. Updated jetpack texture.
 2. The Jetpack will no longer immediately nullify your fall damage upon use. However, once your fall speed comes to a halt/you start going upwards, your fall distance will be gone.
 - [8.3.2](Changelog#832): The fuel overlay will now be hidden when F1 is pressed to toggle overlay visiblity.
+- [8.4.2](Changelog#842):
+1. The Jetpack can no longer be used when in water, but the fuel will recharge.
+2. The Jetpack will now take 1 damage each full second that has passed while the Jetpack is being used, (sort of) similar to how the Elytra takes 1 damage every second.

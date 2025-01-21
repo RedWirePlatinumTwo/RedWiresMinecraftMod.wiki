@@ -1,3 +1,6 @@
+# 8.4.2
+- The [Jetpack](Jetpack) can no longer be used when in water, but the fuel will recharge.
+- The [Jetpack](Jetpack) will now take 1 damage each full second that has passed while the Jetpack is being used, (sort of) similar to how the Elytra takes 1 damage every second.
 # 8.4.1
 - Decreased [Potion Item Generator](Potion-Item-Generator) generation time from 5s -> 2.5s.
 - Right clicking on an entity with a [brewing item](Brewing-Items) will take away one of said item if in Survival mode.

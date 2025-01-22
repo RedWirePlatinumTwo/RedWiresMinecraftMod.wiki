@@ -7,14 +7,15 @@
 
 ![jetpack recipe](https://github.com/user-attachments/assets/589c27fb-34f5-4681-acf2-12120fe0b65f)
 # Mechanic
-- When equipped, allows players to propel themselves upwards by holding space (or whatever the Jump keybind is set to).
+- When equipped, allows players to propel themselves upwards by holding space (or whatever the Jump keybind is set to). Jetpack takes 1 damage for each full second when flying.
 - Falling and activating the Jetpack will quickly bring your fall speed to a halt and continue with flying upwards.
 - Won't *instantly* stop fall damage upon use, but will go away once you start flying upwards.
 - Will instantly come to a stop if the Jetpack fuel runs out.
-- Fuel recharges on it's own as long as you are grounded (or in creative, where you can use the jetpack infinitely).
+- Fuel recharges on it's own as long as you are grounded or swimming (or in creative, where you can use the jetpack infinitely).
 # Stats
 - Flight speed: 2.5
 - Flight Duration: 15s
+- Durability: 240
 # Change History
 - [8.3.0](Changelog#830): Introduced Jetpack.
 - [8.3.1](Changelog#831):

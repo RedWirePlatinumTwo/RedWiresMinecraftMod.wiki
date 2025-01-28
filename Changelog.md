@@ -1,3 +1,6 @@
+# 8.4.3
+- Damaging an item with the [Durability](Durability) command would give it a "tagName" custom_data tag with a value of 0 because... I don't even remember why I put that there.
+- Golden tools and armor will have the same durability as iron as soon as it's in an entities inventory. Additionally, since gold is relatively easy to get, the golden pickaxe will no longer [have the same harvesting level as an iron pickaxe](Changelog#600).
 # 8.4.2
 - The [Jetpack](Jetpack) can no longer be used when in water, but the fuel will recharge.
 - The [Jetpack](Jetpack) will now take 1 damage each full second that has passed while the Jetpack is being used, (sort of) similar to how the Elytra takes 1 damage every second.

@@ -43,3 +43,4 @@
 - [Regeneration](https://minecraft.fandom.com/wiki/Regeneration) potions can be made into [Poison](https://minecraft.fandom.com/wiki/Poison) potions with a [fermented spider eye](https://minecraft.fandom.com/wiki/Fermented_Spider_Eye).
 - Harvesting [wheat](https://minecraft.fandom.com/wiki/Wheat) with an item with the [Fortune](https://minecraft.fandom.com/wiki/Fortune) command will give you more wheat instead of just more seeds.
 - Thick and Mundane potions can be re-brewed into Awkward potions with [Nether Wart](https://minecraft.fandom.com/wiki/Nether_Wart)
+- Golden tools and armor will have the same durability as iron tools as soon as it's in an entities inventory.

@@ -67,3 +67,4 @@
 4. Hoglins/Zoglins can no longer be tamed (They don't attack when given a target)
 - [8.2.0](Changelog#820): Changed Enderman taming item from Ender Pearl to Carved Pumpkin.
 - [8.3.2](Changelog#832): Tamed monsters can no longer be converted to another entity.
+- [8.4.5](Changelog#845): Improved checking if a tamed monster has an owner + getting the owner.

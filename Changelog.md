@@ -1,3 +1,5 @@
+# 8.4.5
+- Improved checking if a [tamed monster](tameableMonsters) has an owner + getting the owner.
 # 8.4.4
 - The mod version checker message when joining a world (if the mod is out-of-date) will only occur in singleplayer worlds.
 - The [flynoclip](flynoclip) command will constantly apply [Going to Hell](Going-to-Hell) for 2 ticks every tick (flying didn't seem to work with it being applied only 1 tick every tick).

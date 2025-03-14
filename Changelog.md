@@ -1,3 +1,12 @@
+# 9.0.0
+- Updated mod version to Neoforge `1.21.4 - 21.4.101`
+- Added even more interactivity for custom mod command result messages.
+- Setting R G B color for the [custompotion](CustomPotion) command has been re-added.
+- Turns out the [8.3.0](Changelog#830) `flying_effect` crash was due to the fact that I've been using `Holder.direct` when I should've been using `ILevelReaderExtension.holderOrThrow` for [custompotion](CustomPotion) + [forceeffect](ForceEffect) code. As such, `redwiresmod:flying_effect` has been changed back to `redwiresmod:flying`.
+- Downloading mod with [redsmod](Redsmod) has been changed. Instead, a chat will be sent with a link to directly get RedWiresMod.jar off of GitHub.
+- [Back](Back) has also been changed. If autoconfirm is not set to true, you will instead get a chat with the option to press [YES] to teleport back to your spot; However, the command now can only be used with cheats.
+- Removed [Flynoclip](Flynoclip) because it straight up doesn't work in newer versions.
+- The "Going to hell" effect has now been properly re-designed and is now [Noclipping](Noclipping).
 # 8.4.5
 - Improved checking if a [tamed monster](tameableMonsters) has an owner + getting the owner.
 # 8.4.4

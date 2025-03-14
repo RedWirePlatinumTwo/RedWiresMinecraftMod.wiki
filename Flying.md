@@ -22,3 +22,4 @@
 - [8.4.0](Changelog#840):
 1. Fixed the Flying effect not allowing you to fly when swapping to/from Creative mode.
 2. Flying entities targeting another entity will now be able to noclip through walls to get to their target instead of being stuck behind walls.
+- [9.0.0](Changelog#900): Changed `redwiresmod:flying_effect` back to `redwiresmod:flying`.

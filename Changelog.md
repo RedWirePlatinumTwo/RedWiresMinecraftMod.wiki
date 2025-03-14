@@ -1,3 +1,5 @@
+# 9.0.1
+- Fixed [Uncrafting Table](Uncrafting-Table) and [Soul Furnace](Soul-Furnace) (XP dropping) not working post-v9 update.
 # 9.0.0
 - Updated mod version to Neoforge `1.21.4 - 21.4.101`
 - Added even more interactivity for custom mod command result messages.

@@ -6,6 +6,7 @@
 - `[amplifier]` - The amplifier to give to the effect(s), max 127.
 - `[showParticles]` - Defines if the potion should show the potion particles when applied.
 - `[customName]` - Simply gives the potion a name, works the same way as re-naming something with an Anvil.
+- `[R]` `[G]` `[B]` - Changes the color of the potion to the given RGB value.
 # Description
 - You *can* make custom potions without using this specific command, this just makes potion-making simpler.
 - Requires cheats: yes.
@@ -17,3 +18,4 @@
 - [5.5.4](Changelog#554): Decreased amplifier cap from 127 -> 124.
 - [6.0.0](Changelog#600): if a custom name isn't specified, the name of the potion given will be based on the effects (using potion name if possible).
 - [7.0.0](Changelog#700): Removed the RGB command args because the current neoforge version doesn't have an easy way to set custom potion colors.
+- [9.0.0](Changelog#900): Re-added the RGB command args.

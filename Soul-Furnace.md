@@ -27,3 +27,4 @@
 - [4.5.7](Changelog#457): Improved block to make it more furnace-accurate.
 - [8.0.5](Changelog#805): The Soul Furnace now gives XP to players based on item smelted.
 - [8.1.0](Changelog#810): The Soul Furnace will also drop XP when the block is destroyed.
+- [9.0.1](Changelog#901): Soul Furnace XP-dropping broke post 9.0.0, but has been fixed.

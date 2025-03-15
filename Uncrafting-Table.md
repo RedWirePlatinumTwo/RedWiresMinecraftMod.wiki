@@ -7,7 +7,7 @@
 
 ![uncrafting table recipe](https://github.com/user-attachments/assets/126986a1-da24-47da-9477-8c09636df026)
 # Mechanic
-- Uses the same mechanics as a regular Crafting Table, except you put the item to uncraft in the 1x1 slot, and the output items will appear in the 3x3 slots.
+- Uses the same mechanics as a regular Crafting Table, except you put the item to uncraft in the 1x1 slot, and the output items will appear in the 3x3 slots. Damaged items (for the sake of not re-creating the same item infinitely) will not be able to be un-crafted unless cheats are on.
 # Stats
 - Max Stack Size: 64
 - Hardness: 2.5

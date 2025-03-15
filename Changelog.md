@@ -1,5 +1,6 @@
 # 9.0.2
 - The [Uncrafting Table](Uncrafting-Table) will no longer be able to un-craft items with damage dealt to it unless cheats are enabled.
+- [/durability set](Durability) now changes the durability amount for the main-hand item starting from the max damage of the item instead of from 0.
 # 9.0.1
 - Fixed [Uncrafting Table](Uncrafting-Table) and [Soul Furnace](Soul-Furnace) (XP dropping) not working post-v9 update.
 # 9.0.0

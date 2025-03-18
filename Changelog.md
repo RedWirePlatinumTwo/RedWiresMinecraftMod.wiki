@@ -1,3 +1,5 @@
+# 9.0.3
+- Slightly adjusted [back](Back).
 # 9.0.2
 - The [Uncrafting Table](Uncrafting-Table) will no longer be able to un-craft items with damage dealt to it unless cheats are enabled.
 - [/durability set](Durability) now changes the durability amount for the main-hand item starting from the max damage of the item instead of from 0.
@@ -10,6 +12,7 @@
 - Turns out the [8.3.0](Changelog#830) `flying_effect` crash was due to the fact that I've been using `Holder.direct` when I should've been using `ILevelReaderExtension.holderOrThrow` for [custompotion](CustomPotion) + [forceeffect](ForceEffect) code. As such, `redwiresmod:flying_effect` has been changed back to `redwiresmod:flying`.
 - Downloading mod with [redsmod](Redsmod) has been changed. Instead, a chat will be sent with a link to directly get RedWiresMod.jar off of GitHub.
 - [Back](Back) has also been changed. If autoconfirm is not set to true, you will instead get a chat with the option to press [YES] to teleport back to your spot; However, the command now can only be used with cheats.
+- Removed the [back](Back) autoconfirm parameters.
 - Removed [Flynoclip](Flynoclip) because it straight up doesn't work in newer versions.
 - The "Going to hell" effect has now been properly re-designed and is now [Noclipping](Noclipping).
 # 8.4.5

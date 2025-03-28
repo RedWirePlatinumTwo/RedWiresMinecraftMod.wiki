@@ -1,3 +1,7 @@
+# 10.0.0
+- Updated mod version to NeoForge `1.21.4 - 21.4.123`
+- Slightly changed how the [custom death](deathButFunny) works.
+- Changed a few recipes to make more sense.
 # 9.0.3
 - Slightly adjusted [back](Back).
 # 9.0.2
@@ -6,7 +10,7 @@
 # 9.0.1
 - Fixed [Uncrafting Table](Uncrafting-Table) and [Soul Furnace](Soul-Furnace) (XP dropping) not working post-v9 update.
 # 9.0.0
-- Updated mod version to Neoforge `1.21.4 - 21.4.101`
+- Updated mod version to Neoforge `1.21.4 - 21.4.101-beta`
 - Added even more interactivity for custom mod command result messages.
 - Setting R G B color for the [custompotion](CustomPotion) command has been re-added.
 - Turns out the [8.3.0](Changelog#830) `flying_effect` crash was due to the fact that I've been using `Holder.direct` when I should've been using `ILevelReaderExtension.holderOrThrow` for [custompotion](CustomPotion) + [forceeffect](ForceEffect) code. As such, `redwiresmod:flying_effect` has been changed back to `redwiresmod:flying`.

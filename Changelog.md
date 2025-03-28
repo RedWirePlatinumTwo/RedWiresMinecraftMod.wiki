@@ -1,6 +1,6 @@
 # 10.0.0
 - Updated mod version to NeoForge `1.21.4 - 21.4.123`
-- Slightly changed how the [custom death](deathButFunny) works.
+- Slightly improved how the [custom death](deathButFunny) works.
 - Changed a few recipes to make more sense.
 # 9.0.3
 - Slightly adjusted [back](Back).

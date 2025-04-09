@@ -1,3 +1,6 @@
+# 10.0.1
+- The [Reforger](Reforger) and [Market Block](Market-Block) are no longer block entities.
+- Fixed the [Reforger](Reforger) (as of 7.0.0) basically creating the upgraded item disguised as the item-to-upgrade instead of.. yknow.. actually upgrading the item.
 # 10.0.0
 - Updated mod version to NeoForge `1.21.4 - 21.4.123`
 - Slightly improved how the [custom death](deathButFunny) works.

@@ -117,3 +117,4 @@
 - [5.7.3](Changelog#573): When purchasing items or levels (or selling items), an estimated total will show up based on the amount. Additionally, the number of items to buy/sell and levels to buy will be 1 by default if the "amount" textbox is empty.
 - [6.0.0](Changelog#600): Iron Golems can once again *not* be used to farm points because I underestimated how easy it would be to earn points that way.
 - [8.3.2](Changelog#832): The enchantment-buying option has been fixed after having been broken since [7.0.0](Changelog#700).
+- [10.0.1](Changelog#1001): The Market Block is no longer a block entity.

@@ -1,3 +1,8 @@
+# 10.0.2
+- Due to an issue with the [Market Block](Market-Block) shop GUI arrows not re-appearing when it should, both arrows are now always visible.
+- Decreased [Market Block](Market-Block) item sell price from 80% -> 70% of the buying price (excluding discounts).
+- The [Market Block](Market-Block) item sell price will no longer lower itself if the sell price ends up being higher than the buying price.
+- The [Uncrafting Table](Uncrafting-Table) is now automatic.
 # 10.0.1
 - The [Reforger](Reforger) and [Market Block](Market-Block) are no longer block entities.
 - Fixed the [Reforger](Reforger) (as of 7.0.0) basically creating the upgraded item disguised as the item-to-upgrade instead of.. yknow.. actually upgrading the item.

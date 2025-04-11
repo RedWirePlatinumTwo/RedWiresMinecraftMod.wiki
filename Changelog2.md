@@ -1,5 +1,5 @@
 # 10.0.3
-- (Hopefully) fixed output items blinking out of existence for a single tick occasionally for the [Uncrafting Table](Uncrafting-Table).
+- Fixed output items blinking out of existence for a single tick occasionally for the [Uncrafting Table](Uncrafting-Table).
 # 10.0.2
 - Due to an issue with the [Market Block](Market-Block) shop GUI arrows not re-appearing when it should, both arrows are now always visible.
 - Decreased [Market Block](Market-Block) item sell price from 80% -> 70% of the buying price (excluding discounts).

@@ -34,6 +34,6 @@
 - [4.5.5](Changelog#455): Decreased items needed to upgrade any item by 1.
 - [4.5.6](Changelog#456): Re-worked block so that the "Upgrade" button is no longer needed. 2 Text labels have also been added for clarification.
 - [4.5.6](Changelog#456): This block will no longer naturally generate in worlds.
-- [10.0.1](Changelog#1001):
+- [10.0.1](Changelog2#1001):
 1. The Reforger is no longer a block entity.
 2. As of 7.0.0, the Reforger no longer creates the upgraded item disguised as the item-to-upgrade, instead actually upgrades it like normal.

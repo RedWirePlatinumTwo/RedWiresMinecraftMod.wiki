@@ -19,4 +19,4 @@
 - [9.0.1](Changelog#901): Uncrafting Table broke thanks to code changes post 9.0.0, but has been fixed.
 - [9.0.2](Changelog#902): The Uncrafting Table will no longer be able to un-craft items with damage dealt to it unless cheats are enabled.
 - [10.0.2](Changelog2#1002): The Uncrafting Table is now automatic, no longer needing the "Uncraft" button to uncraft items.
-- [10.0.3](Changelog2#1003): (Hopefully) fixed output items blinking out of existence for a single tick occasionally.
+- [10.0.3](Changelog2#1003): Fixed output items blinking out of existence for a single tick occasionally.

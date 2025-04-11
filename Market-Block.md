@@ -117,8 +117,8 @@
 - [5.7.3](Changelog#573): When purchasing items or levels (or selling items), an estimated total will show up based on the amount. Additionally, the number of items to buy/sell and levels to buy will be 1 by default if the "amount" textbox is empty.
 - [6.0.0](Changelog#600): Iron Golems can once again *not* be used to farm points because I underestimated how easy it would be to earn points that way.
 - [8.3.2](Changelog#832): The enchantment-buying option has been fixed after having been broken since [7.0.0](Changelog#700).
-- [10.0.1](Changelog#1001): The Market Block is no longer a block entity.
-- [10.0.2](Changelog#1002):
+- [10.0.1](Changelog2#1001): The Market Block is no longer a block entity.
+- [10.0.2](Changelog2#1002):
 1. Due to an issue with the Market Block shop GUI arrows not re-appearing when it should, both arrows are now always visible.
 2. Decreased Market Block item sell price from 80% -> 70% of the buying price (excluding discounts).
 3. The Market Block item sell price will no longer lower itself if the sell price ends up being higher than the buying price.

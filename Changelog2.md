@@ -1,5 +1,7 @@
 # 10.0.4
 - The [Uncrafting Table](Uncrafting-Table) now allows selecting multiple recipes if an item has more than one way to craft it.
+- Slightly changed the recipe for the Rose Bush, Lilac and Peony so its no longer shapeless and also gives 3 of said item.
+- The [Uncrafting Table](Uncrafting-Table) recipe has been changed.
 # 10.0.3
 - Fixed output items blinking out of existence for a single tick occasionally for the [Uncrafting Table](Uncrafting-Table).
 # 10.0.2

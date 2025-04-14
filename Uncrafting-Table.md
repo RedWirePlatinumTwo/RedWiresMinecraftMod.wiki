@@ -1,7 +1,7 @@
 # Block image
 ![uncrafting table image](https://github.com/user-attachments/assets/36ebfa61-14fb-4ca7-9521-f6bf9446caa3)
 # GUI Image
-![uncrafting gui](https://github.com/user-attachments/assets/58a156ed-bd51-4d9b-8198-cbbca89a3fbe)
+![uncrafting gui](https://github.com/user-attachments/assets/82aa8e41-b5ba-4bda-934e-0b1ea7013707)
 # Obtaining
 - This block can be obtained by crafting 4 Warped Hyphaes together in a Crafting Table.
 
@@ -20,3 +20,4 @@
 - [9.0.2](Changelog#902): The Uncrafting Table will no longer be able to un-craft items with damage dealt to it unless cheats are enabled.
 - [10.0.2](Changelog2#1002): The Uncrafting Table is now automatic, no longer needing the "Uncraft" button to uncraft items.
 - [10.0.3](Changelog2#1003): Fixed output items blinking out of existence for a single tick occasionally.
+- [10.0.4](Changelog2#1004): The Uncrafting Table now allows selecting multiple recipes if an item has more than one way to craft it.

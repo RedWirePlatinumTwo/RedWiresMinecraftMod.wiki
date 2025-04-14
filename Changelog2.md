@@ -1,3 +1,5 @@
+# 10.0.4
+- The [Uncrafting Table](Uncrafting-Table) now allows selecting multiple recipes if an item has more than one way to craft it.
 # 10.0.3
 - Fixed output items blinking out of existence for a single tick occasionally for the [Uncrafting Table](Uncrafting-Table).
 # 10.0.2

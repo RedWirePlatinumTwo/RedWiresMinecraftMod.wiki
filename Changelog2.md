@@ -1,3 +1,5 @@
+# 10.0.5
+- Golden tools and armor are now properly modified on game-start to have [the same durability as their iron counterpart](Vanilla-Changes) instead of modding max damage when in an entities inventory.
 # 10.0.4
 - The [Uncrafting Table](Uncrafting-Table) now allows selecting multiple recipes if an item has more than one way to craft it.
 - Slightly changed the recipe for the Rose Bush, Lilac and Peony so its no longer shapeless and also gives 3 of said item.

@@ -1,5 +1,6 @@
 # Effect icon
 ![omori with a gun](https://user-images.githubusercontent.com/85127483/201575610-ac8b43ab-b004-4614-b728-613b78291dc0.png)
+![lmao xdddddddd](https://media1.tenor.com/m/1tQPieD7tQMAAAAd/chalmers-simpsons.gif)
 # Obtaining
 - This effect can be obtained with [Omori with a gun](Brewing-Items#omori-with-a-gun) and an Awkward Potion
 

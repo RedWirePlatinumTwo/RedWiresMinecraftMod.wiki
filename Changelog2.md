@@ -1,5 +1,5 @@
 # 11.0.0
-- Upgraded mod version to NeoForge 1.21.8-21.8.13
+- Upgraded mod version to NeoForge 1.21.8-21.8.31
 - Changed several, and I mean *SEVERAL* procedures for performance boost (Primarily, a majority of things are now handled server-side only, instead of attempting to handle in both client and server).
 - [Iron Key](Iron-Key) no longer auto-closes doors after opening said doors.
 - Removed mod recipe auto-unlock in exchange for said recipes now properly having their own advancement requirements to unlock

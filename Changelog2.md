@@ -1,3 +1,45 @@
+# 11.0.0
+- Upgraded mod version to NeoForge 1.21.8-21.8.13
+- Changed several, and I mean *SEVERAL* procedures for performance boost (Primarily, a majority of things are now handled server-side only, instead of attempting to handle in both client and server).
+- [Iron Key](Iron-Key) no longer auto-closes doors after opening said doors.
+- Removed mod recipe auto-unlock in exchange for said recipes now properly having their own advancement requirements to unlock
+- Removed gamerule tamedPetAutoAttack
+- Improved functionality of the [Soul Furnace](Soul-Furnace) with infinite fuel source, but reduced smelt speed from x3 -> x2.5
+- [Jetpack](Jetpack) and [Soul Furnace](Soul-Furnace) now have a smoother visual progress
+- The [Trash](Trash) now requires a Bundle before clearing trash instead of just deleting said items
+- Added gamerule [Display Entity Health](Display-Entity-Health)
+- Added an advancement system (Still kind of a W.I.P. though)
+- The [Uncrafting Table](Uncrafting-Table) now lets you filter between recipes containing tagged items as ingredients
+- Removed Reforger. All armor/weapon upgrading "recipes" have been moved to the Anvil
+- Removed the Tamed Monster HP display per-tick in favor of the [Display Health](Display-Entity-Health) gamerule
+- [Slime Boots](Slime-Boots) no longer require the Mod Item to be crafted, has a re-worked durability system. Boots take 1 damage each time it nullifies fall damage, plus 1 for each 10 block height (offset from 3)
+- Slightly adjusted [Trash](Trash) and [Safe](Safe) blocks to have them still work if something very specific happens
+- [Illusioner Egg](Illusioner-Egg) now changes spawn of both regular Spawner and Trial Spawner
+- Removed Special Milk 
+- Fixed [Safe](Safe) block-break particles appearing twice as much as normal
+- Brought back the [/back](Back) GUI and un-did the perm level 2 requirements for using the command. However, you can now only teleport back *once* per-death
+- Removed point earning on level up
+- [deathButFunny](deathButFunny) no longer applies to Players
+- Removed javassist from the mod jar. Methods for entities are now modified with Mixins instead of making a class at runtime
+- [tamedMonsters](tamedMonsters) now use UUID NBT tags to define the owners and attack targets instead of string UUIDs
+- [tamedMonsters](tamedMonsters) will no longer gain infinite fire resistance + will no longer burn in the sun (not just for zombies this time) + will be extinguished immediately when tamed
+- Updated Crawl keybind: now shows visually on the server instead of being client-only
+- Point-earning on block mine now only applies to ores
+	- Coal and Copper earns you the Block price x1
+	- Iron and Emerald ore earns x2
+	- Redstone, Lapis Lazuli, and Gold ore earns x5
+	- Diamond ore earns x10
+	- Ancient Debris earns x20
+- Point-earning on entity attack is now capped to current health of the attacked entity before damage (Ex: Dealing 10 damage to an entity with only 4 HP earns you 4 x Entity kill price)
+- Removed earning points upon leveling up
+- [Market Block](Market-Block) sub-GUIs will now re-open the main menu upon closing it
+- Re-added the [/flynoclip](FlyNoclip) command thanks to mixins 😎
+- Doubled the amount of feathers earned in the wool + sticks crafting recipe
+- Fixed block duplication glitch with [Block Swapper](Block-Swapper)
+- The [Block Swapper](Block-Swapper) can no longer break blocks (at all) + reverted swapping back to left-click
+- Added gamerule ][sugarCaneMaxHeight](sugarCaneMaxHeight)
+- The fire rate of the [Fire Extinguisher](Fire-Extinguisher) and [Flamethrower](Flamethrower) has been improved significantly.
+- Improved on the No-AI on spawn if [deathButFunny](deathButFunny) is set to true. Slimes still cannot be spawned with no AI with the gamerule enabled, but all converted entities will properly turn on AI if the former entity had it off from the custom death.
 # 10.0.5
 - Golden tools and armor are now properly modified on game-start to have [the same durability as their iron counterpart](Vanilla-Changes) instead of modding max damage when in an entities inventory.
 # 10.0.4

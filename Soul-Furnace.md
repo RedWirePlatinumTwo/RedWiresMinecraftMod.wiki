@@ -7,7 +7,7 @@
 
 ![soul furnace recipe](https://user-images.githubusercontent.com/85127483/229035214-14350bab-99e1-4623-9443-3621c13af935.png)
 # Mechanic
-- Like a [Furnace](https://minecraft.wiki/w/Furnace), you can smelt any item in this but 3 times as fast.
+- Like a [Furnace](https://minecraft.wiki/w/Furnace), you can smelt any item in this but 2.5 times as fast with an infinite fuel source.
 # Stats
 - Max Stack Size: 64
 - Hardness: 3.5
@@ -28,3 +28,7 @@
 - [8.0.5](Changelog#805): The Soul Furnace now gives XP to players based on item smelted.
 - [8.1.0](Changelog#810): The Soul Furnace will also drop XP when the block is destroyed.
 - [9.0.1](Changelog#901): Soul Furnace XP-dropping broke post 9.0.0, but has been fixed.
+- [11.0.0](Changelog2#1100):
+   - Fuel source is now infinite
+   - Reduced smelt speed from 3x -> 2.5x
+   - Changed sprite visuals to be smoother + used the same arrow sprite from the original Furnace GUI

@@ -22,3 +22,4 @@
 - [4.2.0](Changelog#420): Increased floating projectile lifespan from 5s -> 6s.
 - [4.8.3](Changelog#483): Entities no longer react to being hit with a fire extinguisher projectile.
 - [8.3.1](Changelog#831): Updated fire extinguisher texture.
+- [11.0.0](Changelog2#1100): Significantly improved fire-rate.

@@ -1,7 +1,7 @@
 # Block image
 ![uncrafting table image](https://github.com/user-attachments/assets/36ebfa61-14fb-4ca7-9521-f6bf9446caa3)
 # GUI Image
-![uncrafting gui](https://github.com/user-attachments/assets/82aa8e41-b5ba-4bda-934e-0b1ea7013707)
+<img width="349" height="371" alt="uncrafting gui" src="https://github.com/user-attachments/assets/92fec5fa-7cdf-4bd3-a6f5-f68bcde9047e" />
 # Obtaining
 - This block can be obtained by crafting 4 Warped Hyphaes and 1 [Mod Item](Mod-Item) together in a Crafting Table.
 
@@ -21,3 +21,4 @@
 - [10.0.2](Changelog2#1002): The Uncrafting Table is now automatic, no longer needing the "Uncraft" button to uncraft items.
 - [10.0.3](Changelog2#1003): Fixed output items blinking out of existence for a single tick occasionally.
 - [10.0.4](Changelog2#1004): The Uncrafting Table now allows selecting multiple recipes if an item has more than one way to craft it. Crafting recipe has also been changed. Reverted 9.0.2 due to the fact it now needs the [Mod Item](Mod-Item).
+- [11.0.0](Changelog#1100): Added GUI option to filter for recipes containing tagged items as ingredients

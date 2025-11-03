@@ -38,7 +38,7 @@
 - Doubled the amount of feathers earned in the wool + sticks crafting recipe
 - Fixed block duplication glitch with [Block Swapper](Block-Swapper)
 - The [Block Swapper](Block-Swapper) can no longer break blocks (at all) + reverted swapping back to left-click
-- Added gamerule ][sugarCaneMaxHeight](sugarCaneMaxHeight)
+- Added gamerule [sugarCaneMaxHeight](sugarCaneMaxHeight)
 - The fire rate of the [Fire Extinguisher](Fire-Extinguisher) and [Flamethrower](Flamethrower) has been improved significantly.
 - Improved on the No-AI on spawn if [deathButFunny](deathButFunny) is set to true. Slimes still cannot be spawned with no AI with the gamerule enabled, but all converted entities will properly turn on AI if the former entity had it off from the custom death.
 # 10.0.5

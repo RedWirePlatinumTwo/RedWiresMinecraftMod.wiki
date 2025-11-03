@@ -16,7 +16,7 @@
 - Removed the Tamed Monster HP display per-tick in favor of the [Display Health](Display-Entity-Health) gamerule
 - [Slime Boots](Slime-Boots) no longer require the Mod Item to be crafted, has a re-worked durability system. Boots take 1 damage each time it nullifies fall damage, plus 1 for each 10 block height (offset from 3)
 - Slightly adjusted [Trash](Trash) and [Safe](Safe) blocks to have them still work if something very specific happens
-- [Illusioner Egg](Illusioner-Egg) now changes spawn of both regular Spawner and Trial Spawner
+- [Illusioner Egg](Spawn-Eggs#Illusioner-Spawn-Egg) now changes spawn of both regular Spawner and Trial Spawner
 - Removed Special Milk 
 - Fixed [Safe](Safe) block-break particles appearing twice as much as normal
 - Brought back the [/back](Back) GUI and un-did the perm level 2 requirements for using the command. However, you can now only teleport back *once* per-death

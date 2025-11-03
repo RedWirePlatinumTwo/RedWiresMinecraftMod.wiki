@@ -1,9 +1,9 @@
 # Item texture
 ![slime boots upscaled](https://user-images.githubusercontent.com/85127483/201554487-2c560edd-c1fd-488e-9589-0fb1eefb45e9.png)
 # Obtaining
-- This item is obtainable with 4 [Slime balls](https://minecraft.wiki/w/Slimeball) and 1 [Mod Item](Mod-Item) through the [Crafting table](https://minecraft.wiki/w/Crafting_Table)
+- This item is obtainable with 4 [Slime balls](https://minecraft.wiki/w/Slimeball) through the [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
-![slime boots recipe](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/2b2b23c5-05e6-4881-9a18-fcf01db96246)
+<img width="300" height="141" alt="slime boots" src="https://github.com/user-attachments/assets/c8c1833b-fead-47a8-8666-a9843be7f4b0" />
 # Mechanic
 - Similar to landing on a [Slime Block](https://minecraft.wiki/w/Slime_Block), Slime Boots nullify fall damage and make you bounce, unless you crouch.
 # Stats
@@ -20,3 +20,4 @@
 - [4.8.4](Changelog#484): Replaced Slime Blocks with Slime balls for the crafting recipe.
 - [4.8.6](Changelog#486): Slightly increased bounciness.
 - [8.0.2](Changelog#802): Slime Boots will no longer make you deal fall damage if you crouch. Instead, you just simply don't bounce.
+- [11.0.0](Changelog2#1100): Slime Boots no longer require the Mod Item to be crafted, has a re-worked durability system. Boots take 1 damage each time it nullifies fall damage, plus 1 for each 10 block height (offset from 3)

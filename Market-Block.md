@@ -15,8 +15,12 @@
 # Mechanics
 - Point earning (aside from selling items):
     1. Damaging entities gives you points based on damage dealt (rounded up) times 10 (initial points given) unless the entity attacked is an [Iron Golem](https://minecraft.wiki/w/Iron_Golem). The [Wither](https://minecraft.wiki/w/Wither) will give `9,000,000 * EntityDamagePrice/10` points when killed and the [Ender dragon](https://minecraft.wiki/w/Ender_Dragon) gives `27,000,000 * EntityDamagePrice/10`.
-    2. Mining blocks, initial value is 10 points per block broken.
-    3. Leveling up, gives `2000 * level` points. Buying levels does not affect this.
+    2. Mining block ores, initial value is 10 points per block broken.
+       - Coal and Copper earns you the Block price x1
+       - Iron and Emerald ore earns x2
+       - Redstone, Lapis Lazuli, and Gold ore earns x5
+       - Diamond ore earns x10
+       - Ancient Debris earns x20
 - Regular menu options:
     1. Buy/Sell listed items. Selling gives you 70% of the purchase price of said item (excluding discounts applied to purchase price).
     2. Manage the amount of points earned when killing entities + breaking blocks. Increasing the multiplier doubles the amount of points earned from blocks/entities BUT multiplies the price by 2.5 (and additionally rounds itself to the nearest multiple of 10, just because odd numbers bad)
@@ -122,3 +126,8 @@
 1. Due to an issue with the Market Block shop GUI arrows not re-appearing when it should, both arrows are now always visible.
 2. Decreased Market Block item sell price from 80% -> 70% of the buying price (excluding discounts).
 3. The Market Block item sell price will no longer lower itself if the sell price ends up being higher than the buying price.
+- [11.0.0](Changelog2#1100):
+   - Point-earning on entity attack is now capped to current health of the attacked entity before damage (Ex: Dealing 10 damage to an entity with only 4 HP earns you 4 x Entity kill price)
+   - Point-earning on block mine now only applies to ores
+   - Removed earning points upon leveling up
+   - Market Block sub-GUIs will now re-open the main menu upon closing it

@@ -1,7 +1,7 @@
 # Description
 - So basically, when this is enabled it takes [Flowey's death in the Undertale Genocide Package](https://www.youtube.com/watch?v=JfyXB2JHkoM&t=62) and turns it into an absolute joke. This is originally a shitpost roblox exploit script I made, but I re-made it for my mod because yeah. What this actually does is play the flowey audio, disables AI for the entities, and then "kills" it like 7 more times while spawning red carpets that cannot be picked up (fake blood). When an entity is doing the death thing, all damage source types are blocked *except* `generic_kill`.
-- **Warning:** Slimes/Magma cubes and Zombie Villagers cannot be (initially) spawned with No AI when this is enabled. I have this set to turn off on spawn because if a larger slime is killed, the smaller slimes will also spawn in with no AI.
-- The entity doing the custom death will be despawned and replaced with a modified entity, only thing being that `isAlive()` will always return false.
+- **Warning:** Slimes/Magma cubes cannot be (initially) spawned with No AI when this is enabled. I have this set to turn off on spawn because if a larger slime is killed, the smaller slimes will also spawn in with no AI.
+- While the entity does the modified death, `isAlive()` and `canBeSeenAsEnemy()` for the entity will always return `false`.
 # Change History
 - [5.4.0](Changelog#540): Introduced gamerule.
 - [5.4.1](Changelog#541): Creepers will no longer detonate themselves during the funny death phase.
@@ -11,3 +11,4 @@
 - [8.1.3](Changelog#813): Entities doing the custom death will no longer be "attacked" by other entities considering that it's already dead.
 - [8.1.4](Changelog#814): Changed exiting and rejoining a world while an entity is doing the custom death so it will drop its loot on death depending on the custom death phase.
 - [10.0.0](Changelog#1000): Slightly improved custom death.
+- [11.0.0](Changelog2#1100): Custom death no longer applies to players.

@@ -1,7 +1,7 @@
 # Block image
 ![2022-11-13_12 46 50](https://user-images.githubusercontent.com/85127483/201557654-d71d03ee-89b1-4e12-8cc9-61a6c6bac801.png)
 # GUI Image
-![soul furnace gui](https://user-images.githubusercontent.com/85127483/229257503-475f96fe-59fe-47f1-88d8-d1b53d8811a5.png)
+<img width="348" height="330" alt="soul furnace gui" src="https://github.com/user-attachments/assets/2cea4bea-d791-41db-997a-57b0fefbeb4e" />
 # Obtaining
 - This block is obtainable with 1 [Furnace](https://minecraft.wiki/w/Furnace) and 1 [Soul Campfire](https://minecraft.wiki/w/Campfire) anywhere through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 

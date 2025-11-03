@@ -20,7 +20,6 @@
 - Removed Special Milk 
 - Fixed [Safe](Safe) block-break particles appearing twice as much as normal
 - Brought back the [/back](Back) GUI and un-did the perm level 2 requirements for using the command. However, you can now only teleport back *once* per-death
-- Removed point earning on level up
 - [deathButFunny](deathButFunny) no longer applies to Players
 - Removed javassist from the mod jar. Methods for entities are now modified with Mixins instead of making a class at runtime
 - [tamedMonsters](tamedMonsters) now use UUID NBT tags to define the owners and attack targets instead of string UUIDs

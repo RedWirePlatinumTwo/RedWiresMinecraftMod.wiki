@@ -22,8 +22,8 @@
 - Brought back the [/back](Back) GUI and un-did the perm level 2 requirements for using the command. However, you can now only teleport back *once* per-death
 - [deathButFunny](deathButFunny) no longer applies to Players
 - Removed javassist from the mod jar. Methods for entities are now modified with Mixins instead of making a class at runtime
-- [tamedMonsters](tamedMonsters) now use UUID NBT tags to define the owners and attack targets instead of string UUIDs
-- [tamedMonsters](tamedMonsters) will no longer gain infinite fire resistance + will no longer burn in the sun (not just for zombies this time) + will be extinguished immediately when tamed
+- [tameableMonsters](tameableMonsters) now use UUID NBT tags to define the owners and attack targets instead of string UUIDs
+- [tameableMonsters](tameableMonsters) will no longer gain infinite fire resistance + will no longer burn in the sun (not just for zombies this time) + will be extinguished immediately when tamed
 - Updated Crawl keybind: now shows visually on the server instead of being client-only
 - Point-earning on block mine now only applies to ores
 	- Coal and Copper earns you the Block price x1

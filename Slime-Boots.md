@@ -2,7 +2,6 @@
 ![slime boots upscaled](https://user-images.githubusercontent.com/85127483/201554487-2c560edd-c1fd-488e-9589-0fb1eefb45e9.png)
 # Obtaining
 - This item is obtainable with 4 [Slime balls](https://minecraft.wiki/w/Slimeball) through the [Crafting table](https://minecraft.wiki/w/Crafting_Table)
-
 <img width="300" height="141" alt="slime boots" src="https://github.com/user-attachments/assets/c8c1833b-fead-47a8-8666-a9843be7f4b0" />
 # Mechanic
 - Similar to landing on a [Slime Block](https://minecraft.wiki/w/Slime_Block), Slime Boots nullify fall damage and make you bounce, unless you crouch.

@@ -1,11 +1,11 @@
 # Item texture
 ![block replacing stick upscaled](https://user-images.githubusercontent.com/85127483/201542021-361caa7a-c711-43c0-926e-c4850a9b60a3.png)
 # Obtaining
-- This weapon is obtainable by combining a [Stick](https://minecraft.wiki/w/Stick) and [Target](https://minecraft.wiki/w/Target) together with a [Smithing table](https://minecraft.wiki/w/Smithing_Table)
+- This weapon is obtainable by combining a [Stick](https://minecraft.wiki/w/Stick) and [Target](https://minecraft.wiki/w/Target) together with an [Anvil](https://minecraft.wiki/w/Anvil)
 
 ![bps recipe](https://user-images.githubusercontent.com/85127483/201545827-596e359e-9747-41ee-bd19-e320c9bfddf1.png)
 # Mechanic
-- Replaces most blocks with the block in your off-hand by right-clicking on it.
+- Replaces most blocks with the block in your off-hand by left-clicking on it.
 - The following are the blocks that will NOT be replaced by this item (if in survival mode):
     1. [End portal frames](https://minecraft.wiki/w/End_Portal_Frame) (and the [portal blocks](https://minecraft.wiki/w/End_Portal_(block)))
     2. [Nether portal blocks](https://minecraft.wiki/w/Nether_Portal_(block))
@@ -52,3 +52,8 @@
 - [4.6.1](Changelog#461): Renamed item to "Block Swapper".
 - [4.6.0](Changelog#460): This item can no longer replace any chests.
 - [6.0.0](Changelog#600): Block restrictions will be ignored when in creative mode. Additionally, you'll only get 1 of each replaced block if the Block Swapper is used in creative mode.
+- [11.0.0](Changelog#1100):
+   - Fixed block duplication glitch with Block Swapper
+   - The Block Swapper can no longer break blocks (at all)
+   - Reverted swapping button back to left-click
+   - Moved crafting recipe to Anvil

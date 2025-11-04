@@ -41,6 +41,7 @@
 - Added gamerule [sugarCaneMaxHeight](sugarCaneMaxHeight)
 - The fire rate of the [Fire Extinguisher](Fire-Extinguisher) and [Flamethrower](Flamethrower) has been improved significantly.
 - Improved on the No-AI on spawn if [deathButFunny](deathButFunny) is set to true. Slimes still cannot be spawned with no AI with the gamerule enabled, but all converted entities will properly turn on AI if the former entity had it off from the custom death.
+- Decreased [Fragility](Fragility) bonus damage from `1.5 + 0.5 lvl` to `1.25 + 0.25 lvl`
 # 10.0.5
 - Golden tools and armor are now properly modified on game-start to have [the same durability as their iron counterpart](Vanilla-Changes) instead of modding max damage when in an entities inventory.
 # 10.0.4

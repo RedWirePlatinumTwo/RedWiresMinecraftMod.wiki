@@ -1,3 +1,6 @@
+# 11.1.1
+- Updated the texture of the [Illusioner Egg](Spawn-Eggs#Illusioner-Spawn-Egg) to fit with the 1.21.5+ spawn egg texture changes. The egg also now works perfectly like how other spawn eggs work (By making it a subclass of `SpawnEggItem`, as opposed to trying to mimick the behaviors in a procedure).
+- Fixed [Time Reversing](Time-Reversing) and [Time Advancing](Time-Advancing) affecting itself when it shouldn't (I was comparing `Holder<MobEffect>` instead of the `MobEffect`s themselves. woops).
 # 11.1.0
 - Fixed [Time Reversing](Time-Reversing) effect duration-setting + can no longer affect itself (again).
 - Added [Time Advancing](Time-Advancing), the negative counterpart of [Time Reversing](Time-Reversing) in which effects expire faster.

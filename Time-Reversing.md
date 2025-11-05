@@ -17,4 +17,4 @@
 - [4.3.2](Changelog#432): Reverted 2.15.1 and 4.2.0.
 - [4.8.1](Changelog#481): This effect now reverses [Horny](Horny), [Universal Hatred](Universal-Hatred), and [Invincibility](Invincibility).
 - [5.4.0](Changelog#540): Improved the effect.
-- [11.1.0](Changelog#1110): Fixed potion effect duration-setting (v11.0.0 code overlook) + can no longer reverse itself (again).
+- [11.1.0](Changelog2#1110): Fixed potion effect duration-setting (v11.0.0 code overlook) + can no longer reverse itself (again).

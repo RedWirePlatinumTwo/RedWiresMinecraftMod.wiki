@@ -1,3 +1,7 @@
+# 11.1.0
+- Fixed [Time Reversing](Time-Reversing) effect duration-setting + can no longer effect itself (again).
+- Added [Time Advancing](Time-Advancing), the negative counterpart of [Time Reversing](Time-Reversing) in which effects expire faster.
+- Added [Amplifier Decreaser](Amplifier-Decreaser), the negative counterpart of [Amplifier Increaser](Amplifier-Increaser) which decreases the level of active potion effects with a minimum of 0.
 # 11.0.1
 - Fixed the [Jetpack](Jetpack) not working with the version change (+ Re-worked how it functions)
 # 11.0.0

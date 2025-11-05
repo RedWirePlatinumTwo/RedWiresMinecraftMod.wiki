@@ -5,7 +5,7 @@
 
 ![iron key recipe](https://user-images.githubusercontent.com/85127483/201551519-b5b9d607-9352-4621-8658-88eef4de80dd.png)
 # Mechanic
-- Opens Iron [Doors](https://minecraft.wiki/w/Door) and Iron [Trapdoors](https://minecraft.wiki/w/Trapdoor) for 1s. Basically, it's like a portal [button](https://minecraft.wiki/w/Button).
+- Opens Iron [Doors](https://minecraft.wiki/w/Door) and Iron [Trapdoors](https://minecraft.wiki/w/Trapdoor) without needing any redstone components like a [button](https://minecraft.wiki/w/Button).
 # Stats
 - Max Stack Size: 1
 # Changelog

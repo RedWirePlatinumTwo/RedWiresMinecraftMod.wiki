@@ -6,6 +6,6 @@
 <img width="300" height="141" alt="time advancing" src="https://github.com/user-attachments/assets/f0023846-3d1f-46ee-b171-de4dad6878b1" />
 
 # Description
-- Decreases the time of all non-instant applied effects (excluding [Debuff Immunity](Debuff-Immunity) and [Buff Immunity](Buff-Immunity)) by `-1 - amplifier`.
+- Decreases the time of all applied effects by `-1 - amplifier`.
 # Changelog
 - [11.1.0](Changelog2#1110): Introduced effect.

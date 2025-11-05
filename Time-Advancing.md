@@ -9,3 +9,4 @@
 - Decreases the time of all applied effects by `-1 - amplifier`.
 # Changelog
 - [11.1.0](Changelog2#1110): Introduced effect.
+- [11.1.1](Changelog2#1111): Fixed Time Reversing and Time Advancing affecting itself when it shouldn't (I was comparing `Holder<MobEffect>` instead of the `MobEffect`s themselves. woops).

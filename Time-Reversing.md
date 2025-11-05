@@ -18,3 +18,4 @@
 - [4.8.1](Changelog#481): This effect now reverses [Horny](Horny), [Universal Hatred](Universal-Hatred), and [Invincibility](Invincibility).
 - [5.4.0](Changelog#540): Improved the effect.
 - [11.1.0](Changelog2#1110): Fixed potion effect duration-setting (v11.0.0 code overlook) + can no longer reverse itself (again).
+- [11.1.1](Changelog2#1111): Fixed Time Reversing and Time Advancing affecting itself when it shouldn't (I was comparing `Holder<MobEffect>` instead of the `MobEffect`s themselves. woops).

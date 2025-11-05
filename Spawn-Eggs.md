@@ -1,3 +1,4 @@
 # Illusioner Spawn Egg
-![illusioner spawn egg upscaled](https://user-images.githubusercontent.com/85127483/201540775-74b651d7-e896-4f4a-89ec-cc7eb1697e34.png)
+<img width="160" height="160" alt="illusioner spawn egg upscaled" src="https://github.com/user-attachments/assets/e219bc37-0686-4539-a417-b4518e776812" />
+
 - only because Minecraft hasn't already added a spawn egg for the Illusioner (smh)

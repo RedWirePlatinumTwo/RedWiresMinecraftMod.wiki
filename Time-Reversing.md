@@ -5,7 +5,7 @@
 
 ![time reversing recipe](https://user-images.githubusercontent.com/85127483/201574813-c5af9aed-f53e-45af-99b2-325f63b26935.png)
 # Description
-- Increases the time of all non-instant applied effects (excluding [Debuff Immunity](Debuff-Immunity) and [Buff Immunity](Buff-Immunity)) by `2 + effect amplifier`.
+- Increases the time of all applied effects by `2 + effect amplifier`.
 # Changelog
 - [2.15.0](Changelog#2150): Introduced effect.
 - [2.15.1](Changelog#2151): The effect no longer increases its own time.

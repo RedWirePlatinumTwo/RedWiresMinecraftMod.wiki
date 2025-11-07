@@ -16,9 +16,3 @@
 - [4.8.0](Changelog#480): Damage will not be repeated if [Invincibility](Invincibility) is applied.
 - [4.8.3](Changelog#483): Reverted 4.2.0 ![troll 32x32](https://github.com/RedWirePlatinumTwo/RedWiresMinecraftMod/assets/85127483/103813ef-dcd7-4ea9-9920-cd2be4a94142)
 - [5.4.0](Changelog#540): This effect will now use the same damage source when repeatedly damaging instead of just using `mob_attack`.
-
-<details>
-<summary>click here to DIE!!!!!!!!</summary>
-
-ur mom gay xddd
-</details>

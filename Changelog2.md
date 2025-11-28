@@ -1,8 +1,8 @@
 # 11.1.2
 - Moved `PlayerMixin` in `mixins.redwiresmod.json` to the common mixins list
 - Added a `KeyStateTracker` C2S packet for true client-server cooperation.
-- The [Crawl](Crawl-Keybind) keybind is now toggleable from a combo Sneak + itself instead of Shift + itself.
-- Re-worked how the [Market](Market) block shop GUI works internally, using an actual database of shop items as opposed to faking it with procedures.
+- The [Crawl keybind](Crawl-Keybind) is now toggleable from a combo Sneak + itself instead of Shift + itself.
+- Re-worked how the [Market block](Market-block) shop GUI works internally, using an actual database of shop items as opposed to faking it with procedures.
 # 11.1.1
 - Updated the texture of the [Illusioner Egg](Spawn-Eggs#Illusioner-Spawn-Egg) to fit with the 1.21.5+ spawn egg texture changes. The egg also now works perfectly like how other spawn eggs work (By making it a subclass of `SpawnEggItem`, as opposed to trying to mimick the behaviors in a procedure).
 - Fixed [Time Reversing](Time-Reversing) and [Time Advancing](Time-Advancing) affecting itself when it shouldn't (I was comparing `Holder<MobEffect>` instead of the `MobEffect`s themselves. woops).

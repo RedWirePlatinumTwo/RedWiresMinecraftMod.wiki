@@ -131,3 +131,4 @@
    - Point-earning on block mine now only applies to ores
    - Removed earning points upon leveling up
    - Market Block sub-GUIs will now re-open the main menu upon closing it
+- [11.1.2](Changelog2#1112): Re-worked the Shop system internally, using an actual database of items as opposed to faking it with procedures.

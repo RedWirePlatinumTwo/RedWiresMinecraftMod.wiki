@@ -1,3 +1,5 @@
+# 11.1.3
+- Fixed thing I overlooked where not having the "Obtain Ancient Debris" advancement would let you buy Netherite Ingots from the [Market block](Market-block).
 # 11.1.2
 - Moved `PlayerMixin` in `mixins.redwiresmod.json` to the common mixins list
 - Added a `KeyStateTracker` C2S packet for true client-server cooperation.

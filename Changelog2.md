@@ -1,5 +1,6 @@
 # 11.1.4
 - The [Entity to Spawn Egg Converter](Entity-To-Spawn-Egg-Converter) now directly uses `SpawnEggItem.byId` as opposed to running a command that attempts to give an item under the `minecraft` or `redwiresmod` namespace.
+- Fixed said item mentioned not giving a [Grenade](Grenade) if attempting to convert a [Grenade Entity](Grenade-Entity) to a spawn egg.
 # 11.1.3
 - Fixed thing I overlooked where not having the "Obtain Ancient Debris" advancement would let you buy Netherite Ingots from the [Market block](Market-block).
 # 11.1.2

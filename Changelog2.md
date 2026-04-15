@@ -1,3 +1,7 @@
+# 11.1.5
+- Revised functionality for [Universal Hatred](Universal-Hatred) and [Insanity Mode](Insanity-Mode) post 11.0.0.
+    - Although I didn't list it in the major v11 changes, Universal Hatred was changed to use a global array list to save and remove entities with the effect, which "pings" entities only when an entity is added or when an entity joins the world. This wasn't very effective, and I have a feeling it causes a crash that I've been noticing recently (although not 100%) sure. Now, it'll "ping" entities when the effect is applied for the first time on an entity, and then it'll periodically ping all entities every 200th world tick automatically.
+- The same thing applied for Insanity Mode, as it would only "ping" all entities to target you when an entity joined the world and nowhere else. Now, it'll ping all entities only every 200th world tick as well.
 # 11.1.4
 - The [Entity to Spawn Egg Converter](Entity-To-Spawn-Egg-Converter) now directly uses `SpawnEggItem.byId` as opposed to running a command that attempts to give an item under the `minecraft` or `redwiresmod` namespace.
 - Fixed said item mentioned not giving a [Grenade](Grenade) if attempting to convert a [Grenade Entity](Grenade-Entity) to a spawn egg.

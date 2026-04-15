@@ -13,3 +13,4 @@
 - [5.0.0](Changelog#500): Added a recipe for this effect.
 - [5.6.2](Changelog#562): Slightly improved effect.
 - [5.6.3](Changelog#563): If multiple entities have this effect applied, other entities will now target the nearest entity with this effect.
+- [11.1.5](Changelog2#1115): Revised functionality in an undocumented change in v11. Entities are now pinged to target on first effect application and every 200th world tick.

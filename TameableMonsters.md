@@ -73,3 +73,4 @@
 - [8.2.0](Changelog#820): Changed Enderman taming item from Ender Pearl to Carved Pumpkin.
 - [8.3.2](Changelog#832): Tamed monsters can no longer be converted to another entity.
 - [8.4.5](Changelog#845): Improved checking if a tamed monster has an owner + getting the owner.
+- [11.1.6](Changelog#1116): The death message that sends if a Tamed Monster dies will now be stylized instead of a plain string.

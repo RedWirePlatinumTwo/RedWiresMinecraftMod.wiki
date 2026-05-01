@@ -1,3 +1,5 @@
+# 11.1.6
+- The death message that sends if a [Tamed Monster](tameableMonster) dies will now be stylized instead of a plain string.
 # 11.1.5
 - Revised functionality for [Universal Hatred](Universal-Hatred) and [Insanity Mode](InsanityMode) post 11.0.0.
     - Although I didn't list it in the major v11 changes, Universal Hatred was changed to use a global array list to save and remove entities with the effect, which "pings" entities only when an entity is added or when an entity joins the world. This wasn't very effective, and I have a feeling it causes a crash that I've been noticing recently (although not 100% sure). Now, it'll "ping" entities when the effect is applied for the first time on an entity, and then it'll periodically ping all entities every 200th world tick automatically.

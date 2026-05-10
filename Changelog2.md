@@ -1,3 +1,7 @@
+# 11.1.7
+- Minor code improvements across the mod
+- Performance-wise, [/setenchantmentlevel](setEnchantmentLevel) with a specific enchantment ID will no longer loop through the entire enchantment registry for each applied enchantment on the item in main-hand as that was pretty redundant.
+- Added a Mixin to provide instant roman numeral replacements for enchantment and potion levels (Only really visible through creative mode gameplay, but still)
 # 11.1.6
 - The death message that sends if a [Tamed Monster](tameableMonsters) dies will now use stylized components instead of plain text.
 # 11.1.5

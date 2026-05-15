@@ -74,4 +74,4 @@
 - [8.3.2](Changelog#832): Tamed monsters can no longer be converted to another entity.
 - [8.4.5](Changelog#845): Improved checking if a tamed monster has an owner + getting the owner.
 - [11.1.6](Changelog2#1116): The death message that sends if a Tamed Monster dies will now use stylized components instead of plain text.
-- [11.1.8](Changelog2#1118): Improved the tamed monster death message (again) by directly using getLocalizedDeathMessage from the damage source on death.
+- [11.1.8](Changelog2#1118): Improved the tamed monster death message (again) by directly using `getLocalizedDeathMessage` from the damage source on death.

@@ -1,3 +1,5 @@
+# 11.1.9
+- Added a 1-tick delay for the hatredPing + insanityPing global boolean field resets to ensure all entities get iterated
 # 11.1.8
 - Improved the [tamed monster](tameableMonsters) death message (again) by directly using `getLocalizedDeathMessage` from the damage source on death.
 - Improved performance for [Universal Hatred](Universal-Hatred) and [Insanity Mode](InsanityMode) (Universal Hatred, instead of looping all entities on effect application, then looping through all entities *again* to target, will instead use a global boolean flag alongside the world tick checker. The same has also been added to Insanity Mode which "pings" all hostile mobs immediately on player join)

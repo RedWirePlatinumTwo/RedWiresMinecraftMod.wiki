@@ -19,3 +19,6 @@
 - [6.0.0](Changelog#600): if a custom name isn't specified, the name of the potion given will be based on the effects (using potion name if possible).
 - [7.0.0](Changelog#700): Removed the RGB command args because the current neoforge version doesn't have an easy way to set custom potion colors.
 - [9.0.0](Changelog#900): Re-added the RGB command args.
+- [11.1.10](Changelog2#11110): 
+- The custompotion command first parameter has been changed to a list with only potion, splash_potion, and lingering_potion instead of a number from 1-3 representing each item respectively. Additionally, hideParticles will now properly hide particles (It was changing the ambient field the entire time)
+- Both custompotion and forceeffect have a slightly improved result message + a failure message if the string effect list is invalid.

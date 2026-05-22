@@ -1,4 +1,4 @@
-# 11.1.0
+# 11.1.10
 - The [custompotion](custompotion) command first parameter has been changed to a list with only `potion`, `splash_potion`, and `lingering_potion` instead of a number from 1-3 representing each item respectively. Additionally, `hideParticles` will now *properly* hide particles (It was changing the `ambient` field the entire time)
 - Both [custompotion](custompotion) and [forceeffect](forceeffect) have a slightly improved result message + a failure message if the string effect list is invalid.
 - Removed some global variables in exchange for runtime-temporary per-player variables (This should change nothing in-game, but now there's less clutter for me specifically)

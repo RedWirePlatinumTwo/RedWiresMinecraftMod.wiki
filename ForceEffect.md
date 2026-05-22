@@ -12,3 +12,4 @@
 - [5.5.2](Changelog#552): Improved command, allowing effects from other (forge) mods to be force-applied.
 - [5.5.3](Changelog#553): Namespaces are no longer required when writing effects.
 - [5.5.3](Changelog#553): Multiple effects can now be force-applied.
+- [11.1.10](Changelog2#11110): Both custompotion and forceeffect have a slightly improved result message + a failure message if the string effect list is invalid.

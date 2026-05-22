@@ -1,5 +1,5 @@
 # Parameters
-- `[potiontype]` - The type of potion to create. 1 is normal, 2 is splash, and 3 is lingering.
+- `[potiontype]` - The type of potion to create.
 - `[effects]` - The effect(s) to add to the potion. Can be multiple if separated by a comma (ex: `strength,speed`).
 # Optional Parameters
 - `[seconds/infinite]` - Defines the time to give the effect(s). Default is 30s, max 2,147,483,646.

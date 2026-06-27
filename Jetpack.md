@@ -27,3 +27,4 @@
 2. The Jetpack will now take 1 damage each full second that has passed while the Jetpack is being used, (sort of) similar to how the Elytra takes 1 damage every second.
 - [11.0.0](Changelog2#1100): Added smother visual progress for the Jetpack overlay
 - [11.0.1](Changelog2#1101): Fixed item not working since upgrade + re-worked item functionally
+- [11.2.0](Changelog2#1120): Changed registry ID to `redwiresmod:jetpack`

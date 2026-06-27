@@ -8,6 +8,7 @@
 - Revamped the [Portal Gun](Portal-Gun) system. Instead of 18 separate number variables (x,y,z for blue, another for orange, repeated for nether and end), the portal positions are also saved in a compoundtag. Any existing portal blocks placed down will still work, but will not be despawned.
 - Added a `VarsBackup` global player variable which saves a snapshot of all player variables when leaving the world. This will make variable migration easier instead of basically killing the old system for any changes in the future.
 - The registry ID of [Jetpack](Jetpack) is now `redwiresmod:jetpack`
+- The [Fling](Fling) command now works with players
 # 11.1.11
 One.
 - Added an extra failure message for [custompotion](custompotion) if anyone attempts to put in a non-potion id ~~like a moron~~ to prevent misuse.

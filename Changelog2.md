@@ -1,5 +1,5 @@
 # 11.2.0
-- Sanitized some of the chat messages and variables used in this mod to be more MCreator friendly.
+- Sanitized some of the chat messages and variables used in this mod to be more MCreator platform-friendly.
 - The shit block is now named as [turd](Turd). Unlike my previous registry id re-names, I'm actually using `Registry.addAlias` so the block survives the id rename.
 - The imFuckingPissedMode is now [everyoneDiesMode](everyoneDiesMode)
 - All entity NBT tags that were used with my mod are now in a sub-category to prevent collision. Any existing tags are now stale + this also technically un-tames existing [tamed monsters](tameableMonsters).

@@ -1,3 +1,5 @@
+# 11.2.1
+- Removed the Auto-Stairer item. The [Auto Bridger](Auto-Bridger) can still be toggled to/from stair mode as it's now part of the items functionality.
 # 11.2.0
 - Sanitized some of the chat messages and variables used in this mod to be more MCreator platform-friendly.
 - The shit block is now named as [turd](Turd). Unlike my previous registry id re-names, I'm actually using `Registry.addAlias` so the block survives the id rename.

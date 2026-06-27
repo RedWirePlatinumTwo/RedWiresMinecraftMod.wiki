@@ -35,4 +35,4 @@
 - [4.5.4](Changelog#454): Changed item texture.
 - [4.5.4](Changelog#454): This item can now be swapped to an auto-stairer by right-clicking with it in your hand.
 - [6.0.0](Changelog#600): Changed Auto-Stairer display name to "Auto-Stairer". Additionally, bridge/stair width can now be modified with the [AutoBridge](autobridge) command.
-- [11.2.1](Changelog2#1121): The Auto-Bridger and Auto-Stairer are now the same item
+- [11.2.1](Changelog2#1121): Removed the Auto-Stairer as a separate item. The Auto Bridger can still be toggled to/from stair mode as it's now part of the items functionality.

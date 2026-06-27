@@ -5,12 +5,12 @@
 - getall - Sends a chat with all position names, dimensions, and coordinates.
 - remove `[posname]` - Removes the saved position from savedpositions.json.
 - rename `[posname]` `[newname]` - Renames `[posname]` to `[newname]`. This _also_ cannot be an already existing name.
-- overwrite `[posname]` - Overwrites `[posname]` with your current position.
+- update `[posname]` - Updates `[posname]` with your current position.
 # Description
 - This command allows you to edit any positions you saved so you don't need to write it down somewhere else.
 - Requires cheats: no
-- Positions are saved under `\saves\worldname\data\savedpositions.json`. (The file is created upon loading in a world)
-- You can manually edit positions and create new ones, just please follow the format okay thanks lmao
+- Positions are saved per-player in a compoundtag
 # Changelog
 - [4.8.4](Changelog#484): (Re-)introduced command.
 - [5.0.0](Changelog#500): Added parameter `overwrite`.
+- [11.2.0](Changelog2#1120): Revamped position-saving to use a compoundtag instead of a file stored in the worlds file path

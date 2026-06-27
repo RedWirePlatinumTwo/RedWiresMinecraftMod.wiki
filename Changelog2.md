@@ -1,3 +1,12 @@
+# 11.2.0
+- Sanitized some of the chat messages and variables used in this mod to be more MCreator friendly.
+- The shit block is now named as [turd](Turd). Unlike my previous registry id re-names, I'm actually using `Registry.addAlias` so the block survives the id rename.
+- The imFuckingPissedMode is now [everyoneDiesMode](everyoneDiesMode)
+- All entity NBT tags that were used with my mod are now in a sub-category to prevent collision. Any existing tags are now stale + this also technically un-tames existing [tamed monsters](tameableMonsters).
+- The [pos](pos) system now works by saving the position data to a per-player global compoundtag. If `savedpositions.json` still exists, it will automatically undergo a one-time conversion to compoundtag.
+- Revamped the [Portal Gun](Portal Gun) system. Instead of 18 separate number variables (x,y,z for blue, another for orange, repeated for nether and end), the portal positions are also saved in a compoundtag. Any existing portal blocks placed down will still work, but will not be despawned.
+- Added a `VarsBackup` global player variable which saves a snapshot of all player variables when leaving the world. This will also make system migration easier instead of basically killing the old system.
+- The registry ID of [Jetpack](Jetpack) is now `redwiresmod:jetpack`
 # 11.1.11
 One.
 - Added an extra failure message for [custompotion](custompotion) if anyone attempts to put in a non-potion id ~~like a moron~~ to prevent misuse.

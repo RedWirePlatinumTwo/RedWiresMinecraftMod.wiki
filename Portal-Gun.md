@@ -21,3 +21,4 @@
 - [3.12.0](Changelog#3120): Decreased cooldown from 1s -> 0.5s.
 - [3.12.0](Changelog#3120): The item projectiles now float.
 - [4.8.7](Changelog#487): Blue portals are created by left-clicking and Orange portals are creating by right-clicking instead of the portal gun swapping between the 2. Reach distance is set to 0 to prevent accidentally breaking blocks.
+- [11.2.0](Changelog2#1120): Revamped the portal position system to use a compoundtag instead of 18 separate global number variables

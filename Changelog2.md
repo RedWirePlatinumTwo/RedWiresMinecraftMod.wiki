@@ -6,7 +6,7 @@
 - The [pos](pos) system now works by saving the position data to a per-player global compoundtag. If `savedpositions.json` still exists, it will automatically undergo a one-time conversion to compoundtag.
 - [Pos overwrite](pos) is now `pos update`
 - Revamped the [Portal Gun](Portal-Gun) system. Instead of 18 separate number variables (x,y,z for blue, another for orange, repeated for nether and end), the portal positions are also saved in a compoundtag. Any existing portal blocks placed down will still work, but will not be despawned.
-- Added a `VarsBackup` global player variable which saves a snapshot of all player variables when leaving the world. This will also make system migration easier instead of basically killing the old system.
+- Added a `VarsBackup` global player variable which saves a snapshot of all player variables when leaving the world. This will make variable migration easier instead of basically killing the old system for any changes in the future.
 - The registry ID of [Jetpack](Jetpack) is now `redwiresmod:jetpack`
 # 11.1.11
 One.

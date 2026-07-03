@@ -28,3 +28,4 @@
 - [11.0.0](Changelog2#1100): Added smother visual progress for the Jetpack overlay
 - [11.0.1](Changelog2#1101): Fixed item not working since upgrade + re-worked item functionally
 - [11.2.0](Changelog2#1120): Changed registry ID to `redwiresmod:jetpack`
+- [11.2.2](Changelog2#1122): Fixed Jetpack durability draining during usage after the 11.2.0 NBT change. The fuel display isn't as smooth as it should be, but I also literally have no idea why it's like that

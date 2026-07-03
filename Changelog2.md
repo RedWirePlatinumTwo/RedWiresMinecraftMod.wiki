@@ -1,3 +1,5 @@
+# 11.2.2
+- Fixed [Jetpack](Jetpack) durability draining during usage after the 11.2.0 NBT change. The fuel display isn't as smooth as it should be, but I also literally have no idea why it's like that
 # 11.2.1
 - Removed the Auto-Stairer as a separate item. The [Auto Bridger](Auto-Bridger) can still be toggled to/from stair mode as it's now part of the items functionality.
 # 11.2.0

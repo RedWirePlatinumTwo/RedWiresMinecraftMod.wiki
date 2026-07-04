@@ -1,3 +1,5 @@
+# 11.2.3
+- Restored smoothness for the [Jetpack](Jetpack) fuel display. Additionally, there is now a health display above the fuel so it's easier to keep track of the status of the jetpack as it's being used
 # 11.2.2
 - Fixed [Jetpack](Jetpack) durability draining during usage after the 11.2.0 NBT change. The fuel display isn't as smooth as it should be, but I also literally have no idea why it's like that
 # 11.2.1

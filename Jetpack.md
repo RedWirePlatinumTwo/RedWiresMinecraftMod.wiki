@@ -29,3 +29,4 @@
 - [11.0.1](Changelog2#1101): Fixed item not working since upgrade + re-worked item functionally
 - [11.2.0](Changelog2#1120): Changed registry ID to `redwiresmod:jetpack`
 - [11.2.2](Changelog2#1122): Fixed Jetpack durability draining during usage after the 11.2.0 NBT change. The fuel display isn't as smooth as it should be, but I also literally have no idea why it's like that
+- [11.2.3](Changelog2#1123): Restored smoothness for the Jetpack fuel display. Additionally, there is now a health display above the fuel so it's easier to keep track of the status of the jetpack as it's being used

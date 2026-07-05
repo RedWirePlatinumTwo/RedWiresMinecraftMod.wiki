@@ -1,3 +1,5 @@
+# 11.2.4
+- The [Jetpack](Jetpack) will now only be damaged based on cumulative flight time + reduced unnecessary NBT syncing when idle
 # 11.2.3
 - Restored smoothness for the [Jetpack](Jetpack) fuel display. Additionally, there is now a health display so it's easier to monitor the jetpack's status as it's being used
 # 11.2.2

@@ -1,3 +1,5 @@
+# 12.0.0
+- Upgraded minecraft version to v26.1.2
 # 11.2.4
 - The [Jetpack](Jetpack) will now only be damaged based on cumulative flight time + reduced unnecessary NBT sync calls when idle
 # 11.2.3

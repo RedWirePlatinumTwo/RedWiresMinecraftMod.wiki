@@ -1,3 +1,5 @@
+# 12.0.1
+- Fixed broken game rule localization keys
 # 12.0.0
 - Upgraded minecraft version to v26.1.2
 # 11.2.4

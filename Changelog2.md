@@ -1,3 +1,5 @@
+# 12.0.2
+- Restored proper color interpolation for the [Display Health](Display-Entity-Health) gamerule (after having accidentally silently kneecapping it in a previous update)
 # 12.0.1
 - Fixed broken game rule localization keys
 # 12.0.0

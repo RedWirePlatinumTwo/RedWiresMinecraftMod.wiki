@@ -1,5 +1,6 @@
 # 12.0.2
 - Restored proper color interpolation for the [Display Health](Display-Entity-Health) gamerule (after having accidentally silently kneecapping it in a previous update)
+- Bump Neoforge version to `26.1.2.95`
 # 12.0.1
 - Fixed broken game rule localization keys
 # 12.0.0

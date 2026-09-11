@@ -5,3 +5,4 @@
 
 # Changelog
 - [11.0.0](Changelog2#1100): Introduced gamerule.
+- [12.0.2](Changelog2#1202): Restored proper color interpolation for the Display Health gamerule (after having accidentally silently kneecapping it in a previous update)

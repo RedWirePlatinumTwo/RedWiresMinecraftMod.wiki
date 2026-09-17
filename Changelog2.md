@@ -1,8 +1,12 @@
 # 13.0.0
-After some consideration, I've decided to keep this mod on Neoforge 1.21.1 instead of constantly chasing newer versions that MCreator adds. Not only is it primarily considered a popular mod version, but also it means I don't have to suffer constantly porting my code every time. Unless a newer version surpasses 1.21.1 in popularity, it's staying on 1.21.1
+After some consideration, I've decided to keep this mod on Neoforge 1.21.1 instead of constantly chasing newer versions that MCreator adds. Not only is it primarily considered a popular mod version, but also it means I don't have to suffer constantly porting my code every time. Unless a newer version surpasses 1.21.1 in popularity, it's staying on 1.21.1. Also, due to the significant difference between world save data in 26.x.x and 1.21.x, newer worlds will unfortunately be unloadable.
 Tl;dr: I downgraded mod to 1.21.1 for maintainability and potential compatibility with other mods
 - Downgraded Neoforge version to `1.21.1 - 21.1.232`
 - Updated the [Illusioner Spawn Egg](Spawn-Eggs#Illusioner-Spawn-Egg) texture to fit the old egg textures
+- The [Market Block](Market-Block) crafting recipe has been changed to 1 plank (any) + 4 emeralds
+- Fixed issues with the [Uncrafting Table](Uncrafting-Table) unintentionally introduced due to internal code changes
+- Re-added a `LivingFallEvent` cancellation when landing on a Slime Block whilst crouching (that was fixed in 1.21.2)
+- Added a custom crafting recipe(s): Any 2 slabs can be crafted into its full-block counterpart by placing them vertically in a crafting grid. (Uncrafting Table does not recognize this as a recipe, but tbf you already have 6 slabs -> 3 blocks anyway)
 # 12.0.2
 - Restored proper color interpolation for the [Display Health](Display-Entity-Health) gamerule (after having accidentally silently kneecapping it in a previous update)
 - Bump Neoforge version to `26.1.2.95`

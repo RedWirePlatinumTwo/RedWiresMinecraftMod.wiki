@@ -41,6 +41,7 @@
 # Items and their corresponding prices
 <details>
 <summary>Click to expand price list</summary>
+
 - Netherite Block - 18,000,000
 - Netherite Ingot - 2,000,000
 - Diamond - 10,000

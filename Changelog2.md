@@ -1,5 +1,6 @@
 # 13.0.0
 After some consideration, I've decided to keep this mod on Neoforge 1.21.1 instead of constantly chasing newer versions that MCreator adds. Not only is it primarily considered a popular mod version, but also it means I don't have to suffer constantly porting my code every time. Unless a newer version surpasses 1.21.1 in popularity, it's staying on 1.21.1. Also, due to the significant difference between world save data in 26.x.x and 1.21.x, newer worlds will unfortunately be unloadable.
+
 Tl;dr: I downgraded mod to 1.21.1 for maintainability and potential compatibility with other mods
 - Downgraded Neoforge version to `1.21.1 - 21.1.232`
 - Updated the [Illusioner Spawn Egg](Spawn-Eggs#Illusioner-Spawn-Egg) texture to fit the old egg textures

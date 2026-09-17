@@ -15,24 +15,24 @@
 
 # Mechanics
 ## Point earning (aside from selling items):
-    1. Damaging entities gives you points based on damage dealt (rounded up) times 10 (initial points given) unless the entity attacked is an [Iron Golem](https://minecraft.wiki/w/Iron_Golem). The [Wither](https://minecraft.wiki/w/Wither) will give `9,000,000 * EntityDamagePrice/10` points when killed and the [Ender dragon](https://minecraft.wiki/w/Ender_Dragon) gives `27,000,000 * EntityDamagePrice/10`.
-    2. Mining block ores, initial value is 10 points per block broken.
+    - Damaging entities gives you points based on damage dealt (rounded up) times 10 (initial points given) unless the entity attacked is an [Iron Golem](https://minecraft.wiki/w/Iron_Golem). The [Wither](https://minecraft.wiki/w/Wither) will give `9,000,000 * EntityDamagePrice/10` points when killed and the [Ender dragon](https://minecraft.wiki/w/Ender_Dragon) gives `27,000,000 * EntityDamagePrice/10`.
+    - Mining block ores, initial value is 10 points per block broken.
        - Coal and Copper earns you the Block price x1
        - Iron and Emerald ore earns x2
        - Redstone, Lapis Lazuli, and Gold ore earns x5
        - Diamond ore earns x10
        - Ancient Debris earns x20
 ## Regular menu options:
-    1. Buy/Sell listed items. Selling gives you 70% of the purchase price of said item (excluding discounts applied to purchase price).
-    2. Manage the amount of points earned when killing entities + breaking blocks. Increasing the multiplier doubles the amount of points earned from blocks/entities BUT multiplies the price by 2.5 (and additionally rounds itself to the nearest multiple of 10, just because odd numbers bad)
-    3. Buy enchantment books with more than 1 enchantments at max level.
-    4. Buy levels, because why not I guess.
+    - Buy/Sell listed items. Selling gives you 70% of the purchase price of said item (excluding discounts applied to purchase price).
+    - Manage the amount of points earned when killing entities + breaking blocks. Increasing the multiplier doubles the amount of points earned from blocks/entities BUT multiplies the price by 2.5 (and additionally rounds itself to the nearest multiple of 10, just because odd numbers bad)
+    - Buy enchantment books with more than 1 enchantments at max level.
+    - Buy levels, because why not I guess.
 ## Cheat menu options:
-    1. Change your balance to whatever number you want.
-    2. Change your block price (points earned from mining blocks) to whatever number you want. (except for 0 because it'll reset to 5)
-    3. Change your entity price (points earned from killing entities) to whatever number you want. (except for 0 because it'll reset to 10)
-    4. Change your multiplier price (points needed to double block and entity kill price) to whatever number you want.
-    5. Press the funni gacha button
+    - Change your balance to whatever number you want.
+    - Change your block price (points earned from mining blocks) to whatever number you want. (except for 0 because it'll reset to 5)
+    - Change your entity price (points earned from killing entities) to whatever number you want. (except for 0 because it'll reset to 10)
+    - Change your multiplier price (points needed to double block and entity kill price) to whatever number you want.
+    - Press the funni gacha button
 ## Extras:
 - Netherite Ingots and Blocks can only be purchased once unlocked by obtaining a Netherite Ingot.
 - The [Luck](https://minecraft.wiki/w/Luck) effect decreases most prices by 20% per effect level. Points earned from breaking blocks and damaging entities are increased by 10%.

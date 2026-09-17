@@ -9,9 +9,9 @@
 ![donation gui](https://user-images.githubusercontent.com/85127483/224524554-33060189-b2b2-43ca-9859-88eac84e9223.png)
 ![market cheat gui](https://user-images.githubusercontent.com/85127483/224524526-1d074aaf-9e83-4b6c-bc69-c7cfdc49d20c.png)
 # Obtaining
-- This block is obtainable with 3 [Planks (any)](https://minecraft-archive.fandom.com/wiki/Planks) and 2 [Iron Ingots](https://minecraft-archive.fandom.com/wiki/Iron_Ingot) through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
+- This block is obtainable with 1 [Plank (any)](https://minecraft-archive.fandom.com/wiki/Planks) and 4 [Emeralds](https://minecraft-archive.fandom.com/wiki/Emerald) through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
-![market recipe](https://user-images.githubusercontent.com/85127483/201580498-09263198-0f99-4f60-bc50-78ad5c412be4.png)
+<img width="300" height="141" alt="market recipe" src="https://github.com/user-attachments/assets/3c56546c-facb-4a01-9554-124298137ae7" />
 # Mechanics
 - Point earning (aside from selling items):
     1. Damaging entities gives you points based on damage dealt (rounded up) times 10 (initial points given) unless the entity attacked is an [Iron Golem](https://minecraft.wiki/w/Iron_Golem). The [Wither](https://minecraft.wiki/w/Wither) will give `9,000,000 * EntityDamagePrice/10` points when killed and the [Ender dragon](https://minecraft.wiki/w/Ender_Dragon) gives `27,000,000 * EntityDamagePrice/10`.
@@ -133,3 +133,4 @@
    - Market Block sub-GUIs will now re-open the main menu upon closing it
 - [11.1.2](Changelog2#1112): Re-worked the Shop system internally, using an actual database of items as opposed to faking it with procedures.
 - [11.1.3](Changelog2#1113): Fixed thing I overlooked where not having the "Obtain Ancient Debris" advancement would let you buy Netherite Ingots from the Market block.
+- [13.0.0](Changelog2#1300): The Market Block crafting recipe has been changed to 1 plank (any) + 4 emeralds

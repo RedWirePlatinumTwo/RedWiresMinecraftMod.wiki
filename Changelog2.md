@@ -1,5 +1,5 @@
 # 13.0.1
-- Fixed a minor issue where `UncraftTypeIterator` could exceed `UncraftTypeMax` when shifting to/from different recipe types in the [Uncrafting Table](Uncrafting-Table)
+- Fixed a minor issue where `UncraftTypeIterator` could exceed `UncraftTypeMax` when shifting to/from different recipe patterns in the [Uncrafting Table](Uncrafting-Table)
 - Slight improvement to Key-state tracking
 # 13.0.0
 After some consideration, I've decided to keep this mod on Neoforge 1.21.1 instead of constantly chasing newer versions that MCreator adds. Not only is it primarily considered a popular mod version, but also it means I don't have to suffer constantly porting my code every time. Unless a newer version surpasses 1.21.1 in popularity, it's staying on 1.21.1. Also, due to the significant difference between world save data in 26.x.x and 1.21.x, newer worlds will unfortunately be unloadable.

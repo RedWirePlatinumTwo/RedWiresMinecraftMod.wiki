@@ -39,6 +39,8 @@
 - The [Unluck](https://minecraft.wiki/w/Unluck) effect increases most prices by 30% per effect level. Points earned from breaking blocks and damaging entities are decreased by 20%.
 
 # Items and their corresponding prices
+<details>
+<summary>Click to expand price list</summary>
 - Netherite Block - 18,000,000
 - Netherite Ingot - 2,000,000
 - Diamond - 10,000
@@ -73,6 +75,7 @@
 - Spruce Log - 30
 - Acacia Log - 30
 - Dark Oak Log - 30
+</details>
 # Stats
 - Max Stack Size: 64
 - Hardness: 1.5

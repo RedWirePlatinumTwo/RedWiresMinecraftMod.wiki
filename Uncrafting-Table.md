@@ -23,3 +23,4 @@
 - [10.0.4](Changelog2#1004): The Uncrafting Table now allows selecting multiple recipes if an item has more than one way to craft it. Crafting recipe has also been changed. Reverted 9.0.2 due to the fact it now needs the [Mod Item](Mod-Item).
 - [11.0.0](Changelog2#1100): Added GUI option to filter for recipes containing tagged items as ingredients
 - [13.0.0](Changelog3#1300): Fixed issues with the Uncrafting Table unintentionally introduced due to internal code changes
+- [13.0.1](Changelog2#1301): Fixed a minor issue where UncraftTypeIterator could exceed UncraftTypeMax when shifting to/from different recipe types in the Uncrafting Table

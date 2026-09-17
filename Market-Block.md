@@ -12,6 +12,7 @@
 - This block is obtainable with 1 [Plank (any)](https://minecraft-archive.fandom.com/wiki/Planks) and 4 [Emeralds](https://minecraft-archive.fandom.com/wiki/Emerald) through a [Crafting table](https://minecraft.wiki/w/Crafting_Table)
 
 <img width="300" height="141" alt="market recipe" src="https://github.com/user-attachments/assets/3c56546c-facb-4a01-9554-124298137ae7" />
+
 # Mechanics
 - Point earning (aside from selling items):
     1. Damaging entities gives you points based on damage dealt (rounded up) times 10 (initial points given) unless the entity attacked is an [Iron Golem](https://minecraft.wiki/w/Iron_Golem). The [Wither](https://minecraft.wiki/w/Wither) will give `9,000,000 * EntityDamagePrice/10` points when killed and the [Ender dragon](https://minecraft.wiki/w/Ender_Dragon) gives `27,000,000 * EntityDamagePrice/10`.

@@ -77,6 +77,7 @@
 - Acacia Log - 30
 - Dark Oak Log - 30
 </details>
+
 # Stats
 - Max Stack Size: 64
 - Hardness: 1.5

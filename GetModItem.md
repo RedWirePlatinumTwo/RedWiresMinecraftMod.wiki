@@ -1,7 +1,7 @@
 # Parameters
-- none
+- `[amount]`: an optional parameter that specifies how much [Mod Item](Mod-Item) you want, ranging from 1-64
 # Description
-- Gives you 64 [Mod items](Mod-Item), letting you be able to craft recipes that require the item.
+- Gives you 64 (unless `amount` is specified) [Mod items](Mod-Item), letting you be able to craft recipes that require the item. Requires [craftSpecialItems](craftSpecialItems) to be enabled.
 - Requires cheats: no
 # Change History
 - [3.9.0](Changelog#390): Introduced command.

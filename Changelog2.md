@@ -1,3 +1,11 @@
+# 14.0.0
+- Bumped NeoForge 1.21.1 version to `21.1.265`
+- Flying while the [Crawl toggle](Crawl-Keybind) is active will now automatically disable it
+- Re-added Caves + Floating Islands (and Biome customization for the two) to the world preset options on game creation
+- The slabToBlock map builder that runs once on world load will no longer log each block and its corresponding stair type
+- Added gamerule [disableVoidDarkness](DisableVoidDarkness), which simply disables the lower-half of the games skybox being black when below y=63, and black fog scaling when falling into the void
+- The [Crawl Keybind](Crawl-Keybind) itself is no longer placed under an untranslated `key.category.redwiresmod.movement` category (thanks, MCreator)
+- The [GetModItem](GetModItem) command now optionally lets you choose a number between 1-64 for the amount of [Mod Item](Mod-Item) that you want. By default it's still 64
 # 13.0.1
 - Fixed a minor issue where `UncraftTypeIterator` could exceed `UncraftTypeMax` when shifting to/from different recipe patterns in the [Uncrafting Table](Uncrafting-Table)
 - Slight improvement to Key-state tracking

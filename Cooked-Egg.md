@@ -15,3 +15,4 @@
 - [2.6.4](Changelog#264): Decreased saturation from 0.6 -> 0.35.
 - [3.10.4](Changelog#3.10.4): Changed the registry name... again??
 - [8.0.5](Changelog#805): Decreased smelt XP reward from 1 -> 0.35
+- [14.0.0](Changelog2#1401): Increased Cooked Egg saturation from 0.25 -> 6

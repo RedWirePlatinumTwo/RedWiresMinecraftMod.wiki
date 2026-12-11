@@ -4,9 +4,8 @@
 - This item can be obtained by cooking an [Egg](https://minecraft.wiki/w/Egg) with either a [Furnace](https://minecraft.wiki/w/Furnace), [Blast Furnace](https://minecraft.wiki/w/Blast_Furnace), or [Campfire](https://minecraft.wiki/w/Campfire)
 # Stats
 - Hunger bar regain: 5
+- Saturation: 6
 - Smelt XP Reward: 0.35
-- Saturation: 0.25
-- Always consumable: no
 - Max stack size: 64
 # Change History
 - [1.0.3](Changelog#103): Modified the item texture to make it symmetrical.

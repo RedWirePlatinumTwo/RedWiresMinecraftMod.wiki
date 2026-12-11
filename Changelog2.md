@@ -1,5 +1,5 @@
 # 14.0.1
-Much-needed food saturation changes, because I didn't realize how comically bad 2022-me made the values until making them in-game recently.
+Much-needed food saturation changes, because I didn't realize how comically bad 2022-me made the values (because of a huge misunderstanding when new to MCreator) until making them in-game recently.
 - Increased [Cooked Egg](Cooked-Egg) saturation from 0.25 -> 6
 - Increased [Cooked Cactus](Cooked-Cactus) saturation from 0.25 -> 6
 - Increased [Baguette](Baguette) saturation from 0.5 -> 12

@@ -8,10 +8,11 @@
 - This item can be fed to [Wolves](https://minecraft.wiki/w/Wolf)
 # Stats
 - Hunger bar regain: 13
-- Saturation: 0.65
+- Saturation: 14
 - Always consumable: no
 - Max stack size: 64
 # Change History
 - [2.4.0](Changelog#240): Introduced item.
 - [2.4.1](Changelog#341): Picking up [Steak](https://minecraft.wiki/w/Steak) will unlock the crafting recipe for this instead of just [Bread](https://minecraft.wiki/w/Bread).
 - [2.6.4](Changelog#264): Decreased saturation from 0.7 -> 0.5.
+- [14.0.1](Changelog2#1401): Increased Burger saturation from 0.65 -> 14

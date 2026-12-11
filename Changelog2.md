@@ -1,3 +1,9 @@
+# 14.0.1
+Much-needed food saturation changes, because I didn't realize how comically bad past-me made the values until making them in-game recently.
+- Increased [Cooked Egg](Cooked-Egg) saturation from 0.25 -> 6
+- Increased [Cooked Cactus](Cooked-Cactus) saturation from 0.25 -> 6
+- Increased [Baguette](Baguette) saturation from 0.5 -> 12
+- Increased [Burger](Burger) saturation from 0.65 -> 14
 # 14.0.0
 - Bumped NeoForge 1.21.1 version to `21.1.265`
 - Flying while the [Crawl toggle](Crawl-Keybind) is active will now automatically disable it

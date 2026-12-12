@@ -223,3 +223,9 @@
 - [5.6.0](Changelog#560): Introduced gamerule.
 - [5.6.1](Changelog#561): Added warning text in the description for this gamerule.
 - [5.6.4](Changelog#564): Removed warning text.
+
+# wolfExplodeWhenCookie
+# Description
+- If enabled, allows wolves to explode after you feed them a cookie just for comedic purposes.
+# Change History
+- [8.1.1](Changelog#811): Introduced gamerule.

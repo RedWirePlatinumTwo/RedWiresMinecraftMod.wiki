@@ -130,3 +130,9 @@
 ## Change History
 - [2.3.0](Changelog#230): Introduced gamerule.
 - [4.8.4](Changelog#484): Drinking a [Recall Potion](Recall-Potion) and having this gamerule disabled will teleport it to the vanilla player spawn point instead of wherever a bed was last right-clicked.
+
+# strongerFarmland
+## Description
+- When enabled, crops will no longer be destroyed if it gets trampled.
+## Change History
+- [4.8.0](Changelog#480): Introduced gamerule.

@@ -138,6 +138,8 @@
 - [4.8.0](Changelog#480): Introduced gamerule.
 
 # tameableMonsters
+<details>
+<summary>Click to show gamerule info</summary>
 ## Description
 - Allows you to tame most monsters (except for slimes + magma cubes and the ender dragon) when enabled. The items needed to tame said monster mostly correspond with the item(s) they drop on death, but the list of entities/items are as such:
 ----
@@ -215,6 +217,7 @@
 - [8.4.5](Changelog#845): Improved checking if a tamed monster has an owner + getting the owner.
 - [11.1.6](Changelog2#1116): The death message that sends if a Tamed Monster dies will now use stylized components instead of plain text.
 - [11.1.8](Changelog2#1118): Improved the tamed monster death message (again) by directly using `getLocalizedDeathMessage` from the damage source on death.
+</details>
 
 # totalChaos
 ## Description

@@ -1,2 +1,0 @@
-# Description
-- If enabled, [Creepers](https://minecraft.fandom.com/wiki/Creeper) will have an explosion power of 2 instead of 3. If [nightmareMode](_nightmareMode) is enabled, this will have no effect.

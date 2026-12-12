@@ -215,3 +215,11 @@
 - [8.4.5](Changelog#845): Improved checking if a tamed monster has an owner + getting the owner.
 - [11.1.6](Changelog2#1116): The death message that sends if a Tamed Monster dies will now use stylized components instead of plain text.
 - [11.1.8](Changelog2#1118): Improved the tamed monster death message (again) by directly using `getLocalizedDeathMessage` from the damage source on death.
+
+# totalChaos
+## Description
+- If enabled, every entity (except for the player) gets [Universal Hatred](Universal-Hatred) for an infinite amount of time. Why? why not.
+## Change History
+- [5.6.0](Changelog#560): Introduced gamerule.
+- [5.6.1](Changelog#561): Added warning text in the description for this gamerule.
+- [5.6.4](Changelog#564): Removed warning text.

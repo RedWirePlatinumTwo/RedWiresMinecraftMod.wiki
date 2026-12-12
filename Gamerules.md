@@ -140,6 +140,7 @@
 # tameableMonsters
 <details>
 <summary>Click to show gamerule info</summary>
+
 ## Description
 - Allows you to tame most monsters (except for slimes + magma cubes and the ender dragon) when enabled. The items needed to tame said monster mostly correspond with the item(s) they drop on death, but the list of entities/items are as such:
 ----

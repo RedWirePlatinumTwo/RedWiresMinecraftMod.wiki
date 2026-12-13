@@ -5,6 +5,9 @@ Table of Contents
   - [Mutable Components](https://mcreator.net/plugin/114450/mutable-components)
   - [Literal UUID Procedures](https://mcreator.net/plugin/120413/literal-uuid-procedures)
   - [NBT Tags](https://mcreator.net/plugin/123498/nbt-tags)
+
+- [Vanilla changes and additions](Vanilla-Changes)
+
 - Weapons
   - [Lava Bow](Lava-Bow)
   - [Water Bow](Water-Bow)
@@ -138,4 +141,3 @@ Table of Contents
 
 - Entities
    - [Grenade Entity](Grenade-Entity)
-- [Vanilla changes and additions](Vanilla-Changes)

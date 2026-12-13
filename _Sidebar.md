@@ -136,7 +136,7 @@ Table of Contents
   - [Paintbrush](Commands#Paintbrush)
   - [Paintbucket](Commands#Paintbucket)
   - [FlyNoclip](Commands#FlyNoclip)
-</details>
+  </details>
 
 - Entities
    - [Grenade Entity](Grenade-Entity)

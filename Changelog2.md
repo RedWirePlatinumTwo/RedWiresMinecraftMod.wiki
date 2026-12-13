@@ -1,3 +1,4 @@
+For changes v10 and earlier, see [Changelog](Changelog)
 # 14.0.1
 Much-needed food saturation changes, because I didn't realize how comically bad 2022-me made the values (because of a huge misunderstanding when new to MCreator) until making them in-game recently.
 - Increased [Cooked Egg](Cooked-Egg) saturation from 0.25 -> 6

@@ -185,3 +185,14 @@
 - [5.5.3](Changelog#553): Namespaces are no longer required when writing effects.
 - [5.5.3](Changelog#553): Multiple effects can now be force-applied.
 - [11.1.10](Changelog2#11110): Both custompotion and forceeffect have a slightly improved result message + a failure message if the string effect list is invalid.
+
+# GroundItem
+## Parameters
+- `[item]` - The item that will be spawned as a ground item.
+- `[pos]` - The position for the item.
+- `[amount]` - The stack of items that will be in `[item]`, minimum 1, maximum 64.
+- `[pickupdelayinticks]` - How long it takes for this item to be picked up in [ticks](https://minecraft.fandom.com/wiki/Tick).
+- `[candespawn]` - Whether or not this item will be able to despawn after a while.
+## Description
+- Creates `[item]` as a ground item at `[pos]`.
+- Requires cheats: yes

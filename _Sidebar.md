@@ -71,12 +71,6 @@ Table of Contents
    - [Uno Reverse](Uno-Reverse)
    - [Universal Hatred](Universal-Hatred)
    - [Invincibility](Invincibility)
-   - Vanilla Effects that I turned into potions
-     - [Levitation](Levitation)
-     - [Resistance](Resistance)
-     - [Luck](Luck)
-     - [Unluck](Unluck)
-     - This isn't a vanilla potion but umm uh um [Golden Apple Purifying](Golden-Apple-Purifying)
 - Game rules
   - [Gamerules main page](Gamerules)
    <details>

@@ -1,4 +1,4 @@
-For changes v10+, see [Changelog2](Changelog2) due to the size of this page being way too large.
+For changes v10+, see [Changelog2](Changelog2).
 # 10.0.0
 - Updated mod version to NeoForge `1.21.4 - 21.4.123`
 - Slightly improved how the [custom death](deathButFunny) works.

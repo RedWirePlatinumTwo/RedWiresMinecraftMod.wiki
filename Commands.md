@@ -48,3 +48,12 @@
 - [2.4.10](Changelog#2410): *Actually* fixed command.
 - [2.5.0](Changelog#250): Added feedback.
 - [3.10.0](Changelog#3100): This command now requires cheats to be enabled.
+
+# Clone
+## Parameters
+- `[toclone]` - The list of entities to be cloned (does not work with players).
+## Description
+- Summons a clone from the list of entities, copying the NBT values onto the clone as well.
+- Requires cheats: yes
+## Change History
+- [5.3.0](Changelog#530): Introduced command.

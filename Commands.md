@@ -250,7 +250,7 @@
 - [5.4.0](Changelog#540): Slightly improved command.
 - [6.0.0](Changelog#600): Fixed command not executing anything if only 1 command is listed. Additionally, this command can no longer be used to execute sub-commands that players should not have permissions to use (ex: kick, ban).
 
-# PaintbrushCmd
+# Paintbrush
 ## Parameters
 - type paintontop - Sets the paintbrush to place the block in your offhand above whatever block you're hovering over.
 - type replaceblock - Sets the paintbrush to replace the block you're hovering over with the block in your offhand.

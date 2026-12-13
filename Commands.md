@@ -125,3 +125,12 @@
 - The custompotion command first parameter has been changed to a list with only potion, splash_potion, and lingering_potion instead of a number from 1-3 representing each item respectively. Additionally, hideParticles will now properly hide particles (It was changing the ambient field the entire time)
 - Both custompotion and forceeffect have a slightly improved result message + a failure message if the string effect list is invalid.
 - [11.1.11](Changelog2#11111): Added an extra failure message for custompotion if anyone attempts to put in a non-potion id ~~like a moron~~ to prevent misuse.
+
+# Despawn
+## Parameters
+- `[entity]` - The entities to be effected by this command, automatically excludes players.
+## Description
+- Despawns `[entity]`, basically [/kill](https://minecraft.fandom.com/wiki/Commands/kill) but if you don't want to hear the death sound (like [Wolves](https://minecraft.wiki/w/Wolf) or something lmao).
+- Requires cheats: yes
+## Change History
+- [3.10.0](Changelog#3100): Introduced command.

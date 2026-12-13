@@ -9,7 +9,7 @@
 - [6.0.0](Changelog#600): Introduced command.
 
 # Back
-## Required Parameters
+## Parameters
 - none - Opens a GUI with the option to teleport to the last location you died at, or sends a failure message if you haven't died.
 - `nogui` - Skips GUI prompt and attempts to teleport you to your last death location if
   - 1. You've died (obviously)
@@ -353,8 +353,8 @@
 
 # WeaponSpam
 ## Parameters
-- none - Sends a chat with what weaponspam is currently set as.
-- `[boolean]` - false turns weaponspam off, true turns it on
+- none - Sends a chat with what weaponspam is currently set to.
+- `[boolean]` - Value to set weaponspam to
 ## Description
 - When enabled, disables the cooldowns for ranged items such as the [Freeze Bow](Freeze-Bow) or [Grenade Launcher](Grenade-Launcher)
 - Requires cheats: yes
@@ -362,3 +362,13 @@
 - [3.1.9](Changelog#319): Renamed `/bowspam` to `/weaponspam`.
 - [3.1.9](Changelog#319): The [Sniper](Sniper) and [Grenade](Grenade) are now affected by this command.
 - [3.6.1](Changelog#361): If set to true, the [Freeze Bow](Freeze-Bow) can stack freeze time on Withers.
+
+# FlyNoclip
+## Parameters
+- none - Sends a chat with what the flynoclip variable is set to
+- `[bool]` - Value to set flynoclip to
+## Descriptions
+- When enabled, you will be able to noclip past blocks whilst flying and in Creative mode
+- Requires cheats: yes
+## Change History
+- [11.0.0](Changelog2#1100): (Re-)introduced command

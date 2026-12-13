@@ -149,3 +149,13 @@
 - [3.13.0](Changelog#3130): The command now requires you specify what `entity` to affect.
 - [8.4.3](Changelog#843): Uhhh yeah idk
 - [9.0.2](Changelog#902): /durability set now changes the durability amount for the main-hand item starting from the max damage of the item instead of from 0.
+
+# Explosion
+## Parameters
+- `[pos]` - The position of the explosion.
+- `[explosionpower]` - The powerfulness of the explosion, minimum 1, maximum 128.
+## Description
+- Creates an explosion at `[pos]` with an explosion power of `[explosionpower]`.
+- Requires cheats: yes
+## Change History
+- [3.13.0](Changelog#3130): Introduced command.

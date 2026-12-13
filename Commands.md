@@ -196,6 +196,9 @@
 ## Description
 - Creates `[item]` as a ground item at `[pos]`.
 - Requires cheats: yes
+## Change History
+- [3.15.1](Changelog#3151): Slightly changed the positions of the safe item drop + grounditem command.
+- [3.15.0](Changelog#3150): Added /grounditem command, basically /summon Item ~ ~ ~ {Item:{id:"minecraft:diamond_sword",Count:1b}} but simplified.. kind of.
 
 # Health
 ## Parameters

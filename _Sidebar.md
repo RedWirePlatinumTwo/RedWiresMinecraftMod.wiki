@@ -76,6 +76,7 @@ Table of Contents
      - [Unluck](Unluck)
      - This isn't a vanilla potion but umm uh um [Golden Apple Purifying](Golden-Apple-Purifying)
 - Game rules
+  - [Gamerules main page](Gamerules)
 <details>
 <summary>Click here to view complete list of gamerules</summary>
 

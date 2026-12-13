@@ -14,7 +14,7 @@
 - `nogui` - Skips GUI prompt and attempts to teleport you to your last death location if
   - 1. You've died (obviously)
   - 2. You haven't already teleported back
-# GUI Image
+## GUI Image
 <img width="350" height="291" alt="backgui" src="https://github.com/user-attachments/assets/212f6a2c-2b05-4f04-80e7-af85246373fb" />
 
 ## Description

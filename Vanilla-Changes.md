@@ -44,3 +44,7 @@
 - Harvesting [wheat](https://minecraft.fandom.com/wiki/Wheat) with an item with the [Fortune](https://minecraft.fandom.com/wiki/Fortune) command will give you more wheat instead of just more seeds.
 - Thick and Mundane potions can be re-brewed into Awkward potions with [Nether Wart](https://minecraft.fandom.com/wiki/Nether_Wart)
 - Golden tools and armor will have the same durability as their iron counterparts; the golden pickaxe, however, still has the same harvesting level.
+## Illusioner Spawn Egg
+<img width="160" height="160" alt="illusioner spawn egg upscaled" src="https://github.com/user-attachments/assets/e219bc37-0686-4539-a417-b4518e776812" />
+
+- only because Minecraft hasn't already added a spawn egg for the Illusioner (smh)

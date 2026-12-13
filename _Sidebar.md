@@ -77,8 +77,8 @@ Table of Contents
      - This isn't a vanilla potion but umm uh um [Golden Apple Purifying](Golden-Apple-Purifying)
 - Game rules
   - [Gamerules main page](Gamerules)
-<details>
-<summary>Click here to view complete list of gamerules</summary>
+   <details>
+   <summary>Click here to view complete list of gamerules</summary>
 
    - [keepPoints](Gamerules#keepPoints)
    - [doFunnyVineBoom](Gamerules#doFunnyVineBoom)
@@ -103,7 +103,7 @@ Table of Contents
    - [sugarCaneMaxHeight](Gamerules#sugarCaneMaxHeight)
    - [disableVoidDarkness](Gamerules#disableVoidDarkness)
    - [disableCreativePickupLoss](Gamerules#disableCreativePickupLoss)
-</details>
+   </details>
 
 - Shitpost things
    - [Uno Reverse Card](Uno-Reverse-Card)

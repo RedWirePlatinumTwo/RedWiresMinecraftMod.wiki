@@ -26,6 +26,8 @@ Table of Contents
   - [Ender Stick](Ender-Stick)
   - [Iron Key](Iron-Key)
   - [Portal Gun](Portal-Gun)
+  - [Paintbrush](Paintbrush)
+  - [Paint Bucket](Paint-Bucket)
 - Misc. Items
   - [Entity to Spawn Egg Converter](Entity-to-Spawn-Egg-Converter)
   - [Entity Provoker](Entity-Provoker)
@@ -131,6 +133,8 @@ Table of Contents
   - [Target](Commands#Target)
   - [Multicommand](Commands#MultiCommand)
   - [Pos](Commands#pos)
+  - [Paintbrush](Commands#Paintbrush)
+  - [Paintbucket](Commands#Paintbucket)
   - [FlyNoclip](Commands#FlyNoclip)
 </details>
 

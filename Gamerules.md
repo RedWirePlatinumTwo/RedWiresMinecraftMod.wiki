@@ -239,6 +239,6 @@
 
 # wolfExplodeWhenCookie
 # Description
-- If enabled, allows wolves to explode after you feed them a cookie just for comedic purposes. [Video uploading demonstrating it just for funsies](https://www.youtube.com/watch?v=LKuh6gYWE0s)
+- If enabled, allows wolves to explode after you feed them a cookie just for comedic purposes. [Video upload demonstrating it just for funsies](https://www.youtube.com/watch?v=LKuh6gYWE0s)
 # Change History
 - [8.1.1](Changelog#811): Introduced gamerule.

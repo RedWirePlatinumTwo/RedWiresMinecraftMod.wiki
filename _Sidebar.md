@@ -108,7 +108,6 @@ Table of Contents
    - [NFT effect](NFT)
    - [Seizure](Seizure)
    - [Cranking 90s](Cranking-90s)
-   - [Feeding a dog a cookie makes it explode (cheats need to be enabled)](https://www.youtube.com/watch?v=LKuh6gYWE0s)
    - [Horny](Horny)
 - Commands
   - [Clearitems](Clearitems)

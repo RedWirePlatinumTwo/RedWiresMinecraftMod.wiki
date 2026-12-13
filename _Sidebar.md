@@ -101,7 +101,7 @@ Table of Contents
    - [displayHealth](Gamerules#displayHealth)
    - [sugarCaneMaxHeight](Gamerules#sugarCaneMaxHeight)
    - [disableVoidDarkness](Gamerules#disableVoidDarkness)
-   - [disableCreativePickupLoss(Gamerules#disableCreativePickupLoss)
+   - [disableCreativePickupLoss](Gamerules#disableCreativePickupLoss)
 </details>
 
 - Shitpost things

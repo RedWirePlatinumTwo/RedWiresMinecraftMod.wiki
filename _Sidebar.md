@@ -76,18 +76,34 @@ Table of Contents
      - [Unluck](Unluck)
      - This isn't a vanilla potion but umm uh um [Golden Apple Purifying](Golden-Apple-Purifying)
 - Game rules
+<details>
+<summary>Click here to view complete list of gamerules</summary>
+
    - [keepPoints](Gamerules#keepPoints)
    - [doFunnyVineBoom](Gamerules#doFunnyVineBoom)
    - [doSlimeSpawning](Gamerules#doSlimeSpawning)
    - [respawnLastClickedBed](Gamerules#respawnLastClickedBed)
    - [insanityMode](Gamerules#insanityMode)
-   - [imFuckingPissedMode](Gamerules#imFuckingPissedMode)
+   - [everyoneDiesMode](Gamerules#everyoneDiesMode)
    - [relentlessFire](Gamerules#relentlessFire)
    - [nightmareMode](Gamerules#nightmareMode)
-   - [Insta-Explosion Creepers](Gamerules#instaExplosionCreepers)
-   - [Auto-Ignited Creepers](Gamerules#autoIgnitedCreepers)
+   - [instaExplosionCreepers](Gamerules#instaExplosionCreepers)
+   - [autoIgnitedCreepers](Gamerules#autoIgnitedCreepers)
    - [craftSpecialItems](Gamerules#craftSpecialItems)
    - [strongerFarmland](Gamerules#strongerFarmland)
+   - [tameableMonsters](Gamerules#tameableMonsters)
+   - [deathButFunny](Gamerules#deathButFunny)
+   - [damageGoBrr](Gamerules#damageGoBrr)
+   - [passiveAggressiveness](Gamerules#passiveAggressiveness)
+   - [totalChaos](Gamerules#totalChaos)
+   - [autoKillCreepers](Gamerules#autoKillCreepers)
+   - [wolfExplodeWhenCookie](Gamerules#wolfExplodeWhenCookie)
+   - [displayHealth](Gamerules#displayHealth)
+   - [sugarCaneMaxHeight](Gamerules#sugarCaneMaxHeight)
+   - [disableVoidDarkness](Gamerules#disableVoidDarkness)
+   - [disableCreativePickupLoss(Gamerules#disableCreativePickupLoss)
+</details>
+
 - Shitpost things
    - [Uno Reverse Card](Uno-Reverse-Card)
    - [Turd](Turd)

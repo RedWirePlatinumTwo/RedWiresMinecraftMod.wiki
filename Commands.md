@@ -341,9 +341,21 @@
 ## Description
 - Attempts to make `[targeter]` attack `[victim]` if possible.
 - Requires cheats: yes
-## Changelog
+## Change History
 - [4.4.0](Changelog#440): Introduced command.
 - [4.4.2](Changelog#442): This command now requires cheats to be enabled.
 - [4.4.8](Changelog#448): Changed `[targeter]` to `[targeters]`.
 - [4.4.8](Changelog#448): More than one entity can attack `[victim]` instead of only 1 entity.
 - [5.0.2](Changelog#502): This command can no longer be used to make an entity attack itself.
+
+# WeaponSpam
+## Parameters
+- none - Sends a chat with what weaponspam is currently set as.
+- `[boolean]` - false turns weaponspam off, true turns it on
+## Description
+- When enabled, disables the cooldowns for ranged items such as the [Freeze Bow](Freeze-Bow) or [Grenade Launcher](Grenade-Launcher)
+- Requires cheats: yes
+## Change History
+- [3.1.9](Changelog#319): Renamed `/bowspam` to `/weaponspam`.
+- [3.1.9](Changelog#319): The [Sniper](Sniper) and [Grenade](Grenade) are now affected by this command.
+- [3.6.1](Changelog#361): If set to true, the [Freeze Bow](Freeze-Bow) can stack freeze time on Withers.

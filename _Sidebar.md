@@ -1,7 +1,7 @@
 Table of Contents
 - Plugins used
   - [File Manager](https://mcreator.net/plugin/64638/file-creator)
-  - [RedWire's Plugin)[https://mcreator.net/plugin/105698/redwires-plugin]
+  - [RedWire's Plugin](https://mcreator.net/plugin/105698/redwires-plugin)
   - [Mutable Components](https://mcreator.net/plugin/114450/mutable-components)
   - [Literal UUID Procedures](https://mcreator.net/plugin/120413/literal-uuid-procedures)
   - [NBT Tags](https://mcreator.net/plugin/123498/nbt-tags)

@@ -226,3 +226,14 @@
 - [3.13.0](Changelog#3130): Fixed feedback message.
 - [5.0.0](Changelog#500): Revamped command, adding a few extra parameters.
 - [5.3.0](Changelog#530): Fixed bug where 2/3 of the command didn't work after revamping because I didn't playtest it.
+
+# InfBlockPlacing
+## Parameters
+- none - sends a chat with what Infblockplacing is currently set as.
+- `[boolean]` - false turns infblockplacing off, true turns it on
+## Description
+- When enabled, the [Block Placing Bow](Block-Placing-Bow) and [Auto-Bridger](Auto-Bridger) will not consume blocks in your off-hand.
+- Requires cheats: yes
+## Change History
+- [2.6.0](Changelog#260): Introduced command.
+- [4.2.0](Changelog#420): This command now also affects the [Auto-Bridger](_Auto-Bridger).

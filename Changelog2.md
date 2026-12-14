@@ -17,7 +17,7 @@ The "I-just-wanted-to-simplify-my-autobridger-crafting-recipe-but-my-brain-went-
 - Have too many seeds on hand? Burn them! Wheat, Melon, and Pumpkin seeds can now be used as furnace fuel, sharing the same smelt time as sticks
 - Gave [disableVoidDarkness](Gamerules#disableVoidDarkness) a proper gamerule description
 - Added [disableCreativePickupLoss](Gamerules#disableCreativePickupLoss), which prevents items being discarded when you "pick" them up with a full inventory when enabled.
-- Wet Sponges can have the water extracted by right clicking it with a Water Bucket
+- Wet Sponges can have the water extracted by right clicking it with an empty Bucket
 # 14.0.1
 Much-needed food saturation changes, because I didn't realize how comically bad 2022-me made the values (because of a huge misunderstanding when new to MCreator) until making them in-game recently.
 - Increased [Cooked Egg](Cooked-Egg) saturation from 0.25 -> 6

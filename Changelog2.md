@@ -1,4 +1,18 @@
 For changes v10 and earlier, see [Changelog](Changelog)
+# 14.1.0
+The "I-just-wanted-to-simplify-my-autobridger-crafting-recipe-but-my-brain-went-into-overdrive" update
+- The [Auto Bridger](Auto-Bridger) crafting recipe has been simplified to a shapeless recipe with only Paper + Wooden Pickaxe
+- The [Time Bomb](Time-Bomb) crafting recipe has been simplified to a shapeless recipe with only a clock + TNT (reduced explosion power from 8 -> 4 as it no longer needs 7 gunpowder)
+- Replaced the 2 strings with iron ingots for the [Portal Gun](Portal-Gun) crafting recipe
+- The custom Magma Block recipe has been changed from a shapeless recipe (1 lava bucket + 1 netherrack = 4 magma blocks) to a shaped recipe (1 lava bucket + 8 netherrack = 8 magma blocks)
+- Changed sponge crafting recipe: 4 yellow wool + 1 bucket -> 4 horn corral block + 1 [Mod Item](Mod-Item)
+- The Elytra no longer requires a [Mod-Item](Mod-Item) to be crafted at the expense of it being (obviously) more expensive (1 stick + 6 feathers + 1 Mod Item -> 1 end rod + 2 membranes + 4 feathers)
+- Added a custom bread recipe: 3 Hay blocks = 9 bread
+- Tree saplings can be crafted with a stick and a leaf block corresponding to that tree type (Including Mangrove Propagule, although not quite sapling)
+- The Iron Golem + Wither can now be crafted as a spawn egg, because why not
+- Each dead coral block can be turned back to normal with 8 of said block + a water bucket in a crafting table
+- Coral blocks can now be turned to/from Corals in the crafting table. Same applies to Corals and Coral Fans
+- 
 # 14.0.1
 Much-needed food saturation changes, because I didn't realize how comically bad 2022-me made the values (because of a huge misunderstanding when new to MCreator) until making them in-game recently.
 - Increased [Cooked Egg](Cooked-Egg) saturation from 0.25 -> 6

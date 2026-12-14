@@ -18,6 +18,7 @@ The "I-just-wanted-to-simplify-my-autobridger-crafting-recipe-but-my-brain-went-
 - Gave [disableVoidDarkness](Gamerules#disableVoidDarkness) a proper gamerule description
 - Added [disableCreativePickupLoss](Gamerules#disableCreativePickupLoss), which prevents items being discarded when you "pick" them up with a full inventory when enabled.
 - Wet Sponges can have the water extracted by right clicking it with an empty Bucket
+- [relentlessFire](Gamerules#relentlessFire) also checks if Fire Resistance or [Invincibility](Invincibility) is applied before spreading fire, and requires gamerule doFireTick to be enabled
 # 14.0.1
 Much-needed food saturation changes, because I didn't realize how comically bad 2022-me made the values (because of a huge misunderstanding when new to MCreator) until making them in-game recently.
 - Increased [Cooked Egg](Cooked-Egg) saturation from 0.25 -> 6

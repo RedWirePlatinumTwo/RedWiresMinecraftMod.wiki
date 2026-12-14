@@ -12,7 +12,12 @@ The "I-just-wanted-to-simplify-my-autobridger-crafting-recipe-but-my-brain-went-
 - The Iron Golem + Wither can now be crafted as a spawn egg, because why not
 - Each dead coral block can be turned back to normal with 8 of said block + a water bucket in a crafting table
 - Coral blocks can now be turned to/from Corals in the crafting table. Same applies to Corals and Coral Fans
-- 
+- Certain spawn eggs craftable with the [Mod Item](Mod-Item) no longer requires another mod item if the recipe contains another spawn egg (additionally, moved all recipes to the Redstone category instead of misc)
+- Added the following mob spawn egg ([special](craftSpecialItems)) crafting recipes: Sniffer, Silverfish, Witch, Husk, Stray, Dolphin, Armadillo, Cod, Axolotl, Bee, Bogged, Endermite, Ravager, Evoker, Piglin, Piglin Brute, Hoglin, Breeze, Rabbit
+- Have too many seeds on hand? Burn them! Wheat, Melon, and Pumpkin seeds can now be used as furnace fuel, sharing the same smelt time as sticks
+- Gave [disableVoidDarkness](Gamerules#disableVoidDarkness) a proper gamerule description
+- Added [disableCreativePickupLoss](Gamerules#disableCreativePickupLoss), which prevents items being discarded when you "pick" them up with a full inventory when enabled.
+- Wet Sponges can have the water extracted by right clicking it with a Water Bucket
 # 14.0.1
 Much-needed food saturation changes, because I didn't realize how comically bad 2022-me made the values (because of a huge misunderstanding when new to MCreator) until making them in-game recently.
 - Increased [Cooked Egg](Cooked-Egg) saturation from 0.25 -> 6

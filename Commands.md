@@ -2,11 +2,14 @@
 ## Parameters
 - width get - Sends a message with the width value used for the [Auto-bridger](Auto-bridger) item.
 - width set `width` - Sets the width value to the given number. Min 1, max 30.
+- infblockplacing - Sends a message with the current InfBlockPlacing value
+- infblockplacing [boolean] - Sets the InfBlockPlacing value
 ## Description
 - Allows you to edit the width of the autobridger/autostairer, at the cost of consuming more blocks if not in creative mode.
-- Requires cheats: no
+- Requires cheats: yes
 ## Change History
 - [6.0.0](Changelog#600): Introduced command.
+- [14.1.1](Changelog2#1411): Moved /infblockplacing to /autobridge. /autobridge now requires cheats to be used.
 
 # Back
 ## Parameters
@@ -229,17 +232,6 @@
 - [3.13.0](Changelog#3130): Fixed feedback message.
 - [5.0.0](Changelog#500): Revamped command, adding a few extra parameters.
 - [5.3.0](Changelog#530): Fixed bug where 2/3 of the command didn't work after revamping because I didn't playtest it.
-
-# InfBlockPlacing
-## Parameters
-- none - sends a chat with what Infblockplacing is currently set as.
-- `[boolean]` - false turns infblockplacing off, true turns it on
-## Description
-- When enabled, the [Block Placing Bow](Block-Placing-Bow) and [Auto-Bridger](Auto-Bridger) will not consume blocks in your off-hand.
-- Requires cheats: yes
-## Change History
-- [2.6.0](Changelog#260): Introduced command.
-- [4.2.0](Changelog#420): This command now also affects the [Auto-Bridger](_Auto-Bridger).
 
 # MultiCommand
 ## Parameters

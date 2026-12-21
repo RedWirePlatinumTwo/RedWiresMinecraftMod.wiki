@@ -1,4 +1,11 @@
 For changes v10 and earlier, see [Changelog](Changelog)
+# 14.1.1
+- Removed a handful of forge-namespaced tags from my mod as they are no longer needed
+- Fix bug where armors could be upgraded up to diamond with only 1 of a given item material. Additionally, each material count requirement has been upped by 1 to match the crafting recipe
+- Migrated (and removed) several separate global player variables into grouped compoundtag data variables
+- The arrow crafting recipe for the [Water](Water-Bow), [Lava](Lava-Bow), and [Freeze Bow](Freeze-Bow) have been changed to 1 item relating to the bow element + 8 surrounding arrows (The previous recipe, which was just 1 item + 1 arrow, should've been shapeless but I never made it that way)
+- Moved /infblockplacing to [/autobridge](Commands#Autobridge). /autobridge now requires cheats to be used.
+- The [Auto Bridger](Auto-Bridger) will now only create bridges with a width higher than 1 while in creative mode
 # 14.1.0
 The "I-just-wanted-to-simplify-my-autobridger-crafting-recipe-but-my-brain-went-into-overdrive" update
 - The [Auto Bridger](Auto-Bridger) crafting recipe has been simplified to a shapeless recipe with only Paper + Wooden Pickaxe
